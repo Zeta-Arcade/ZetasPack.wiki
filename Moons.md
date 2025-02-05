@@ -4,6 +4,7 @@
 <summary>Tier 1 [Free Moons]</summary>
 
 ## Easy Moons
+These moons are recommended for new players, players wanting to avoid a wipe, or just for a chill time, especially on early quotas. Generally the harder counterparts offer better loot, though these can still be profitable especially when paired with tricky weather.
 
 <details>
 
