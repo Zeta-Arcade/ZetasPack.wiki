@@ -3,6 +3,8 @@
 
 The maps of the vanilla moons taken from the wiki describe the "front of the ship" as the literal front part of it (the side where the monitor is), however most players understand the front of the ship to be where the door is on it. Due to this, my descriptions below refer to the "front of the ship" as being where the door is. The blue arrows and "Ship front" text can be ignored.
 
+The POV screenshots taken on the moon are from the perspective of the "player" symbol marked on the map.
+
 # Tier 1 [Free Moons]
 <details>
 
