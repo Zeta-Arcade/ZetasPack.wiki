@@ -219,9 +219,9 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 </details>
 
 ***
-# Tier 3 ["Paid" Moons]
+# Tier 3 [Premium Moons]
 <details>
-<summary>Tier 3 ["Paid" Moons]</summary>
+<summary>Tier 3 [Premium Moons]</summary>
 
 ## Snowy Moons
 ???
