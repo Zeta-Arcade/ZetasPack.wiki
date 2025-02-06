@@ -1,4 +1,3 @@
-# Moons
 <details>
 
 <summary>Tier 1 [Free Moons]</summary>
