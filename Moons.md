@@ -210,11 +210,141 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * General Summary: 
 </details>
 
+<details>
+<summary>Embrion</summary>
+
+* Name: Embrion
+* Price: 150
+* Difficulty: S+
+* Item Count: 18-22
+* Outside Scrap: 0-2 Metal Crates, 0-4 Wooden Crates
+* Interior Summary: Even chance of every interior with an Apparatus
+* Outside Description:
+* General Summary: 
+</details>
+
+<details>
+<summary>Valunarion (Modded)</summary>
+
+* Name: Valunarion
+* Price: 175
+* Difficulty: B+
+* Item Count: 18-21
+* Outside Scrap: 0-2 Metal & Wooden Crates
+* Interior Summary: 40% Facility, 40% Warehouse, 20% Office
+* Outside Description:
+* General Summary: 
+</details>
+
+<details>
+<summary>Arcadia (Modded)</summary>
+
+* Name: Arcadia (Modded)
+* Price: 200
+* Difficulty: B+
+* Item Count: 24-26
+* Outside Scrap: 0-3 Metal Crates, 0-2 Wooden Crates
+* Interior Summary: Even chance of all "Wet" and "Hot" interiors
+* Outside Description:
+* General Summary: 
+</details>
+
 ## Intermediate Priced Moons
 ???
 
+<details>
+<summary>Black Mesa (Modded)</summary>
+
+* Name: Black Mesa (Modded)
+* Price: 250
+* Difficulty: A
+* Item Count: 40-50
+* Outside Scrap: None
+* Interior Summary: 100% Black Mesa Interior
+* Outside Description:
+* General Summary: 
+</details>
+
+<details>
+<summary>Atlas Abyss (Modded)</summary>
+
+* Name: Atlas Abyss (Modded)
+* Price: 300
+* Difficulty: A
+* Item Count: 18-22
+* Outside Scrap: 0-1 Metal Crates
+* Interior Summary: 37% SDM, 63% Dungeon/Tomb/Chizra/GothicMon./Flesh/Mausoleum
+* Outside Description:
+* General Summary: 
+</details>
+
+<details>
+<summary>Bozoros (Modded)</summary>
+
+* Name: Bozoros (Modded)
+* Price: 300
+* Difficulty: A
+* Item Count: 16-22
+* Outside Scrap: Common Beehives, 0-1 Metal & Wooden Crates
+* Interior Summary: 50% Bozoros Facility, 25% Toy Store, 25% Backrooms
+* Outside Description:
+* General Summary: 
+</details>
+
+<details>
+<summary>Scallg (Modded)</summary>
+
+* Name: Scallg (Modded)
+* Price: 350
+* Difficulty: S
+* Item Count: 22-28
+* Outside Scrap: 0-4 Metal Crates, 0-3 Wooden Crates
+* Interior Summary: 57% Grand Armoury, 28% Facility, 9% Office
+* Outside Description:
+* General Summary: 
+</details>
+
 ## Almost Premium Moons
 ???
+
+<details>
+<summary>Triskelion (Modded)</summary>
+
+* Name: Triskelion (Modded)
+* Price: 400
+* Difficulty: B+
+* Item Count: 22-25
+* Outside Scrap: 0-1 Metal Crates, 0-3 Wooden Crates
+* Interior Summary: 36% Storehouse, rest is even mix of mechanical interiors
+* Outside Description:
+* General Summary: 
+</details>
+
+<details>
+<summary>Asteroid-14 (Modded)</summary>
+
+* Name: Asteroid-14 (Modded)
+* Price: 500
+* Difficulty: A+
+* Item Count: 22-28
+* Outside Scrap: Lots of Beehives, 0-2 Wooden Crates
+* Interior Summary: 40% Flesh, 20% Mineshaft, 20% Office, 20% Sewer
+* Outside Description:
+* General Summary: 
+</details>
+
+<details>
+<summary>Synthesis (Modded)</summary>
+
+* Name: Synthesis (Modded)
+* Price: 550
+* Difficulty: 
+* Item Count: 28-36
+* Outside Scrap: 0-1 Metal & Wooden Crates
+* Interior Summary: 57% Storehouse, 28% Facility, 9% Slaughterhouse
+* Outside Description:
+* General Summary: 
+</details>
 
 </details>
 
@@ -226,8 +356,86 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 ## Snowy Moons
 ???
 
+<details>
+<summary>Rend</summary>
+
+* Name: Rend
+* Price: 750
+* Difficulty: S
+* Item Count: 18-26
+* Outside Scrap: 0-2 Metal Crates
+* Interior Summary: 45% Mansion, 21% Mineshaft, 21% SDM
+* Outside Description:
+* General Summary: 
+</details>
+
+<details>
+<summary>Dine</summary>
+
+* Name: Dine
+* Price: 800
+* Difficulty: S+
+* Item Count: 30-38
+* Outside Scrap: 0-2 Metal & Wooden Crates
+* Interior Summary: 42% Toy Store, 30% SDM, 17% Red Apartments
+* Outside Description:
+* General Summary: 
+</details>
+
+<details>
+<summary>Pinnacle (Modded)</summary>
+
+* Name: Pinnacle (Modded)
+* Price: 800
+* Difficulty: S+
+* Item Count: 36-40
+* Outside Scrap: 0-2 Metal Crates, 0-1 Wooden Crates
+* Interior Summary: 42% Museum, 30% SDM, 17% Mansion
+* Outside Description:
+* General Summary: 
+</details>
+
+<details>
+<summary>Titan</summary>
+
+* Name: Titan
+* Price: 900
+* Difficulty: S
+* Item Count: 23-40
+* Outside Scrap: None
+* Interior Summary: Even chance for every interior
+* Outside Description:
+* General Summary: 
+</details>
+
 ## Non-Snowy Moons
 ???
+
+<details>
+<summary>Seichi (Modded)</summary>
+
+* Name: Seichi (Modded)
+* Price: 600
+* Difficulty: S
+* Item Count: 22-25
+* Outside Scrap: Common Beehives, 0-3 Metal Crates, 0-2 Wooden Crates
+* Interior Summary: Even chance for "Fancy" and non-mechanical interiors
+* Outside Description:
+* General Summary: 
+</details>
+
+<details>
+<summary>Secret Labs (Modded)</summary>
+
+* Name: Secret Labs (Modded)
+* Price: 800
+* Difficulty: S-
+* Item Count: 20-35
+* Outside Scrap: 0-2 Wooden Crates
+* Interior Summary: 88% SCP Foundation, 12% every other interior
+* Outside Description:
+* General Summary: 
+</details>
 
 </details>
 
@@ -239,7 +447,72 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 ## Normal Endgame Moons
 ???
 
+<details>
+<summary>Auralis (Modded)</summary>
+
+* Name: Auralis (Modded)
+* Price: 1200
+* Difficulty: S++
+* Item Count: 29-42
+* Outside Scrap: 0-2 Metal & Wooden Crates
+* Interior Summary: 50% SDM, 50% Storehouse/SCP/ToyStore/RedApart/Museum/Mausoleum
+* Outside Description:
+* General Summary: 
+</details>
+
+<details>
+<summary>Gloom (Modded)</summary>
+
+* Name: Gloom (Modded)
+* Price: 1500
+* Difficulty: S++
+* Item Count: 35-40
+* Outside Scrap: 0-3 Metal Crates
+* Interior Summary: Even chance of all spooky interiors + facility
+* Outside Description:
+* General Summary: 
+</details>
+
+<details>
+<summary>Artifice</summary>
+
+* Name: Artifice
+* Price: 1750
+* Difficulty: 
+* Item Count: 40-50
+* Outside Scrap: 0-1 Metal & Wooden Crates
+* Interior Summary: 33% Office, 25% Red Apartments, 42% other popular metallic interiors
+* Outside Description:
+* General Summary: 
+</details>
+
 ## Joke/Challenge Endgame Moons
 ???
+
+<details>
+<summary>StarlancerZero (Modded)</summary>
+
+* Name: StarlancerZero (Modded) (Anomaly in the terminal)
+* Price: 2000
+* Difficulty: S++
+* Item Count: 50-60
+* Outside Scrap: 0-2 Metal Crates, 0-4 Wooden Crates
+* Interior Summary: 20% Dungeon/Sewer/Warehouse/GrandArmoury/Mausoleum
+* Outside Description:
+* General Summary: 
+</details>
+
+<details>
+<summary>IKEA (Modded)</summary>
+
+* Name: IKEA (Modded)
+* Price: 6000
+* Difficulty: S+++
+* Item Count: 3-4
+* Outside Scrap: None
+* Interior Summary: 20% Facility/Office/Warehouse/Storehouse/Backrooms
+* Outside Description:
+* General Summary: 
+</details>
 
 </details>
