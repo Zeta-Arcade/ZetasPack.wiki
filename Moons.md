@@ -1,3 +1,4 @@
+# Tier 1 [Free Moons]
 <details>
 
 <summary>Tier 1 [Free Moons]</summary>
@@ -187,21 +188,21 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 </details>
 
 ***
-
+# Tier 2 [Cheap Moons]
 <details>
 <summary>Tier 2 [Cheap Moons]</summary>
 
 </details>
 
 ***
-
+# Tier 3 ["Paid" Moons]
 <details>
 <summary>Tier 3 ["Paid" Moons]</summary>
 
 </details>
 
 ***
-
+# Tier 4 [Endgame Moons]
 <details>
 <summary>Tier 4 [Endgame Moons]</summary>
 
