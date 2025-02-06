@@ -36,19 +36,6 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 </details> 
 
 <details>
-<summary>Offense</summary>
-
-* Name: Offense
-* Price: Free
-* Difficulty: 
-* Item Count: 
-* Outside Scrap: 
-* Interior Summary: 
-* Outside Description: Hilly desert moon. Ship faces away from entrance. From the back of the ship, main is around the right side of the large structure seen directly in front. It can be reached either by going through the valley straight ahead and holding left, or by going to the right slightly there and doing some parkour on a catwalk. Fire exit is completely disconnected, on a ledge to the far right of the ship at the end of the pipeline, requiring an extension ladder etc. to get to.
-* General Summary: Early game risky moon, notorious for its 1-way fire exit without a ladder and silly spawn rates inside.
-</details> 
-
-<details>
 <summary>Vow</summary>
 
 * Name: Vow
@@ -61,6 +48,35 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * General Summary: Early game moon, as a forest counterpart to Assurance. Very high chance for a Bracken (and therefore Aloe) as well as Maneaters. The outside is more deadly than assurance due to giants later in the day and carnivorous plants, but is made up for by the Beehive chance. The ogopogo can spawn both at the rivers at the edge of the map or at the Damm, blocking the way to passers by. 
 
 </details>
+
+<details>
+<summary>Solace (Modded)</summary>
+
+* Name: Solace (Modded)
+* Price: 
+* Difficulty: 
+* Item Count: 
+* Outside Scrap: 
+* Interior Summary: 
+* Outside Description: Coastal forest with a mansion on the hill. Main is straight ahead from the ship at the mansion front door. 1 fire exit is around the back of the mansion, whilst another is above main on the balcony requiring an extension ladder. The remaining 2 fire exits are at a lighthouse to the back left of the ship, and the bottom of a shack at the top of the hill behind the ship. The water surrounding the map and in the pool by main can drown players.
+* General Summary: A chill early game mansion moon, a counterpart to vow/assurance. Less items and low chance for Ap. compared to the others, with a large interior spreading the loot out more, but makes up for it with occasional bees and Harp Ghosts. Other enemies are a mix, and the outside is mostly just Spore Lizards with Dogs or Driftwoods later in the day.
+</details>
+
+<details>
+<summary>Derelict (Modded)</summary>
+
+* Name: Derelict (Modded)
+* Price: 
+* Difficulty: 
+* Item Count: 
+* Outside Scrap: 
+* Interior Summary: 
+* Outside Description: Medium sized scrapyard. Main can be found by following the "path" upwards in front of the ship around to the right leading to a big facility door at the top. 1 Fire exit can be found directly behind the ship past an acid lake against a wall. The 2nd fire exit is up to the left in front of the ship, requiring going around the side slightly to get up there or using a thin bridge of scrap. A giant contraption in the sky periodically moves around and dumps junk altering the terrain. AC units are common and there is clouds of poisonous gas around.
+* General Summary: A more chaotic but still easy early game moon. The terrain outside can be tricky, but there isnt much outside enemies besides Bruce, which can be deadly especially if you have already taken damage from the gas clouds around randomly. The scrap pool inside notably has several shitpost scraps, which are decent value but if they are roaming ones then they're troublesome to handle. Enemies are a mix of lootbugs and other common enemies, but there is a chance for Marios to spawn, which basically only spawn here. Ducks also spawn more here than usual.
+</details>
+
+## Medium Moons
+???
 
 <details>
 <summary>March</summary>
@@ -76,6 +92,61 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 </details>
 
 <details>
+<summary>Aquatis (Modded)</summary>
+
+* Name: Aquatis (Modded)
+* Price: Free
+* Difficulty: 
+* Item Count: 
+* Outside Scrap: 
+* Interior Summary: 
+* Outside Description: Small beach island moon with a shipwreck. Main entrace is a hatch in the floor in some grass ahead of the ship, whilst the 1 fire exit is a hatch on the far end of the island past main, and the other is past a bridge onto a smaller island. The bridge is fairly sturdy but can still break. A boombox and shovel can be found outside.
+* General Summary: 
+</details>
+
+<details>
+<summary>Quasara (Modded)</summary>
+
+* Name: Quasara (Modded)
+* Price: Free
+* Difficulty: 
+* Item Count: 
+* Outside Scrap: 
+* Interior Summary: 
+* Outside Description: A very large barren wasteland, mostly designed with the Cruiser in mind.
+* General Summary: 
+</details>
+
+<details>
+<summary>Gorgonzola (Modded)</summary>
+
+* Name: Gorgonzola (Modded)
+* Price: 
+* Difficulty: 
+* Item Count: 
+* Outside Scrap: 
+* Interior Summary: 
+* Outside Description: An open cheese themed desert. Main can be found in front of the ship at the front of the large building. 1 Fire exit is on the roof of the building, requiring a ladder to get up there. Another is found to the far right at a shack past the lake. The 3rd fire exit is inside a warehouse to the back left of the ship. The warehouse door requires opening from the outside, or else players cant leave from the fire exit. The cheese river and lake is lethal to players and easy to slip into.
+* General Summary: An early game slight challenge moon. Each fire exit has a drawback (Far from main, needs to be opened outside, 1-way from the roof), and worms and dogs can be plentiful outside, as well as slimes which will camp the ship. All enemies are purely vanilla enemies with cheese themed skins, and most scrap is cheese themed.
+</details>
+
+## Challenge Moons
+???
+
+<details>
+<summary>Offense</summary>
+
+* Name: Offense
+* Price: Free
+* Difficulty: 
+* Item Count: 
+* Outside Scrap: 
+* Interior Summary: 
+* Outside Description: Hilly desert moon. Ship faces away from entrance. From the back of the ship, main is around the right side of the large structure seen directly in front. It can be reached either by going through the valley straight ahead and holding left, or by going to the right slightly there and doing some parkour on a catwalk. Fire exit is completely disconnected, on a ledge to the far right of the ship at the end of the pipeline, requiring an extension ladder etc. to get to.
+* General Summary: Early game risky moon, notorious for its 1-way fire exit without a ladder and silly spawn rates inside.
+</details> 
+
+<details>
 <summary>Adamance</summary>
 
 * Name: Adamance
@@ -87,5 +158,52 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Outside Description: Small hilly forest/swamp. Map is made of a big pit in the middle with a shack, and a unstable bridge overhead thats to the right of the ship, with main straight across from the ship past the bridge. A second half-destroyed bridge is found to the left, with the 1 fire exit being hidden just to the side of it. There is a lake just behind the ship.
 * General Summary: Early game risky moon, a forest counterpart to Offense. Has a noticeably less dangerous inside compared to offense, yet the outside becomes hellish fast due to combos between Quicksand, Beehives, Carnivorous Plants, AC Units, Bear Traps, and then outside enemies like Driftwood Giants and Dogs all in a confined space, and this is just clear weather. The bridge bypasses alot of this, but it breaks after just a couple uses and enemies can break it.
 </details>
+
+<details>
+<summary>Maritopia (Modded)</summary>
+
+* Name: Maritopia (Modded)
+* Price: Free
+* Difficulty: 
+* Item Count: 
+* Outside Scrap: 
+* Interior Summary: 
+* Outside Description: A set of destroyed skyscrapers above lethal water. Two easy to fall through bridges extend from the ship to the first building. The lower level has a thin girder that links to the building by main, which has a litup door up top. 1 fire exit can instead be found to the right instead of continue to main, by following another thin girder, whilst the other is found underneath main in the floor below, requiring using the broken staircase far behind main. Its very easy to get lost, slip off and die outside, and lots of weathers are problematic.
+* General Summary: A very risky early game moon. The outside lacks enemies but is easy to falloff on, and the rare occurence of a driftwood giant at main can end the trip. The inside is equally volatile, with sometimes lots of enemies and sometimes none. The amount of items also varies widely too.
+</details>
+
+<details>
+<summary>Asteroid-13 (Modded)</summary>
+
+* Name: Asteroid-13 (Modded)
+* Price: Free
+* Difficulty: 
+* Item Count: 
+* Outside Scrap: 
+* Interior Summary: 
+* Outside Description:
+* General Summary: 
+</details>
+
+</details>
+
+***
+
+<details>
+<summary>Tier 2 [Cheap Moons]</summary>
+
+</details>
+
+***
+
+<details>
+<summary>Tier 3 ["Paid" Moons]</summary>
+
+</details>
+
+***
+
+<details>
+<summary>Tier 4 [Endgame Moons]</summary>
 
 </details>
