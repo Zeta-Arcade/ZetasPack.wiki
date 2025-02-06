@@ -194,6 +194,28 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 <details>
 <summary>Tier 2 [Cheap Moons]</summary>
 
+## Budget Moons
+???
+
+<details>
+<summary>Halation (Modded)</summary>
+
+* Name: Halation (Modded)
+* Price: 100
+* Difficulty: 
+* Item Count: 
+* Outside Scrap: 
+* Interior Summary: 
+* Outside Description:
+* General Summary: 
+</details>
+
+## Intermediate Priced Moons
+???
+
+## Almost Premium Moons
+???
+
 </details>
 
 ***
@@ -201,11 +223,23 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 <details>
 <summary>Tier 3 ["Paid" Moons]</summary>
 
+## Snowy Moons
+???
+
+## Non-Snowy Moons
+???
+
 </details>
 
 ***
 # Tier 4 [Endgame Moons]
 <details>
 <summary>Tier 4 [Endgame Moons]</summary>
+
+## Normal Endgame Moons
+???
+
+## Joke/Challenge Endgame Moons
+???
 
 </details>
