@@ -120,12 +120,12 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 
 * Name: Aquatis (Modded)
 * Price: Free
-* Difficulty: 
+* Difficulty: B
 * Item Count: 
-* Outside Scrap: 
+* Outside Scrap: Occasional Beehives, 0-1 Metal Crates
 * Interior Summary: 
 * Outside Description: Small beach island moon with a shipwreck. Main entrace is a hatch in the floor in some grass ahead of the ship, whilst the 1 fire exit is a hatch on the far end of the island past main, and the other is past a bridge onto a smaller island. The bridge is fairly sturdy but can still break. A boombox and shovel can be found outside.
-* General Summary: 
+* General Summary: Another counterpart to Assurance/Vow, with its tradeoff being it boasting a very simple small exterior, but with the presence of baboon hawks, Bruce and rarely more oppressive outside enemies like Giants. The Baboon hawks in particular congregate around entrances often, camping players trying to leave and displacing loot, and any chip damage they deal marking players as targets for Bruce. Equally they may also setoff traps and kill inside enemies, and can be killed for more loot, making a good tradeoff. Like Solace with its harp ghosts, its a good moon to bring a shovel to, but otherwise quite annoying to deal with.
 </details>
 
 <details>
