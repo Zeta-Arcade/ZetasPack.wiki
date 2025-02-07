@@ -222,8 +222,9 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 * Item Count: 23-25
 * Outside Scrap: 0-2 Metal Crates
 * Interior Summary: 25% Facility/Mineshaft/Slaughterhouse/Warehouse
-* Outside Description:
-* General Summary: 
+* Outside Description: A dark traditional moon/asteroid surface. To the right of the Ship around a hill is a power switch which lights up the entire outside. There is a fire exit directly in front and behind the ship, and main can be found to the left around another hill with lights in front. The last fire exit can be found past main in the corner of the map, to the right of main.
+* General Summary: The darkness that covers the outside also exists inside creating a special kind of fog, making the moon very impractical to visit unless you have flashlights. The abundance of Coilheads inside and outside naturally makes the moon more fit for larger groups (where manpower can be dedicated to watching them), and makes the moon especially brutal in smaller or inexperienced lobbies. The coilhead spawn limit is also increased compared to normal, but other creatures can rarely spawn inside too. It does boast higher item counts than most other free moons, doesn't need a cruiser, and shovels aren't much use besides getting crates due to the lack of killable enemies, meaning the only essential needed is Flashlights. The blackout weather is also effectively free scrap value, since the moon is already under its own unique blackout effect.
+![image](https://github.com/user-attachments/assets/aa23a8a0-8c39-4292-a5a7-125063d454a8)
 ![image](https://github.com/user-attachments/assets/a95981e1-5342-4a26-a925-6f57662c8a3a)
 
 </details>
@@ -243,12 +244,12 @@ Are worse than the intermediate moons, either because they are less profitable o
 
 * Name: Halation (Modded)
 * Price: 100
-* Difficulty: 
-* Item Count: 
-* Outside Scrap: 
-* Interior Summary: 
-* Outside Description:
-* General Summary: 
+* Difficulty: C
+* Item Count: 15-18
+* Outside Scrap: 0-1 Metal & Wooden Crates
+* Interior Summary: 27% Backrooms, 27% Red Apartments, 9% Museum, rest is mix of industrial/metallic interiors
+* Outside Description: A small night-time brightly lit city street surrounded by buildings with a sewer system cutting through. Main is to the right of the ship, fire exit is to the left in the tunnel.
+* General Summary: A fairly chill early game moon that can work with the cruiser. Baboon Hawks, Lootbugs and Urchins tend to swarm as it gets later in the day, causing issues for trying to bring loot back and navigating near the entrances. The moon isn't very dangerous so long as the pest populations are kept under control, so shovels are highly recommended. Most inside enemies are just more insects, with stronger creatures being very rare.
 ![image](https://github.com/user-attachments/assets/64737700-b233-4196-8fc5-4dbc8303513f)
 ![image](https://github.com/user-attachments/assets/97f8a458-8ee8-4a0f-bc15-e95f59c67ebc)
 
@@ -263,8 +264,8 @@ Are worse than the intermediate moons, either because they are less profitable o
 * Item Count: 18-22
 * Outside Scrap: 0-2 Metal Crates, 0-4 Wooden Crates
 * Interior Summary: Even chance of every interior with an Apparatus
-* Outside Description:
-* General Summary:
+* Outside Description: A wide open barren wasteland with lots of Old Birds. Main is seen directly in front of the ship, whilst fire exit is off to the right of main slightly past some hills.
+* General Summary: A hidden moon in vanilla, Embrion is a very brutal but fairly cheap and above average value moon to visit. It is characterized by its sheer number of Old Birds outside, every interior being an Apparatus one (which when taken wakes up all the Old Birds), and the inside has very high trap spawn rates. This creates a very deadly moon, where theoretically the value is high due to guaranteed apparatus, a fair amount of crates of ok amounts of scrap, but the random placements of traps, only 1 fire exit even further away from the ship than main, and chaotic movements of awake Old Birds means it can be very easy to leave with nothing in smaller parties.
 ![image](https://github.com/user-attachments/assets/821ed8f0-d56a-4697-a322-8fa802b8fa77)
 ![image](https://github.com/user-attachments/assets/a7ec4e39-9dad-49e5-a7cb-78f1076b2e20)
 
@@ -279,8 +280,8 @@ Are worse than the intermediate moons, either because they are less profitable o
 * Item Count: 18-21
 * Outside Scrap: 0-2 Metal & Wooden Crates
 * Interior Summary: 40% Facility, 40% Warehouse, 20% Office
-* Outside Description:
-* General Summary:
+* Outside Description: A big factory next to a lake, which can be accessed either quickly on foot via a dodgy bridge, or the long route all around the edge of the lake, ideally with the Cruiser in mind. The "footbridge" route can be found directly in front of the ship, leading to a cliffside with a ladder leading up to Main. The cruiser road route is found behind the ship, leading all the way around the cliff to Main. 1 Fire exit can be found further up the building, accessed via a staircase and ladder.
+* General Summary: A pretty simple moon, Valunarion plays out like a free moon, except with more items and crates than free moons. It doesn't have much inside enemies, and the outside enemies are a mix of the average night-time creatures, which have a tendency to spawn along the long cruiser route (along with the crates), meaning they don't usually threaten the players much who take the walking route. The only "issue" is occasional notches in the terrain where its easy to get stuck. The most notable is the slope immediately in front of the ship, and a gap between the shipping container and wall at the ladder to main. Falling in there can take a while to get out of and waste time.
 ![image](https://github.com/user-attachments/assets/8754d8ba-db1e-4771-8713-77c6601ee61e)
 ![image](https://github.com/user-attachments/assets/e1bd14ad-1b48-4fb5-bce7-186888f8f2a0)
 
@@ -295,15 +296,15 @@ Are worse than the intermediate moons, either because they are less profitable o
 * Item Count: 24-26
 * Outside Scrap: 0-3 Metal Crates, 0-2 Wooden Crates
 * Interior Summary: Even chance of all "Wet" and "Hot" interiors
-* Outside Description:
-* General Summary:
+* Outside Description: A wide desert with 2 Biodomes that feels bigger than it is due to the constant heatwave effect, which slows players down outside when exposed to it too long, combined with occasional pockets of quicksand. The biodome nearest to the ship contains a small jungle area with a bridge leading to main. One fire exit can be found far out to the right past some solar panels, and the other can be found at the far end of the second Biodome.
+* General Summary: If using a Cruiser, the fire exits make for great places to visit, otherwise they can be troublesome due to the heatwave effect, and later other enemies picking off slow players easily like Worms, Old Birds and Bruce. Without a Cruiser, it is recommended to visit main instead, but this can be an issue since the bridge is weak, so learning to navigate the jungle route to the right is handy. Inside is full of spiders and other insects, and spiders can even spawn outside, surprisingly camouflaging well both in the desert and in the jungle area. This moon should be avoided if you lack shovels to kill the various insects, but can be very profitable if you slay lots of them and bring all their bodies back with the Cruiser.
 ![image](https://github.com/user-attachments/assets/cb098d20-1b93-4e58-a3e0-f906a8742e98)
 ![image](https://github.com/user-attachments/assets/9cd079be-a598-4614-96c0-535e18ee9f52)
 
 </details>
 
 ## Intermediate Priced Moons
-Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most runs to have a good start, to then earn enough for premium moons. Compared to premium moons, they either lack the amount of items / item value, or have especially brutal enemy spawns in comparison to premium moons. Still, these moons might even be a better pick than premium moons for smaller parties or newer players intimidated by the danger of the higher level moons.
+Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most runs to have a good start to then earn enough for Premium moons. Compared to premium moons, they either lack the amount of items / item value, or have especially brutal enemy spawns in comparison to premium moons. Still, these moons might even be a better pick than premium moons for smaller parties or newer players intimidated by the danger of the higher level moons.
 
 <details>
 <summary>Black Mesa (Modded)</summary>
