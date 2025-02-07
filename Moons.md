@@ -1,5 +1,5 @@
 # Map Key
-![image](https://github.com/user-attachments/assets/02b2db11-474a-4b28-8d10-5c050634886f)
+![image](https://github.com/user-attachments/assets/985c0a0e-8420-4c4a-99fa-fb6d61b0162a)
 
 The maps of the vanilla moons taken from the wiki describe the "front of the ship" as the literal front part of it (the side where the monitor is), however most players understand the front of the ship to be where the door is on it. Due to this, my descriptions below refer to the "front of the ship" as being where the door is. The blue arrows and "Ship front" text can be ignored.
 
@@ -26,7 +26,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Outside Description: Flat-ish small desert area with a long concrete wall that can be climbed with some ladders. Main is directly in front, with the 1 fire exit up a staircase to the left. The shutters on the door at main can randomly descend each time someone goes past it, and cannot be raised more.
 * General Summary: Early game tutorial moon, not alot of enemies or traps, just spiders and snare fleas etc. In our modpack, most scraps are replaced with Gifts / Easter eggs to make it more silly. Outside has worms and occasionally dogs but not a lot.
 ![image](https://github.com/user-attachments/assets/506e50a7-8489-4ac4-a715-6dc71bfd2805)
-![image](https://github.com/user-attachments/assets/3324c17d-a53a-4d01-8528-94a1766d64c9)
+![image](https://github.com/user-attachments/assets/6424197f-515a-4803-b6f9-fea0f453bca6)
 </details>
 
 <details>
@@ -74,6 +74,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Interior Summary: 30% Toy Store, 70% Mansion/GothicMon./Museum/Mausoleum
 * Outside Description: Coastal forest with a mansion on the hill. Main is straight ahead from the ship at the mansion front door. 1 fire exit is around the back of the mansion, whilst another is above main on the balcony requiring an extension ladder. The remaining 2 fire exits are at a lighthouse to the back left of the ship, and the bottom of a shack at the top of the hill behind the ship. The water surrounding the map and in the pool by main can drown players.
 * General Summary: A chill early game mansion moon, a counterpart to vow/assurance. Less items and low chance for Ap. compared to the others, with a large interior spreading the loot out more, but makes up for it with occasional bees and Harp Ghosts. Other enemies are a mix, and the outside is mostly just Spore Lizards with Dogs or Driftwoods later in the day.
+![image](https://github.com/user-attachments/assets/1c9e14e6-284c-479e-b8f1-4dff2c9c90df)
 ![image](https://github.com/user-attachments/assets/8faf5977-a63e-458f-bcea-fcfca2b8eb17)
 
 </details>
@@ -89,6 +90,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Interior Summary: Roulette of mechanical interiors
 * Outside Description: Medium sized scrapyard. Main can be found by following the "path" upwards in front of the ship around to the right leading to a big facility door at the top. 1 Fire exit can be found directly behind the ship past an acid lake against a wall. The 2nd fire exit is up to the left in front of the ship, requiring going around the side slightly to get up there or using a thin bridge of scrap. A giant contraption in the sky periodically moves around and dumps junk altering the terrain. AC units are common and there is clouds of poisonous gas around.
 * General Summary: A more chaotic but still easy early game moon. The terrain outside can be tricky, but there isnt much outside enemies besides Bruce, which can be deadly especially if you have already taken damage from the gas clouds around randomly. The scrap pool inside notably has several shitpost scraps, which are decent value but if they are roaming ones then they're troublesome to handle. Enemies are a mix of lootbugs and other common enemies, but there is a chance for Marios to spawn, which basically only spawn here. Ducks also spawn more here than usual.
+![image](https://github.com/user-attachments/assets/b4b48fad-24da-4931-ac53-185ee8e93cb9)
 ![image](https://github.com/user-attachments/assets/364d8e26-0b4a-457e-b219-7ddbe7ab6fd3)
 
 </details>
@@ -137,6 +139,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Interior Summary: 64% Mineshaft, 36% Facility
 * Outside Description: A very large barren wasteland, mostly designed with the Cruiser in mind.
 * General Summary: 
+![image](https://github.com/user-attachments/assets/fd40dece-65b5-4bba-b623-76d8cf4f3634)
 ![image](https://github.com/user-attachments/assets/9adc0785-8222-4094-9ac6-26f7e2a1cf70)
 
 </details>
@@ -152,6 +155,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Interior Summary: 25% Flesh/Facility/GrandArmoury/Slaughterhouse
 * Outside Description: An open cheese themed desert. Main can be found in front of the ship at the front of the large building. 1 Fire exit is on the roof of the building, requiring a ladder to get up there. Another is found to the far right at a shack past the lake. The 3rd fire exit is inside a warehouse to the back left of the ship. The warehouse door requires opening from the outside, or else players cant leave from the fire exit. The cheese river and lake is lethal to players and easy to slip into.
 * General Summary: An early game slight challenge moon. Each fire exit has a drawback (Far from main, needs to be opened outside, 1-way from the roof), and worms and dogs can be plentiful outside, as well as slimes which will camp the ship. All enemies are purely vanilla enemies with cheese themed skins, and most scrap is cheese themed.
+![image](https://github.com/user-attachments/assets/8b3d679c-a1f5-4820-884f-3ca61f5c8541)
 ![image](https://github.com/user-attachments/assets/56eac519-5507-480e-9e3f-50ead1d95db8)
 
 </details>
@@ -187,7 +191,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Interior Summary: 40% Slaughterhouse, 20% Pool Rooms / Liminal Pools / Mineshaft
 * Outside Description: Small hilly forest/swamp. Map is made of a big pit in the middle with a shack, and a unstable bridge overhead thats to the right of the ship, with main straight across from the ship past the bridge. A second half-destroyed bridge is found to the left, with the 1 fire exit being hidden just to the side of it. There is a lake just behind the ship.
 * General Summary: Early game risky moon, a forest counterpart to Offense. Has a noticeably less dangerous inside compared to offense, yet the outside becomes hellish fast due to combos between Quicksand, Beehives, Carnivorous Plants, AC Units, Bear Traps, and then outside enemies like Driftwood Giants and Dogs all in a confined space, and this is just clear weather. The bridge bypasses alot of this, but it breaks after just a couple uses and enemies can break it.
-![image](https://github.com/user-attachments/assets/cbea37c8-a8aa-4b37-a935-d7483cbb3490)
+![image](https://github.com/user-attachments/assets/4ee328bc-c90b-4464-971d-7bdee9dee946)
 ![image](https://github.com/user-attachments/assets/ddc63492-6732-4350-a67a-f7c9bc30b9c1)
 
 
@@ -204,6 +208,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Interior Summary: 50% Red Apartments, 50% all other mechanical interiors
 * Outside Description: A set of destroyed skyscrapers above lethal water. Two easy to fall through bridges extend from the ship to the first building. The lower level has a thin girder that links to the building by main, which has a litup door up top. 1 fire exit can instead be found to the right instead of continue to main, by following another thin girder, whilst the other is found underneath main in the floor below, requiring using the broken staircase far behind main. Its very easy to get lost, slip off and die outside, and lots of weathers are problematic.
 * General Summary: A very risky early game moon. The outside lacks enemies but is easy to falloff on, and the rare occurence of a driftwood giant at main can end the trip. The inside is equally volatile, with sometimes lots of enemies and sometimes none. The amount of items also varies widely too.
+![image](https://github.com/user-attachments/assets/4264175c-2237-4cdd-a6d6-e60140d8a126)
 ![image](https://github.com/user-attachments/assets/3ec4427a-5259-4a94-a65a-763a7aee0e0c)
 
 </details>
@@ -244,6 +249,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Interior Summary: 
 * Outside Description:
 * General Summary: 
+![image](https://github.com/user-attachments/assets/64737700-b233-4196-8fc5-4dbc8303513f)
 ![image](https://github.com/user-attachments/assets/97f8a458-8ee8-4a0f-bc15-e95f59c67ebc)
 
 </details>
@@ -258,7 +264,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Outside Scrap: 0-2 Metal Crates, 0-4 Wooden Crates
 * Interior Summary: Even chance of every interior with an Apparatus
 * Outside Description:
-* General Summary: 
+* General Summary:
 ![image](https://github.com/user-attachments/assets/821ed8f0-d56a-4697-a322-8fa802b8fa77)
 ![image](https://github.com/user-attachments/assets/a7ec4e39-9dad-49e5-a7cb-78f1076b2e20)
 
@@ -274,7 +280,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Outside Scrap: 0-2 Metal & Wooden Crates
 * Interior Summary: 40% Facility, 40% Warehouse, 20% Office
 * Outside Description:
-* General Summary: 
+* General Summary:
 ![image](https://github.com/user-attachments/assets/e1bd14ad-1b48-4fb5-bce7-186888f8f2a0)
 
 </details>
@@ -289,7 +295,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Outside Scrap: 0-3 Metal Crates, 0-2 Wooden Crates
 * Interior Summary: Even chance of all "Wet" and "Hot" interiors
 * Outside Description:
-* General Summary: 
+* General Summary:
 ![image](https://github.com/user-attachments/assets/9cd079be-a598-4614-96c0-535e18ee9f52)
 
 </details>
@@ -371,6 +377,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Interior Summary: 36% Storehouse, rest is even mix of mechanical interiors
 * Outside Description:
 * General Summary: 
+![image](https://github.com/user-attachments/assets/419fd5f2-cc42-49ec-84e0-3d3518130e4b)
 ![image](https://github.com/user-attachments/assets/87ff1893-cfc2-4441-a0dd-4ef2bb9ff002)
 
 </details>
@@ -387,7 +394,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Outside Description:
 * General Summary: 
 ![image](https://github.com/user-attachments/assets/a2842e28-7ddb-4229-828e-ad04e49821b0)
-
+![image](https://github.com/user-attachments/assets/c9c7522d-614c-49fa-a967-3f7a5859613e)
 </details>
 
 <details>
@@ -402,7 +409,6 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Outside Description:
 * General Summary: 
 ![image](https://github.com/user-attachments/assets/1523e9d1-ddce-4e15-9f4f-072e49e1a969)
-
 </details>
 
 </details>
