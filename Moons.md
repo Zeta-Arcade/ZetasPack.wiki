@@ -79,24 +79,8 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 
 </details>
 
-<details>
-<summary>Derelict (Modded)</summary>
-
-* Name: Derelict (Modded)
-* Price: Free
-* Difficulty: B-
-* Item Count: 10-16
-* Outside Scrap: 0-2 Metal & Wooden Crates
-* Interior Summary: Roulette of mechanical interiors
-* Outside Description: Medium sized scrapyard. Main can be found by following the "path" upwards in front of the ship around to the right leading to a big facility door at the top. 1 Fire exit can be found directly behind the ship past an acid lake against a wall. The 2nd fire exit is up to the left in front of the ship, requiring going around the side slightly to get up there or using a thin bridge of scrap. A giant contraption in the sky periodically moves around and dumps junk altering the terrain. AC units are common and there is clouds of poisonous gas around.
-* General Summary: A more chaotic but still easy early game moon. The terrain outside can be tricky, but there isnt much outside enemies besides Bruce, which can be deadly especially if you have already taken damage from the gas clouds around randomly. The scrap pool inside notably has several shitpost scraps, which are decent value but if they are roaming ones then they're troublesome to handle. Enemies are a mix of lootbugs and other common enemies, but there is a chance for Marios to spawn, which basically only spawn here. Ducks also spawn more here than usual.
-![image](https://github.com/user-attachments/assets/b4b48fad-24da-4931-ac53-185ee8e93cb9)
-![image](https://github.com/user-attachments/assets/364d8e26-0b4a-457e-b219-7ddbe7ab6fd3)
-
-</details>
-
 ## Medium Moons
-???
+A bit more tricky, not recommended for players who have barely played the game before when first coming in, but otherwise still pretty easy. They have additional gimmicks you need to play around.
 
 <details>
 <summary>March</summary>
@@ -116,6 +100,22 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 </details>
 
 <details>
+<summary>Derelict (Modded)</summary>
+
+* Name: Derelict (Modded)
+* Price: Free
+* Difficulty: B-
+* Item Count: 10-16
+* Outside Scrap: 0-2 Metal & Wooden Crates
+* Interior Summary: Roulette of mechanical interiors
+* Outside Description: Medium sized scrapyard. Main can be found by following the "path" upwards in front of the ship around to the right leading to a big facility door at the top. 1 Fire exit can be found directly behind the ship past an acid lake against a wall. The 2nd fire exit is up to the left in front of the ship, requiring going around the side slightly to get up there or using a thin bridge of scrap. A giant contraption in the sky periodically moves around and dumps junk altering the terrain. AC units are common and there is clouds of poisonous gas around.
+* General Summary: A more chaotic but still easy early game moon. The terrain outside can be tricky, but there isnt much outside enemies besides Bruce, which can be deadly especially if you have already taken damage from the gas clouds around randomly. The scrap pool inside notably has several shitpost scraps, which are decent value but if they are roaming ones then they're troublesome to handle. Enemies are a mix of lootbugs and other common enemies, but there is a chance for Marios to spawn, which basically only spawn here. Ducks also spawn more here than usual.
+![image](https://github.com/user-attachments/assets/b4b48fad-24da-4931-ac53-185ee8e93cb9)
+![image](https://github.com/user-attachments/assets/364d8e26-0b4a-457e-b219-7ddbe7ab6fd3)
+
+</details>
+
+<details>
 <summary>Aquatis (Modded)</summary>
 
 * Name: Aquatis (Modded)
@@ -126,22 +126,6 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Interior Summary: 
 * Outside Description: Small beach island moon with a shipwreck. Main entrace is a hatch in the floor in some grass ahead of the ship, whilst the 1 fire exit is a hatch on the far end of the island past main, and the other is past a bridge onto a smaller island. The bridge is fairly sturdy but can still break. A boombox and shovel can be found outside.
 * General Summary: Another counterpart to Assurance/Vow, with its tradeoff being it boasting a very simple small exterior, but with the presence of baboon hawks, Bruce and rarely more oppressive outside enemies like Giants. The Baboon hawks in particular congregate around entrances often, camping players trying to leave and displacing loot, and any chip damage they deal marking players as targets for Bruce. Equally they may also setoff traps and kill inside enemies, and can be killed for more loot, making a good tradeoff. Like Solace with its harp ghosts, its a good moon to bring a shovel to, but otherwise quite annoying to deal with.
-</details>
-
-<details>
-<summary>Quasara (Modded)</summary>
-
-* Name: Quasara (Modded)
-* Price: Free
-* Difficulty: A+
-* Item Count: 19-23
-* Outside Scrap: 0-2 Metal & Wooden Crates
-* Interior Summary: 64% Mineshaft, 36% Facility
-* Outside Description: A very large barren wasteland, mostly designed with the Cruiser in mind.
-* General Summary: 
-![image](https://github.com/user-attachments/assets/fd40dece-65b5-4bba-b623-76d8cf4f3634)
-![image](https://github.com/user-attachments/assets/9adc0785-8222-4094-9ac6-26f7e2a1cf70)
-
 </details>
 
 <details>
@@ -161,7 +145,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 </details>
 
 ## Challenge Moons
-???
+More dangerous than other free moons, but with generally higher loot payouts. Recommended for more skilled players or larger lobbies, not recommended for new players, very small parties, or final day trips unless confident. Outside of early game gambles, these moons should probably be avoided completely when moving to higher quota runs, as more expensive moons with similar danger levels can net more loot, or there are safer alternatives when trying to avoid a wipe.
 
 <details>
 <summary>Offense</summary>
@@ -194,6 +178,22 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 ![image](https://github.com/user-attachments/assets/4ee328bc-c90b-4464-971d-7bdee9dee946)
 ![image](https://github.com/user-attachments/assets/ddc63492-6732-4350-a67a-f7c9bc30b9c1)
 
+
+</details>
+
+<details>
+<summary>Quasara (Modded)</summary>
+
+* Name: Quasara (Modded)
+* Price: Free
+* Difficulty: A+
+* Item Count: 19-23
+* Outside Scrap: 0-2 Metal & Wooden Crates
+* Interior Summary: 64% Mineshaft, 36% Facility
+* Outside Description: A very large barren wasteland island, mostly designed with the Cruiser in mind. Overall, the island can be simplified by thinking of it as a stretched donut shape, with the Ship in the bottom right corner, Main in the bottom left, 1 Fire Exit in the top left, and another top right. The centre and outside of the ring is filled with lethal water. On top of this, the bottom left section where main is can only be reached from the top / right via a dodgy bridge, making the cruiser unlikely fit to visit it. Instead, the cruiser is best used to reach the fire exits at the top of the map. Directly at the top there is also 2 Warehouses where loot can spawn inside. 
+* General Summary: Without a cruiser, the moon is best ignored, as the long trip to main or fire exits is hardly worth it. Its possible to walk, but the long trips will make 2-handed items a pain and makes the furthest fire exit basically useless. Some time can be saved by using a smart extension ladder placement to get to Fire exit quickly. With a cruiser however, players can be "dropped off" at the fire exits and walk to main, and then have the cruiser come around doing a pickup later, along with collecting crates and warehouse loot. Outside enemies can be a mix of all types, but the large size and cruiser use can make them easy to avoid. Inside enemies however get a little scary, with an abnormally high amount of stronger enemies like coilheads being more present, at the tradeoff of more loot than other moons.
+![image](https://github.com/user-attachments/assets/fd40dece-65b5-4bba-b623-76d8cf4f3634)
+![image](https://github.com/user-attachments/assets/9adc0785-8222-4094-9ac6-26f7e2a1cf70)
 
 </details>
 
@@ -236,7 +236,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 <summary>Tier 2 [Cheap Moons]</summary>
 
 ## Budget Moons
-???
+Are worse than the intermediate moons, either because they are less profitable or too deadly vs. how much loot you get, but they also beat out most free moons in terms of loot. Can be a better investment than going to a free moon with more gear, or a good downground from a more premium moon to escape deadly weather or otherwise avoid a wipe.
 
 <details>
 <summary>Halation (Modded)</summary>
@@ -303,7 +303,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 </details>
 
 ## Intermediate Priced Moons
-???
+Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most runs to have a good start, to then earn enough for premium moons. Compared to premium moons, they either lack the amount of items / item value, or have especially brutal enemy spawns in comparison to premium moons. Still, these moons might even be a better pick than premium moons for smaller parties or newer players intimidated by the danger of the higher level moons.
 
 <details>
 <summary>Black Mesa (Modded)</summary>
@@ -370,7 +370,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 </details>
 
 ## Almost Premium Moons
-???
+Not much to say, they are in between intermediate and premium. They generally offer more items or benefits than the intermediate ones, but still generally aren't quite as good as the premium moons. They are very good candidates to downgrade to from a high tier moon when trying to dodge bad weather or play it safe, as the amount of loot is still pretty close to premium moons, and they don't generally have as much risk as intermediate moons.
 
 <details>
 <summary>Triskelion (Modded)</summary>
@@ -425,7 +425,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 <summary>Tier 3 [Premium Moons]</summary>
 
 ## Snowy Moons
-???
+The iconic standard set of premium moons. In Vanilla until Artitice was added, they served as the game's Endgame. Higher quota runs generally want to stick to these moons and upwards for more loot. They are however more deadly than previous moons, to the point where solo/duo players and other small groups or squads of newbies might find more success on lower level moons. Larger parties should always aim to get to these moons due to abundance of items and more wiggle room when it comes to risk.
 
 <details>
 <summary>Rend</summary>
@@ -486,7 +486,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 </details>
 
 ## Non-Snowy Moons
-???
+Same as the above, these ones just aren't a snowy climate but serve the same purpose as the snowy premium moons.
 
 <details>
 <summary>Seichi (Modded)</summary>
@@ -522,7 +522,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 <summary>Tier 4 [Endgame Moons]</summary>
 
 ## Normal Endgame Moons
-???
+The ideal final stage of moons to visit, essential for hitting much higher quotas and with lots of items, but also lots of risk. The danger is so high that these should probably be completely avoided by new players unless they are looking for chaos, and are not ideal for consistently making profit by very small lobbies due to how volatile they are and how likely random deaths will occur, but are excellent for very large lobbies or skilled coordinated teams.
 
 <details>
 <summary>Auralis (Modded)</summary>
@@ -566,7 +566,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 </details>
 
 ## Joke/Challenge Endgame Moons
-???
+Whilst technically being more profitable than the Endgame moons, these moons are stupidly annoying or difficult by design, and act more as a place to suffer on or have "fun" than to actually be a meta place to perform well on.
 
 <details>
 <summary>StarlancerZero (Modded)</summary>
