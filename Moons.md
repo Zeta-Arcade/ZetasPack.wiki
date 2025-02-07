@@ -315,8 +315,8 @@ Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most
 * Item Count: 40-50
 * Outside Scrap: None
 * Interior Summary: 100% Black Mesa Interior
-* Outside Description:
-* General Summary: 
+* Outside Description: A metal catwalk leading into an underground facility. Main is straight ahead from the ship, with 1 fire exit down a tram tunnel to the left and another to the right slightly past some toxic waste. The 3rd Fire exit can be found by jumping off the ship as its landing on the right onto a catwalk, leading to a hatch with a ladder and then a bridge leading to the Fire exit. The various bridges that make up catwalks here can creak and break with enough usage like lots of other moon bridges.
+* General Summary: A very unique moon, notable for only housing the Black Mesa interior. The interior is naturally large, with various distinct sections and unique traps to encounter. This moons has as many items as some Endgame moons, which is offset by the sheer size of the interior and wild variety of enemies that can spawn. The moon is best visited when in larger lobbies to fully take advantage of the amount of items and large interior size, but its possible to "pick away" at sections near to the entrances and just grab a few items and leave without much hassle, making the moon extremely flexible. Dogs, Nutcrackers and other scary enemies can spawn inside however, making it chaotic and unpredictable at times.
 ![image](https://github.com/user-attachments/assets/1f2b0b39-877f-45ad-b621-a72df52f1fba)
 ![image](https://github.com/user-attachments/assets/616e0003-2e79-4bba-886c-97cdb0569d30)
 
@@ -331,9 +331,9 @@ Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most
 * Item Count: 18-22
 * Outside Scrap: 0-1 Metal Crates
 * Interior Summary: 37% SDM, 63% Dungeon/Tomb/Chizra/GothicMon./Flesh/Mausoleum
-* Outside Description:
-* General Summary: 
-![image](https://github.com/user-attachments/assets/23f874b4-0409-4ea1-8dc4-fefb0b1b0667)
+* Outside Description: A gloomy rocky cliffside leading to a temple inside the mountain. Main is to the right of the ship, whilst Fire exit is to the left past the bridge. There is a parkour section to the left of the ship, that can be returned to from the Fire Exit, or can be traversed to get to the Fire Exit via Extension Ladder to cross the initial gap, which would normally only be done to be slightly faster and to avoid hazards on the bridge.
+* General Summary: A very profitable moon with a small exterior, Atlas Abyss is a popular moon for earning enough credits to reach later game moons. What it lacks in crates and beehives, it makes up for in decent item value, amount of items and a good chance of the SDM interior which is profitable due to paintings. The tradeoff of this is that the exterior can be very restrictive as Dogs (and rarely other scarier creatures) start spawning and making it hard to sneak past quickly due to how narrow it is. This is exemplified by valuable heavy items like Gold Bars and Cash Registers. The inside enemies mostly consists of Masked and a mix of horror creatures (typically those that are invincible like CountryRoadsCreatures and Ghost Girl), making a shovel useful for clearing out the swarms of masked but being useless against most other things. However, no turrets or similar traps spawn either.
+![image](https://github.com/user-attachments/assets/8e92ecaa-c6b7-4c66-b70c-58019301109b)
 ![image](https://github.com/user-attachments/assets/f6421cf3-6eae-4aea-992d-80b5eb2c9043)
 
 </details>
@@ -347,8 +347,8 @@ Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most
 * Item Count: 16-22
 * Outside Scrap: Common Beehives, 0-1 Metal & Wooden Crates
 * Interior Summary: 50% Bozoros Facility, 25% Toy Store, 25% Backrooms
-* Outside Description:
-* General Summary: 
+* Outside Description: A wide open circus park with a large lake in the middle (water invisible in the map picture). Main can be found in front of the path from the ship at the green/white tent. 1 Fire exit is at the pink polka dot house to the left of main near the Ferris wheel, another at the red/white tent by the cannon to the left of the Ferris wheel, and then another behind the ship around the corner of the big red/white tent to the right of the ship. The last 4th fire exit can be found locked inside one of the Ferris wheel carriages. Multiple Balloon carts can be found around, which can be paid into to provide a Balloon bundle which can be grabbed to fly a fair distance across the map wherever the player steers. A weird glowy anomaly of unknown function can be found at the base of the Cannon.
+* General Summary: A counterpart to Atlas-Abyss, Bozoros occupies a similar niche in its role as a gateway to getting more scrap to move on to premium moons. Uniquely, all the scrap found here has a "function", from weapons, to dice, to noisemaker scraps like clown horns. The odds on finding 1-Ups, Dice and other utility scraps is much higher here than any other moon, at the cost of less valuable items compared to Atlas Abyss. The enemies are a mix of easier and some challenging enemies, but generally not as deadly as Atlas Abyss. However there is more traps here, and the Giants can be quite oppressive due to lack of good cover. The Cruiser is optional but works nicely here, as well as using the Balloons to quickly reposition to avoid threats or get in quickly.
 ![image](https://github.com/user-attachments/assets/ba04bf98-ce1b-4a23-bd54-3021176d2185)
 ![image](https://github.com/user-attachments/assets/35e081bc-a675-433e-b6f3-023455e2a2c0)
 
