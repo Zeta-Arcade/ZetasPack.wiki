@@ -281,6 +281,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Interior Summary: 40% Facility, 40% Warehouse, 20% Office
 * Outside Description:
 * General Summary:
+![image](https://github.com/user-attachments/assets/8754d8ba-db1e-4771-8713-77c6601ee61e)
 ![image](https://github.com/user-attachments/assets/e1bd14ad-1b48-4fb5-bce7-186888f8f2a0)
 
 </details>
@@ -296,6 +297,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Interior Summary: Even chance of all "Wet" and "Hot" interiors
 * Outside Description:
 * General Summary:
+![image](https://github.com/user-attachments/assets/cb098d20-1b93-4e58-a3e0-f906a8742e98)
 ![image](https://github.com/user-attachments/assets/9cd079be-a598-4614-96c0-535e18ee9f52)
 
 </details>
@@ -314,6 +316,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Interior Summary: 100% Black Mesa Interior
 * Outside Description:
 * General Summary: 
+![image](https://github.com/user-attachments/assets/1f2b0b39-877f-45ad-b621-a72df52f1fba)
 ![image](https://github.com/user-attachments/assets/616e0003-2e79-4bba-886c-97cdb0569d30)
 
 </details>
@@ -329,6 +332,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Interior Summary: 37% SDM, 63% Dungeon/Tomb/Chizra/GothicMon./Flesh/Mausoleum
 * Outside Description:
 * General Summary: 
+![image](https://github.com/user-attachments/assets/23f874b4-0409-4ea1-8dc4-fefb0b1b0667)
 ![image](https://github.com/user-attachments/assets/f6421cf3-6eae-4aea-992d-80b5eb2c9043)
 
 </details>
@@ -344,6 +348,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Interior Summary: 50% Bozoros Facility, 25% Toy Store, 25% Backrooms
 * Outside Description:
 * General Summary: 
+![image](https://github.com/user-attachments/assets/ba04bf98-ce1b-4a23-bd54-3021176d2185)
 ![image](https://github.com/user-attachments/assets/35e081bc-a675-433e-b6f3-023455e2a2c0)
 
 </details>
@@ -359,6 +364,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Interior Summary: 57% Grand Armoury, 28% Facility, 9% Office
 * Outside Description:
 * General Summary: 
+![image](https://github.com/user-attachments/assets/cd0da0cc-1f2f-4fcd-9a37-937777688336)
 ![image](https://github.com/user-attachments/assets/aaa09c45-42e1-4cdc-9041-c5a2858de408)
 
 </details>
