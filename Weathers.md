@@ -52,10 +52,10 @@ These weathers are pretty chill, good for new players or when trying to avoid a 
 * Most likely preceding weather: Cloudy (44% to Rainy)
 * Most likely following weather: Flooded (19% to Flooded)
 * Weather conditions: 
-* Moon filter: On most moons
-* Effects: Random puddles of quicksand (usually brown mud) outside. They slow and eventually drown players, enemies are unaffected.
-* Strategy: Check the floor and make a mental note of quicksand spots for later. Avoid going off cliffs blindly or taking risky jumps, horseshoot crabs etc.
-* Forecast Strategy: Very commonly leads into more intense wet weathers like Stormy and Flooded, which are also more profitable, so it could be worth landing on early for those, or avoided to dodge those weathers.
+* Moon filter: On most moons that have normal terrain
+* Effects: Random puddles of quicksand (usually brown mud) outside. They slow and eventually drown players, enemies are unaffected
+* Strategy: Check the floor and make a mental note of quicksand spots for later. Avoid going off cliffs blindly or taking risky jumps, Horseshoot crabs etc.
+* Forecast Strategy: Very commonly leads into more intense wet weathers like Stormy and Flooded, which are also more profitable so it could be worth landing on early for those, or avoided to dodge those weathers
 </details>
 
 <details>
@@ -66,14 +66,14 @@ These weathers are pretty chill, good for new players or when trying to avoid a 
 <br/><br/>
 
 * Mod: Vanilla
-* Scrap Value: Default
+* Scrap Value: +25%
 * Most likely preceding weather: 
 * Most likely following weather: 
 * Weather conditions:
-* Moon filter: 
-* Effects: Fog covers the landscape, impairing vision of players and slightly that of enemies.
-* Strategy: Fog should be avoided as much as possible on moons players are unfamiliar with the layout of unless they have a map open or else its very easy to get lost, wasting time and increasing the chance of falling into danger or into enemies.
-Fog multiplies the danger from outside enemies, bees, quicksand etc. as you have less time to react to them. Fog does not fully impair the vision of enemies like giants, making it more in the enemies' favour. Fog is less impactful on smaller moons due to less distance needed to travel in the fog.
+* Moon filter: On most moons
+* Effects: Fog covers the landscape, impairing vision of players and slightly that of enemies
+* Strategy: Fog should be avoided as much as possible on moons players are unfamiliar with the layout of unless they have a map open or else its very easy to get lost, wasting time and increasing the chance of falling into danger or into enemies
+Fog multiplies the danger from outside enemies, bees, quicksand etc. as you have less time to react to them. Fog does not fully impair the vision of enemies like giants, making it more in the enemies' favour. Fog is less impactful on smaller moons due to less distance needed to travel in the fog
 * Forecast Strategy: 
 </details>
 
@@ -85,14 +85,14 @@ Fog multiplies the danger from outside enemies, bees, quicksand etc. as you have
 <br/><br/>
 
 * Mod: Vanilla
-* Scrap Value: Default
+* Scrap Value: +30%
 * Most likely preceding weather: 
 * Most likely following weather: 
 * Weather conditions:
-* Moon filter: 
-* Effects: Water will rise up from a set starting height to a set ending height by the end of the day, varying between moons. On some moons, this will be inverted, and the water will start high and go DOWN to a set height (Inverse Flooded). Water slows down players and eventually drowns them if they are submerged for too long. Players cannot swim. Splashing around in the water generates noise. Enemies are completely unnaffected.
+* Moon filter: Understood to be on most moons, but usually isn't implemented on most modded moons or ones with very weird terrain
+* Effects: Water will rise up from a set starting height to a set ending height by the end of the day, varying between moons. On some moons, this will be inverted, and the water will start high and go DOWN to a set height (Inverse Flooded). Water slows down players and eventually drowns them if they are submerged for too long. Players cannot swim. Splashing around in the water generates noise. Enemies are completely unnaffected
 * Strategy: Flooded is generally a very impactful weather since it slows down players and makes them much more vulnerable to enemies outside, incentivising looting as quickly as possible. Some fire exits or routes may even begin already submerged depending on the moon. In the case of reverse flooding, this changes so that waiting until the water goes down makes life easier, at the cost of giving more time for enemies to spawn and less time to loot indoors.
-Obviously routes on high ground should be kept clear and utilised as much as possible. Bees and other loot outside should be collected before they get submerged.
+Obviously routes on high ground should be kept clear and utilised as much as possible. Bees and other loot outside should be collected before they get submerged
 * Forecast Strategy: 
 </details>
 
@@ -104,7 +104,7 @@ Obviously routes on high ground should be kept clear and utilised as much as pos
 <br/><br/>
 
 * Mod: Vanilla
-* Scrap Value: Default
+* Scrap Value: +30%
 * Most likely preceding weather: 
 * Most likely following weather: 
 * Weather conditions:
@@ -123,11 +123,11 @@ Since the lightning literally comes down to try to hit its target, it can be blo
 <br/><br/>
 
 * Mod: CodeRebirth
-* Scrap Value: Default
+* Scrap Value: +45%
 * Most likely preceding weather: 
 * Most likely following weather: 
-* Weather conditions:
-* Moon filter: 
+* Weather conditions: 
+* Moon filter: On all moons except Asteroid-13, Triskelion and Black Mesa
 * Effects: A tornado spawns outside at the start of the day, dragging in players over a considerable distance. Once inside of it, players rapidly take damage and are eventually thrown out of the map. Enemies are unnaffected. The tornado moves around the map randomly.
 * Strategy: Players should keep as much distance from the Tornado as possible, and avoid using exits that are near it and wait for it to move. Players caught cannot be teleported to be saved unless they are teleported before being thrown. Players caught should drop all items immediately to A) reduce their weight to give them a better chance of escaping and B) make sure the items are not also thrown out of the map so they can be retrieved later. Windy also increases the amount of inside spawns, naturally making any moon more challenging even if the Tornado can be avoided.
 * Forecast Strategy: 
@@ -230,7 +230,7 @@ Other than that, the strategy doesn't change much, but it does make trips much h
 </details>
 
 <details> 
-<summary><img src="https://github.com/user-attachments/assets/d0496e00-ce3e-49a2-89ea-513ccb2c1f9f" width="16" align="left"> Solar Flare </summary>
+<summary><img src="https://github.com/user-attachments/assets/d0496e00-ce3e-49a2-89ea-513ccb2c1f9f" width="16" align="left">Solar Flare </summary>
 
 <img src="https://github.com/user-attachments/assets/d0496e00-ce3e-49a2-89ea-513ccb2c1f9f" width="64" align="left">
 <br/><br/>
@@ -249,7 +249,7 @@ Solar Flare is less impactful on smaller moons due to less distance needed to tr
 </details>
 
 <details>
-<summary><img src="https://github.com/user-attachments/assets/f5a16f2d-cd7b-48f4-aea0-79792a5c52b3" width="32" align="left"> Blackout</summary>
+<summary><img src="https://github.com/user-attachments/assets/f5a16f2d-cd7b-48f4-aea0-79792a5c52b3" width="32" align="left">Blackout</summary>
 <img src="https://github.com/user-attachments/assets/f5a16f2d-cd7b-48f4-aea0-79792a5c52b3" width="64" align="left">
 <br/><br/>
 
@@ -265,7 +265,7 @@ Solar Flare is less impactful on smaller moons due to less distance needed to tr
 </details>
 
 <details>
-<summary><img src="https://github.com/user-attachments/assets/cc790b6a-149d-4ae7-ae7c-85087f810278" width="16" align="left"> Meteor Shower</summary>
+<summary><img src="https://github.com/user-attachments/assets/cc790b6a-149d-4ae7-ae7c-85087f810278" width="16" align="left">Meteor Shower</summary>
 <img src="https://github.com/user-attachments/assets/cc790b6a-149d-4ae7-ae7c-85087f810278" width="64" align="left">
 <br/><br/>
 <br/><br/>
