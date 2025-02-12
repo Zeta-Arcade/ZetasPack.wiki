@@ -28,11 +28,11 @@ These weathers are pretty chill, good for new players or when trying to avoid a 
 * Scrap Value: -50% Scrap Count, +75% Scrap Value
 * Most likely preceding weather: Foggy (29% to Cloudy)
 * Most likely following weather: Rainy (44% to Rainy)
-* Weather conditions: Precedes any weather, especially deadly ones
+* Weather conditions: Can precede any weather, but mostly only occurs after Foggy and Clear.
 * Moon filter: Not on Synthesis, Asteroid-13, Atlas Abyss, Triskelion or Black Mesa
 * Effects: *Slightly* darker outside
 * Strategy: The weather itself doesn't do anything, but the way it affects scrap is quite important. On its own, going purely off of scrap values, it is a net negative compared to clear. However, since some loot is affected by the +75% value multiplier but not affected by the -50% scrap amount (you can't have HALF an apparatus after-all), the value is actually a lot more than clear assuming there is apparatus, beehives, crates etc. to loot. This also works with scraps from Rusty Dice, so its recommended to roll them on Cloudy days. This weather should be avoided on moons with no Crates and Interiors that don't have an Apparatus
-* Forecast Strategy: 
+* Forecast Strategy: The chance for Rainy or Snowfall following is very high, meaning it will likely lead into slightly more profitable weather, but will take another 2 cycles or so until it gets to very profitable weather.
 </details>
 
 </details>
@@ -51,7 +51,7 @@ These weathers are pretty chill, good for new players or when trying to avoid a 
 * Scrap Value: +10%
 * Most likely preceding weather: Cloudy (44% to Rainy)
 * Most likely following weather: Flooded (19% to Flooded)
-* Weather conditions: 
+* Weather conditions: Mostly occurs after Cloudy, but can occur from any weather. Cannot occur after Meteor Shower.
 * Moon filter: On most moons that have normal terrain
 * Effects: Random puddles of quicksand (usually brown mud) outside. They slow and eventually drown players, enemies are unaffected
 * Strategy: Check the floor and make a mental note of quicksand spots for later. Avoid going off cliffs blindly or taking risky jumps, Horseshoot crabs etc.
@@ -67,14 +67,14 @@ These weathers are pretty chill, good for new players or when trying to avoid a 
 
 * Mod: Vanilla
 * Scrap Value: +25%
-* Most likely preceding weather: 
-* Most likely following weather: 
-* Weather conditions:
+* Most likely preceding weather: Flooded (22% to Foggy) / Rainy (19% to Foggy)
+* Most likely following weather: Cloudy (29% to Cloudy)
+* Weather conditions: Occurs after most Wet weathers. Cannot occur after Heatwave
 * Moon filter: On most moons
 * Effects: Fog covers the landscape, impairing vision of players and slightly that of enemies
 * Strategy: Fog should be avoided as much as possible on moons players are unfamiliar with the layout of unless they have a map open or else its very easy to get lost, wasting time and increasing the chance of falling into danger or into enemies
 Fog multiplies the danger from outside enemies, bees, quicksand etc. as you have less time to react to them. Fog does not fully impair the vision of enemies like giants, making it more in the enemies' favour. Fog is less impactful on smaller moons due to less distance needed to travel in the fog
-* Forecast Strategy: 
+* Forecast Strategy: It can lead into more deadly/profitable weathers, but generally leads back into more calm weathers like Cloudy and Rainy, making Foggy generally a safe bet but not likely to lead into anything profitable.
 </details>
 
 <details>
@@ -86,14 +86,14 @@ Fog multiplies the danger from outside enemies, bees, quicksand etc. as you have
 
 * Mod: Vanilla
 * Scrap Value: +30%
-* Most likely preceding weather: 
-* Most likely following weather: 
-* Weather conditions:
+* Most likely preceding weather: Rainy (19% to Flooded)
+* Most likely following weather: Foggy (22% to Foggy) / Stormy (17% to Stormy)
+* Weather conditions: Occurs after most Wet weathers. Cannot occur after Warm weathers
 * Moon filter: Understood to be on most moons, but usually isn't implemented on most modded moons or ones with very weird terrain
-* Effects: Water will rise up from a set starting height to a set ending height by the end of the day, varying between moons. On some moons, this will be inverted, and the water will start high and go DOWN to a set height (Inverse Flooded). Water slows down players and eventually drowns them if they are submerged for too long. Players cannot swim. Splashing around in the water generates noise. Enemies are completely unnaffected
+* Effects: Water will rise up from a set starting height to a set ending height by the end of the day, varying between moons. On some moons, this will be inverted, and the water will start high and go DOWN to a set height (Inverse Flooded). Water slows down players and eventually drowns them if they are submerged for too long. Players cannot swim. Splashing around in the water generates noise. Enemies are completely unaffected
 * Strategy: Flooded is generally a very impactful weather since it slows down players and makes them much more vulnerable to enemies outside, incentivising looting as quickly as possible. Some fire exits or routes may even begin already submerged depending on the moon. In the case of reverse flooding, this changes so that waiting until the water goes down makes life easier, at the cost of giving more time for enemies to spawn and less time to loot indoors.
 Obviously routes on high ground should be kept clear and utilised as much as possible. Bees and other loot outside should be collected before they get submerged
-* Forecast Strategy: 
+* Forecast Strategy: Has a decent chance to lead into Stormy / Foggy which are fairly profitable, but not much chance to lead into any other profitable weathers
 </details>
 
 <details>
@@ -105,14 +105,14 @@ Obviously routes on high ground should be kept clear and utilised as much as pos
 
 * Mod: Vanilla
 * Scrap Value: +30%
-* Most likely preceding weather: 
-* Most likely following weather: 
-* Weather conditions:
-* Moon filter: 
+* Most likely preceding weather: Heatwave (23% to Stormy) / Flooded (17% to Stormy)
+* Most likely following weather: Rainy (12% to Rainy) / Stormy (12% to Stormy) / Foggy (12% to Foggy) / Flooded (12% to Flooded) / Cloudy (12% to Cloudy)
+* Weather conditions: Mostly occurs after Wet weathers, but uniquely occurs after Warm weathers too. Cannot occur after Meteor Shower.
+* Moon filter: On most moons
 * Effects: Lightning periodically strikes conductive scraps and equipment outside, killing players or enemies caught in the way. Lightning striking the ship will toggle the lights and monitor screen off.
 * Strategy: Players must listen and watch carefully for items that begin sparking in the inventory or on the ground. When this happens, they should be dropped and backed away from until the lightning strikes. The lighting can sometimes immediately charge and strike the same thing again, so pay close attention. Avoid dumping metal items in dumb spots like directly in front of entrances or the ship to avoid unexpected deaths. When using a cruiser, be careful as lighting will strike the roof where the item was a split second ago.
 Since the lightning literally comes down to try to hit its target, it can be blocked via ceiling, or sometimes if the player hugs a tree or other tall object, causing it to hit the top of that instead. Lightning randomly strikes around the map, dealing half the damage it does normally. Not much can be done about this. Lightning can also be used to kill enemies. Bait them over conductive things about to be struck to kill them. Stormy is less impactful on smaller moons due to less distance needed to travel with conductive items.
-* Forecast Strategy: 
+* Forecast Strategy: Profitable and leads into other profitable wet weathers often, making it slightly risky but worth it if you are confident
 </details>
 
 <details>
@@ -124,13 +124,13 @@ Since the lightning literally comes down to try to hit its target, it can be blo
 
 * Mod: CodeRebirth
 * Scrap Value: +45%
-* Most likely preceding weather: 
-* Most likely following weather: 
-* Weather conditions: 
+* Most likely preceding weather: Stormy (9% to Windy) / Dust Clouds (8% to Windy)
+* Most likely following weather: Clear (25% to Clear)
+* Weather conditions: Rare at all times, only becoming slightly more common following Stormy or Dust Clouds
 * Moon filter: On all moons except Asteroid-13, Triskelion and Black Mesa
-* Effects: A tornado spawns outside at the start of the day, dragging in players over a considerable distance. Once inside of it, players rapidly take damage and are eventually thrown out of the map. Enemies are unnaffected. The tornado moves around the map randomly.
+* Effects: A tornado spawns outside at the start of the day, dragging in players over a considerable distance. Once inside of it, players rapidly take damage and are eventually thrown out of the map. Enemies are unaffected. The tornado moves around the map randomly.
 * Strategy: Players should keep as much distance from the Tornado as possible, and avoid using exits that are near it and wait for it to move. Players caught cannot be teleported to be saved unless they are teleported before being thrown. Players caught should drop all items immediately to A) reduce their weight to give them a better chance of escaping and B) make sure the items are not also thrown out of the map so they can be retrieved later. Windy also increases the amount of inside spawns, naturally making any moon more challenging even if the Tornado can be avoided.
-* Forecast Strategy: 
+* Forecast Strategy: Very dangerous and profitable, but generally is followed by very chill weathers such as Clear and Dust Clouds. Could be a good idea for lots of profit early in a quota and then a smoother time for the remaining days there, but might actually be less profitable that landing on a less profitable day 1 that leads into other weathers
 </details>
 
 # Warm Weathers
@@ -167,7 +167,7 @@ Since the lightning literally comes down to try to hit its target, it can be blo
 * Moon filter: Cannot occur on Snowy moons or Gloom.
 * Effects: Players outside slowly build up a heatstroke effect, which slows movement, increases stamina loss and decreases stamina gain, and distorts vision. Enemies unaffected. The effect wears off when inside the ship or interior.
 * Strategy: Whilst simple, this effect heavily punishes players outside, making traversing more of a pain. Fighting or even trying to run away from enemies outside is much more tricky. Players unfamiliar with the moon can get lost very easily. Because of this, moons people are unfamiliar with as well as large moons in general should be avoided. Smaller moons are less impactful due to less distance needed to travel under the effects of Heatwave.
-* Forecast Strategy: 
+* Forecast Strategy: Since it leads into Stormy often, or into more Heatwave, or into Dust Clouds which leads into Heatwave etc. this weather pipelines into Stormy very often, which is profitable and has good chances for other profitable Wet weathers, so Heatwave can be good to land on early. The odds on it becoming clear is slim though, so it may not be a good idea if you want to avoid deadlier weather.
 </details>
 
 # Cold Weathers
@@ -187,7 +187,7 @@ Since the lightning literally comes down to try to hit its target, it can be blo
 * Moon filter: Cannot occur on Desert moons, Embrion, Asteroid13, Derelict, Triskelion, Halation, Maritopia, Auralis (Bug), Gloom, Atlas Abyss, or Secret Labs. It is mostly only seen on Forested / Snowy Moons.
 * Effects: Snow falls onto the landscape, gradually building up. Snow slows players and reduces visibility but does not effect enemies at all. Water is also frozen, meaning players can walk over it. Snow can be cleared somewhat through repeatedly walking through, using a shovel or using a cruiser. Snow also changes the outside spawns so that Bees, other insects, Carnivorous plants, Ogopogo and slimes cannot spawn, naturally increasing the chance for generally more deadly outside enemies, though this depends on the moon.
 * Strategy: Functionally the weather is effectively less severe flooded. The same principles apply: You want to loot quickly before it builds up, and its more impactful on larger moons. Unlike flooded however, entire entrances don't begin submerged on some moons, and the frozen water can sometimes be useful for avoiding otherwise fatal slips. Shoveling or Cruising a route from ship to entrance(s) can make traversal much easier outside. A mental note should be made of any hazards or loot on the floor before the snow covers them up.
-* Forecast Strategy: 
+* Forecast Strategy: Snowfall frequently leads into itself, Blizzard and Cloudy. Because of this, it can reliably be quite profitable and worth going to as long as you are comfortable with the cold weathers. Cloudy will lead into Rainy which is less profitable than Snowfall and Blizzard, but still better than nothing, and generally not too dangerous.
 </details>
 
 <details>
@@ -205,7 +205,7 @@ Since the lightning literally comes down to try to hit its target, it can be blo
 * Moon filter: Cannot occur on Desert moons, Embrion, Asteroid13, Derelict, Triskelion, Halation, Maritopia, Auralis (Bug), Gloom, Atlas Abyss, or Secret Labs. It is mostly only seen on Forested / Snowy Moons.
 * Effects: Similar to Snowfall, except the snow already starts built up, players are pushed around outside, visibility is reduced, and players can periodically take damage outside if caught during a strong gust.
 * Strategy: The same strategy applies as in Snowfall, except players should now also minimise how much they are outside to avoid the random damage applied by the weather. The pushing effect should also be observed when near cliffs or parkour to avoid deaths.
-* Forecast Strategy: 
+* Forecast Strategy: Blizzards frequently leads into itself and Snowfall. Because of this, it can reliably be quite profitable and worth going to as long as you are comfortable with the cold weathers. If you want to avoid Snowy weathers or Wet weathers, this should be avoided.
 </details>
 
 # Special Event Weathers
