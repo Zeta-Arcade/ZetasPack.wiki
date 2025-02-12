@@ -18,7 +18,7 @@ These weathers are pretty chill, good for new players or when trying to avoid a 
 
 <summary><img src="https://github.com/user-attachments/assets/afc1512b-e899-44ed-b5f2-078c8070a834" width="24" align="left">Cloudy (Modded)</summary>
 
-* Mod: WeatherTweaks
+* Mod: MrovWeathers
 * Scrap Value: -50% Scrap Count, +75% Scrap Value
 * Most likely preceding weather: Foggy (29% to Cloudy)
 * Most likely following weather: Rainy (44% to Rainy)
@@ -116,7 +116,7 @@ Since the lightning literally comes down to try to hit its target, it can be blo
 <br/><br/>
 <br/><br/>
 
-* Mod: Vanilla
+* Mod: CodeRebirth
 * Scrap Value: Default
 * Most likely preceding weather: 
 * Most likely following weather: 
