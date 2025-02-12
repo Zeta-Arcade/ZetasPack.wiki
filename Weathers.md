@@ -2,7 +2,10 @@
 These weathers are pretty chill, good for new players or when trying to avoid a wipe, but not very profitable.
 <details>
 
-<summary><img src="https://github.com/user-attachments/assets/afc1512b-e899-44ed-b5f2-078c8070a834" width="24" align="left">Clear</summary>
+<summary><img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="24" align="left">Clear</summary>
+
+<img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="48" align="left">
+<br/><br/>
 
 * Mod: Vanilla
 * Scrap Value: Default
@@ -12,20 +15,23 @@ These weathers are pretty chill, good for new players or when trying to avoid a 
 * Moon filter: Not on StarlancerZero
 * Effects: None
 * Strategy: None
-* Forecast Strategy: Since its chill and leads into other chill weathers, its a very stable option for the start of a quota if you want it to remain chill, but bad if you want more profitable weather.
+* Forecast Strategy: Since its chill and leads into other chill weathers, its a very stable option for the start of a quota if you want it to remain chill, but bad if you want more profitable weather
 </details>
 <details>
 
-<summary><img src="https://github.com/user-attachments/assets/afc1512b-e899-44ed-b5f2-078c8070a834" width="24" align="left">Cloudy (Modded)</summary>
+<summary><img src="https://github.com/user-attachments/assets/9f2e0c6b-2fa5-454d-907b-e6effc9a53a5" width="24" align="left">Cloudy (Modded)</summary>
+
+<img src="https://github.com/user-attachments/assets/9f2e0c6b-2fa5-454d-907b-e6effc9a53a5" width="64" align="left">
+<br/><br/>
 
 * Mod: MrovWeathers
 * Scrap Value: -50% Scrap Count, +75% Scrap Value
 * Most likely preceding weather: Foggy (29% to Cloudy)
 * Most likely following weather: Rainy (44% to Rainy)
 * Weather conditions: Precedes any weather, especially deadly ones
-* Moon filter: Not on StarlancerZero
+* Moon filter: Not on Synthesis, Asteroid-13, Atlas Abyss, Triskelion or Black Mesa
 * Effects: *Slightly* darker outside
-* Strategy: The weather itself doesn't do anything, but the way it affects scrap is quite important. On its own, going purely off of scrap values, it is a net negative compared to clear. However, since some scrap is affected by the +75% value multiplier but not affected by the -50% scrap amount (you can't have HALF an apparatus afterall), the value is actually a lot more than clear assuming there is apparatus, beehives, crates etc. to loot. This also works with scraps from rusty dice, so its recommended to roll them on Cloudy days. This weather should be avoided on moons with no crates and low chance of apparatus interiors.
+* Strategy: The weather itself doesn't do anything, but the way it affects scrap is quite important. On its own, going purely off of scrap values, it is a net negative compared to clear. However, since some loot is affected by the +75% value multiplier but not affected by the -50% scrap amount (you can't have HALF an apparatus after-all), the value is actually a lot more than clear assuming there is apparatus, beehives, crates etc. to loot. This also works with scraps from Rusty Dice, so its recommended to roll them on Cloudy days. This weather should be avoided on moons with no Crates and Interiors that don't have an Apparatus
 * Forecast Strategy: 
 </details>
 
@@ -147,7 +153,11 @@ Since the lightning literally comes down to try to hit its target, it can be blo
 </details>
 
 <details>
-<summary><img src="https://github.com/user-attachments/assets/afc1512b-e899-44ed-b5f2-078c8070a834" width="24" align="left">Heatwave</summary>
+<summary><img src="https://github.com/user-attachments/assets/bf66913b-6d9a-4933-90cd-c6e22c9a6f2f" width="24" align="left">Heatwave</summary>
+
+<img src="https://github.com/user-attachments/assets/bf66913b-6d9a-4933-90cd-c6e22c9a6f2f" width="104" align="left">
+<br/><br/>
+<br/><br/>
 
 * Mod: LethalElements
 * Scrap Value: +25%
@@ -273,7 +283,11 @@ Meteor Showers are more impactful on smaller moons due to a smaller area where t
 </details>
 
 <details>
-<summary><img src="https://github.com/user-attachments/assets/afc1512b-e899-44ed-b5f2-078c8070a834" width="24" align="left">Toxic Smog</summary>
+<summary><img src="https://github.com/user-attachments/assets/6ebeb17b-40ba-414f-bfcf-9ad915920458" width="24" align="left">Toxic Smog</summary>
+
+<img src="https://github.com/user-attachments/assets/6ebeb17b-40ba-414f-bfcf-9ad915920458" width="90" align="left">
+<br/><br/>
+<br/><br/>
 
 * Mod: LethalElementsBeta
 * Scrap Value: +30%
