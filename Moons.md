@@ -371,7 +371,7 @@ Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most
 </details>
 
 ## Almost Premium Moons
-Not much to say, they are in between intermediate and premium. They generally offer more items or benefits than the intermediate ones, but still generally aren't quite as good as the premium moons. They are very good candidates to downgrade to from a high tier moon when trying to dodge bad weather or play it safe, as the amount of loot is still pretty close to premium moons, and they don't generally have as much risk as intermediate moons.
+Not much to say, they are in-between intermediate and premium. They generally offer more items or benefits than the intermediate ones, but still generally aren't quite as good as the premium moons. They are very good candidates to downgrade to from a high tier moon when trying to dodge bad weather or play it safe, as the amount of loot is still pretty close to premium moons, and they don't generally have as much risk as intermediate moons.
 
 <details>
 <summary>Triskelion (Modded)</summary>
@@ -398,8 +398,8 @@ Not much to say, they are in between intermediate and premium. They generally of
 * Item Count: 22-28
 * Outside Scrap: Lots of Beehives, 0-2 Wooden Crates
 * Interior Summary: 40% Flesh, 20% Mineshaft, 20% Office, 20% Sewer
-* Outside Description:
-* General Summary: 
+* Outside Description: A wide hilly open desert with giant Beehives nested into them with pockets of slowing honey. Main is at the large structure slightly to the right of the front of the ship, and the 3 fire exits are at 3 other structures near the edges of the map. One is to the left of the ship, another to the back left, and the last to the back right.
+* General Summary: Originally more of a joke moon, Asteroid-14 is notable for its very high spawn chance of Bees indoors and outdoors, as well as a high number of insect-like enemies and Butlers. The only other notable outdoor enemy is Lootbugs, which will steal hives causing the Bees to roam aggressively. The moon is naturally very dangerous due to the unpredictability of the Bees and Butlers, but makes the moon very profitable when taken advantage of properly. The large outside size and 3 Fire Exits makes the Cruiser surprisingly suitable for this moon, and the large size also means its easier to "ignore" roaming bees.
 ![image](https://github.com/user-attachments/assets/a2842e28-7ddb-4229-828e-ad04e49821b0)
 ![image](https://github.com/user-attachments/assets/c9c7522d-614c-49fa-a967-3f7a5859613e)
 </details>
