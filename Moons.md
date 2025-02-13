@@ -426,7 +426,7 @@ Not much to say, they are in-between intermediate and premium. They generally of
 <summary>Tier 3 [Premium Moons]</summary>
 
 ## Snowy Moons
-The iconic standard set of premium moons. In Vanilla until Artitice was added, they served as the game's Endgame. Higher quota runs generally want to stick to these moons and upwards for more loot. They are however more deadly than previous moons, to the point where solo/duo players and other small groups or squads of newbies might find more success on lower level moons. Larger parties should always aim to get to these moons due to abundance of items and more wiggle room when it comes to risk.
+The iconic standard set of premium moons. In Vanilla until Artifice was added, they served as the game's Endgame. Higher quota runs generally want to stick to these moons and upwards for more loot. They are however more deadly than previous moons, to the point where solo/duo players and other small groups or squads of newbies might find more success on lower level moons. Larger parties should always aim to get to these moons due to abundance of items and more wiggle room when it comes to risk.
 
 <details>
 <summary>Rend</summary>
