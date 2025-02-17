@@ -521,6 +521,8 @@ Same as the above, these ones just aren't a snowy climate but serve the same pur
 * Interior Summary: 88% SCP Foundation, 12% every other interior
 * Outside Description:
 * General Summary: 
+![image](https://github.com/user-attachments/assets/9da5a5f5-141d-4f8c-95f8-fe5b55886e35)
+
 </details>
 
 </details>
@@ -573,6 +575,7 @@ The ideal final stage of moons to visit, essential for hitting much higher quota
 * Outside Description:
 * General Summary: 
 ![image](https://github.com/user-attachments/assets/cebda1d1-aa7e-46a5-9fac-ffe3672b772c)
+![image](https://github.com/user-attachments/assets/0deaa613-79de-4d9e-b0e4-413de0c94fad)
 
 </details>
 
@@ -590,6 +593,8 @@ Whilst technically being more profitable than the Endgame moons, these moons are
 * Interior Summary: 20% Dungeon/Sewer/Warehouse/GrandArmoury/Mausoleum
 * Outside Description:
 * General Summary: 
+![image](https://github.com/user-attachments/assets/757a9d1f-9780-427a-9350-0422acc4fb3e)
+
 </details>
 
 <details>
