@@ -211,7 +211,7 @@ These weathers tend to follow Cloudy like the wet weathers, however they have a 
 </details>
 
 # Special Event Weathers
-These weathers generally have a low flat chance to occur at all times, and "break" the current weather cycle as the following weather after these ones tend to be reset. This also tend to be some of the deadliest but most profitable weathers too!
+These weathers generally have a low flat chance to occur at all times, and "break" the current weather cycle as the following weather after these ones tend to be clear or otherwise "normal" again. These weathers also tend to be some of the deadliest but most profitable weathers too!
 
 <details>
 <summary><img src="https://github.com/user-attachments/assets/afc1512b-e899-44ed-b5f2-078c8070a834" width="24" align="left">Eclipsed</summary>
