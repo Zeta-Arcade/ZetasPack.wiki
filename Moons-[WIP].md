@@ -416,6 +416,7 @@ Not much to say, they are in-between intermediate and premium. They generally of
 * Outside Description:
 * General Summary: 
 ![image](https://github.com/user-attachments/assets/1523e9d1-ddce-4e15-9f4f-072e49e1a969)
+![image](https://github.com/user-attachments/assets/8511849f-b463-4e0f-86ee-77e14bd517bd)
 </details>
 
 </details>
@@ -440,6 +441,7 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 * Outside Description:
 * General Summary: 
 ![image](https://github.com/user-attachments/assets/5d97e192-d701-45f0-a996-4dd9d3030da9)
+![image](https://github.com/user-attachments/assets/2585849b-b730-4718-8553-cc666e9eb4bb)
 
 </details>
 
@@ -455,6 +457,7 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 * Outside Description:
 * General Summary: 
 ![image](https://github.com/user-attachments/assets/911bf766-6eb2-49e8-8078-480bd23e5133)
+![image](https://github.com/user-attachments/assets/67823944-f884-4650-bc5e-4b9f1a1c2fdd)
 
 </details>
 
@@ -469,6 +472,8 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 * Interior Summary: 42% Museum, 30% SDM, 17% Mansion
 * Outside Description:
 * General Summary: 
+![image](https://github.com/user-attachments/assets/bbf92a35-f2a0-46e8-aef8-a9a74f06c3e0)
+
 </details>
 
 <details>
@@ -483,6 +488,8 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 * Outside Description:
 * General Summary: 
 ![image](https://github.com/user-attachments/assets/31cb9a64-5c5c-4e63-8876-14008246a670)
+![image](https://github.com/user-attachments/assets/dc42a09a-70d0-4ff7-ab36-953742046e6a)
+![image](https://github.com/user-attachments/assets/3b0ecac9-f50c-46ff-9939-927f0c086e90)
 
 </details>
 
@@ -500,6 +507,7 @@ Same as the above, these ones just aren't a snowy climate but serve the same pur
 * Interior Summary: Even chance for "Fancy" and non-mechanical interiors
 * Outside Description:
 * General Summary: 
+![image](https://github.com/user-attachments/assets/d29b0d37-8e10-46be-9b56-438396547887)
 </details>
 
 <details>
@@ -536,6 +544,7 @@ The ideal final stage of moons to visit, essential for hitting much higher quota
 * Interior Summary: 50% SDM, 50% Storehouse/SCP/ToyStore/RedApart/Museum/Mausoleum
 * Outside Description:
 * General Summary: 
+![image](https://github.com/user-attachments/assets/ce302367-b8cd-46e6-b402-700bfa5256ce)
 </details>
 
 <details>
@@ -549,6 +558,7 @@ The ideal final stage of moons to visit, essential for hitting much higher quota
 * Interior Summary: Even chance of all spooky interiors + facility
 * Outside Description:
 * General Summary: 
+![image](https://github.com/user-attachments/assets/5f90bd2d-441e-4691-a080-d1235b236f50)
 </details>
 
 <details>
