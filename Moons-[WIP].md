@@ -40,7 +40,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Interior Summary: 33% Facility, 33% Chizra, Low chance of some other mechanical interiors
 * Outside Description: Very hilly desert area. The ship faces away from main. At the back of the ship, main is to the left up a ladder past the valley, whilst fire exit is on the right on a ledge, requiring the tall ladder and parkour to get to.
 * General Summary: Early game moon, which is fairly consistent for getting scrap on, the "standard" moon. Only standout feature is the high chance and number of turrets indoors. Standard early game enemy spawns. Outside is mostly Worms and Dogs.
-![image](https://github.com/user-attachments/assets/25deac32-91d0-47a0-9824-c00e124778ff)
+![image](https://github.com/user-attachments/assets/7926cc82-f9f4-4fc0-975b-85a0cecb1ac2)
 ![image](https://github.com/user-attachments/assets/a7967cde-51ca-42a6-856c-f73e80fa1d26)
 
 
@@ -57,7 +57,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Interior Summary: 33% Mineshaft, 33% Liminal Pools, 33% Chizra/Pool Rooms
 * Outside Description: Early game small forest moon, a sort of counterpart to Assurance. The ship faces the top edge of the map, with main being directly to the right (east) of the ship. A river surrounds the map, with main being a dried up riverbed with a Dam in the way. The Dam is a stable bridge to main, whilst the bridge in the middle can break. Fire exit is found at the bottom of the Dam.
 * General Summary: Early game moon, as a forest counterpart to Assurance. Very high chance for a Bracken (and therefore Aloe) as well as Maneaters. The outside is more deadly than assurance due to giants later in the day and carnivorous plants, but is made up for by the Beehive chance. The ogopogo can spawn both at the rivers at the edge of the map or at the Damm, blocking the way to passers by. 
-![image](https://github.com/user-attachments/assets/faf0b152-3305-40d6-8513-282ef3e438d2)
+![image](https://github.com/user-attachments/assets/c9e8d67b-1a23-455f-9725-9cc2d2f8ba23)
 ![image](https://github.com/user-attachments/assets/e6f492f4-3753-4aa7-bf11-d4695dcaddc7)
 
 
@@ -74,7 +74,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Interior Summary: 30% Toy Store, 70% Mansion/GothicMon./Museum/Mausoleum
 * Outside Description: Coastal forest with a mansion on the hill. Main is straight ahead from the ship at the mansion front door. 1 fire exit is around the back of the mansion, whilst another is above main on the balcony requiring an extension ladder. The remaining 2 fire exits are at a lighthouse to the back left of the ship, and the bottom of a shack at the top of the hill behind the ship. The water surrounding the map and in the pool by main can drown players.
 * General Summary: A chill early game mansion moon, a counterpart to vow/assurance. Less items and low chance for Ap. compared to the others, with a large interior spreading the loot out more, but makes up for it with occasional bees and Harp Ghosts. Other enemies are a mix, and the outside is mostly just Spore Lizards with Dogs or Driftwoods later in the day.
-![image](https://github.com/user-attachments/assets/1c9e14e6-284c-479e-b8f1-4dff2c9c90df)
+![image](https://github.com/user-attachments/assets/564192de-6879-44ba-bb9a-565e3aba4273)
 ![image](https://github.com/user-attachments/assets/8faf5977-a63e-458f-bcea-fcfca2b8eb17)
 
 </details>
@@ -93,7 +93,7 @@ A bit more tricky, not recommended for players who have barely played the game b
 * Interior Summary: 40% Pool Rooms, 20% Facility, 20% Liminal Pools, 20% Chizra/Slaughterhouse
 * Outside Description: Larger early game medium forested moon with pits and lots of fire exits. Main is straight ahead of the ship, requiring going around a giant pit. 1 Fire exit is behind the ship around the back of a hill, another is to the left of the ship down in a pit, and the last is to the left of main entrance from the front of the ship's pov. There is some permanent patches of quicksand as well around the map.
 * General Summary: Due to a large interior size, not many more items than other similar tier maps, yet the abundance of fire exits and beehive chance, its more of a gamble than other moons. It can suck if no bees spawn and all the fire exits are near main, but can be great if the inverse is true. The enemies outside is a mix of giants, dogs, tulip snakes and other things, and the Ogopogo can spawn in the pit either in the middle of the map or around the back of the ship.
-![image](https://github.com/user-attachments/assets/cbe95221-9fc1-49ee-9723-9bfdae28e51a)
+![image](https://github.com/user-attachments/assets/357fecdd-5f28-4fbe-b88a-2c6abd91d7b3)
 ![image](https://github.com/user-attachments/assets/57ec7576-75cf-4496-affa-11fbad7e3b76)
 
 
@@ -110,7 +110,7 @@ A bit more tricky, not recommended for players who have barely played the game b
 * Interior Summary: Roulette of mechanical interiors
 * Outside Description: Medium sized scrapyard. Main can be found by following the "path" upwards in front of the ship around to the right leading to a big facility door at the top. 1 Fire exit can be found directly behind the ship past an acid lake against a wall. The 2nd fire exit is up to the left in front of the ship, requiring going around the side slightly to get up there or using a thin bridge of scrap. A giant contraption in the sky periodically moves around and dumps junk altering the terrain. AC units are common and there is clouds of poisonous gas around.
 * General Summary: A more chaotic but still easy early game moon. The terrain outside can be tricky, but there isnt much outside enemies besides Bruce, which can be deadly especially if you have already taken damage from the gas clouds around randomly. The scrap pool inside notably has several shitpost scraps, which are decent value but if they are roaming ones then they're troublesome to handle. Enemies are a mix of lootbugs and other common enemies, but there is a chance for Marios to spawn, which basically only spawn here. Ducks also spawn more here than usual.
-![image](https://github.com/user-attachments/assets/b4b48fad-24da-4931-ac53-185ee8e93cb9)
+![image](https://github.com/user-attachments/assets/d781f0cd-7ec0-4087-8f14-9fdd0e7c0b11)
 ![image](https://github.com/user-attachments/assets/364d8e26-0b4a-457e-b219-7ddbe7ab6fd3)
 
 </details>
@@ -139,7 +139,7 @@ A bit more tricky, not recommended for players who have barely played the game b
 * Interior Summary: 25% Flesh/Facility/GrandArmoury/Slaughterhouse
 * Outside Description: An open cheese themed desert. Main can be found in front of the ship at the front of the large building. 1 Fire exit is on the roof of the building, requiring a ladder to get up there. Another is found to the far right at a shack past the lake. The 3rd fire exit is inside a warehouse to the back left of the ship. The warehouse door requires opening from the outside, or else players cant leave from the fire exit. The cheese river and lake is lethal to players and easy to slip into.
 * General Summary: An early game slight challenge moon. Each fire exit has a drawback (Far from main, needs to be opened outside, 1-way from the roof), and worms and dogs can be plentiful outside, as well as slimes which will camp the ship. All enemies are purely vanilla enemies with cheese themed skins, and most scrap is cheese themed.
-![image](https://github.com/user-attachments/assets/8b3d679c-a1f5-4820-884f-3ca61f5c8541)
+![image](https://github.com/user-attachments/assets/e20466ef-04f4-4281-bd48-079d14920261)
 ![image](https://github.com/user-attachments/assets/56eac519-5507-480e-9e3f-50ead1d95db8)
 
 </details>
@@ -158,7 +158,7 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 * Interior Summary: 30% Warehouse, 30% Mineshaft, 15% Sewer, 15% Storehouse
 * Outside Description: Hilly desert moon. Ship faces away from entrance. From the back of the ship, main is around the right side of the large structure seen directly in front. It can be reached either by going through the valley straight ahead and holding left, or by going to the right slightly there and doing some parkour on a catwalk. Fire exit is completely disconnected, on a ledge to the far right of the ship at the end of the pipeline, requiring an extension ladder etc. to get to.
 * General Summary: Early game risky moon, notorious for its 1-way fire exit without a ladder and silly spawn rates inside.
-![image](https://github.com/user-attachments/assets/6652f8a4-1125-49d4-ba91-b4f689bb363f)
+![image](https://github.com/user-attachments/assets/dc7ee671-d06e-41d3-ad14-735d4fe12052)
 ![image](https://github.com/user-attachments/assets/ed80230b-dee4-449a-bcca-0ea3078b4781)
 
 
@@ -192,7 +192,7 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 * Interior Summary: 64% Mineshaft, 36% Facility
 * Outside Description: A very large barren wasteland island, mostly designed with the Cruiser in mind. Overall, the island can be simplified by thinking of it as a stretched donut shape, with the Ship in the bottom right corner, Main in the bottom left, 1 Fire Exit in the top left, and another top right. The centre and outside of the ring is filled with lethal water. On top of this, the bottom left section where main is can only be reached from the top / right via a dodgy bridge, making the cruiser unlikely fit to visit it. Instead, the cruiser is best used to reach the fire exits at the top of the map. Directly at the top there is also 2 Warehouses where loot can spawn inside. 
 * General Summary: Without a cruiser, the moon is best ignored, as the long trip to main or fire exits is hardly worth it. Its possible to walk, but the long trips will make 2-handed items a pain and makes the furthest fire exit basically useless. Some time can be saved by using a smart extension ladder placement to get to Fire exit quickly. With a cruiser however, players can be "dropped off" at the fire exits and walk to main, and then have the cruiser come around doing a pickup later, along with collecting crates and warehouse loot. Outside enemies can be a mix of all types, but the large size and cruiser use can make them easy to avoid. Inside enemies however get a little scary, with an abnormally high amount of stronger enemies like coilheads being more present, at the tradeoff of more loot than other moons.
-![image](https://github.com/user-attachments/assets/fd40dece-65b5-4bba-b623-76d8cf4f3634)
+![image](https://github.com/user-attachments/assets/e9ac4344-cd5f-4934-925a-7769cec249bb)
 ![image](https://github.com/user-attachments/assets/9adc0785-8222-4094-9ac6-26f7e2a1cf70)
 
 </details>
@@ -222,7 +222,7 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 * Item Count: 23-25
 * Outside Scrap: 0-2 Metal Crates
 * Interior Summary: 25% Facility/Mineshaft/Slaughterhouse/Warehouse
-* Outside Description: A dark traditional moon/asteroid surface. To the right of the Ship around a hill is a power switch which lights up the entire outside. There is a fire exit directly in front and behind the ship, and main can be found to the left around another hill with lights in front. The last fire exit can be found past main in the corner of the map, to the right of main.
+* Outside Description: A dark traditional moon/asteroid surface. To the right of the Ship around a hill is a power switch which lights up the entire outside. There is a fire exit directly in front the ship, and main can be found to the left around another hill with lights in front. The 2nd pfire exit can be found past main in the corner of the map, to the right of main.
 * General Summary: The darkness that covers the outside also exists inside creating a special kind of fog, making the moon very impractical to visit unless you have flashlights. The abundance of Coilheads inside and outside naturally makes the moon more fit for larger groups (where manpower can be dedicated to watching them), and makes the moon especially brutal in smaller or inexperienced lobbies. The coilhead spawn limit is also increased compared to normal, but other creatures can rarely spawn inside too. It does boast higher item counts than most other free moons, doesn't need a cruiser, and shovels aren't much use besides getting crates due to the lack of killable enemies, meaning the only essential needed is Flashlights. The blackout weather is also effectively free scrap value, since the moon is already under its own unique blackout effect.
 ![image](https://github.com/user-attachments/assets/aa23a8a0-8c39-4292-a5a7-125063d454a8)
 ![image](https://github.com/user-attachments/assets/a95981e1-5342-4a26-a925-6f57662c8a3a)
@@ -248,9 +248,9 @@ Are worse than the intermediate moons, either because they are less profitable o
 * Item Count: 15-18
 * Outside Scrap: 0-1 Metal & Wooden Crates
 * Interior Summary: 27% Backrooms, 27% Red Apartments, 9% Museum, rest is mix of industrial/metallic interiors
-* Outside Description: A small night-time brightly lit city street surrounded by buildings with a sewer system cutting through. Main is to the right of the ship, fire exit is to the left in the tunnel.
+* Outside Description: A small night-time brightly lit city street surrounded by buildings with a sewer system cutting through. Main is to the right of the ship, fire exit is to the left in the tunnel. Lethal water is found behind the ship.
 * General Summary: A fairly chill early game moon that can work with the cruiser. Baboon Hawks, Lootbugs and Urchins tend to swarm as it gets later in the day, causing issues for trying to bring loot back and navigating near the entrances. The moon isn't very dangerous so long as the pest populations are kept under control, so shovels are highly recommended. Most inside enemies are just more insects, with stronger creatures being very rare.
-![image](https://github.com/user-attachments/assets/64737700-b233-4196-8fc5-4dbc8303513f)
+![image](https://github.com/user-attachments/assets/6e312d47-3a4f-4714-9a8c-cc75eb78a28f)
 ![image](https://github.com/user-attachments/assets/97f8a458-8ee8-4a0f-bc15-e95f59c67ebc)
 
 </details>
@@ -266,7 +266,8 @@ Are worse than the intermediate moons, either because they are less profitable o
 * Interior Summary: Even chance of every interior with an Apparatus
 * Outside Description: A wide open barren wasteland with lots of Old Birds. Main is seen directly in front of the ship, whilst fire exit is off to the right of main slightly past some hills.
 * General Summary: A hidden moon in vanilla, Embrion is a very brutal but fairly cheap and above average value moon to visit. It is characterized by its sheer number of Old Birds outside, every interior being an Apparatus one (which when taken wakes up all the Old Birds), and the inside has very high trap spawn rates. This creates a very deadly moon, where theoretically the value is high due to guaranteed apparatus, a fair amount of crates of ok amounts of scrap, but the random placements of traps, only 1 fire exit even further away from the ship than main, and chaotic movements of awake Old Birds means it can be very easy to leave with nothing in smaller parties.
-![image](https://github.com/user-attachments/assets/821ed8f0-d56a-4697-a322-8fa802b8fa77)
+
+![image](https://github.com/user-attachments/assets/5b24b033-d468-4a97-adfb-c9d3f6fbb60f)
 ![image](https://github.com/user-attachments/assets/a7ec4e39-9dad-49e5-a7cb-78f1076b2e20)
 
 </details>
@@ -349,7 +350,7 @@ Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most
 * Interior Summary: 50% Bozoros Facility, 25% Toy Store, 25% Backrooms
 * Outside Description: A wide open circus park with a large lake in the middle (water invisible in the map picture). Main can be found in front of the path from the ship at the green/white tent. 1 Fire exit is at the pink polka dot house to the left of main near the Ferris wheel, another at the red/white tent by the cannon to the left of the Ferris wheel, and then another behind the ship around the corner of the big red/white tent to the right of the ship. The last 4th fire exit can be found locked inside one of the Ferris wheel carriages. Multiple Balloon carts can be found around, which can be paid into to provide a Balloon bundle which can be grabbed to fly a fair distance across the map wherever the player steers. A weird glowy anomaly of unknown function can be found at the base of the Cannon.
 * General Summary: A counterpart to Atlas-Abyss, Bozoros occupies a similar niche in its role as a gateway to getting more scrap to move on to premium moons. Uniquely, all the scrap found here has a "function", from weapons, to dice, to noisemaker scraps like clown horns. The odds on finding 1-Ups, Dice and other utility scraps is much higher here than any other moon, at the cost of less valuable items compared to Atlas Abyss. The enemies are a mix of easier and some challenging enemies, but generally not as deadly as Atlas Abyss. However there is more traps here, and the Giants can be quite oppressive due to lack of good cover. The Cruiser is optional but works nicely here, as well as using the Balloons to quickly reposition to avoid threats or get in quickly.
-![image](https://github.com/user-attachments/assets/ba04bf98-ce1b-4a23-bd54-3021176d2185)
+![image](https://github.com/user-attachments/assets/82f5e37d-fb58-476e-bdbe-7233d185d686)
 ![image](https://github.com/user-attachments/assets/35e081bc-a675-433e-b6f3-023455e2a2c0)
 
 </details>
@@ -365,7 +366,7 @@ Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most
 * Interior Summary: 57% Grand Armoury, 28% Facility, 9% Office
 * Outside Description: A very large cruiser moon, a forested set of roads leading to several industrial warehouse areas, surrounded by hills and with a large river cutting through. With the ship positioned at the start of the road, the road leads to the 1st intersection, with the left leading to a dead-end with an empty Warehouse, and right going over a bridge leading to where all the outside points of interest are at. Once past the bridge, there is a 4-way intersection. Left leads immediately to 2 Warehouses that have interactable doors and loot inside, straight ahead leads to Main, a crashed ship with an item spawn outside and the 1st Fire exit, and the right road leads to the 2nd Fire Exit. At the Main building upon arriving from the road, the Main door can be seen to the right, the crashed ship can be seen to the left, and the Fire exit can be found at the top of the staircase behind crashed ship. The 2nd Fire exit down the other road can also be found up a staircase.
 * General Summary: A deceptively chaotic moon, this moon is notable not just for its large size making the Cruiser or Jetpacks almost compulsory, but also due to the concerning amount of "inside" enemies that spawn outside, such as Brackens, Jesters etc. as well as outside enemies spawning during daytime, further making travel on foot even more deadly. This is offset by above average loot compared to other moons around this tier, as well as the possibility of killing some outside enemies for even more loot and the loot found outside already from the Warehouses, crashed ship and Crates. Since the chance of making it back to the ship safely in time is lower than probably any other moon if you don't have the Cruiser or Jetpack still, it may be a good idea to always have someone stay back at ship to prevent a wipe if something unfortunate happens to the Cruiser. The inside enemies are about average, not easy but not extremely deadly either, at least for this tier of moon.
-![image](https://github.com/user-attachments/assets/cd0da0cc-1f2f-4fcd-9a37-937777688336)
+![image](https://github.com/user-attachments/assets/50e04427-8ab5-4852-8349-ae1f906904b4)
 ![image](https://github.com/user-attachments/assets/aaa09c45-42e1-4cdc-9041-c5a2858de408)
 
 </details>
@@ -440,7 +441,8 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 * Interior Summary: 45% Mansion, 21% Mineshaft, 21% SDM
 * Outside Description:
 * General Summary: 
-![image](https://github.com/user-attachments/assets/5d97e192-d701-45f0-a996-4dd9d3030da9)
+
+![image](https://github.com/user-attachments/assets/4cf1cdda-ea69-460d-b5a7-33ffab8fff2b)
 ![image](https://github.com/user-attachments/assets/2585849b-b730-4718-8553-cc666e9eb4bb)
 
 </details>
@@ -456,7 +458,8 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 * Interior Summary: 42% Toy Store, 30% SDM, 17% Red Apartments
 * Outside Description:
 * General Summary: 
-![image](https://github.com/user-attachments/assets/911bf766-6eb2-49e8-8078-480bd23e5133)
+
+![image](https://github.com/user-attachments/assets/4967714d-c739-4937-bf45-6314103ecff7)
 ![image](https://github.com/user-attachments/assets/67823944-f884-4650-bc5e-4b9f1a1c2fdd)
 
 </details>
@@ -472,6 +475,7 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 * Interior Summary: 42% Museum, 30% SDM, 17% Mansion
 * Outside Description:
 * General Summary: 
+![image](https://github.com/user-attachments/assets/36f80212-54b6-4067-810c-35a3770ae4b7)
 ![image](https://github.com/user-attachments/assets/bbf92a35-f2a0-46e8-aef8-a9a74f06c3e0)
 
 </details>
@@ -487,9 +491,13 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 * Interior Summary: Even chance for every interior
 * Outside Description:
 * General Summary: 
-![image](https://github.com/user-attachments/assets/31cb9a64-5c5c-4e63-8876-14008246a670)
+
+![image](https://github.com/user-attachments/assets/202adcdc-6b58-42ea-b86a-e96b54930d2a)
 ![image](https://github.com/user-attachments/assets/dc42a09a-70d0-4ff7-ab36-953742046e6a)
+(Ship View)
+
 ![image](https://github.com/user-attachments/assets/3b0ecac9-f50c-46ff-9939-927f0c086e90)
+(Entrance View, where the marker is on the map)
 
 </details>
 
@@ -507,6 +515,7 @@ Same as the above, these ones just aren't a snowy climate but serve the same pur
 * Interior Summary: Even chance for "Fancy" and non-mechanical interiors
 * Outside Description:
 * General Summary: 
+![image](https://github.com/user-attachments/assets/e1f14143-da07-4492-9713-1841282afb89)
 ![image](https://github.com/user-attachments/assets/d29b0d37-8e10-46be-9b56-438396547887)
 </details>
 
@@ -521,6 +530,7 @@ Same as the above, these ones just aren't a snowy climate but serve the same pur
 * Interior Summary: 88% SCP Foundation, 12% every other interior
 * Outside Description:
 * General Summary: 
+![image](https://github.com/user-attachments/assets/3cb56a3c-217f-41b0-8e56-cb170ec4f9c2)
 ![image](https://github.com/user-attachments/assets/9da5a5f5-141d-4f8c-95f8-fe5b55886e35)
 
 </details>
@@ -546,6 +556,7 @@ The ideal final stage of moons to visit, essential for hitting much higher quota
 * Interior Summary: 50% SDM, 50% Storehouse/SCP/ToyStore/RedApart/Museum/Mausoleum
 * Outside Description:
 * General Summary: 
+![image](https://github.com/user-attachments/assets/0f78c3fd-45b6-4fe1-b2a2-f2f490c82f39)
 ![image](https://github.com/user-attachments/assets/ce302367-b8cd-46e6-b402-700bfa5256ce)
 </details>
 
@@ -574,7 +585,8 @@ The ideal final stage of moons to visit, essential for hitting much higher quota
 * Interior Summary: 33% Office, 25% Red Apartments, 42% other popular metallic interiors
 * Outside Description:
 * General Summary: 
-![image](https://github.com/user-attachments/assets/cebda1d1-aa7e-46a5-9fac-ffe3672b772c)
+
+![image](https://github.com/user-attachments/assets/abc3a171-614e-45d4-940e-16f02058e790)
 ![image](https://github.com/user-attachments/assets/0deaa613-79de-4d9e-b0e4-413de0c94fad)
 
 </details>
@@ -593,6 +605,7 @@ Whilst technically being more profitable than the Endgame moons, these moons are
 * Interior Summary: 20% Dungeon/Sewer/Warehouse/GrandArmoury/Mausoleum
 * Outside Description:
 * General Summary: 
+![image](https://github.com/user-attachments/assets/ef457be0-8bd0-45ef-88ae-85436274566e)
 ![image](https://github.com/user-attachments/assets/757a9d1f-9780-427a-9350-0422acc4fb3e)
 
 </details>
@@ -608,6 +621,8 @@ Whilst technically being more profitable than the Endgame moons, these moons are
 * Interior Summary: 20% Facility/Office/Warehouse/Storehouse/Backrooms
 * Outside Description:
 * General Summary: 
+![image](https://github.com/user-attachments/assets/c97aa2d9-336b-485d-ae3e-6bd0ad1781c6)
+![image](https://github.com/user-attachments/assets/f4399731-64ff-4569-b391-d2726434c1ee)
 </details>
 
 </details>
