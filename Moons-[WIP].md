@@ -198,7 +198,7 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 </details>
 
 <details>
-<summary>Maritopia (Modded)</summary>
+<summary><del>Maritopia (Modded)</del></summary>
 
 * Name: Maritopia (Modded)
 * Price: Free
