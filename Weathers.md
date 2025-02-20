@@ -117,14 +117,14 @@ Since the lightning literally comes down to try to hit its target, it can be blo
 </details>
 
 <details>
-<summary><img src="https://github.com/user-attachments/assets/c938e675-4575-4149-9902-e014c4eb2478" width="16" align="left">Windy</summary>
+<summary><img src="https://github.com/user-attachments/assets/c938e675-4575-4149-9902-e014c4eb2478" width="16" align="left">Tornado</summary>
 
 <img src="https://github.com/user-attachments/assets/c938e675-4575-4149-9902-e014c4eb2478" width="64" align="left">
 <br/><br/>
 <br/><br/>
 
 * Mod: CodeRebirth
-* Scrap Value: +45%
+* Scrap Value: +40%
 * Most likely preceding weather: Stormy (9% to Windy) / Dust Clouds (8% to Windy)
 * Most likely following weather: Clear (25% to Clear)
 * Weather conditions: Rare at all times, only becoming slightly more common following Stormy or Dust Clouds
@@ -161,7 +161,7 @@ Since the lightning literally comes down to try to hit its target, it can be blo
 <br/><br/>
 
 * Mod: LethalElements
-* Scrap Value: +25%
+* Scrap Value: +15%
 * Most likely preceding weather: Dust Clouds (17% to Heatwave) / Heatwave (15% to Heatwave again)
 * Most likely following weather: Stormy (23% to Stormy)
 * Weather conditions: Low chance to occur from non Cold/Wet weathers. Cannot occur after Cold/Wet weathers. Higher chance to occur after Dust Clouds or another Heatwave.
