@@ -37,7 +37,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 
 * Name: Experimentation
 * Price: Free
-* Difficulty: D
+* Difficulty: E
 * Item Count: 8-12
 * Outside Scrap: Rare Beehives, No Metal Crates and 0-3 Wooden Crates
 * Interior Summary: Sewer 36%, Facility 27%, Low chance of some other mechanical interiors
@@ -69,7 +69,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 
 * Name: Vow
 * Price: Free
-* Difficulty: C
+* Difficulty: D+
 * Item Count: 12-15
 * Outside Scrap: Common Beehives, 0-1 Metal & Wooden Crates
 * Interior Summary: 33% Mineshaft, 33% Liminal Pools, 33% Chizra/Pool Rooms
@@ -86,7 +86,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 
 * Name: Solace (Modded)
 * Price: Free
-* Difficulty: C
+* Difficulty: D
 * Item Count: 12-15
 * Outside Scrap: Occasional Beehives
 * Interior Summary: 30% Toy Store, 70% Mansion/GothicMon./Museum/Mausoleum
@@ -105,7 +105,7 @@ A bit more tricky, not recommended for players who have barely played the game b
 
 * Name: March
 * Price: Free
-* Difficulty: B
+* Difficulty: C
 * Item Count: 14-17
 * Outside Scrap: High chance of Beehives, 0-2 Metal Crates, 0-1 Wooden Crates
 * Interior Summary: 40% Pool Rooms, 20% Facility, 20% Liminal Pools, 20% Chizra/Slaughterhouse
@@ -122,7 +122,7 @@ A bit more tricky, not recommended for players who have barely played the game b
 
 * Name: Derelict (Modded)
 * Price: Free
-* Difficulty: B-
+* Difficulty: C-
 * Item Count: 10-16
 * Outside Scrap: 0-2 Metal & Wooden Crates
 * Interior Summary: Roulette of mechanical interiors
@@ -138,7 +138,7 @@ A bit more tricky, not recommended for players who have barely played the game b
 
 * Name: Aquatis (Modded)
 * Price: Free
-* Difficulty: B
+* Difficulty: C*
 * Item Count: 
 * Outside Scrap: Occasional Beehives, 0-1 Metal Crates
 * Interior Summary: Even chance of Pool Rooms, Liminal Pools and Atlantean Citadel
@@ -151,7 +151,7 @@ A bit more tricky, not recommended for players who have barely played the game b
 
 * Name: Gorgonzola (Modded)
 * Price: Free
-* Difficulty: A-
+* Difficulty: C+
 * Item Count: 12-17
 * Outside Scrap: Uncommon Beehives, 0-1 Metal & Wooden Crates
 * Interior Summary: 25% Flesh/Facility/GrandArmoury/Slaughterhouse
@@ -170,7 +170,7 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 
 * Name: Offense
 * Price: Free
-* Difficulty: A+
+* Difficulty: A-
 * Item Count: 14-18
 * Outside Scrap: 0-1 Metal & Wooden Crates
 * Interior Summary: 30% Warehouse, 30% Mineshaft, 15% Sewer, 15% Storehouse
@@ -187,7 +187,7 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 
 * Name: Adamance
 * Price: Free
-* Difficulty: A++
+* Difficulty: A
 * Item Count: 17-20
 * Outside Scrap: Common Beehives, 0-1 Metal / Wooden Crates
 * Interior Summary: 40% Slaughterhouse, 20% Pool Rooms / Liminal Pools / Mineshaft
@@ -204,7 +204,7 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 
 * Name: Quasara (Modded)
 * Price: Free
-* Difficulty: A+
+* Difficulty: B*
 * Item Count: 19-23
 * Outside Scrap: 0-2 Metal & Wooden Crates
 * Interior Summary: 64% Mineshaft, 36% Facility
@@ -220,7 +220,7 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 
 * Name: Maritopia (Modded)
 * Price: Free
-* Difficulty: A
+* Difficulty: B*
 * Item Count: 8-22
 * Outside Scrap: 0-1 Metal & Wooden Crates
 * Interior Summary: 50% Red Apartments, 50% all other mechanical interiors
@@ -236,7 +236,7 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 
 * Name: Asteroid-13 (Modded)
 * Price: Free
-* Difficulty: A+
+* Difficulty: B*
 * Item Count: 23-25
 * Outside Scrap: 0-2 Metal Crates
 * Interior Summary: 25% Facility/Mineshaft/Slaughterhouse/Warehouse
@@ -262,7 +262,7 @@ Are worse than the intermediate moons, either because they are less profitable o
 
 * Name: Atlantica (Modded)
 * Price: 30
-* Difficulty: A++
+* Difficulty: B*
 * Item Count: 18-21
 * Outside Scrap: 0-1 Metal & Wooden Crates
 * Interior Summary: 
@@ -277,7 +277,7 @@ Are worse than the intermediate moons, either because they are less profitable o
 
 * Name: Halation (Modded)
 * Price: 100
-* Difficulty: C
+* Difficulty: C-
 * Item Count: 15-18
 * Outside Scrap: 0-1 Metal & Wooden Crates
 * Interior Summary: 27% Backrooms, 27% Red Apartments, 9% Museum, rest is mix of industrial/metallic interiors
@@ -293,7 +293,7 @@ Are worse than the intermediate moons, either because they are less profitable o
 
 * Name: Embrion
 * Price: 150
-* Difficulty: S+
+* Difficulty: A
 * Item Count: 18-22
 * Outside Scrap: 0-2 Metal Crates, 0-4 Wooden Crates
 * Interior Summary: Even chance of every interior with an Apparatus
@@ -310,7 +310,7 @@ Are worse than the intermediate moons, either because they are less profitable o
 
 * Name: Valunarion
 * Price: 175
-* Difficulty: B+
+* Difficulty: D
 * Item Count: 18-21
 * Outside Scrap: 0-2 Metal & Wooden Crates
 * Interior Summary: 40% Facility, 40% Warehouse, 20% Office
@@ -326,7 +326,7 @@ Are worse than the intermediate moons, either because they are less profitable o
 
 * Name: Arcadia (Modded)
 * Price: 200
-* Difficulty: B+
+* Difficulty: B
 * Item Count: 24-26
 * Outside Scrap: 0-3 Metal Crates, 0-2 Wooden Crates
 * Interior Summary: Even chance of all "Wet" and "Hot" interiors
@@ -345,7 +345,7 @@ Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most
 
 * Name: Black Mesa (Modded)
 * Price: 250
-* Difficulty: A
+* Difficulty: A-
 * Item Count: 40-50
 * Outside Scrap: None
 * Interior Summary: 100% Black Mesa Interior
@@ -377,7 +377,7 @@ Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most
 
 * Name: Bozoros (Modded)
 * Price: 300
-* Difficulty: A
+* Difficulty: B-
 * Item Count: 16-22
 * Outside Scrap: Common Beehives, 0-1 Metal & Wooden Crates
 * Interior Summary: 50% Bozoros Facility, 25% Toy Store, 25% Backrooms
@@ -393,7 +393,7 @@ Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most
 
 * Name: Scallg (Modded)
 * Price: 350
-* Difficulty: S
+* Difficulty: A*
 * Item Count: 22-28
 * Outside Scrap: 0-4 Metal Crates, 0-3 Wooden Crates
 * Interior Summary: 57% Grand Armoury, 28% Facility, 9% Office
@@ -412,7 +412,7 @@ Not much to say, they are in-between intermediate and premium. They generally of
 
 * Name: Triskelion (Modded)
 * Price: 400
-* Difficulty: B+
+* Difficulty: B-
 * Item Count: 22-25
 * Outside Scrap: 0-1 Metal Crates, 0-3 Wooden Crates
 * Interior Summary: 36% Storehouse, rest is even mix of mechanical interiors
@@ -424,9 +424,9 @@ Not much to say, they are in-between intermediate and premium. They generally of
 </details>
 
 <details>
-<summary>Asteroid-14 (Modded)</summary>
+<summary>Hyve (Modded)</summary>
 
-* Name: Asteroid-14 (Modded)
+* Name: Hyve (Modded)
 * Price: 500
 * Difficulty: A+
 * Item Count: 22-28
@@ -443,7 +443,7 @@ Not much to say, they are in-between intermediate and premium. They generally of
 
 * Name: Synthesis (Modded)
 * Price: 550
-* Difficulty: 
+* Difficulty: A
 * Item Count: 28-36
 * Outside Scrap: 0-1 Metal & Wooden Crates
 * Interior Summary: 57% Storehouse, 28% Facility, 9% Slaughterhouse
@@ -468,7 +468,7 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 
 * Name: Rend
 * Price: 750
-* Difficulty: S
+* Difficulty: A
 * Item Count: 18-26
 * Outside Scrap: 0-2 Metal Crates
 * Interior Summary: 45% Mansion, 21% Mineshaft, 21% SDM
@@ -485,7 +485,7 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 
 * Name: Dine
 * Price: 800
-* Difficulty: S+
+* Difficulty: A+
 * Item Count: 30-38
 * Outside Scrap: 0-2 Metal & Wooden Crates
 * Interior Summary: 42% Toy Store, 30% SDM, 17% Red Apartments
@@ -502,7 +502,7 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 
 * Name: Pinnacle (Modded)
 * Price: 800
-* Difficulty: S+
+* Difficulty: A*
 * Item Count: 36-40
 * Outside Scrap: 0-2 Metal Crates, 0-1 Wooden Crates
 * Interior Summary: 42% Museum, 30% SDM, 17% Mansion
@@ -518,7 +518,7 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 
 * Name: Titan
 * Price: 900
-* Difficulty: S
+* Difficulty: A
 * Item Count: 23-40
 * Outside Scrap: None
 * Interior Summary: Even chance for every interior
@@ -542,7 +542,7 @@ Same as the above, these ones just aren't a snowy climate but serve the same pur
 
 * Name: Seichi (Modded)
 * Price: 600
-* Difficulty: S
+* Difficulty: S-
 * Item Count: 22-25
 * Outside Scrap: Common Beehives, 0-3 Metal Crates, 0-2 Wooden Crates
 * Interior Summary: Even chance for "Fancy" and non-mechanical interiors
@@ -557,7 +557,7 @@ Same as the above, these ones just aren't a snowy climate but serve the same pur
 
 * Name: Secret Labs (Modded)
 * Price: 800
-* Difficulty: S-
+* Difficulty: A+
 * Item Count: 20-35
 * Outside Scrap: 0-2 Wooden Crates
 * Interior Summary: 88% SCP Foundation, 12% every other interior
@@ -583,7 +583,7 @@ The ideal final stage of moons to visit, essential for hitting much higher quota
 
 * Name: Auralis (Modded)
 * Price: 1200
-* Difficulty: S++
+* Difficulty: S
 * Item Count: 29-42
 * Outside Scrap: 0-2 Metal & Wooden Crates
 * Interior Summary: 50% SDM, 50% Storehouse/SCP/ToyStore/RedApart/Museum/Mausoleum
@@ -612,7 +612,7 @@ The ideal final stage of moons to visit, essential for hitting much higher quota
 
 * Name: Artifice
 * Price: 1750
-* Difficulty: 
+* Difficulty: S+
 * Item Count: 40-50
 * Outside Scrap: 0-1 Metal & Wooden Crates
 * Interior Summary: 33% Office, 25% Red Apartments, 42% other popular metallic interiors
@@ -632,7 +632,7 @@ Whilst technically being more profitable than the Endgame moons, these moons are
 
 * Name: StarlancerZero (Modded) (Anomaly in the terminal)
 * Price: 2000
-* Difficulty: S++
+* Difficulty: X
 * Item Count: 50-60
 * Outside Scrap: 0-2 Metal Crates, 0-4 Wooden Crates
 * Interior Summary: 20% Dungeon/Sewer/Warehouse/GrandArmoury/Mausoleum
@@ -648,7 +648,7 @@ Whilst technically being more profitable than the Endgame moons, these moons are
 
 * Name: IKEA (Modded)
 * Price: 6000
-* Difficulty: S+++
+* Difficulty: X
 * Item Count: 3-4
 * Outside Scrap: None
 * Interior Summary: 20% Facility/Office/Warehouse/Storehouse/Backrooms
