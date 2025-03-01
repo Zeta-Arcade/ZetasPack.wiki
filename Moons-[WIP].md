@@ -5,6 +5,24 @@ The maps of the vanilla moons taken from the wiki describe the "front of the shi
 
 The POV screenshots taken on the moon are from the perspective of the "player" symbol marked on the map.
 
+# Difficulty Rankings
+These are how moon difficulties are ranked within our modpack. Note this deviates a lot from the vanilla moon rankings and ones set by moon Authors, the moon rankings here only make sense when compared to each other within this pack.
+* X - Joke/Insane Difficulty. Enough said.
+* S - Typically Endgame, the peak of difficulty that isn't joke/insane, still possible to die immediately. Generally very high risk but rewarding, a plan and some coordination is highly recommended to succeed.
+* A - High risk moons, typically later game, usually has a slight grace period but can become insane by the end of the day. Still possible to quickly loot a little without encountering much enemies if you are fast. Typically found later game to be accompanied with more loot. Benefits a lot from some equipment and planning.
+* B - Medium difficulty moons, more hazards/enemies/gimmicks to play around than normal but still chill. Safe enough with a plan, but can become dangerous very quickly otherwise. The furthest you can usually go without any equipment/plan and expect it to turn profit unless you are very experienced.
+* C - "Average" difficulty moons, there will definitely be hazards and enemies to deal with eventually, but its all manageable and only has a chance to be extremely dangerous. Still ideal for first Quotas with some prep/planning, but not the safest options.
+* D - Chill moons, there will normally be some enemies/hazards but still very easy. Ideal for first Quotas or when trying to play it safe.
+* E - Very chill moons, decent chance to not encounter any significant enemies/hazards the entire duration. Okay for first Quota.
+* F - No threats at all outside of player actions, reserved for the Company and Company-like moons.
+
+# Difficulty Modifiers
+Appendments to the difficulty rankings to be more precise and specific. Naturally more subjective than the main ranking given to a moon. "X" is being used as a placeholder for any difficulty level.
+* "X-" - Barely qualifies for this tier
+* "X" - Standard, meets the expectations of this tier perfectly
+* "X+", "X++" etc. - Almost the next tier
+* "X*" - Almost the next tier, and has something very stand-out and unique about it that requires playing around. Failure to do so or not knowing about said unique difference means this moon should realistically be ranked above, but with foresight sits at this tier still.
+
 # Tier 1 [Free Moons]
 <details>
 
