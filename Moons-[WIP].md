@@ -151,7 +151,7 @@ A bit more tricky, not recommended for players who have barely played the game b
 
 * Name: Gorgonzola (Modded)
 * Price: Free
-* Difficulty: C+
+* Difficulty: B-
 * Item Count: 12-17
 * Outside Scrap: Uncommon Beehives, 0-1 Metal & Wooden Crates
 * Interior Summary: 25% Flesh/Facility/GrandArmoury/Slaughterhouse
