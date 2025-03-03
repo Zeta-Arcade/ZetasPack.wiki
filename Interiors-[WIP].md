@@ -14,7 +14,7 @@ The standard set of interiors when the game isn't modded. Used as the baseline a
 * Appliances: Lockable Doors, Valves, Breaker Boxes, Security Doors
 * Bonus Loot(?): Apparatus
 * Unique Gimmicks: There is a fan above main, that when flown into kills the player.
-* Strategy/Summary: The standard interior of the game. The basic fundamentals apply: look for loot rooms but also check for loot in corridors, be watchful of long hallways that may have turrets further away, mind the parkour and dimly lit sections, and be careful when clearing steam valves due to hidden threats. An apparatus is guaranteed to spawn, though Apparatus-esque rooms tend to be easier to find in other interiors on average.
+* Strategy/Summary: The standard interior of the game. The basic fundamentals apply: look for loot rooms but also check for loot in corridors, be watchful of long hallways that may have turrets further away, mind the parkour and dimly lit sections, and be careful when clearing steam valves due to hidden threats. An Apparatus is guaranteed to spawn, though Apparatus rooms tend to be easier to find in other interiors on average, as several different tiles here can have the Apparatus.
 ![image](https://github.com/user-attachments/assets/6d3ede1c-8c56-4a84-afad-9416bc9b8ef5)
 ![image](https://github.com/user-attachments/assets/4506f3fb-b4ce-408b-a196-cf4f9cd01ade)
 ![image](https://github.com/user-attachments/assets/1a30aa33-1fe7-404b-a86f-2922fa6d4dec)
