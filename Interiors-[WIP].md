@@ -23,6 +23,30 @@ The standard set of interiors when the game isn't modded. Used as the baseline a
 
 </details>
 
+<details>
+
+<summary>Haunted Mansion</summary>
+
+* Name: Haunted Mansion
+* Mod: Vanilla
+* Most Common Moon: 
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
+![image](https://github.com/user-attachments/assets/58e0adb7-3544-46b3-8ab9-fc756dc48532)
+![image](https://github.com/user-attachments/assets/b1757712-2b2c-4dd2-9f87-a9c22b43aeeb)
+![image](https://github.com/user-attachments/assets/cab12941-e8f5-44ee-a1c2-1b6ec4261b4f)
+![image](https://github.com/user-attachments/assets/e77a1997-df48-470a-8f0e-d9919bd5883a)
+![image](https://github.com/user-attachments/assets/bdee4b69-6097-4cc7-a77a-151a2db81487)
+![image](https://github.com/user-attachments/assets/85615922-21ff-4eff-8834-fd63125bb3fe)
+![image](https://github.com/user-attachments/assets/ad08c6fd-45fb-476e-8930-1dfb9abe0dc6)
+
+</details>
+
 # Vanilla-Like Interiors
 Interiors that (subjectively) feel close to that of vanilla, often lacking any kind of unique mechanic and feeling close to the Facility in design.
 
