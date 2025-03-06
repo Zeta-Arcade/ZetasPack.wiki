@@ -47,6 +47,35 @@ The standard set of interiors when the game isn't modded. Used as the baseline a
 
 </details>
 
+<details>
+
+<summary>Mineshaft</summary>
+
+* Name: Mineshaft
+* Mod: Vanilla
+* Most Common Moon: 
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
+![image](https://github.com/user-attachments/assets/bbbb94bc-296c-4811-a021-2df73372ee07)
+![image](https://github.com/user-attachments/assets/b6f0f0e9-4a9b-4e2d-a8d3-c730d4209219)
+![image](https://github.com/user-attachments/assets/bbc4fed7-4f27-4941-bc5d-37f6d065da38)
+![image](https://github.com/user-attachments/assets/0386fe86-a82b-4798-bfd1-59d7dee2fec7)
+![image](https://github.com/user-attachments/assets/695fdd29-52f9-414c-be2a-e577371a20ed)
+![image](https://github.com/user-attachments/assets/09afcf99-ac10-43e8-9925-25be0eb9fe98)
+![image](https://github.com/user-attachments/assets/67f3264f-f0d4-41f0-adcd-5d5beccb26c7)
+![image](https://github.com/user-attachments/assets/b409968a-9836-4f77-8d90-23a58ed40c87)
+![image](https://github.com/user-attachments/assets/5aa043b5-4fa0-4266-806c-6051e79ee389)
+![image](https://github.com/user-attachments/assets/ad57c81f-e76e-4d72-8758-cddfcbb96f7b)
+
+
+</details>
+
+
 # Vanilla-Like Interiors
 Interiors that (subjectively) feel close to that of vanilla, often lacking any kind of unique mechanic and feeling close to the Facility in design.
 
