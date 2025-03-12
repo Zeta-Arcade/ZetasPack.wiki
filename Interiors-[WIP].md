@@ -89,4 +89,4 @@ Interiors that introduce their own unique gimmicks, sometimes optional and other
 Same class as Gimmicky Interiors, just that they are all made by 1 mod author, Wesley. They're notable for being quite polished but also more cruel and challenging than the other Gimmicky interiors.
 
 # Unique Interiors
-Generally rare interiors that only occur on very specific moons or scenarios.
+Rare interiors that only occur on very specific moons or scenarios within our modpack.
