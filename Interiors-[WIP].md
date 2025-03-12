@@ -80,7 +80,7 @@ The standard set of interiors when the game isn't modded. Used as the baseline a
 Interiors that (subjectively) feel close to that of vanilla, often lacking any kind of unique mechanic and feeling close to the Facility in design.
 
 # Simple Interiors
-Interiors that are quite basic, even to the point of being less developed than vanilla interiors generally speaking. Generally, what they lack for in terms of mechanics they make up for in their aesthetic or just adding some variety to a moon, but generally don't have high spawn rates as they tend to bore players.
+Interiors that are quite basic, even to the point of being less developed than vanilla interiors generally speaking. What they lack for in terms of mechanics they make up for in their aesthetic or just adding some variety to a moon, but generally don't have high spawn rates as they tend to bore players.
 
 # Gimmicky Interiors
 Interiors that introduce their own unique gimmicks, sometimes optional and other times baked into the entire design/generation of the interior, offering a more unique experience. They also stylistically diverge much more from vanilla.
