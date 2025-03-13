@@ -270,7 +270,7 @@ Interiors that are quite basic, even to the point of being less developed than v
 </details>
 
 # Gimmicky Interiors
-Interiors that introduce their own unique gimmicks, sometimes optional and other times baked into the entire design/generation of the interior, offering a more unique experience. They also stylistically diverge much more from vanilla.
+Interiors that introduce their own unique gimmicks, sometimes optional and other times baked into the entire design/generation of the interior, offering a more unique experience. They also stylistically diverge much more from vanilla. These are sort-of ordered from least gimmicky down to most gimmicky.
 
 <details>
 
@@ -426,7 +426,143 @@ Interiors that introduce their own unique gimmicks, sometimes optional and other
 </details>
 
 # Wesley Interiors
-Same class as Gimmicky Interiors, just that they are all made by 1 mod author, Wesley. They're notable for being quite polished but also more cruel and challenging than the other Gimmicky interiors.
+Same class as Gimmicky Interiors, just that they are all made by 1 mod author, Wesley. They're notable for being quite polished but also more cruel and challenging than the other Gimmicky interiors. These are sort-of ordered from least gimmicky down to most gimmicky.
+
+<details>
+
+<summary>Atlantean Citadel</summary>
+
+* Name(s): Atlantean Citadel, Atlantis, Atlantica (mixup with the moon), Citadel
+* Mod: WesleysInteriors
+* Most Common Moons: Atlantica (50%), Adamance (39%), Aquatis (33%)
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Rubber Rooms</summary>
+
+* Name(s): Rubber Rooms, Insane Asylum, Spooky place
+* Mod: WesleysInteriors
+* Most Common Moons: StarlancerZero / IKEA (20%), Asteroid13 / Bozoros (18%), Gloom (9%)
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Toy Store</summary>
+
+* Name(s): Toy Store, Nutcracker Interior, Cake Interior
+* Mod: WesleysInteriors
+* Most Common Moons: Dine (42%), Solace (27%), Seichi (10%)
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Art Gallery</summary>
+
+* Name(s): Art Gallery, Gallery, Art Museum, Museum
+* Mod: WesleysInteriors
+* Most Common Moons: Atlas Abyss (44%), Artifice (23%), Seichi (10%)
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Grand Armoury</summary>
+
+* Name(s): Grand Armoury, Armoury, Giant Factory / Facility / Warehouse
+* Mod: WesleysInteriors
+* Most Common Moons: ScallG (49%), Gorgonzola (25%), StarlancerZero (20%), Bozoros (18%)
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
+
+</details>
 
 # Unique Interiors
-Rare interiors that only occur on very specific moons or scenarios within our modpack.
+Rare interiors that only occur on very specific moons or scenarios within our modpack. These are sort-of ordered from least gimmicky down to most gimmicky.
+
+<details>
+
+<summary>Circus Facility</summary>
+
+* Name(s): Circus Facility, Bozo Facility, Bozoros Facility, Clown Facility, Facility Reskin
+* Mod: Bozoros
+* Most Common Moons: Bozoros (36%), Embrion (5%), Titan (3%), SecretLabs (0.5%)
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>SCP Foundation</summary>
+
+* Name(s): SCP Foundation, SCP Facility, SCP
+* Mod: SCPFoundationDungeon
+* Most Common Moons: SecretLabs (87%), Triskelion (6%), Embrion / Artifice (5%) 
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Backrooms</summary>
+
+* Name(s): Backrooms, Liminal Facility
+* Mod: Generic Interiors
+* Most Common Moons: StarlancerZero / IKEA (20%), Gloom (9%), Titan / Valunarion / Assurance (3%), 
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
+
+</details>
