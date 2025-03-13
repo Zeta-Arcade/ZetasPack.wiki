@@ -5,9 +5,9 @@ The standard set of interiors when the game isn't modded. Used as the baseline a
 
 <summary>Facility</summary>
 
-* Name: Facility, Factory, Default
+* Name(s): Facility, Factory, Default
 * Mod: Vanilla
-* Most Common Moon: Assurance (55%), Valunarion (41%)
+* Most Common Moons: Assurance (55%), Valunarion (41%)
 * Generation Shape: Blocky corridors and rooms, sometimes with catwalks over death pits and small parkour sections, other times concrete halls with intersections. Sometimes generates more flat, other times stairs lead into more layers. There is also a few rarer larger room tiles.
 * Loot Distribution: Fairly even, with some in corridors but most concentrated in loot rooms.
 * Lighting: Average
@@ -27,9 +27,9 @@ The standard set of interiors when the game isn't modded. Used as the baseline a
 
 <summary>Haunted Mansion</summary>
 
-* Name: Haunted Mansion
+* Name(s): Haunted Mansion, Mansion, Manor
 * Mod: Vanilla
-* Most Common Moon: 
+* Most Common Moons: Rend (45%), Solace (27%)
 * Generation Shape: 
 * Loot Distribution: 
 * Lighting: 
@@ -51,9 +51,9 @@ The standard set of interiors when the game isn't modded. Used as the baseline a
 
 <summary>Mineshaft</summary>
 
-* Name: Mineshaft
+* Name(s): Mineshaft, Mine, Cave, Cavern
 * Mod: Vanilla
-* Most Common Moon: 
+* Most Common Moons: Quasara (49%), Vow (39%)
 * Generation Shape: 
 * Loot Distribution: 
 * Lighting: 
@@ -79,11 +79,351 @@ The standard set of interiors when the game isn't modded. Used as the baseline a
 # Vanilla-Like Interiors
 Interiors that (subjectively) feel close to that of vanilla, often lacking any kind of unique mechanic and feeling close to the Facility in design.
 
+<details>
+
+<summary>Pool Rooms</summary>
+
+* Name(s): Pool Rooms, Pool, Blue Pool
+* Mod: PoolRooms
+* Most Common Moons: Vow (39%), Aquatis (33%)
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Storage Complex</summary>
+
+* Name(s): Storage Complex, Storage, "Pipes"
+* Mod: Storage Complex
+* Most Common Moons: Triskelion (36%), Offense (17%)
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Storehouse</summary>
+
+* Name(s): Storehouse
+* Mod: Generic Interiors
+* Most Common Moons: Synthesis (53%), IKEA (20%), Offense (17%)
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Warehouse</summary>
+
+* Name(s): Warehouse
+* Mod: StarlancerWarehouse
+* Most Common Moons: Valunarion (41%), StarlancerZero / IKEA (20%), Asteroid13 (18%)
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
+
+</details>
+
 # Simple Interiors
 Interiors that are quite basic, even to the point of being less developed than vanilla interiors generally speaking. What they lack for in terms of mechanics they make up for in their aesthetic or just adding some variety to a moon, but generally don't have high spawn rates as they tend to bore players.
 
+<details>
+
+<summary><del>Dungeon</del> (Removed)</summary>
+
+* Name(s): Dungeon, Castle, Medieval
+* Mod: Scoopys Variety Mod
+* Most Common Moons: N/A
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary><del>Chizra</del> (Removed)</summary>
+
+* Name(s): Chizra, Water Temple, Temple
+* Mod: Chizra Temple Interior & unreal interiors
+* Most Common Moons: N/A
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Red Apartments</summary>
+
+* Name(s): Red Apartments
+* Mod: Red Apartments Interior & oneshotinteriors
+* Most Common Moons: Experimentation (6%), Embrion (5%)
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Gray Apartments</summary>
+
+* Name(s): Gray Apartments
+* Mod: Gray Apartments Interior & Dungeons Ultimately Lacking Liveliness
+* Most Common Moons: Experimentation (6%), Embrion (5%)
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Gothic Monastery</summary>
+
+* Name(s): Gothic Monastery, Gothic, Monastery, Church
+* Mod: Gothic Monastery Interior & ut99 interiors
+* Most Common Moons: Atlas Abyss (11%), Seichi (10%), Gloom (9%)
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Tomb</summary>
+
+* Name(s): Tomb, Egypt/Egyptian, Desert Temple, Fire Temple
+* Mod: Tomb
+* Most Common Moons: Arcadia (36%), Atlas Abyss (11%), Seichi (10%), Assurance (9%)
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>CabIn</summary>
+
+* Name(s): CabIn, Cabin, Wooden House, Lodge
+* Mod: CabIn
+* Most Common Moons: Solace (13%), Atlas Abyss (11%), Seichi (10%), Gloom (9%)
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
+
+</details>
+
 # Gimmicky Interiors
 Interiors that introduce their own unique gimmicks, sometimes optional and other times baked into the entire design/generation of the interior, offering a more unique experience. They also stylistically diverge much more from vanilla.
+
+<details>
+
+<summary><del>Sewer</del> (Removed)</summary>
+
+* Name(s): Sewer
+* Mod: Scoopys Variety Mod
+* Most Common Moon: N/A
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Fortress of Flesh</summary>
+
+* Name(s): Fortress of Flesh, Halls of Flesh, Flesh, Castellum Carnis, Blood, Body
+* Mod: Castellum Carnis
+* Most Common Moons: Hyve (50%), Gorgonzola (25%), StarlancerZero (20%), Sorrow (12%)
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Liminal Pools</summary>
+
+* Name(s): Liminal Pool, Green Pool
+* Mod: LiminalPools
+* Most Common Moons: March (43%), Aquatis (33%)
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Museum</summary>
+
+* Name(s): Museum
+* Mod: Melanie Interiors MelanieMelicious
+* Most Common Moons: Pinnacle (42%), Solace (13%), Seichi (10%)
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary><del>Mausoleum</del> (Removed)</summary>
+
+* Name(s): Mausoleum, Dungeon, Church, Crypt
+* Mod: Melanie Interiors MelanieMelicious
+* Most Common Moons: N/A
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Slaughterhouse</summary>
+
+* Name(s): Slaughterhouse
+* Mod: Slaughterhouse
+* Most Common Moons: Adamance (39%), Gorgonzola (25%), Asteroid13 / Bozoros (18%)
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Office</summary>
+
+* Name(s): Office, Elevator
+* Mod: LC Office
+* Most Common Moons: Artifice (29%), Hyve (25%), Scallg (24%), IKEA (20%)
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>SDM Foyer</summary>
+
+* Name(s): SDM Foyer, SDM (Normal), Scarlet Devil Mansion, Touhou Interior
+* Mod: ScarletDevilMansion
+* Most Common Moons: Sanguine (50%), Auralis (25%), Rend (21%), Pinnacle (15%)
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>SDM Basement</summary>
+
+* Name(s): SDM Basement, Basement, SDM (Basement), Scarlet Devil Mansion, Touhou Basement
+* Mod: ScarletDevilMansion
+* Most Common Moons: Sanguine (50%), Dine (30%), Auralis (25%), Pinnacle (15%)
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
+
+</details>
 
 # Wesley Interiors
 Same class as Gimmicky Interiors, just that they are all made by 1 mod author, Wesley. They're notable for being quite polished but also more cruel and challenging than the other Gimmicky interiors.
