@@ -14,7 +14,7 @@ The standard set of interiors when the game isn't modded. Used as the baseline a
 * Appliances: Lockable Doors, Valves, Breaker Boxes, Security Doors
 * Bonus Loot(?): Apparatus
 * Unique Gimmicks: There is a fan above main, that when flown into kills the player.
-* Strategy/Summary: The standard interior of the game. The basic fundamentals apply: look for loot rooms but also check for loot in corridors, be watchful of long hallways that may have turrets further away, mind the parkour and dimly lit sections, and be careful when clearing steam valves due to hidden threats. An Apparatus is guaranteed to spawn, though Apparatus rooms tend to be easier to find in other interiors on average, as several different tiles here can have the Apparatus.
+* Strategy/Summary: The standard interior of the game. The basic fundamentals apply; look for loot rooms but also check for loot in corridors, be watchful of long hallways that may have turrets further away, mind the parkour and dimly lit sections, and be careful when clearing steam valves due to hidden threats. An Apparatus is guaranteed to spawn, though Apparatus rooms tend to be easier to find in other interiors on average, as several different tiles here can have the Apparatus.
 ![image](https://github.com/user-attachments/assets/6d3ede1c-8c56-4a84-afad-9416bc9b8ef5)
 ![image](https://github.com/user-attachments/assets/4506f3fb-b4ce-408b-a196-cf4f9cd01ade)
 ![image](https://github.com/user-attachments/assets/1a30aa33-1fe7-404b-a86f-2922fa6d4dec)
@@ -30,13 +30,13 @@ The standard set of interiors when the game isn't modded. Used as the baseline a
 * Name(s): Haunted Mansion, Mansion, Manor
 * Mod: Vanilla
 * Most Common Moons: Rend (45%), Solace (27%)
-* Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
-* Strategy/Summary: 
+* Generation Shape: Starting with a big 2-story entrance room, many doors split off from there, often leading to several dead ends and small detours. The main path branches from one of these doors. Rooms are much wider and taller than the Facility, with tables and other furniture dotted around with occasional kitchens and libraries providing bits of cover and staircases leading to other sections. There are no death pits or other additional hazards.
+* Loot Distribution: Even, with some in halls and some in loot rooms (kitchens, window rooms). Less loot room dependant than Facility.
+* Lighting: Rooms are more likely to be lit than in the facility, but the lights are higher up, creating more dark patches.
+* Appliances: Lockable Doors, Breaker boxes
+* Bonus Loot(?): None
+* Unique Gimmicks: Some doors are haunted, and will open/close on their own, independent of ghost girl hauntings and on any moon, causing slight confusion.
+* Strategy/Summary: Less strategy is involved than facility due to less mechanics. Since loot isn't as concentrated to loot rooms, make sure to check all corridors as well as loot rooms. The only point of interest worth locating is the Fire Exit(s). Enemies brought to the Main entrance room can sometimes be fought more easily due to the amount of space.
 ![image](https://github.com/user-attachments/assets/58e0adb7-3544-46b3-8ab9-fc756dc48532)
 ![image](https://github.com/user-attachments/assets/b1757712-2b2c-4dd2-9f87-a9c22b43aeeb)
 ![image](https://github.com/user-attachments/assets/cab12941-e8f5-44ee-a1c2-1b6ec4261b4f)
@@ -54,13 +54,13 @@ The standard set of interiors when the game isn't modded. Used as the baseline a
 * Name(s): Mineshaft, Mine, Cave, Cavern
 * Mod: Vanilla
 * Most Common Moons: Quasara (49%), Vow (39%)
-* Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
-* Strategy/Summary: 
+* Generation Shape: An elevator from main drops down into the "facility" part of the interior, which then links to 1 or more caves, normally behind a door. The facility parts have alot more verticality, with slopes and different levels as well as being a bit more open, whereas the caves are generally much more narrow and generate in a more flat maze shape. Death pits in the Facility area are surrounded by Railings, whereas the pits in the cave are not. The cave also has brief underwater sections with tight corridors. Fire exits, Breaker Boxes and Valves never generate in the cave.
+* Loot Distribution: Very sparse outside the cave, more of the loot is packed into the cave 
+* Lighting: Slightly darker than average, cave is especially dark
+* Appliances: Lockable Doors (Slow), Breaker Boxes, Valves, Security Doors, Elevator
+* Bonus Loot(?): +6 extra scrap
+* Unique Gimmicks: Elevator at main, cave sub-region with most loot, boosted Maneater spawn rates and scrap generation. Vents in the cave are replaced with Maneater holes, which are small nooks that spawn creatures without making any noise prior.
+* Strategy/Summary: Due to the poor loot generation outside the cave, the entire strategy revolves around trying to locate and route to the cave as soon as possible and try to navigate it for loot. A path/route from the elevator to the cave(s) should be found and cleared, sometimes requiring a key. Fire exits have a habit of spawning closer to a cave entrance than main. Caves are fruitful but easy to get lost in and are hard to deal with enemies inside, hence why locating them early into a trip is important. The underwater sections should be avoided unless you are confident as they are easy to drown in, and are helped with a flashlight. In general flashlights and spray paint can help with navigating the cave. Items intended to be taken from main should be left in the elevator, to save the player needing to descend to collect them where there may be enemies later
 ![image](https://github.com/user-attachments/assets/bbbb94bc-296c-4811-a021-2df73372ee07)
 ![image](https://github.com/user-attachments/assets/b6f0f0e9-4a9b-4e2d-a8d3-c730d4209219)
 ![image](https://github.com/user-attachments/assets/bbc4fed7-4f27-4941-bc5d-37f6d065da38)
@@ -86,13 +86,13 @@ Interiors that (subjectively) feel close to that of vanilla, often lacking any k
 * Name(s): Pool Rooms, Pool, Blue Pool
 * Mod: PoolRooms
 * Most Common Moons: Vow (39%), Aquatis (33%)
-* Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
-* Strategy/Summary: 
+* Generation Shape: A mix of simple rectangular corridors in a grid with non-slowing water, facility-like parkour rooms within the piping to separate areas, larger slightly more open locker rooms generally near the entrance, larger swimming pool rooms, spiral stairs leading between floors, and toilets / sauna rooms capping off many dead ends acting as loot rooms. These various paths and rooms often intersect and branch off wildly, making it hard to discern a main path apart from the rest of the interior. Fire exits almost always spawn next to the larger swimming pool rooms or the parkour rooms.
+* Loot Distribution: Fairly even, with some loot in corridors, but more found in the loot rooms (toilets and saunas).
+* Lighting: Above average than most interiors. Flashlight only recommended for the parkour rooms and plain corridor sections.
+* Appliances: Lockable Doors, Valves, Breaker Boxes, Security Doors
+* Bonus Loot(?): Apparatus
+* Unique Gimmicks: Has some exclusive scraps. The swimming pool room can be drowned in.
+* Strategy/Summary: The looping nature of the interior often makes avoiding enemies and traps fairly easy, but makes isolating or trapping them harder. Since the loot rooms often spawn at the end of dead ends, it means that loot can be found pretty easily across the whole interior if you check each path and loot room. The parkour rooms also often contain lockers with loot. Corridors on the other hand are pretty devoid of loot. Security doors are less effective than normal for trapping enemies as they only spawn in the corridor sections which tend to loop in on each other, making trappable spaces rare. Sauna rooms might be possible to check for items before wasting a key on opening via a scan.
 
 </details>
 
@@ -103,13 +103,13 @@ Interiors that (subjectively) feel close to that of vanilla, often lacking any k
 * Name(s): Storage Complex, Storage, "Pipes"
 * Mod: Storage Complex
 * Most Common Moons: Triskelion (36%), Offense (17%)
-* Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
-* Strategy/Summary: 
+* Generation Shape: Multiple linear tight corridors, sometimes with pipes blocking the way requiring crawling under, creating multiple paths, with loot rooms acting as junctions between the corridors. Areas rarely loop in on each other, instead continuing to just branch out more or becoming dead-ends. Corridor sections are broken up via ladders and rarer shutter doors, helping to create more distinct areas and add some verticality. Rarely there can be a few much larger more open rooms acting as loot rooms.
+* Loot Distribution: [WIP] Mostly concentrated in loot rooms, occasionally found in corridors.
+* Lighting: Very well lit in most rooms
+* Appliances: Lockable Doors, Breaker Boxes
+* Bonus Loot(?): Apparatus
+* Unique Gimmicks: Ladders combined with pipe parkour in place of staircases, metal shutter doors
+* Strategy/Summary: Mostly the standard of just locating as many loot rooms whilst checking each corridor. The very narrow nature of it makes traps more deadly than normal. Big Berthas are almost guaranteed to block off a pathway. The ladder rooms are still traversable with 2-handed objects thanks to the pipe parkour nearby. The shutter doors allow for a quick and easy way to trap enemies or section off parts of the interior that are looted to isolate potential threats. 
 
 </details>
 
