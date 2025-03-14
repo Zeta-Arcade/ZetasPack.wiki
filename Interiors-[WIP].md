@@ -104,12 +104,12 @@ Interiors that (subjectively) feel close to that of vanilla, often lacking any k
 * Mod: Storage Complex
 * Most Common Moons: Triskelion (36%), Offense (17%)
 * Generation Shape: Multiple linear tight corridors, sometimes with pipes blocking the way requiring crawling under, creating multiple paths, with loot rooms acting as junctions between the corridors. Areas rarely loop in on each other, instead continuing to just branch out more or becoming dead-ends. Corridor sections are broken up via ladders and rarer shutter doors, helping to create more distinct areas and add some verticality. Rarely there can be a few much larger more open rooms acting as loot rooms.
-* Loot Distribution: [WIP] Mostly concentrated in loot rooms, occasionally found in corridors.
+* Loot Distribution: Mostly concentrated in loot rooms, occasionally found in corridors.
 * Lighting: Very well lit in most rooms
-* Appliances: Lockable Doors, Breaker Boxes
+* Appliances: Lockable Doors, Valves, Breaker Boxes
 * Bonus Loot(?): Apparatus
 * Unique Gimmicks: Ladders combined with pipe parkour in place of staircases, metal shutter doors
-* Strategy/Summary: Mostly the standard of just locating as many loot rooms whilst checking each corridor. The very narrow nature of it makes traps more deadly than normal. Big Berthas are almost guaranteed to block off a pathway. The ladder rooms are still traversable with 2-handed objects thanks to the pipe parkour nearby. The shutter doors allow for a quick and easy way to trap enemies or section off parts of the interior that are looted to isolate potential threats. 
+* Strategy/Summary: Mostly the standard of just locating as many loot rooms whilst checking each corridor. The very narrow nature of it makes traps more deadly than normal. Big Berthas are almost guaranteed to block off a pathway. The ladder rooms are still traversable with 2-handed objects thanks to the pipe parkour nearby, and both can be used to duke or camp out enemies. The shutter doors allow for a quick and easy way to trap enemies or section off parts of the interior that are looted to isolate potential threats. 
 
 </details>
 
@@ -123,9 +123,9 @@ Interiors that (subjectively) feel close to that of vanilla, often lacking any k
 * Generation Shape: 
 * Loot Distribution: 
 * Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
+* Appliances: Lockable Doors, Valves, Breaker Boxes
+* Bonus Loot(?): Apparatus
+* Unique Gimmicks: A metal shutter at main
 * Strategy/Summary: 
 
 </details>
