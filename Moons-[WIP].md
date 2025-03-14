@@ -34,6 +34,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 <details>
 
 <summary>Experimentation</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=2081608420&format=image" width="480">
 
 * Name: Experimentation
 * Price: Free
@@ -43,7 +44,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Interior Summary: Sewer 36%, Facility 27%, Low chance of some other mechanical interiors
 * Outside Description: Flat-ish small desert area with a long concrete wall that can be climbed with some ladders. Main is directly in front, with the 1 fire exit up a staircase to the left. The shutters on the door at main can randomly descend each time someone goes past it, and cannot be raised more.
 * General Summary: Early game tutorial moon, not alot of enemies or traps, just spiders and snare fleas etc. In our modpack, most scraps are replaced with Gifts / Easter eggs to make it more silly. Outside has worms and occasionally dogs but not a lot.
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=2081608420&format=image" width="480" align="left">
+
 
 ![image](https://github.com/user-attachments/assets/506e50a7-8489-4ac4-a715-6dc71bfd2805)
 ![image](https://github.com/user-attachments/assets/6424197f-515a-4803-b6f9-fea0f453bca6)
