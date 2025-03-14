@@ -144,6 +144,7 @@ Interiors that (subjectively) feel close to that of vanilla, often lacking any k
 * Bonus Loot(?): 
 * Unique Gimmicks: 
 * Strategy/Summary: 
+![4imagewarehouse](https://github.com/user-attachments/assets/4f8ad19b-1b8a-4738-b788-cfe69689f60f)
 
 </details>
 
@@ -476,6 +477,7 @@ Same class as Gimmicky Interiors, just that they are all made by 1 mod author, W
 * Bonus Loot(?): 
 * Unique Gimmicks: 
 * Strategy/Summary: 
+![4imagetoystore](https://github.com/user-attachments/assets/936753e4-e018-472d-89cf-6544a61ebecb)
 
 </details>
 
