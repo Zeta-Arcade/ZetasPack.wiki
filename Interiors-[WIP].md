@@ -122,7 +122,7 @@ Interiors that (subjectively) feel close to that of vanilla, often lacking any k
 * Most Common Moons: Synthesis (53%), IKEA (20%), Offense (17%)
 * Generation Shape: 
 * Loot Distribution: 
-* Lighting: 
+* Lighting: Above average, most sections are well lit
 * Appliances: Lockable Doors, Valves, Breaker Boxes
 * Bonus Loot(?): Apparatus
 * Unique Gimmicks: A metal shutter at main
