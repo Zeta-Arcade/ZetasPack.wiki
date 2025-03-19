@@ -51,6 +51,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 
 <details>
 <summary>Assurance</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=125044950&format=interactive" width="480">
 
 * Name: Assurance
 * Price: Free
@@ -68,6 +69,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 
 <details>
 <summary>Vow</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=277322252&format=interactive" width="480">
 
 * Name: Vow
 * Price: Free
@@ -85,6 +87,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 
 <details>
 <summary>Solace (Modded)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1579879831&format=interactive" width="480">
 
 * Name: Solace (Modded)
 * Price: Free
@@ -104,6 +107,7 @@ A bit more tricky, not recommended for players who have barely played the game b
 
 <details>
 <summary>March</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=881196974&format=interactive" width="480">
 
 * Name: March
 * Price: Free
@@ -121,6 +125,7 @@ A bit more tricky, not recommended for players who have barely played the game b
 
 <details>
 <summary>Derelict (Modded)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=2093267787&format=interactive" width="480">
 
 * Name: Derelict (Modded)
 * Price: Free
@@ -137,6 +142,7 @@ A bit more tricky, not recommended for players who have barely played the game b
 
 <details>
 <summary>Aquatis (Modded)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=2104430446&format=interactive" width="480">
 
 * Name: Aquatis (Modded)
 * Price: Free
@@ -150,6 +156,7 @@ A bit more tricky, not recommended for players who have barely played the game b
 
 <details>
 <summary>Gorgonzola (Modded)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=2147177544&format=interactive" width="480">
 
 * Name: Gorgonzola (Modded)
 * Price: Free
@@ -169,6 +176,7 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 
 <details>
 <summary>Offense</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1680035831&format=interactive" width="480">
 
 * Name: Offense
 * Price: Free
@@ -186,6 +194,7 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 
 <details>
 <summary>Adamance</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1248444411&format=interactive" width="480">
 
 * Name: Adamance
 * Price: Free
@@ -203,6 +212,7 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 
 <details>
 <summary>Quasara (Modded)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1208890300&format=interactive" width="480">
 
 * Name: Quasara (Modded)
 * Price: Free
@@ -235,6 +245,7 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 
 <details>
 <summary>Asteroid-13 (Modded)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1498710782&format=interactive" width="480">
 
 * Name: Asteroid-13 (Modded)
 * Price: Free
@@ -261,6 +272,7 @@ Are worse than the intermediate moons, either because they are less profitable o
 
 <details>
 <summary>Atlantica (Modded)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=959671915&format=interactive" width="480">
 
 * Name: Atlantica (Modded)
 * Price: 30
@@ -293,6 +305,7 @@ Are worse than the intermediate moons, either because they are less profitable o
 
 <details>
 <summary>Embrion</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=210749682&format=interactive" width="480">
 
 * Name: Embrion
 * Price: 150
@@ -310,6 +323,7 @@ Are worse than the intermediate moons, either because they are less profitable o
 
 <details>
 <summary>Valunarion (Modded)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1979022446&format=interactive" width="480">
 
 * Name: Valunarion
 * Price: 175
@@ -326,6 +340,7 @@ Are worse than the intermediate moons, either because they are less profitable o
 
 <details>
 <summary>Arcadia (Modded)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=2087754605&format=interactive" width="480">
 
 * Name: Arcadia (Modded)
 * Price: 200
@@ -361,6 +376,7 @@ Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most
 
 <details>
 <summary>Atlas Abyss (Modded)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1678662321&format=interactive" width="480">
 
 * Name: Atlas Abyss (Modded)
 * Price: 300
@@ -377,6 +393,7 @@ Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most
 
 <details>
 <summary>Bozoros (Modded)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1596551878&format=interactive" width="480">
 
 * Name: Bozoros (Modded)
 * Price: 300
@@ -393,6 +410,7 @@ Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most
 
 <details>
 <summary>Scallg (Modded)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1920000743&format=interactive" width="480">
 
 * Name: Scallg (Modded)
 * Price: 350
@@ -412,6 +430,7 @@ Not much to say, they are in-between intermediate and premium. They generally of
 
 <details>
 <summary>Triskelion (Modded)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1054527270&format=interactive" width="480">
 
 * Name: Triskelion (Modded)
 * Price: 400
@@ -428,6 +447,7 @@ Not much to say, they are in-between intermediate and premium. They generally of
 
 <details>
 <summary>Hyve (Modded)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1008194211&format=interactive" width="480">
 
 * Name: Hyve (Modded)
 * Price: 500
@@ -443,6 +463,7 @@ Not much to say, they are in-between intermediate and premium. They generally of
 
 <details>
 <summary>Synthesis (Modded)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1708601191&format=interactive" width="480">
 
 * Name: Synthesis (Modded)
 * Price: 550
@@ -468,6 +489,7 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 
 <details>
 <summary>Rend</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1567800717&format=interactive" width="480">
 
 * Name: Rend
 * Price: 750
@@ -485,6 +507,7 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 
 <details>
 <summary>Dine</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=526856531&format=interactive" width="480">
 
 * Name: Dine
 * Price: 800
@@ -502,6 +525,7 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 
 <details>
 <summary>Pinnacle (Modded)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=503328316&format=interactive" width="480">
 
 * Name: Pinnacle (Modded)
 * Price: 800
@@ -518,6 +542,7 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 
 <details>
 <summary>Titan</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1609715516&format=interactive" width="480">
 
 * Name: Titan
 * Price: 900
@@ -542,6 +567,7 @@ Same as the above, these ones just aren't a snowy climate but serve the same pur
 
 <details>
 <summary>Seichi (Modded)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1642573763&format=interactive" width="480">
 
 * Name: Seichi (Modded)
 * Price: 600
@@ -557,6 +583,7 @@ Same as the above, these ones just aren't a snowy climate but serve the same pur
 
 <details>
 <summary>Secret Labs (Modded)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=465160578&format=interactive" width="480">
 
 * Name: Secret Labs (Modded)
 * Price: 800
@@ -583,6 +610,7 @@ The ideal final stage of moons to visit, essential for hitting much higher quota
 
 <details>
 <summary>Auralis (Modded)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=177221622&format=interactive" width="480">
 
 * Name: Auralis (Modded)
 * Price: 1200
@@ -598,6 +626,7 @@ The ideal final stage of moons to visit, essential for hitting much higher quota
 
 <details>
 <summary>Gloom (Modded)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1667644262&format=interactive" width="480">
 
 * Name: Gloom (Modded)
 * Price: 1500
@@ -612,6 +641,7 @@ The ideal final stage of moons to visit, essential for hitting much higher quota
 
 <details>
 <summary>Artifice</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1088415208&format=interactive" width="480">
 
 * Name: Artifice
 * Price: 1750
@@ -632,6 +662,7 @@ Whilst technically being more profitable than the Endgame moons, these moons are
 
 <details>
 <summary>StarlancerZero (Modded)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=238250479&format=interactive" width="480">
 
 * Name: StarlancerZero (Modded) (Anomaly in the terminal)
 * Price: 2000
@@ -648,6 +679,7 @@ Whilst technically being more profitable than the Endgame moons, these moons are
 
 <details>
 <summary>IKEA (Modded)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1232964531&format=interactive" width="480">
 
 * Name: IKEA (Modded)
 * Price: 6000
