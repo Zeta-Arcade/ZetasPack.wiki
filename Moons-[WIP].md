@@ -41,6 +41,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Difficulty: E
 * Item Count: 8-12
 * Outside Scrap: Rare Beehives, No Metal Crates and 0-3 Wooden Crates
+* Interior Size: 1x
 * Interior Summary: Sewer 36%, Facility 27%, Low chance of some other mechanical interiors
 * Outside Description: Flat-ish small desert area with a long concrete wall that can be climbed with some ladders. Main is directly in front, with the 1 fire exit up a staircase to the left. The shutters on the door at main can randomly descend each time someone goes past it, and cannot be raised more.
 * General Summary: Early game tutorial moon, not alot of enemies or traps, just spiders and snare fleas etc. In our modpack, most scraps are replaced with Gifts / Easter eggs to make it more silly. Outside has worms and occasionally dogs but not a lot.
@@ -58,6 +59,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Difficulty: D
 * Item Count: 13-16
 * Outside Scrap: Rare Beehives, 0-1 Metal & Wooden Crates
+* Interior Size: 
 * Interior Summary: 33% Facility, 33% Chizra, Low chance of some other mechanical interiors
 * Outside Description: Very hilly desert area. The ship faces away from main. At the back of the ship, main is to the left up a ladder past the valley, whilst fire exit is on the right on a ledge, requiring the tall ladder and parkour to get to.
 * General Summary: Early game moon, which is fairly consistent for getting scrap on, the "standard" moon. Only standout feature is the high chance and number of turrets indoors. Standard early game enemy spawns. Outside is mostly Worms and Dogs.
@@ -75,6 +77,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Difficulty: D+
 * Item Count: 12-15
 * Outside Scrap: Common Beehives, 0-1 Metal & Wooden Crates
+* Interior Size: 
 * Interior Summary: 33% Mineshaft, 33% Liminal Pools, 33% Chizra/Pool Rooms
 * Outside Description: Early game small forest moon, a sort of counterpart to Assurance. The ship faces the top edge of the map, with main being directly to the right (east) of the ship. A river surrounds the map, with main being a dried up riverbed with a Dam in the way. The Dam is a stable bridge to main, whilst the bridge in the middle can break. Fire exit is found at the bottom of the Dam.
 * General Summary: Early game moon, as a forest counterpart to Assurance. Very high chance for a Bracken (and therefore Aloe) as well as Maneaters. The outside is more deadly than assurance due to giants later in the day and carnivorous plants, but is made up for by the Beehive chance. The ogopogo can spawn both at the rivers at the edge of the map or at the Damm, blocking the way to passers by. 
@@ -92,6 +95,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Difficulty: D
 * Item Count: 12-15
 * Outside Scrap: Occasional Beehives
+* Interior Size: 
 * Interior Summary: 30% Toy Store, 70% Mansion/GothicMon./Museum/Mausoleum
 * Outside Description: Coastal forest with a mansion on the hill. Main is straight ahead from the ship at the mansion front door. 1 fire exit is around the back of the mansion, whilst another is above main on the balcony requiring an extension ladder. The remaining 2 fire exits are at a lighthouse to the back left of the ship, and the bottom of a shack at the top of the hill behind the ship. The water surrounding the map and in the pool by main can drown players.
 * General Summary: A chill early game mansion moon, a counterpart to vow/assurance. Less items and low chance for Ap. compared to the others, with a large interior spreading the loot out more, but makes up for it with occasional bees and Harp Ghosts. Other enemies are a mix, and the outside is mostly just Spore Lizards with Dogs or Driftwoods later in the day.
@@ -111,6 +115,7 @@ A bit more tricky, not recommended for players who have barely played the game b
 * Difficulty: C
 * Item Count: 14-17
 * Outside Scrap: High chance of Beehives, 0-2 Metal Crates, 0-1 Wooden Crates
+* Interior Size: 
 * Interior Summary: 40% Pool Rooms, 20% Facility, 20% Liminal Pools, 20% Chizra/Slaughterhouse
 * Outside Description: Larger early game medium forested moon with pits and lots of fire exits. Main is straight ahead of the ship, requiring going around a giant pit. 1 Fire exit is behind the ship around the back of a hill, another is to the left of the ship down in a pit, and the last is to the left of main entrance from the front of the ship's pov. There is some permanent patches of quicksand as well around the map.
 * General Summary: Due to a large interior size, not many more items than other similar tier maps, yet the abundance of fire exits and beehive chance, its more of a gamble than other moons. It can suck if no bees spawn and all the fire exits are near main, but can be great if the inverse is true. The enemies outside is a mix of giants, dogs, tulip snakes and other things, and the Ogopogo can spawn in the pit either in the middle of the map or around the back of the ship.
@@ -128,6 +133,7 @@ A bit more tricky, not recommended for players who have barely played the game b
 * Difficulty: C-
 * Item Count: 10-16
 * Outside Scrap: 0-2 Metal & Wooden Crates
+* Interior Size: 
 * Interior Summary: Roulette of mechanical interiors
 * Outside Description: Medium sized scrapyard. Main can be found by following the "path" upwards in front of the ship around to the right leading to a big facility door at the top. 1 Fire exit can be found directly behind the ship past an acid lake against a wall. The 2nd fire exit is up to the left in front of the ship, requiring going around the side slightly to get up there or using a thin bridge of scrap. A giant contraption in the sky periodically moves around and dumps junk altering the terrain. AC units are common and there is clouds of poisonous gas around.
 * General Summary: A more chaotic but still easy early game moon. The terrain outside can be tricky, but there isnt much outside enemies besides Bruce, which can be deadly especially if you have already taken damage from the gas clouds around randomly. The scrap pool inside notably has several shitpost scraps, which are decent value but if they are roaming ones then they're troublesome to handle. Enemies are a mix of lootbugs and other common enemies, but there is a chance for Marios to spawn, which basically only spawn here. Ducks also spawn more here than usual.
@@ -144,6 +150,7 @@ A bit more tricky, not recommended for players who have barely played the game b
 * Difficulty: C*
 * Item Count: 
 * Outside Scrap: Occasional Beehives, 0-1 Metal Crates
+* Interior Size: 
 * Interior Summary: Even chance of Pool Rooms, Liminal Pools and Atlantean Citadel
 * Outside Description: Small beach island moon with a shipwreck. Main entrace is a hatch in the floor in some grass ahead of the ship, whilst the 1 fire exit is a hatch on the far end of the island past main, and the other is past a bridge onto a smaller island. The bridge is fairly sturdy but can still break. A boombox and shovel can be found outside.
 * General Summary: Another counterpart to Assurance/Vow, with its tradeoff being it boasting a very simple small exterior, but with the presence of baboon hawks, Bruce and rarely more oppressive outside enemies like Giants. The Baboon hawks in particular congregate around entrances often, camping players trying to leave and displacing loot, and any chip damage they deal marking players as targets for Bruce. Equally they may also setoff traps and kill inside enemies, and can be killed for more loot, making a good tradeoff. Like Solace with its harp ghosts, its a good moon to bring a shovel to, but otherwise quite annoying to deal with.
@@ -157,6 +164,7 @@ A bit more tricky, not recommended for players who have barely played the game b
 * Difficulty: B-
 * Item Count: 12-17
 * Outside Scrap: Uncommon Beehives, 0-1 Metal & Wooden Crates
+* Interior Size: 
 * Interior Summary: 25% Flesh/Facility/GrandArmoury/Slaughterhouse
 * Outside Description: An open cheese themed desert. Main can be found in front of the ship at the front of the large building. 1 Fire exit is on the roof of the building, requiring a ladder to get up there. Another is found to the far right at a shack past the lake. The 3rd fire exit is inside a warehouse to the back left of the ship. The warehouse door requires opening from the outside, or else players cant leave from the fire exit. The cheese river and lake is lethal to players and easy to slip into.
 * General Summary: An early game slight challenge moon. Each fire exit has a drawback (Far from main, needs to be opened outside, 1-way from the roof), and worms and dogs can be plentiful outside, as well as slimes which will camp the ship. All enemies are purely vanilla enemies with cheese themed skins, and most scrap is cheese themed.
@@ -176,6 +184,7 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 * Difficulty: A-
 * Item Count: 14-18
 * Outside Scrap: 0-1 Metal & Wooden Crates
+* Interior Size: 
 * Interior Summary: 30% Warehouse, 30% Mineshaft, 15% Sewer, 15% Storehouse
 * Outside Description: Hilly desert moon. Ship faces away from entrance. From the back of the ship, main is around the right side of the large structure seen directly in front. It can be reached either by going through the valley straight ahead and holding left, or by going to the right slightly there and doing some parkour on a catwalk. Fire exit is completely disconnected, on a ledge to the far right of the ship at the end of the pipeline, requiring an extension ladder etc. to get to.
 * General Summary: Early game risky moon, notorious for its 1-way fire exit without a ladder and silly spawn rates inside.
@@ -193,6 +202,7 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 * Difficulty: A
 * Item Count: 17-20
 * Outside Scrap: Common Beehives, 0-1 Metal / Wooden Crates
+* Interior Size: 
 * Interior Summary: 40% Slaughterhouse, 20% Pool Rooms / Liminal Pools / Mineshaft
 * Outside Description: Small hilly forest/swamp. Map is made of a big pit in the middle with a shack, and a unstable bridge overhead thats to the right of the ship, with main straight across from the ship past the bridge. A second half-destroyed bridge is found to the left, with the 1 fire exit being hidden just to the side of it. There is a lake just behind the ship.
 * General Summary: Early game risky moon, a forest counterpart to Offense. Has a noticeably less dangerous inside compared to offense, yet the outside becomes hellish fast due to combos between Quicksand, Beehives, Carnivorous Plants, AC Units, Bear Traps, and then outside enemies like Driftwood Giants and Dogs all in a confined space, and this is just clear weather. The bridge bypasses alot of this, but it breaks after just a couple uses and enemies can break it.
@@ -210,6 +220,7 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 * Difficulty: B*
 * Item Count: 19-23
 * Outside Scrap: 0-2 Metal & Wooden Crates
+* Interior Size: 
 * Interior Summary: 64% Mineshaft, 36% Facility
 * Outside Description: A very large barren wasteland island, mostly designed with the Cruiser in mind. Overall, the island can be simplified by thinking of it as a stretched donut shape, with the Ship in the bottom right corner, Main in the bottom left, 1 Fire Exit in the top left, and another top right. The centre and outside of the ring is filled with lethal water. On top of this, the bottom left section where main is can only be reached from the top / right via a dodgy bridge, making the cruiser unlikely fit to visit it. Instead, the cruiser is best used to reach the fire exits at the top of the map. Directly at the top there is also 2 Warehouses where loot can spawn inside. 
 * General Summary: Without a cruiser, the moon is best ignored, as the long trip to main or fire exits is hardly worth it. Its possible to walk, but the long trips will make 2-handed items a pain and makes the furthest fire exit basically useless. Some time can be saved by using a smart extension ladder placement to get to Fire exit quickly. With a cruiser however, players can be "dropped off" at the fire exits and walk to main, and then have the cruiser come around doing a pickup later, along with collecting crates and warehouse loot. Outside enemies can be a mix of all types, but the large size and cruiser use can make them easy to avoid. Inside enemies however get a little scary, with an abnormally high amount of stronger enemies like coilheads being more present, at the tradeoff of more loot than other moons.
@@ -226,6 +237,7 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 * Difficulty: B*
 * Item Count: 8-22
 * Outside Scrap: 0-1 Metal & Wooden Crates
+* Interior Size: 
 * Interior Summary: 50% Red Apartments, 50% all other mechanical interiors
 * Outside Description: A set of destroyed skyscrapers above lethal water. Two easy to fall through bridges extend from the ship to the first building. The lower level has a thin girder that links to the building by main, which has a litup door up top. 1 fire exit can instead be found to the right instead of continue to main, by following another thin girder, whilst the other is found underneath main in the floor below, requiring using the broken staircase far behind main. Its very easy to get lost, slip off and die outside, and lots of weathers are problematic.
 * General Summary: A very risky early game moon. The outside lacks enemies but is easy to falloff on, and the rare occurence of a driftwood giant at main can end the trip. The inside is equally volatile, with sometimes lots of enemies and sometimes none. The amount of items also varies widely too.
@@ -242,6 +254,7 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 * Difficulty: B*
 * Item Count: 23-25
 * Outside Scrap: 0-2 Metal Crates
+* Interior Size: 
 * Interior Summary: 25% Facility/Mineshaft/Slaughterhouse/Warehouse
 * Outside Description: A dark traditional moon/asteroid surface. To the right of the Ship around a hill is a power switch which lights up the entire outside. There is a fire exit directly in front the ship, and main can be found to the left around another hill with lights in front. The 2nd pfire exit can be found past main in the corner of the map, to the right of main.
 * General Summary: The darkness that covers the outside also exists inside creating a special kind of fog, making the moon very impractical to visit unless you have flashlights. The abundance of Coilheads inside and outside naturally makes the moon more fit for larger groups (where manpower can be dedicated to watching them), and makes the moon especially brutal in smaller or inexperienced lobbies. The coilhead spawn limit is also increased compared to normal, but other creatures can rarely spawn inside too. It does boast higher item counts than most other free moons, doesn't need a cruiser, and shovels aren't much use besides getting crates due to the lack of killable enemies, meaning the only essential needed is Flashlights. The blackout weather is also effectively free scrap value, since the moon is already under its own unique blackout effect.
@@ -268,6 +281,7 @@ Are worse than the intermediate moons, either because they are less profitable o
 * Difficulty: B*
 * Item Count: 18-21
 * Outside Scrap: 0-1 Metal & Wooden Crates
+* Interior Size: 
 * Interior Summary: 
 * Outside Description: 
 * General Summary: 
@@ -276,13 +290,14 @@ Are worse than the intermediate moons, either because they are less profitable o
 </details>
 
 <details>
-<summary>Halation (Modded)</summary>
+<summary><del>Halation (Modded)</del> (Removed)</summary>
 
 * Name: Halation (Modded)
 * Price: 100
 * Difficulty: C-
 * Item Count: 15-18
 * Outside Scrap: 0-1 Metal & Wooden Crates
+* Interior Size: 
 * Interior Summary: 27% Backrooms, 27% Red Apartments, 9% Museum, rest is mix of industrial/metallic interiors
 * Outside Description: A small night-time brightly lit city street surrounded by buildings with a sewer system cutting through. Main is to the right of the ship, fire exit is to the left in the tunnel. Lethal water is found behind the ship.
 * General Summary: A fairly chill early game moon that can work with the cruiser. Baboon Hawks, Lootbugs and Urchins tend to swarm as it gets later in the day, causing issues for trying to bring loot back and navigating near the entrances. The moon isn't very dangerous so long as the pest populations are kept under control, so shovels are highly recommended. Most inside enemies are just more insects, with stronger creatures being very rare.
@@ -299,6 +314,7 @@ Are worse than the intermediate moons, either because they are less profitable o
 * Difficulty: A
 * Item Count: 18-22
 * Outside Scrap: 0-2 Metal Crates, 0-4 Wooden Crates
+* Interior Size: 
 * Interior Summary: Even chance of every interior with an Apparatus
 * Outside Description: A wide open barren wasteland with lots of Old Birds. Main is seen directly in front of the ship, whilst fire exit is off to the right of main slightly past some hills.
 * General Summary: A hidden moon in vanilla, Embrion is a very brutal but fairly cheap and above average value moon to visit. It is characterized by its sheer number of Old Birds outside, every interior being an Apparatus one (which when taken wakes up all the Old Birds), and the inside has very high trap spawn rates. This creates a very deadly moon, where theoretically the value is high due to guaranteed apparatus, a fair amount of crates of ok amounts of scrap, but the random placements of traps, only 1 fire exit even further away from the ship than main, and chaotic movements of awake Old Birds means it can be very easy to leave with nothing in smaller parties.
@@ -316,6 +332,7 @@ Are worse than the intermediate moons, either because they are less profitable o
 * Difficulty: D
 * Item Count: 18-21
 * Outside Scrap: 0-2 Metal & Wooden Crates
+* Interior Size: 
 * Interior Summary: 40% Facility, 40% Warehouse, 20% Office
 * Outside Description: A big factory next to a lake, which can be accessed either quickly on foot via a dodgy bridge, or the long route all around the edge of the lake, ideally with the Cruiser in mind. The "footbridge" route can be found directly in front of the ship, leading to a cliffside with a ladder leading up to Main. The cruiser road route is found behind the ship, leading all the way around the cliff to Main. 1 Fire exit can be found further up the building, accessed via a staircase and ladder.
 * General Summary: A pretty simple moon, Valunarion plays out like a free moon, except with more items and crates than free moons. It doesn't have much inside enemies, and the outside enemies are a mix of the average night-time creatures, which have a tendency to spawn along the long cruiser route (along with the crates), meaning they don't usually threaten the players much who take the walking route. The only "issue" is occasional notches in the terrain where its easy to get stuck. The most notable is the slope immediately in front of the ship, and a gap between the shipping container and wall at the ladder to main. Falling in there can take a while to get out of and waste time.
@@ -332,6 +349,7 @@ Are worse than the intermediate moons, either because they are less profitable o
 * Difficulty: B
 * Item Count: 24-26
 * Outside Scrap: 0-3 Metal Crates, 0-2 Wooden Crates
+* Interior Size: 
 * Interior Summary: Even chance of all "Wet" and "Hot" interiors
 * Outside Description: A wide desert with 2 Biodomes that feels bigger than it is due to the constant heatwave effect, which slows players down outside when exposed to it too long, combined with occasional pockets of quicksand. The biodome nearest to the ship contains a small jungle area with a bridge leading to main. One fire exit can be found far out to the right past some solar panels, and the other can be found at the far end of the second Biodome.
 * General Summary: If using a Cruiser, the fire exits make for great places to visit, otherwise they can be troublesome due to the heatwave effect, and later other enemies picking off slow players easily like Worms, Old Birds and Bruce. Without a Cruiser, it is recommended to visit main instead, but this can be an issue since the bridge is weak, so learning to navigate the jungle route to the right is handy. Inside is full of spiders and other insects, and spiders can even spawn outside, surprisingly camouflaging well both in the desert and in the jungle area. This moon should be avoided if you lack shovels to kill the various insects, but can be very profitable if you slay lots of them and bring all their bodies back with the Cruiser.
@@ -344,13 +362,14 @@ Are worse than the intermediate moons, either because they are less profitable o
 Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most runs to have a good start to then earn enough for Premium moons. Compared to premium moons, they either lack the amount of items / item value, or have especially brutal enemy spawns in comparison to premium moons. Still, these moons might even be a better pick than premium moons for smaller parties or newer players intimidated by the danger of the higher level moons.
 
 <details>
-<summary>Black Mesa (Modded)</summary>
+<summary><del>Black Mesa (Modded)</del> (Removed)</summary>
 
 * Name: Black Mesa (Modded)
 * Price: 250
 * Difficulty: A-
 * Item Count: 40-50
 * Outside Scrap: None
+* Interior Size: 
 * Interior Summary: 100% Black Mesa Interior
 * Outside Description: A metal catwalk leading into an underground facility. Main is straight ahead from the ship, with 1 fire exit down a tram tunnel to the left and another to the right slightly past some toxic waste. The 3rd Fire exit can be found by jumping off the ship as its landing on the right onto a catwalk, leading to a hatch with a ladder and then a bridge leading to the Fire exit. The various bridges that make up catwalks here can creak and break with enough usage like lots of other moon bridges.
 * General Summary: A very unique moon, notable for only housing the Black Mesa interior. The interior is naturally large, with various distinct sections and unique traps to encounter. This moons has as many items as some Endgame moons, which is offset by the sheer size of the interior and wild variety of enemies that can spawn. The moon is best visited when in larger lobbies to fully take advantage of the amount of items and large interior size, but its possible to "pick away" at sections near to the entrances and just grab a few items and leave without much hassle, making the moon extremely flexible. Dogs, Nutcrackers and other scary enemies can spawn inside however, making it chaotic and unpredictable at times.
@@ -367,6 +386,7 @@ Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most
 * Difficulty: A
 * Item Count: 18-22
 * Outside Scrap: 0-1 Metal Crates
+* Interior Size: 
 * Interior Summary: 37% SDM, 63% Dungeon/Tomb/Chizra/GothicMon./Flesh/Mausoleum
 * Outside Description: A gloomy rocky cliffside leading to a temple inside the mountain. Main is to the right of the ship, whilst Fire exit is to the left past the bridge. There is a parkour section to the left of the ship, that can be returned to from the Fire Exit, or can be traversed to get to the Fire Exit via Extension Ladder to cross the initial gap, which would normally only be done to be slightly faster and to avoid hazards on the bridge.
 * General Summary: A very profitable moon with a small exterior, Atlas Abyss is a popular moon for earning enough credits to reach later game moons. What it lacks in crates and beehives, it makes up for in decent item value, amount of items and a good chance of the SDM interior which is profitable due to paintings. The tradeoff of this is that the exterior can be very restrictive as Dogs (and rarely other scarier creatures) start spawning and making it hard to sneak past quickly due to how narrow it is. This is exemplified by valuable heavy items like Gold Bars and Cash Registers. The inside enemies mostly consists of Masked and a mix of horror creatures (typically those that are invincible like CountryRoadsCreatures and Ghost Girl), making a shovel useful for clearing out the swarms of masked but being useless against most other things. However, no turrets or similar traps spawn either.
@@ -383,6 +403,7 @@ Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most
 * Difficulty: B-
 * Item Count: 16-22
 * Outside Scrap: Common Beehives, 0-1 Metal & Wooden Crates
+* Interior Size: 
 * Interior Summary: 50% Bozoros Facility, 25% Toy Store, 25% Backrooms
 * Outside Description: A wide open circus park with a large lake in the middle (water invisible in the map picture). Main can be found in front of the path from the ship at the green/white tent. 1 Fire exit is at the pink polka dot house to the left of main near the Ferris wheel, another at the red/white tent by the cannon to the left of the Ferris wheel, and then another behind the ship around the corner of the big red/white tent to the right of the ship. The last 4th fire exit can be found locked inside one of the Ferris wheel carriages. Multiple Balloon carts can be found around, which can be paid into to provide a Balloon bundle which can be grabbed to fly a fair distance across the map wherever the player steers. A weird glowy anomaly of unknown function can be found at the base of the Cannon.
 * General Summary: A counterpart to Atlas-Abyss, Bozoros occupies a similar niche in its role as a gateway to getting more scrap to move on to premium moons. Uniquely, all the scrap found here has a "function", from weapons, to dice, to noisemaker scraps like clown horns. The odds on finding 1-Ups, Dice and other utility scraps is much higher here than any other moon, at the cost of less valuable items compared to Atlas Abyss. The enemies are a mix of easier and some challenging enemies, but generally not as deadly as Atlas Abyss. However there is more traps here, and the Giants can be quite oppressive due to lack of good cover. The Cruiser is optional but works nicely here, as well as using the Balloons to quickly reposition to avoid threats or get in quickly.
@@ -399,6 +420,7 @@ Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most
 * Difficulty: A*
 * Item Count: 22-28
 * Outside Scrap: 0-4 Metal Crates, 0-3 Wooden Crates
+* Interior Size: 
 * Interior Summary: 57% Grand Armoury, 28% Facility, 9% Office
 * Outside Description: A very large cruiser moon, a forested set of roads leading to several industrial warehouse areas, surrounded by hills and with a large river cutting through. With the ship positioned at the start of the road, the road leads to the 1st intersection, with the left leading to a dead-end with an empty Warehouse, and right going over a bridge leading to where all the outside points of interest are at. Once past the bridge, there is a 4-way intersection. Left leads immediately to 2 Warehouses that have interactable doors and loot inside, straight ahead leads to Main, a crashed ship with an item spawn outside and the 1st Fire exit, and the right road leads to the 2nd Fire Exit. At the Main building upon arriving from the road, the Main door can be seen to the right, the crashed ship can be seen to the left, and the Fire exit can be found at the top of the staircase behind crashed ship. The 2nd Fire exit down the other road can also be found up a staircase.
 * General Summary: A deceptively chaotic moon, this moon is notable not just for its large size making the Cruiser or Jetpacks almost compulsory, but also due to the concerning amount of "inside" enemies that spawn outside, such as Brackens, Jesters etc. as well as outside enemies spawning during daytime, further making travel on foot even more deadly. This is offset by above average loot compared to other moons around this tier, as well as the possibility of killing some outside enemies for even more loot and the loot found outside already from the Warehouses, crashed ship and Crates. Since the chance of making it back to the ship safely in time is lower than probably any other moon if you don't have the Cruiser or Jetpack still, it may be a good idea to always have someone stay back at ship to prevent a wipe if something unfortunate happens to the Cruiser. The inside enemies are about average, not easy but not extremely deadly either, at least for this tier of moon.
@@ -418,6 +440,7 @@ Not much to say, they are in-between intermediate and premium. They generally of
 * Difficulty: B-
 * Item Count: 22-25
 * Outside Scrap: 0-1 Metal Crates, 0-3 Wooden Crates
+* Interior Size: 
 * Interior Summary: 36% Storehouse, rest is even mix of mechanical interiors
 * Outside Description: A small set of catwalks suspended above an acidic ocean. Main can be found directly in front of the ship, with the fire exits around to the right set of catwalks. One is pushed to the far end of the catwalk, whilst the other two are on the rightmost wall on top of each other, with the top one requiring a tricky jump or Extension ladder to reach. The catwalk tiles can sometimes creak and randomly break, suddenly giving way and dropping you into the lethal acid under the map. This can be slightly avoided by walking in-between them so that *hopefully* you don't fall in.
 * General Summary: Commonly compared to Atlas Abyss thanks to similar tiers and similar prices, Triskelion boasts more items, Fire exits, a much smaller exterior to navigate, as well as more crates and less dangerous outside enemies, at the cost of literally costing more and slightly lower value items. Using this as a baseline, Triskelion can be seen as quite a solid midgame moon prepping for Premium moons in terms of the amount of loot, simplicity of the outdoors, nice variety of interiors, but at the cost of some weathers being really oppressive due to the small size (Windy, Meteor Shower etc.). Inside enemies are a standard mix of enemies with some slightly higher chances of stronger ones, outside enemies is Baboon Hawk centric meaning players need to be careful not to get cornered by them on the thin catwalks, and some amount of turrets and other traps are common inside. Besides those however, the moon has very little disadvantages, and whilst not as profitable as some contemporaries, it can make up for it if the weather selected is both profitable and has it's impact mitigated by the smaller outdoors, such as Stormy. The Baboon hawks can also be killed for scrap, furthering this.
@@ -434,6 +457,7 @@ Not much to say, they are in-between intermediate and premium. They generally of
 * Difficulty: A+
 * Item Count: 22-28
 * Outside Scrap: Lots of Beehives, 0-2 Wooden Crates
+* Interior Size: 
 * Interior Summary: 40% Flesh, 20% Mineshaft, 20% Office, 20% Sewer
 * Outside Description: A wide hilly open desert with giant Beehives nested into them with pockets of slowing honey. Main is at the large structure slightly to the right of the front of the ship, and the 3 fire exits are at 3 other structures near the edges of the map. One is to the left of the ship, another to the back left, and the last to the back right.
 * General Summary: Originally more of a joke moon, Asteroid-14 is notable for its very high spawn chance of Bees indoors and outdoors, as well as a high number of insect-like enemies and Butlers. The only other notable outdoor enemy is Lootbugs, which will steal hives causing the Bees to roam aggressively. The moon is naturally very dangerous due to the unpredictability of the Bees and Butlers, but makes the moon very profitable when taken advantage of properly. The large outside size and 3 Fire Exits makes the Cruiser surprisingly suitable for this moon, and the large size also means its easier to "ignore" roaming bees.
@@ -449,6 +473,7 @@ Not much to say, they are in-between intermediate and premium. They generally of
 * Difficulty: A
 * Item Count: 28-36
 * Outside Scrap: 0-1 Metal & Wooden Crates
+* Interior Size: 
 * Interior Summary: 57% Storehouse, 28% Facility, 9% Slaughterhouse
 * Outside Description:
 * General Summary: 
@@ -474,6 +499,7 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 * Difficulty: A
 * Item Count: 18-26
 * Outside Scrap: 0-2 Metal Crates
+* Interior Size: 
 * Interior Summary: 45% Mansion, 21% Mineshaft, 21% SDM
 * Outside Description:
 * General Summary: 
@@ -491,6 +517,7 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 * Difficulty: A+
 * Item Count: 30-38
 * Outside Scrap: 0-2 Metal & Wooden Crates
+* Interior Size: 
 * Interior Summary: 42% Toy Store, 30% SDM, 17% Red Apartments
 * Outside Description:
 * General Summary: 
@@ -508,6 +535,7 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 * Difficulty: A*
 * Item Count: 36-40
 * Outside Scrap: 0-2 Metal Crates, 0-1 Wooden Crates
+* Interior Size: 
 * Interior Summary: 42% Museum, 30% SDM, 17% Mansion
 * Outside Description:
 * General Summary: 
@@ -524,6 +552,7 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 * Difficulty: A
 * Item Count: 23-40
 * Outside Scrap: None
+* Interior Size: 
 * Interior Summary: Even chance for every interior
 * Outside Description:
 * General Summary: 
@@ -548,6 +577,7 @@ Same as the above, these ones just aren't a snowy climate but serve the same pur
 * Difficulty: S-
 * Item Count: 22-25
 * Outside Scrap: Common Beehives, 0-3 Metal Crates, 0-2 Wooden Crates
+* Interior Size: 
 * Interior Summary: Even chance for "Fancy" and non-mechanical interiors
 * Outside Description:
 * General Summary: 
@@ -563,6 +593,7 @@ Same as the above, these ones just aren't a snowy climate but serve the same pur
 * Difficulty: A+
 * Item Count: 20-35
 * Outside Scrap: 0-2 Wooden Crates
+* Interior Size: 
 * Interior Summary: 88% SCP Foundation, 12% every other interior
 * Outside Description:
 * General Summary: 
@@ -589,6 +620,7 @@ The ideal final stage of moons to visit, essential for hitting much higher quota
 * Difficulty: S
 * Item Count: 29-42
 * Outside Scrap: 0-2 Metal & Wooden Crates
+* Interior Size: 
 * Interior Summary: 50% SDM, 50% Storehouse/SCP/ToyStore/RedApart/Museum/Mausoleum
 * Outside Description:
 * General Summary: 
@@ -604,6 +636,7 @@ The ideal final stage of moons to visit, essential for hitting much higher quota
 * Difficulty: S++
 * Item Count: 35-40
 * Outside Scrap: 0-3 Metal Crates
+* Interior Size: 
 * Interior Summary: Even chance of all spooky interiors + facility
 * Outside Description:
 * General Summary: 
@@ -618,6 +651,7 @@ The ideal final stage of moons to visit, essential for hitting much higher quota
 * Difficulty: S+
 * Item Count: 40-50
 * Outside Scrap: 0-1 Metal & Wooden Crates
+* Interior Size: 
 * Interior Summary: 33% Office, 25% Red Apartments, 42% other popular metallic interiors
 * Outside Description:
 * General Summary: 
@@ -638,6 +672,7 @@ Whilst technically being more profitable than the Endgame moons, these moons are
 * Difficulty: X
 * Item Count: 50-60
 * Outside Scrap: 0-2 Metal Crates, 0-4 Wooden Crates
+* Interior Size: 
 * Interior Summary: 20% Dungeon/Sewer/Warehouse/GrandArmoury/Mausoleum
 * Outside Description:
 * General Summary: 
@@ -654,6 +689,7 @@ Whilst technically being more profitable than the Endgame moons, these moons are
 * Difficulty: X
 * Item Count: 3-4
 * Outside Scrap: None
+* Interior Size: 
 * Interior Summary: 20% Facility/Office/Warehouse/Storehouse/Backrooms
 * Outside Description:
 * General Summary: 
