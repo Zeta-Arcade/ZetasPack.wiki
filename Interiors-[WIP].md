@@ -230,6 +230,8 @@ Interiors that are quite basic, even to the point of being less developed than v
 * Bonus Loot(?): 
 * Unique Gimmicks: 
 * Strategy/Summary: 
+![4imageTomb](https://github.com/user-attachments/assets/9eeb1108-8f81-435d-84f7-7ed18d292d70)
+
 
 </details>
 
