@@ -15,11 +15,7 @@ The standard set of interiors when the game isn't modded. Used as the baseline a
 * Bonus Loot(?): Apparatus
 * Unique Gimmicks: There is a fan above main, that when flown into kills the player.
 * Strategy/Summary: The standard interior of the game. The basic fundamentals apply; look for loot rooms but also check for loot in corridors, be watchful of long hallways that may have turrets further away, mind the parkour and dimly lit sections, and be careful when clearing steam valves due to hidden threats. An Apparatus is guaranteed to spawn, though Apparatus rooms tend to be easier to find in other interiors on average, as several different tiles here can have the Apparatus.
-![image](https://github.com/user-attachments/assets/6d3ede1c-8c56-4a84-afad-9416bc9b8ef5)
-![image](https://github.com/user-attachments/assets/4506f3fb-b4ce-408b-a196-cf4f9cd01ade)
-![image](https://github.com/user-attachments/assets/1a30aa33-1fe7-404b-a86f-2922fa6d4dec)
-![image](https://github.com/user-attachments/assets/85df5073-e559-446e-a281-43a01935c9c0)
-![image](https://github.com/user-attachments/assets/18ed035f-fd51-4ba6-8978-8ba6c2b67ce0)
+![4imageFacility](https://github.com/user-attachments/assets/2cc2ce60-b190-4299-94d3-ea14c025a6e0)
 
 </details>
 
@@ -37,13 +33,7 @@ The standard set of interiors when the game isn't modded. Used as the baseline a
 * Bonus Loot(?): None
 * Unique Gimmicks: Some doors are haunted, and will open/close on their own, independent of ghost girl hauntings and on any moon, causing slight confusion.
 * Strategy/Summary: Less strategy is involved than facility due to less mechanics. Since loot isn't as concentrated to loot rooms, make sure to check all corridors as well as loot rooms. The only point of interest worth locating is the Fire Exit(s). Enemies brought to the Main entrance room can sometimes be fought more easily due to the amount of space.
-![image](https://github.com/user-attachments/assets/58e0adb7-3544-46b3-8ab9-fc756dc48532)
-![image](https://github.com/user-attachments/assets/b1757712-2b2c-4dd2-9f87-a9c22b43aeeb)
-![image](https://github.com/user-attachments/assets/cab12941-e8f5-44ee-a1c2-1b6ec4261b4f)
-![image](https://github.com/user-attachments/assets/e77a1997-df48-470a-8f0e-d9919bd5883a)
-![image](https://github.com/user-attachments/assets/bdee4b69-6097-4cc7-a77a-151a2db81487)
-![image](https://github.com/user-attachments/assets/85615922-21ff-4eff-8834-fd63125bb3fe)
-![image](https://github.com/user-attachments/assets/ad08c6fd-45fb-476e-8930-1dfb9abe0dc6)
+![4imageHauntedMansion](https://github.com/user-attachments/assets/ad1d3be7-746c-4dd3-8881-9bbb4ccc7eba)
 
 </details>
 
