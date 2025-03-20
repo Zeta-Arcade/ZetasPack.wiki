@@ -287,6 +287,7 @@ Interiors that introduce their own unique gimmicks, sometimes optional and other
 * Bonus Loot(?): 
 * Unique Gimmicks: 
 * Strategy/Summary: 
+![4imageHallsOfFlesh](https://github.com/user-attachments/assets/49e7182f-556b-447e-975a-c022ec38118e)
 
 </details>
 
