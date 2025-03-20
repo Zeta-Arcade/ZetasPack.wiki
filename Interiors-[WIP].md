@@ -51,17 +51,7 @@ The standard set of interiors when the game isn't modded. Used as the baseline a
 * Bonus Loot(?): +6 extra scrap
 * Unique Gimmicks: Elevator at main, cave sub-region with most loot, boosted Maneater spawn rates and scrap generation. Vents in the cave are replaced with Maneater holes, which are small nooks that spawn creatures without making any noise prior.
 * Strategy/Summary: Due to the poor loot generation outside the cave, the entire strategy revolves around trying to locate and route to the cave as soon as possible and try to navigate it for loot. A path/route from the elevator to the cave(s) should be found and cleared, sometimes requiring a key. Fire exits have a habit of spawning closer to a cave entrance than main. Caves are fruitful but easy to get lost in and are hard to deal with enemies inside, hence why locating them early into a trip is important. The underwater sections should be avoided unless you are confident as they are easy to drown in, and are helped with a flashlight. In general flashlights and spray paint can help with navigating the cave. Items intended to be taken from main should be left in the elevator, to save the player needing to descend to collect them where there may be enemies later
-![image](https://github.com/user-attachments/assets/bbbb94bc-296c-4811-a021-2df73372ee07)
-![image](https://github.com/user-attachments/assets/b6f0f0e9-4a9b-4e2d-a8d3-c730d4209219)
-![image](https://github.com/user-attachments/assets/bbc4fed7-4f27-4941-bc5d-37f6d065da38)
-![image](https://github.com/user-attachments/assets/0386fe86-a82b-4798-bfd1-59d7dee2fec7)
-![image](https://github.com/user-attachments/assets/695fdd29-52f9-414c-be2a-e577371a20ed)
-![image](https://github.com/user-attachments/assets/09afcf99-ac10-43e8-9925-25be0eb9fe98)
-![image](https://github.com/user-attachments/assets/67f3264f-f0d4-41f0-adcd-5d5beccb26c7)
-![image](https://github.com/user-attachments/assets/b409968a-9836-4f77-8d90-23a58ed40c87)
-![image](https://github.com/user-attachments/assets/5aa043b5-4fa0-4266-806c-6051e79ee389)
-![image](https://github.com/user-attachments/assets/ad57c81f-e76e-4d72-8758-cddfcbb96f7b)
-
+![4imageMineshaft](https://github.com/user-attachments/assets/c89a5609-c323-4b6f-9395-b98dd456946c)
 
 </details>
 
