@@ -23,6 +23,10 @@ Appendments to the difficulty rankings to be more precise and specific. Naturall
 * "X+", "X++" etc. - Almost the next tier
 * "X*" - Almost the next tier, and has something very stand-out and unique about it that requires playing around. Failure to do so or not knowing about said unique difference means this moon should realistically be ranked above, but with foresight sits at this tier still.
 
+# Interior Key
+These are the colours used for the interiors on the charts for each moon below. For more specific information about certain interiors, see that section of the wiki.
+![image](https://github.com/user-attachments/assets/25340182-50e0-45f3-8679-008e48142e3b)
+
 # Tier 1 [Free Moons]
 <details>
 
