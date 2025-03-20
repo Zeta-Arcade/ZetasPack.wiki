@@ -356,6 +356,7 @@ Interiors that introduce their own unique gimmicks, sometimes optional and other
 * Bonus Loot(?): 
 * Unique Gimmicks: 
 * Strategy/Summary: 
+![4imageSlaughterhouse](https://github.com/user-attachments/assets/c4ddc00b-bd65-4a88-9b1c-95e75ad32b4b)
 
 </details>
 
