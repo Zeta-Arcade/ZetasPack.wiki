@@ -107,6 +107,7 @@ Interiors that (subjectively) feel close to that of vanilla, often lacking any k
 * Bonus Loot(?): Apparatus
 * Unique Gimmicks: A metal shutter at main
 * Strategy/Summary: 
+![4imageStorehouse](https://github.com/user-attachments/assets/2e99eefd-a9a3-48b1-a275-d48a0ce79d14)
 
 </details>
 
