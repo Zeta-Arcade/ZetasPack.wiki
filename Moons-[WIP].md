@@ -157,6 +157,9 @@ A bit more tricky, not recommended for players who have barely played the game b
 * Interior Size: x1
 * Outside Description: Small beach island moon with a shipwreck. Main entrace is a hatch in the floor in some grass ahead of the ship, whilst the 1 fire exit is a hatch on the far end of the island past main, and the other is past a bridge onto a smaller island. The bridge is fairly sturdy but can still break. A boombox and shovel can be found outside.
 * General Summary: Another counterpart to Assurance/Vow, with its tradeoff being it boasting a very simple small exterior, but with the presence of baboon hawks, Bruce and rarely more oppressive outside enemies like Giants. The Baboon hawks in particular congregate around entrances often, camping players trying to leave and displacing loot, and any chip damage they deal marking players as targets for Bruce. Equally they may also setoff traps and kill inside enemies, and can be killed for more loot, making a good tradeoff. Like Solace with its harp ghosts, its a good moon to bring a shovel to, but otherwise quite annoying to deal with.
+![image](https://github.com/user-attachments/assets/bc30f7f4-1bed-46ff-a899-f6b92e242991)
+![image](https://github.com/user-attachments/assets/3df1ba39-b26e-4e45-8563-40cf64478697)
+
 </details>
 
 <details>
@@ -169,10 +172,10 @@ A bit more tricky, not recommended for players who have barely played the game b
 * Item Count: 12-17
 * Outside Scrap: Uncommon Beehives, 0-1 Metal & Wooden Crates
 * Interior Size: x1.4
-* Outside Description: An open cheese themed desert. Main can be found in front of the ship at the front of the large building. 1 Fire exit is on the roof of the building, requiring a ladder to get up there. Another is found to the far right at a shack past the lake. The 3rd fire exit is inside a warehouse to the back left of the ship. The warehouse door requires opening from the outside, or else players cant leave from the fire exit. The cheese river and lake is lethal to players and easy to slip into.
-* General Summary: An early game slight challenge moon. Each fire exit has a drawback (Far from main, needs to be opened outside, 1-way from the roof), and worms and dogs can be plentiful outside, as well as slimes which will camp the ship. All enemies are purely vanilla enemies with cheese themed skins, and most scrap is cheese themed.
-![image](https://github.com/user-attachments/assets/e20466ef-04f4-4281-bd48-079d14920261)
-![image](https://github.com/user-attachments/assets/56eac519-5507-480e-9e3f-50ead1d95db8)
+* Outside Description: An open cheese themed desert. Main can be found in front of the ship at the front of the large building. 1 Fire exit is on the roof of the building, requiring a ladder to get up there. Another is found to the far right at a shack past the lake. The 3rd fire exit is inside a warehouse to the back left of the ship. The warehouse door requires opening from the outside, or else players cant leave from the fire exit. The cheese river and lake is lethal to players and easy to slip into. The cheese cacti outside can also be eaten, which seems to have a high chance to instakill the player after a short delay. A stationary Radio can be found playing music in the corner of the map near the far fire exit.
+* General Summary: An early game slight challenge moon. Each fire exit has a drawback (Far from main, needs to be opened outside, 1-way from the roof), and worms and dogs can be plentiful outside, as well as slimes which will camp the ship. All enemies are purely vanilla enemies with cheese themed skins, and most scrap is cheese themed. The interiors however are profitable, and the selection of enemies is rather tame.
+![image](https://github.com/user-attachments/assets/91411bc2-83eb-4902-96bb-b1b6298e7537)
+![image](https://github.com/user-attachments/assets/506de802-9f88-4de6-8734-ab6236b96091)
 
 </details>
 
@@ -244,7 +247,7 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 * Interior Size: x1.3
 * Outside Description: A dark traditional moon/asteroid surface. To the right of the Ship around a hill is a power switch which lights up the entire outside. There is a fire exit directly in front the ship, and main can be found to the left around another hill with lights in front. The 2nd pfire exit can be found past main in the corner of the map, to the right of main.
 * General Summary: The darkness that covers the outside also exists inside creating a special kind of fog, making the moon very impractical to visit unless you have flashlights. The abundance of Coilheads inside and outside naturally makes the moon more fit for larger groups (where manpower can be dedicated to watching them), and makes the moon especially brutal in smaller or inexperienced lobbies. The coilhead spawn limit is also increased compared to normal, but other creatures can rarely spawn inside too. It does boast higher item counts than most other free moons, doesn't need a cruiser, and shovels aren't much use besides getting crates due to the lack of killable enemies, meaning the only essential needed is Flashlights. The blackout weather is also effectively free scrap value, since the moon is already under its own unique blackout effect.
-![image](https://github.com/user-attachments/assets/aa23a8a0-8c39-4292-a5a7-125063d454a8)
+![image](https://github.com/user-attachments/assets/f1567494-59ef-4b23-a0a8-7dea64ee522c)
 ![image](https://github.com/user-attachments/assets/a95981e1-5342-4a26-a925-6f57662c8a3a)
 
 </details>
@@ -269,10 +272,11 @@ Are worse than the intermediate moons, either because they are less profitable o
 * Item Count: 17-20
 * Outside Scrap: 0-1 Metal & Wooden Crates
 * Interior Size: x1.23
-* Interior Summary: 
-* Outside Description: 
-* General Summary: 
+* Outside Description: A series of small coastal islands with temples above, connected with both temple bridges and landmass bridges between the islands. Main is at the large temple to the slight left of the ship, and the 2 fire exits are found at the far large dome structures to the right of the ship. Immediately next to the ship is a raised bridge, that can be lowered by going around past some parkour or through some islands, that then makes trips to the Fire Exit easier. Periodically throughout the day, it floods inside, rising from the floor up to the ceiling, and then drains again. The timing for this is different depending on the day cycle speed of the modpack, but in general it occurs in 30 minute (in-game clock time) intervals. For example, at 10am a noise is heard and the water begins rising, 10:30 the water rises to floor height, at 11 a boom sound is heard and then it rises fully (meaning players must either leave the interior or find high ground), and then at 11:30 another boom is heard and the water begins draining fully. There is then a break, and then at 1pm a gush is heard and the water begins rising, at 1:30 the floor is flooded again etc. and it repeats throughout the day, timings may vary slightly. In addition to this, during the day main sinks outside and eventually becomes submerged at 3pm, becoming inaccessible until 8.30pm where it rises again enough for people to be able to escape main, and at 9.30pm it has risen enough so players can enter main again. The islands outside in general have very steep slopes so its easy to slip in and drown.
+* General Summary: The strategy around this moon entirely revolves around the indoor flood mechanic and main becoming submerged. Whilst main technically is accessible later in the day once it has risen again, this is extremely impractical due to the inside flooding happening at the same time, making leaving items at main and bringing them back last minute a very risky strategy. Instead, the Fire Exits should primarily be used on the moon, since they can often spawn at higher positions in the interior and therefore may not flood, and they are always accessible. However, the loot bugs, baboon hawks and occasional Driftwood giant make the outside still quite dangerous or annoying at times, as these creatures will need to be played around or dealt with depending on what bridge they are occupying. Inside with the flood mechanic, players should listen out to the audio cue for the water to rise/fall, and make sure to never deviate too far from the nearest exit when a flood is due. However, this will also depend on what interior it is. For example, on the Office or Art Gallery, the flood can be escaped via going up on the Elevator, and in the Grand Armoury basically only the bottom layer gets flooded, meaning the mechanic is less relevant here. However, do note main being submerged makes taking the Grand Armoury apparatus much trickier, as it must be done last minute as thats when main resurfaces again, and all fire exits are sealed shut when Grand Armoury apparatus is taken.
 
+![image](https://github.com/user-attachments/assets/7a8b5ad7-01a3-4825-ae73-eb41406de81e)
+![image](https://github.com/user-attachments/assets/c41c6922-cf4b-4370-8025-623a17ee4ae6)
 
 </details>
 
