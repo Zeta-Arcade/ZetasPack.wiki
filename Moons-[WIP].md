@@ -475,8 +475,8 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 * Item Count: 18-26
 * Outside Scrap: 0-2 Metal Crates
 * Interior Size: x1.2
-* Outside Description:
-* General Summary: 
+* Outside Description: A dark heavily fogged snowy valley. Main can be found by following the trail of lights from the ship, with a small shortcut possible by going around the left side of the hill on the way there through the dark. 1 Fire exit can found in the bottom of the valley, located to the right of main, which can be found consistently by running along the wall of main and continuing in a straight line until you reach the valley. The valley can also be reached faster by experienced players via going up the hill next to the ship and then carefully dropping down the valley. There is a small cabin on the way to main that can be used as cover from Giants.
+* General Summary: Iconic for its loot quality and high nutcracker spawns, Rend was vanilla's meta moon for quite some time before Artifice came along, and even then is still considered one of the best, and the same holds true in our modpack. The items average a decent value, so do not be fooled by the seemingly low item count. The mansions that spawn here are particularly ideal for fighting the nutcrackers, whereas the mineshafts are generally trickier to fight them in but boast extra scrap spawns, and the SDM gets the best of both. Turrets and other similar traps are also very rare on Rend. The outside fog makes it hard to tell where enemies are making Dogs especially deadly, and the lack of cover can make dealing with Giants tricky. Redwood giant are known to spawn frequently, which can both distract dogs and eat giants, but also block the narrow path leading to the ship and cause issues. Other than Nutcrackers, there is a mix of more deadly later game creatures, as well as Harp Ghosts for extra profit.
 
 ![image](https://github.com/user-attachments/assets/4cf1cdda-ea69-460d-b5a7-33ffab8fff2b)
 ![image](https://github.com/user-attachments/assets/2585849b-b730-4718-8553-cc666e9eb4bb)
@@ -493,8 +493,8 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 * Item Count: 30-38
 * Outside Scrap: 0-2 Metal & Wooden Crates
 * Interior Size: x1.3
-* Outside Description:
-* General Summary: 
+* Outside Description: A dark and very foggy snowy valley, much more claustrophobic than Rend. Main can be found by following the valley straight ahead of the ship past a chain-link fence in the side of a hill, and the 1 Fire Exit can be found further ahead at the large structure. There is multiple other slower paths that can be taken through the valley to reach Main / Fire Exit, that might be preferred if there is enemies or obstacles in the way. The tight valleys make avoiding enemies especially difficult.
+* General Summary: The ugly big brother to Rend, Dine is more expensive, replaces the swaths of Nutcrackers with Butlers, is slightly larger, and has one of the highest trap spawn rates of all moons in the game. This generally makes it a worse counterpart. However, in our modpack the item count is significantly higher, as well as butler knives being buffed to be a bit more useful, making Dine a more ideal option for larger groups or when properly prepared. The interior odds of a higher SDM chance than Rend as well as Toy Store lends itself to potentially being even more profitable than Rend. 
 
 ![image](https://github.com/user-attachments/assets/4967714d-c739-4937-bf45-6314103ecff7)
 ![image](https://github.com/user-attachments/assets/67823944-f884-4650-bc5e-4b9f1a1c2fdd)
@@ -511,7 +511,7 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 * Item Count: 36-40
 * Outside Scrap: 0-2 Metal Crates, 0-1 Wooden Crates
 * Interior Size: x2.6
-* Outside Description:
+* Outside Description: A very large snowy moon situated on a mountain and cliffside. Main can be found by following a long cruiser trail in front of the ship, going all the way around the mountain clockwise. 1 Fire Exit can be found above main via a ladder and walking around to an upper area. The other Fire Exit can be found by instead going anti-clockwise around the mountain from the ship, leading to a Security Door with the Fire Exit behind it. This door can spawn in closed, requiring the terminal or a hacking tool to open. There is also a parked ship next to main, that comes with a charging station.
 * General Summary: 
 ![image](https://github.com/user-attachments/assets/36f80212-54b6-4067-810c-35a3770ae4b7)
 ![image](https://github.com/user-attachments/assets/bbf92a35-f2a0-46e8-aef8-a9a74f06c3e0)
