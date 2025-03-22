@@ -16,6 +16,8 @@ These weathers are pretty chill, good for new players or when trying to avoid a 
 * Effects: None
 * Strategy: None
 * Forecast Strategy: Since it is chill and leads into other chill weathers, it is a very stable option for the start of a quota if you want it to remain chill, but undesirable if you want more profitable weather
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1633003837&format=image" width="480">
+
 </details>
 <details>
 
@@ -33,6 +35,8 @@ These weathers are pretty chill, good for new players or when trying to avoid a 
 * Effects: *Slightly* darker outside
 * Strategy: The weather itself doesn't really do anything, but the way it affects scrap is quite important. On its own, going purely off of scrap values, it is a net negative compared to clear. However, since some loot is affected by the +75% value multiplier but not affected by the -50% scrap amount (you can't have HALF an apparatus after-all), the value is actually a lot more than clear assuming there is apparatus, beehives, crates etc. to loot. This also works with scraps from Rusty Dice, so it is recommended to roll them on Cloudy days. This weather should be avoided on moons with no Crates and Interiors that don't have an Apparatus
 * Forecast Strategy: The chance for Rainy or Snowfall following is very high, meaning it will likely lead into slightly more profitable weather, but will take another 2 cycles or so until it gets to very profitable weather.
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=428639721&format=image" width="480">
+
 </details>
 
 </details>
@@ -57,6 +61,8 @@ These weathers tend to follow after Cloudy as well as each other, with a variety
 * Effects: Random puddles of quicksand (usually brown mud) outside. They slow and eventually drown players, enemies are unaffected
 * Strategy: Check the floor and make a mental note of quicksand spots for later. Avoid going off cliffs blindly or taking risky jumps, Horseshoot crabs etc.
 * Forecast Strategy: Very commonly leads into more intense wet weathers like Stormy and Flooded, which are also more profitable so it could be worth landing on early for those, or avoided to dodge those weathers
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=877919753&format=image" width="480">
+
 </details>
 
 <details>
@@ -76,6 +82,8 @@ These weathers tend to follow after Cloudy as well as each other, with a variety
 * Strategy: Fog should be avoided as much as possible on moons that players are unfamiliar with the layout of unless they have a map open or else it is very easy to get lost, wasting time and increasing the chance of falling into danger or into enemies
 Fog multiplies the danger from outside enemies, bees, quicksand etc. as you have less time to react to them. Fog does not fully impair the vision of enemies like giants, making it more in the enemies' favour. Fog is less impactful on smaller moons due to less distance needed to travel in the fog
 * Forecast Strategy: It can lead into more deadly/profitable weathers, but generally leads back into more calm weathers like Cloudy and Rainy, making Foggy generally a safe bet but not likely to lead into anything profitable.
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1858271516&format=image" width="480">
+
 </details>
 
 <details>
@@ -95,6 +103,8 @@ Fog multiplies the danger from outside enemies, bees, quicksand etc. as you have
 * Strategy: Flooded is generally a very impactful weather since it slows down players and makes them much more vulnerable to enemies outside, incentivising looting as quickly as possible. Some fire exits or routes may even begin already submerged depending on the moon. In the case of reverse flooding, this changes so that waiting until the water goes down makes life easier, at the cost of giving more time for enemies to spawn and less time to loot indoors.
 Obviously routes on high ground should be kept clear and utilised as much as possible. Bees and other loot outside should be collected before they get submerged
 * Forecast Strategy: Has a decent chance to lead into Stormy / Foggy which are fairly profitable, but not much chance to lead into any other profitable weathers
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=630212622&format=image" width="480">
+
 </details>
 
 <details>
@@ -114,6 +124,8 @@ Obviously routes on high ground should be kept clear and utilised as much as pos
 * Strategy: Players must listen and watch carefully for items that begin sparking in the inventory or on the ground. When this happens, they should be dropped and backed away from until the lightning strikes. The lighting can sometimes immediately charge and strike the same thing again, so pay close attention. Avoid dumping metal items in dumb spots like directly in front of entrances or the ship to avoid unexpected deaths. When using a cruiser, be careful as lighting will strike the roof where the item was a split second ago.
 Since the lightning literally comes down to try to hit its target, it can be blocked via ceiling, or sometimes if the player hugs a tree or other tall object, causing it to hit the top of that instead. Lightning randomly strikes around the map, dealing half the damage it does normally. Not much can be done about this. Lightning can also be used to kill enemies. Bait them over conductive things about to be struck to kill them. Stormy is less impactful on smaller moons due to less distance needed to travel with conductive items.
 * Forecast Strategy: Profitable and leads into other profitable wet weathers often, making it slightly risky but worth it if you are confident
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=329556044&format=image" width="480">
+
 </details>
 
 <details>
@@ -132,6 +144,8 @@ Since the lightning literally comes down to try to hit its target, it can be blo
 * Effects: A tornado spawns outside at the start of the day after a small delay, dragging in players over a considerable distance. Once inside of it, players are spun around and smacked into terrain, and eventually thrown out at a random angle. Enemies are unaffected. The tornado moves around the map randomly. -3 Outdoor and Daytime power, +6 indoor power.
 * Strategy: Players should keep as much distance from the Tornado as possible, and avoid using exits that are near it and wait for it to move. Players caught can be teleported out to be saved. Players being dragged in should drop all items immediately to A) reduce their weight to give them a better chance of escaping and B) ensure the items are safe, as if the player is thrown out of bounds with them then they cannot be retrieved. Tornado also increases the amount of inside spawns and lowers the daytime and outside spawns, naturally making any moon more challenging even if the Tornado can be avoided as well as decreasing the chance for beehives, but with the slight benefit of there being less outside enemies later to deal with.
 * Forecast Strategy: Very dangerous and profitable, but generally is followed by very chill weathers such as Clear and Dust Clouds. Could be a good idea for lots of profit early in a quota and then a smoother time for the remaining days there, but might actually be less profitable that landing on a less profitable day 1 that leads into other weathers
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=227383953&format=image" width="480">
+
 </details>
 
 # Warm Weathers
@@ -151,6 +165,8 @@ Since the lightning literally comes down to try to hit its target, it can be blo
 * Effects: A very minor beige fog over the landscape, which can be very hard to notice on some moons, similar to the one seen on Experimentation. Enemies are not affected by it.
 * Strategy: The weather is so minor it can basically be ignored or considered as Clear, so its a free +5% scrap value.
 * Forecast Strategy: Most Wet / Cold Weathers do not occur after this one. Its a safe bet it will either transition to another Dust Clouds / Heatwave, or into Stormy / Tornado / Foggy, all of which are fairly profitable, so it could be worth landing on first day for those better weathers later.
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1837214708&format=image" width="480">
+
 </details>
 
 <details>
@@ -169,6 +185,8 @@ Since the lightning literally comes down to try to hit its target, it can be blo
 * Effects: Players outside slowly build up a heatstroke effect, which slows movement, increases stamina loss and decreases stamina gain, and distorts vision slightly. Enemies unaffected. The effect wears off when inside the ship or interior.
 * Strategy: Whilst simple, this effect punishes players outside, making traversing more of a pain on larger moons. Fighting or even trying to run away from enemies outside is more tricky. Players who are unfamiliar with the moon and get lost get punished harder. Because of this, moons people are unfamiliar with as well as large moons in general should be avoided. Smaller moons are less impactful due to less distance needed to travel under the effects of Heatwave.
 * Forecast Strategy: Since it leads into Stormy often, or into more Heatwave, or into Dust Clouds which leads into Heatwave etc. this weather pipelines into Stormy very often, which is profitable and has good chances for other profitable Wet weathers, so Heatwave can be good to land on early. The odds on it becoming clear is slim though, so it may not be a good idea if you want to avoid deadlier weather.
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1232875925&format=image" width="480">
+
 </details>
 
 # Cold Weathers
@@ -190,6 +208,8 @@ These weathers tend to follow Cloudy like the wet weathers, however they have a 
 * Effects: Snow falls onto the landscape, gradually building up. Snow slows players and reduces visibility but does not effect enemies at all. Water is also frozen, meaning players can walk over it. Snow can be cleared somewhat through repeatedly walking through, using a shovel or using a cruiser. Snow also changes the outside spawns so that Bees, other insects, Carnivorous plants, Ogopogo and slimes cannot spawn, naturally increasing the chance for generally more deadly outside enemies, though this depends on the moon.
 * Strategy: Functionally the weather is effectively less severe flooded. The same principles apply: You want to loot quickly before it builds up, and its more impactful on larger moons. Unlike flooded however, entire entrances don't begin submerged on some moons, and the frozen water can sometimes be useful for avoiding otherwise fatal slips. Shovelling or Cruising a route from ship to entrance(s) can make traversal much easier outside. A mental note should be made of any hazards or loot on the floor before the snow covers them up.
 * Forecast Strategy: Snowfall frequently leads into itself, Blizzard and Cloudy. Because of this, it can reliably be quite profitable and worth going to as long as you are comfortable with the cold weathers. Cloudy will lead into Rainy which is less profitable than Snowfall and Blizzard, but still better than nothing, and generally not too dangerous.
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1432487623&format=image" width="480">
+
 </details>
 
 <details>
@@ -208,6 +228,8 @@ These weathers tend to follow Cloudy like the wet weathers, however they have a 
 * Effects: Similar to Snowfall, except the snow already starts built up, players are pushed around outside, visibility is reduced, and players can periodically take damage outside if caught during a strong gust.
 * Strategy: The same strategy applies as in Snowfall, except players should now also minimise how much they are outside to avoid the random damage applied by the weather. The pushing effect should also be observed when near cliffs or parkour to avoid deaths.
 * Forecast Strategy: Blizzards frequently leads into itself and Snowfall. Because of this, it can reliably be quite profitable and worth going to as long as you are comfortable with the cold weathers. If you want to avoid Snowy weathers or Wet weathers, this should be avoided.
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=794108547&format=image" width="480">
+
 </details>
 
 # Special Event Weathers
@@ -230,6 +252,8 @@ These weathers generally have a low flat chance to occur at all times, and "brea
 Players should also expect to find enemies immediately upon entering.
 Other than that, the strategy doesn't change much, but it does make trips much harder. Collecting Beehives and other outside loot, or even items from the dropship, is much riskier than usual. Eclipsed is less impactful on moons lacking dangerous outside enemies / enemies players are comfortable handling, as thats the main effect from the weather mitigated.
 * Forecast Strategy: The following weather here is usually "reset", meaning it tends to go back to Clear / Rainy / DustClouds / Cloudy. This means that whilst Eclipsed itself is profitable, the following days are unlikely to be but will also be much safer. This works two-fold. This means you can land here and attempt to get as much profit early on, and then play it safer on the last 1 or 2 days, or if you have credits you can route around to find more profitable weather. If the first day goes poorly due to the dangerous weather and you don't have enough to route elsewhere, the following weather is likely to be calm so you still have an opportunity to make a comeback. However, the chance for the next weather to be Eclipsed or Meteor Shower is double that of normal, still only combined at around 11% though.
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=530985489&format=image" width="480">
+
 </details>
 
 <details> 
@@ -249,6 +273,8 @@ Other than that, the strategy doesn't change much, but it does make trips much h
 * Strategy: The weather effectively means no speaking through walkies or seeing people on the monitor screen. Walkies however can still be typed through, and BodyCams are unnaffected. Battery items should avoid being turned on outside to conserve power. Rarely, security doors may shut with unfortunate timing and trap players. Other than that, Solar Flare has little to no effect on players not using any gear at all. 
 Solar Flare is less impactful on smaller moons due to less distance needed to travel outside with.
 * Forecast Strategy: The following weather here is usually "reset", meaning it tends to go back to Clear / Rainy / DustClouds / Cloudy. This means that whilst Solar Flare itself is fairly profitable, the following days are unlikely to be but will also be much safer. However, the 22% chance for a Blackout is a big potential for even more danger and profit. Because of this, this weather isn't quite as profitable as others in this category, but it can at least lead into another one.
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1182894472&format=image" width="480">
+
 </details>
 
 <details>
@@ -265,6 +291,8 @@ Solar Flare is less impactful on smaller moons due to less distance needed to tr
 * Effects: Almost all lights are off outside the ship including inside, and the environment is naturally much darker than normal, to the point of being impossible to navigate without a flashlight (or turning up gamma if you're a pussy)
 * Strategy: Like Foggy, knowledge of the outside layout of the moon is extremely important to minimise getting lost, but even then a flashlight is strongly recommended. The reliance on them makes this weather almost a 100% avoidance unless you have flashlights. Since its dark inside too, battery should be conserved as much as possible, as running out can often always cause a player to get lost. Radar boosters are a endless source of light around you as well as lanterns (from crates or Seichi), making them surprisingly useful.
 * Forecast Strategy: The following weather here is usually "reset", meaning it tends to go back to Clear / Rainy / DustClouds / Cloudy. This means that whilst Blackout itself is very profitable, the following days are unlikely to be but will also be much safer. This is further exemplified by Blackout being unable to spawn on the same moon twice in a row, almost guaranteeing a calm weather. This works two-fold. This means you can land here and attempt to get as much profit early on, and then play it safer on the last 1 or 2 days, or if you have credits you can route around to find more profitable weather. If the first day goes poorly due to the dangerous weather and you don't have enough to route elsewhere, the following weather is likely to be calm so you still have an opportunity to make a comeback.
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=488167698&format=image" width="480">
+
 </details>
 
 <details>
@@ -283,6 +311,8 @@ Solar Flare is less impactful on smaller moons due to less distance needed to tr
 * Strategy: Meteor showers encourage players to dash towards entrances or inverse in as soon as possible to minimize the chance of being struck. Since meteors stop after 6pm, the general strategy is to wait inside until the meteors stop, and then come outside late to bring items back safely and collect gems. As its unsafe to stay in the ship during a meteor shower, this makes having a ship guy or recharging equipment more challenging. This also means players stay indoors more, where the power level is also increased, increasing the chance of encounters with dangerous enemies. Outside, Meteors can be dodged if you look directly up at them and watch their trajectory to predict where they will land. Searching for Beehives or other outside loot is strongly advised against until later in the day, and even then the chance for bees is decreased due to the power level changes.
 Meteor Showers are more impactful on smaller moons due to a smaller area where the same amount of meteors will strike, compared to large moons where they spread out. However this also means its easier to gems spawned from the Meteors.
 * Forecast Strategy: Unlike most special event weather which "resets" to calm weather, Meteor Showers are almost always followed by Toxic Smog, Solar flares or Dust Clouds, but also have a boosted chance to then be Heatwave, Flooded or Foggy too. All of these are profitable weathers (With Dust Clouds commonly leading into Heatwave and then Stormy anyways), means that Meteor Shower uniquely tends to lead into more profit but also more deadly weather. Therefore, it can be a very strong day-1 choice for getting lots of scrap and then continuing to do so, but should also be avoided if players want an easier time. 
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=810178329&format=image" width="480">
+
 </details>
 
 <details>
@@ -301,4 +331,6 @@ Meteor Showers are more impactful on smaller moons due to a smaller area where t
 * Effects: Very similar to Foggy, except its green and there is pockets of a thicker, darker gas that damages players overtime and visually gives them the TZP effect. These gas pockets spawn indoors as well as outdoors. Enemies are unaffected (???)
 * Strategy: The outside strategy remains the same as Foggy, except you should now avoid the gas pockets too. Inside however is worse, as the gas pockets make staying near them dangerous, which can cause problems on small claustrophobic interiors, when dealing with enemies, or when avoiding other traps. On larger interiors and moons, the weather is less impactful due to the gas being spread out, yet the fog is easier to deal with on smaller moons due to less distance needing to be covered.
 * Forecast Strategy: The following weather here is usually "reset", meaning it tends to go back to Clear / Rainy / DustClouds / Cloudy. This means that whilst Toxic Smog itself is very fairly profitable, the following days are unlikely to be but will also be much safer. However, the chance for another Toxic Smog is increased (now 9%), so its possible it could loop on itself slightly. Generally though, the following weather will be safer.
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=878273517&format=image" width="480">
+
 </details>
