@@ -15,7 +15,7 @@ These weathers are pretty chill, good for new players or when trying to avoid a 
 * Moon filter: Not on StarlancerZero
 * Effects: None
 * Strategy: None
-* Forecast Strategy: Since its chill and leads into other chill weathers, its a very stable option for the start of a quota if you want it to remain chill, but bad if you want more profitable weather
+* Forecast Strategy: Since it is chill and leads into other chill weathers, it is a very stable option for the start of a quota if you want it to remain chill, but undesirable if you want more profitable weather
 </details>
 <details>
 
@@ -31,7 +31,7 @@ These weathers are pretty chill, good for new players or when trying to avoid a 
 * Weather conditions: Can precede any weather, but mostly only occurs after Foggy and Clear.
 * Moon filter: Not on Synthesis, Asteroid-13, Atlas Abyss, Triskelion or Black Mesa
 * Effects: *Slightly* darker outside
-* Strategy: The weather itself doesn't really do anything, but the way it affects scrap is quite important. On its own, going purely off of scrap values, it is a net negative compared to clear. However, since some loot is affected by the +75% value multiplier but not affected by the -50% scrap amount (you can't have HALF an apparatus after-all), the value is actually a lot more than clear assuming there is apparatus, beehives, crates etc. to loot. This also works with scraps from Rusty Dice, so its recommended to roll them on Cloudy days. This weather should be avoided on moons with no Crates and Interiors that don't have an Apparatus
+* Strategy: The weather itself doesn't really do anything, but the way it affects scrap is quite important. On its own, going purely off of scrap values, it is a net negative compared to clear. However, since some loot is affected by the +75% value multiplier but not affected by the -50% scrap amount (you can't have HALF an apparatus after-all), the value is actually a lot more than clear assuming there is apparatus, beehives, crates etc. to loot. This also works with scraps from Rusty Dice, so it is recommended to roll them on Cloudy days. This weather should be avoided on moons with no Crates and Interiors that don't have an Apparatus
 * Forecast Strategy: The chance for Rainy or Snowfall following is very high, meaning it will likely lead into slightly more profitable weather, but will take another 2 cycles or so until it gets to very profitable weather.
 </details>
 
@@ -73,7 +73,7 @@ These weathers tend to follow after Cloudy as well as each other, with a variety
 * Weather conditions: Occurs after most Wet weathers. Cannot occur after Heatwave
 * Moon filter: On most moons
 * Effects: Fog covers the landscape, impairing vision of players and slightly that of enemies
-* Strategy: Fog should be avoided as much as possible on moons players are unfamiliar with the layout of unless they have a map open or else its very easy to get lost, wasting time and increasing the chance of falling into danger or into enemies
+* Strategy: Fog should be avoided as much as possible on moons that players are unfamiliar with the layout of unless they have a map open or else it is very easy to get lost, wasting time and increasing the chance of falling into danger or into enemies
 Fog multiplies the danger from outside enemies, bees, quicksand etc. as you have less time to react to them. Fog does not fully impair the vision of enemies like giants, making it more in the enemies' favour. Fog is less impactful on smaller moons due to less distance needed to travel in the fog
 * Forecast Strategy: It can lead into more deadly/profitable weathers, but generally leads back into more calm weathers like Cloudy and Rainy, making Foggy generally a safe bet but not likely to lead into anything profitable.
 </details>
