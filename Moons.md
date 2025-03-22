@@ -28,10 +28,19 @@ These are the colours used for the interiors on the charts for each moon below. 
 
 ![image](https://github.com/user-attachments/assets/25340182-50e0-45f3-8679-008e48142e3b)
 
-# Tier 1 [Free Moons]
-<details>
+# Quick Summary
+This is a quick list of all the moons, showing their basic stats, cost and interior distribution. The rest of the wiki below goes into much more detail about each moon.
+## Tier 1
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=2081608420&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=125044950&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=277322252&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1579879831&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=881196974&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=2093267787&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=2104430446&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=2147177544&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1680035831&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1248444411&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1208890300&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1498710782&format=image" width="240">
+## Tier 2
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=959671915&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=210749682&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1979022446&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=2087754605&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1678662321&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1596551878&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1920000743&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1054527270&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1008194211&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=368627397&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1708601191&format=image" width="240">
+## Tier 3
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1642573763&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1567800717&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=526856531&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=503328316&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=465160578&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1493367404&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1609715516&format=image" width="240">
+## Tier 4
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=177221622&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1667644262&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1088415208&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=238250479&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1232964531&format=image" width="240">
 
-<summary>Tier 1 [Free Moons]</summary>
+
+# Tier 1 [Free Moons]
 
 ## Easy Moons
 These moons are recommended for new players, players wanting to avoid a wipe, or just for a chill time, especially on early quotas. Generally the harder counterparts offer better loot, though these can still be profitable especially when paired with tricky weather.
@@ -252,12 +261,8 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 
 </details>
 
-</details>
-
 ***
 # Tier 2 [Cheap Moons]
-<details>
-<summary>Tier 2 [Cheap Moons]</summary>
 
 ## Budget Moons
 Are worse than the intermediate moons, either because they are less profitable or too deadly vs. how much loot you get, but they also beat out most free moons in terms of loot. Can be a better investment than going to a free moon with more gear, or a good downground from a more premium moon to escape deadly weather or otherwise avoid a wipe.
@@ -455,12 +460,8 @@ Not much to say, they are in-between intermediate and premium. They generally of
 ![image](https://github.com/user-attachments/assets/8511849f-b463-4e0f-86ee-77e14bd517bd)
 </details>
 
-</details>
-
 ***
 # Tier 3 [Premium Moons]
-<details>
-<summary>Tier 3 [Premium Moons]</summary>
 
 ## Snowy Moons
 The iconic standard set of premium moons. In Vanilla until Artifice was added, they served as the game's Endgame. Higher quota runs generally want to stick to these moons and upwards for more loot. They are however more deadly than previous moons, to the point where solo/duo players and other small groups or squads of newbies might find more success on lower level moons. Larger parties should always aim to get to these moons due to abundance of items and more wiggle room when it comes to risk.
@@ -593,12 +594,8 @@ Same as the above, these ones just aren't a snowy climate but serve the same pur
 
 </details>
 
-</details>
-
 ***
 # Tier 4 [Endgame Moons]
-<details>
-<summary>Tier 4 [Endgame Moons]</summary>
 
 ## Normal Endgame Moons
 The ideal final stage of moons to visit, essential for hitting much higher quotas and with lots of items, but also lots of risk. The danger is so high that these should probably be completely avoided by new players unless they are looking for chaos, and are not ideal for consistently making profit by very small lobbies due to how volatile they are and how likely random deaths will occur, but are excellent for very large lobbies or skilled coordinated teams.
@@ -687,8 +684,6 @@ Whilst technically being more profitable than the Endgame moons, these moons are
 * General Summary: The most chaotic and unfair moon in the pack, IKEA is notable for only having 3-4 high value items (several thousands in value), which is paired with a large interior size, making looting it very chaotic and random. The items can also frequently be problematic items such as Easter Eggs or Pages. This is paired with very high trap spawn rates, and very high enemy spawn rates inside and outside. The spawn rates are so high that its common to see multiple Giants spawn in outside before the ship has even fully landed. The spawns are also displaced so that outside enemies like Giants and Dogs can spawn inside, and inside enemies can spawn outside like Jesters and Coilheads. The spawn caps for each creature are also raised very high. In a larger group, the outside enemies can be manipulated by baiting them away from the entrance with the Cruiser along with running over the Giants, but otherwise its easy to get overwhelmed with all the enemies. The very low item count also makes looting very volatile, as you could be unfortunate with the items spawning out of bounds or being eaten by Maneaters, or otherwise just randomly spawning very deep in the facility.
 ![image](https://github.com/user-attachments/assets/c97aa2d9-336b-485d-ae3e-6bd0ad1781c6)
 ![image](https://github.com/user-attachments/assets/f4399731-64ff-4569-b391-d2726434c1ee)
-</details>
-
 </details>
 
 # Removed Moons
