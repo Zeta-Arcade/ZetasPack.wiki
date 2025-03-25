@@ -54,7 +54,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Price: Free
 * Difficulty: E
 * Item Count: 8-12
-* Outside Scrap: Rare Beehives, No Metal Crates and 0-3 Wooden Crates
+* Outside Scrap: Rare Beehives, No Metal Crates and 0-2 Wooden Crates
 * Interior Size: 1x
 * Outside Description: Flat-ish small desert area with a long concrete wall that can be climbed with some ladders. Main is directly in front, with the 1 fire exit up a staircase to the left. The shutters on the door at main can randomly descend each time someone goes past it, and cannot be raised more.
 * General Summary: Early game tutorial moon, not alot of enemies or traps, just spiders and snare fleas etc. In our modpack, most scraps are replaced with Gifts / Easter eggs to make it more silly. Outside has worms and occasionally dogs but not a lot.
@@ -234,8 +234,8 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 * Name: Quasara (Modded)
 * Price: Free
 * Difficulty: B*
-* Item Count: 19-23
-* Outside Scrap: 0-2 Metal & Wooden Crates
+* Item Count: 24-28
+* Outside Scrap: 0-3 Metal & Wooden Crates
 * Interior Size: x1.6
 * Outside Description: A very large barren wasteland island, mostly designed with the Cruiser in mind. Overall, the island can be simplified by thinking of it as a stretched donut shape, with the Ship in the bottom right corner, Main in the bottom left, 1 Fire Exit in the top left, and another top right. The centre and outside of the ring is filled with lethal water. On top of this, the bottom left section where main is can only be reached from the top / right via a dodgy bridge, making the cruiser unlikely fit to visit it. Instead, the cruiser is best used to reach the fire exits at the top of the map. Directly at the top there is also 2 Warehouses where loot can spawn inside. 
 * General Summary: Without a cruiser, the moon is best ignored, as the long trip to main or fire exits is hardly worth it. Its possible to walk, but the long trips will make 2-handed items a pain and makes the furthest fire exit basically useless. Some time can be saved by using a smart extension ladder placement to get to Fire exit quickly. Jimothys that spawn can also be ridden, and have been seen going up the hill to the nearest Fire Exit. With a cruiser however, players can be "dropped off" at the fire exits and walk to main, and then have the cruiser come around doing a pickup later, along with collecting crates and warehouse loot. Outside enemies can be a mix of all types, but the large size and cruiser use can make them easy to avoid. Inside enemies however get a little scary, with an abnormally high amount of stronger enemies like Coilheads being more present, at the trade-off of more loot than other moons.
@@ -251,7 +251,7 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 * Name: Asteroid-13 (Modded)
 * Price: Free
 * Difficulty: B*
-* Item Count: 23-25
+* Item Count: 25-28
 * Outside Scrap: 0-2 Metal Crates
 * Interior Size: x1.3
 * Outside Description: A dark traditional moon/asteroid surface. To the right of the Ship around a hill is a power switch which lights up the entire outside. There is a fire exit directly in front the ship, and main can be found to the left around another hill with lights in front. The 2nd fire exit can be found past main in the corner of the map, to the right of main.
@@ -311,7 +311,7 @@ Are worse than the intermediate moons, either because they are less profitable o
 * Price: 175
 * Difficulty: D
 * Item Count: 18-21
-* Outside Scrap: 0-2 Metal & Wooden Crates
+* Outside Scrap: 0-3 Metal & Wooden Crates
 * Interior Size: x1.8
 * Outside Description: A big factory next to a lake, which can be accessed either quickly on foot via a dodgy bridge, or the long route all around the edge of the lake, ideally with the Cruiser in mind. The "footbridge" route can be found directly in front of the ship, leading to a cliffside with a ladder leading up to Main. The cruiser road route is found behind the ship, leading all the way around the cliff to Main, and is also where the Crates and Beehives are most likely to spawn. 1 Fire exit can be found further up the building, accessed via a staircase and ladder.
 * General Summary: A pretty simple moon, Valunarion plays out like a free moon, except with more items and crates than free moons. It doesn't have much inside enemies, and the outside enemies are a mix of the average night-time creatures, which have a tendency to spawn along the long cruiser route (along with the crates), meaning they don't usually threaten the players much who take the walking route. However, this moon has the highest Jimothy spawn rate. Jimothys will bring crates and other traps inside/outside at random, which can either make the experience easier or harder depending on what they choose to do. The only other "issue" is occasional notches in the terrain where its easy to get stuck. The most notable is the slope immediately in front of the ship, and a gap between the shipping container and wall at the ladder to main. Falling in there can take a while to get out of and waste time.
@@ -347,7 +347,7 @@ Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most
 * Name: Atlas Abyss (Modded)
 * Price: 300
 * Difficulty: A
-* Item Count: 18-22
+* Item Count: 20-24
 * Outside Scrap: 0-1 Metal Crates
 * Interior Size: x2
 * Outside Description: A gloomy rocky cliffside leading to a temple inside the mountain. Main is to the right of the ship, whilst Fire exit is to the left past the bridge. There is a parkour section to the left of the ship, that can be returned to from the Fire Exit, or can be traversed to get to the Fire Exit via Extension Ladder to cross the initial gap, which would normally only be done to be slightly faster and to avoid hazards on the bridge.
@@ -364,7 +364,7 @@ Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most
 * Name: Bozoros (Modded)
 * Price: 300
 * Difficulty: B-
-* Item Count: 16-22
+* Item Count: 18-22
 * Outside Scrap: Common Beehives, 0-1 Metal & Wooden Crates
 * Interior Size: x1.8
 * Outside Description: A wide open circus park with a large lake in the middle (water invisible in the map picture). Main can be found in front of the path from the ship at the green/white tent. 1 Fire exit is at the pink polka dot house to the left of main near the Ferris wheel, another at the red/white tent by the cannon to the left of the Ferris wheel, and then another behind the ship around the corner of the big red/white tent to the right of the ship. The last 4th fire exit can be found locked inside one of the Ferris wheel carriages. Multiple Balloon carts can be found around, which can be paid into to provide a Balloon bundle which can be grabbed to fly a fair distance across the map wherever the player steers. A weird glowy anomaly of unknown function can be found at the base of the Cannon.
@@ -381,7 +381,7 @@ Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most
 * Name: Scallg (Modded)
 * Price: 350
 * Difficulty: A*
-* Item Count: 22-28
+* Item Count: 26-30
 * Outside Scrap: 0-4 Metal Crates, 0-3 Wooden Crates
 * Interior Size: x1.6
 * Outside Description: A very large cruiser moon, a forested set of roads leading to several industrial warehouse areas, surrounded by hills and with a large river cutting through. With the ship positioned at the start of the road, the road leads to the 1st intersection, with the left leading to a dead-end with an empty Warehouse, and right going over a bridge leading to where all the outside points of interest are at. Once past the bridge, there is a 4-way intersection. Left leads immediately to 2 Warehouses that have interactable doors and loot inside, straight ahead leads to Main, a crashed ship with an item spawn outside and the 1st Fire exit, and the right road leads to the 2nd Fire Exit. At the Main building upon arriving from the road, the Main door can be seen to the right, the crashed ship can be seen to the left, and the Fire exit can be found at the top of the staircase behind crashed ship. The 2nd Fire exit down the other road can also be found up a staircase.
@@ -418,7 +418,7 @@ Not much to say, they are in-between intermediate and premium. They generally of
 * Name: Hyve (Modded)
 * Price: 500
 * Difficulty: A+
-* Item Count: 22-28
+* Item Count: 18-22
 * Outside Scrap: Lots of Beehives, 0-2 Wooden Crates
 * Interior Size: x1.1
 * Outside Description: A wide hilly open desert with giant Beehives nested into them with pockets of slowing honey. Main is at the large structure slightly to the right of the front of the ship, and the 3 fire exits are at 3 other structures near the edges of the map. One is to the left of the ship, another to the back left, and the last to the back right.
@@ -435,7 +435,7 @@ Not much to say, they are in-between intermediate and premium. They generally of
 * Price: 500
 * Difficulty: A+
 * Item Count: 19-24
-* Outside Scrap: 0-1 Metal & Wooden Crates
+* Outside Scrap: 0-2 Metal & Wooden Crates
 * Interior Size: x1.5
 * Outside Description: A heavily forested area with a mansion at the centre. The ship lands facing the opposite way to the mansion. The path from the ship leads to the mansion, where the main entrance is. 1 Fire exit is immediately above main requiring an extension ladder, the other is found in a cabin in the woods out to the far right of the ship/mansion. The skybox turns red once you enter the mansion grounds.
 * General Summary: This moon acts as a cheaper counterpart to Rend/Dine, boasting both nutcracker and butler spawns alongside many other enemies, and a guaranteed SDM interior. Harp Ghosts are also known to sometimes spawn outside at night. As such, it can be extremely profitable if you take advantage of the SDM extra loot gimmicks and fighting the nutcrackers / butlers / Harp Ghosts, but is much less profitable than other moons of a similar tier if you fail to take advantage of the mechanics. The outside enemies is mostly Dogs and Giants, and they also spawn outside much earlier in the day, with the lack of cover makes Giants especially oppressive.
@@ -551,7 +551,7 @@ Same as the above, these ones just aren't a snowy climate but serve the same pur
 * Name: Seichi (Modded)
 * Price: 600
 * Difficulty: S-
-* Item Count: 22-25
+* Item Count: 25-28
 * Outside Scrap: Common Beehives, 0-3 Metal Crates, 0-2 Wooden Crates
 * Interior Size: x1.69
 * Outside Description: An oriental garden type area, that changes appearance slightly due to different weather/interior conditions, but is generally a cherry blossom garden. Main can be found by going straight ahead to the Hachiman statue and then going right over the bridge to the large building. 1 Fire Exit can instead be found by going left, another at the back left side of the ship past another bridge to a small island, and the last can be found at the back right side of the ship, past the forest and into a valley that leads into a hidden area. Mailboxes can be found outside sometimes that temporarily trap players and play an easter egg cutscene sequence. The Hachiman statue at main is currently passive, but the sword in front of it will quickly kill any players that touch it and it has a chance to activate when a player comes near, spinning around and killing everyone in its radius. The water behind Hachiman can also have an Ogopogo guarding it. There is an easter egg area near the right corner fire exit with some dancing figures.
@@ -585,7 +585,7 @@ Same as the above, these ones just aren't a snowy climate but serve the same pur
 * Price: 850
 * Difficulty: S-
 * Item Count: 35-40
-* Outside Scrap: 0-1 Metal and Wooden Crates
+* Outside Scrap: 0-3 Metal and Wooden Crates
 * Interior Size: x1.75
 * Outside Description: A large dark mushroom forest on some hills. Main can be found on top of the hill in front the ship, either from going straight ahead and up the fallen giant tree trunk, or by going to the right slightly and going up the hill. The 1 Fire exit can be found directly behind the ship down a pit at the base of the Dam next to the river. The dark is illuminated by the giant mushrooms. An easter egg radio can be found alongside the river behind the Dam. The moon uniquely changes more depending on the weather than other moons. Whenever a wet weather is present such as Rainy, Stormy etc. the low-down area by the fire exit will become semi-flooded, and large patches of quicksand will spawn outside, most noticeable at the ends of the tree trunk making it inaccessible.
 * General Summary: A cruiser-optional moon, Sorrow is possible to loot well without the cruiser, but is very restrictive due to the distance you must travel outside, which is bad when combined with the high spawn rates of enemies outside early in the day. The positioning of the Fire exit is also brutal due to requiring the player to either walk through a valley chokepoint which can be very tricky if giants camp the area, or requiring the use of the ladder and staircase, which is slightly slower and makes bringing back 2 handed items more tricky. The moon also boasts a high spawn rate of Brackens, along with the Bracken spawn cap increased above 1 and Brackens also able to spawn outdoors, making the moon especially deadly, but more manageable with the cruiser since the outside brackens and giants can simply be ran over. The weather effects also hurt the moon more by making the faster routes to the entrance more tricky, again further incentivising using the cruiser. The interiors for this moon are uniquely more of the facility-like interiors rather than mansion-like interiors seen on other moons at this tier. There is also a fairly high chance for nutcrackers to spawn, potentially leading to Rend-like profit from visiting here, as well as extra value since Shotguns are very effective for dealing with Brackens.
