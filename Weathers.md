@@ -269,9 +269,9 @@ Other than that, the strategy doesn't change much, but it does make trips much h
 * Most likely following weather: Blackout (22% to Blackout)
 * Weather conditions: Low chance following all weathers. Cannot occur after Eclipsed, and a higher chance to occur after a Meteor Shower.
 * Moon filter: On all moons. Has a flat chance to always spawn on Derelict and StarlancerZero, including on the first day.
-* Effects: Electronics malfunction. Batteries drain faster outside, security doors toggle open/shut randomly and lights flicker in the facility, the ship monitor screen is distorted, and walkie audio is garbled. Teleporters may also malfunction. An Aurora effect can be seen in the sky. The severity of the solar flare is random.
-* Strategy: The weather effectively means no speaking through walkies or seeing people on the monitor screen. Walkies however can still be typed through, and BodyCams are unnaffected. Battery items should avoid being turned on outside to conserve power. Rarely, security doors may shut with unfortunate timing and trap players. Other than that, Solar Flare has little to no effect on players not using any gear at all. 
-Solar Flare is less impactful on smaller moons due to less distance needed to travel outside with.
+* Effects: Electronics malfunction. Batteries drain faster outside, security doors toggle open/shut randomly, turrets randomly go berserk, lights flicker in the facility, the ship monitor screen is distorted, and walkie audio is garbled. Teleporters may also malfunction. An Aurora effect can be seen in the sky. The severity of the solar flare is random and announced at the start of the day.
+* Strategy: The weather effectively means no speaking through walkies or seeing people on the monitor screen. Walkies however can still be typed through. Battery items should avoid being turned on outside to conserve power. Rarely, security doors may shut with unfortunate timing and trap players. Other than that, Solar Flare has little to no effect on players not using any gear at all. 
+Solar Flare is less impactful on smaller moons due to less distance needed to travel outside with the effect active.
 * Forecast Strategy: The following weather here is usually "reset", meaning it tends to go back to Clear / Rainy / DustClouds / Cloudy. This means that whilst Solar Flare itself is fairly profitable, the following days are unlikely to be but will also be much safer. However, the 22% chance for a Blackout is a big potential for even more danger and profit. Because of this, this weather isn't quite as profitable as others in this category, but it can at least lead into another one.
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1182894472&format=image" width="480">
 
@@ -283,7 +283,7 @@ Solar Flare is less impactful on smaller moons due to less distance needed to tr
 <br/><br/>
 
 * Mod: MrovWeathers
-* Scrap Value: +40%
+* Scrap Value: +35%
 * Most likely preceding weather: Solar Flare (22% to Blackout)
 * Most likely following weather: Clear (19% to Clear) / Rainy (19% to Rainy) / Dust Clouds (19% to Dust Clouds)
 * Weather conditions: Low chance following all weathers. Slightly higher chance following a Snowfall/Blizzard, much higher chance following a Solar Flare, and can never occur back to back with another Blackout.
@@ -334,3 +334,17 @@ Meteor Showers are more impactful on smaller moons due to a smaller area where t
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=878273517&format=image" width="480">
 
 </details>
+
+# Combined Weathers
+Combined Weathers are when 2 or more weathers are present at the same time. Combined weathers follow these behaviours:
+* They occur at a very low chance following any normal weather
+* They do not occur back-to-back. A combined weather cannot follow another combined weather
+* They follow the same rules as normal weathers do following each other. For example, Snowfall has a 0 chance to occur after Heatwave, so any combined weather that includes Snowfall will not occur after a Heatwave too
+* Similarly, the weathers following a Combined Weather are a mix of the weathers that follow each individual weather a part of it
+* The scrap value of combined weathers, like normal weathers, are based on their danger levels, not just a simple addition each individual weather scrap value
+
+There are too many combined weathers to detail the strategy, counterplay and odds of all of them occuring, but the general strategy can be understood as to treat them as high-value high-risk weather, and the counterplay is usually just a blend of the counterplay of each individual weather. Here is their names and scrap values:
+* Blackout + Snowfall = +45%
+* Blackout + Solar Flare = +70%
+* Eclipsed + Blackout = 
+(To be continued)
