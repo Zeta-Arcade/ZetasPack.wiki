@@ -343,8 +343,25 @@ Combined Weathers are when 2 or more weathers are present at the same time. Comb
 * Similarly, the weathers following a Combined Weather are a mix of the weathers that follow each individual weather a part of it. E.g. since the chance for a Blackout to occur has a higher weight following Snowfall as well as Solar Flare, that means Snowfall + Solar Flare will also have a high chance to be followed by a Blackout
 * The scrap value of combined weathers, like normal weathers, are based on their danger levels, not just a simple addition each individual weather scrap value
 
-There are too many combined weathers to detail the strategy, counterplay and odds of all of them occuring, but the general strategy can be understood as to treat them as high-value high-risk weather, and the counterplay is usually just a blend of the counterplay of each individual weather. Here is their names and scrap values:
+There are too many combined weathers to detail the strategy, counterplay and odds of all of them occurring, but the general strategy can be understood as to treat them as high-value high-risk weather, and the counterplay is usually just a blend of the counterplay of each individual weather. Here is their names and scrap values:
 * Blackout + Snowfall = +45%
 * Blackout + Solar Flare = +70%
-* Eclipsed + Blackout = 
-(To be continued)
+* Eclipsed + Blackout = +70%
+* Eclipsed + Flooded = +60%
+* Eclipsed + Rainy = +42.5%
+* Eclipsed + Snowfall = +55%
+* Eclipsed Flare (Eclipsed + Solar Flare) = +50%
+* Foggy + Blackout = +45%
+* Foggy + Eclipsed = +50%
+* Foggy + Flooded = +40%
+* Foggy + Rainy = +30%
+* Foggy + Snowfall = +40%
+* Foggy + Solar Flare = +35%
+* Rainy + Blackout = +40%
+* Snowfall + Solar Flare = +35%
+* Stormy + Flooded = +40%
+* Stormy + Rainy = +35%
+* Stormy + Rainy + Eclipsed = 50%
+* Stormy + Rainy + Flooded = +60%
+* Stormy + Rainy + Flooded + Eclipsed = +100%
+* Stormy + Solar Flare = +35%
