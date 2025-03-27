@@ -340,7 +340,7 @@ Combined Weathers are when 2 or more weathers are present at the same time. Comb
 * They occur at a very low chance following any normal weather
 * They do not occur back-to-back. A combined weather cannot follow another combined weather
 * They follow the same rules as normal weathers do following each other. For example, Snowfall has a 0 chance to occur after Heatwave, so any combined weather that includes Snowfall will not occur after a Heatwave too
-* Similarly, the weathers following a Combined Weather are a mix of the weathers that follow each individual weather a part of it
+* Similarly, the weathers following a Combined Weather are a mix of the weathers that follow each individual weather a part of it. E.g. since the chance for a Blackout to occur has a higher weight following Snowfall as well as Solar Flare, that means Snowfall + Solar Flare will also have a high chance to be followed by a Blackout
 * The scrap value of combined weathers, like normal weathers, are based on their danger levels, not just a simple addition each individual weather scrap value
 
 There are too many combined weathers to detail the strategy, counterplay and odds of all of them occuring, but the general strategy can be understood as to treat them as high-value high-risk weather, and the counterplay is usually just a blend of the counterplay of each individual weather. Here is their names and scrap values:
