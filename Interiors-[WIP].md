@@ -129,6 +129,23 @@ Interiors that (subjectively) feel close to that of vanilla, often lacking any k
 
 </details>
 
+<details>
+
+<summary>Tower</summary>
+
+* Name(s): Tower
+* Mod: Generic Interiors
+* Most Common Moons: ???
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: ???
+* Appliances: Lockable Doors, Valves, Breaker Boxes
+* Bonus Loot(?): None
+* Unique Gimmicks: 
+* Strategy/Summary: 
+
+</details>
+
 # Simple Interiors
 Interiors that are quite basic, even to the point of being less developed than vanilla interiors generally speaking. What they lack for in terms of mechanics they make up for in their aesthetic or just adding some variety to a moon, but generally don't have high spawn rates as they tend to bore players.
 
