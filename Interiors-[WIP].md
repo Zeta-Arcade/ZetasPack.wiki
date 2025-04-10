@@ -100,13 +100,13 @@ Interiors that (subjectively) feel close to that of vanilla, often lacking any k
 * Name(s): Storehouse
 * Mod: Generic Interiors
 * Most Common Moons: Synthesis (53%), IKEA (20%), Offense (17%)
-* Generation Shape: 
-* Loot Distribution: 
+* Generation Shape: A claustrophobic, blocky web of doorways and generally short corridors, often looping in on each other and tightly packed together. Staircase rooms bridge multiple floors together. Death pit elevator shafts can be found as well as rarer more open rooms
+* Loot Distribution: Pretty evenly spread across the corridors, with some concentrated in the loot rooms or at the end of paths
 * Lighting: Above average, most sections are well lit
 * Appliances: Lockable Doors, Valves, Breaker Boxes
 * Bonus Loot(?): Apparatus
 * Unique Gimmicks: A metal shutter at main
-* Strategy/Summary: 
+* Strategy/Summary: Depending on the generation, the shutter at main can be used to trap a creature inside. The tight claustrophobic layout makes it hard to tell where enemies or traps are from audio alone. Depending on size, looting can be tricky due to the confusing layout and long paths. Spray paint is recommended, as well as lockpickers for the abundance of doors.
 ![4imageStorehouse](https://github.com/user-attachments/assets/2e99eefd-a9a3-48b1-a275-d48a0ce79d14)
 
 </details>
@@ -118,13 +118,13 @@ Interiors that (subjectively) feel close to that of vanilla, often lacking any k
 * Name(s): Warehouse
 * Mod: StarlancerWarehouse
 * Most Common Moons: Valunarion (41%), StarlancerZero / IKEA (20%), Asteroid13 (18%)
-* Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
-* Strategy/Summary: 
+* Generation Shape: Larger than average due to large tiles, a collection of wide blocky tunnels connecting to very large rooms, often with stairs and railings connecting to higher floors. The corridors generally don't loop in on themselves 
+* Loot Distribution: Even across the corridors, sometimes more common in loot rooms / dead ends
+* Lighting: Much darker than average, flashlight recommended
+* Appliances: Security Doors, Lockable (sliding) doors, Breaker Boxes, Valves
+* Bonus Loot(?): Apparatus
+* Unique Gimmicks: Spray paint immune (Bug)
+* Strategy/Summary: Not much unique strategy, though the wider tiles make it a larger than average interior. Fighting enemies is impractical in the corridors due to the lack of props to use as cover, but is much easier in the large staircase room by simply duking them via ascending/jumping down the stairs. Enemies that are also deadly in small spaces like slimes and coilheads are less deadly on average in this interior due to the wider corridors, making evading enemies (as well as traps) generally easier.
 ![4imagewarehouse](https://github.com/user-attachments/assets/4f8ad19b-1b8a-4738-b788-cfe69689f60f)
 
 </details>
