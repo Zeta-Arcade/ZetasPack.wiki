@@ -138,13 +138,13 @@ Interiors that (subjectively) feel close to that of vanilla, often lacking any k
 * Name(s): Tower
 * Mod: Generic Interiors
 * Most Common Moons: ???
-* Generation Shape: 
-* Loot Distribution: 
-* Lighting: ???
+* Generation Shape: Generates as an empty elevator shaft with a staircase going up alongside it. Main is always 1 floor up from the base of the elevator, and fire exits generally generate near the top of the interior. The elevator doors to the empty shaft can sometimes generate blocked. No staircases connecting floors generate outside of the main staircase itself, keeping each floor as a flat set of branching corridors.
+* Loot Distribution: ???
+* Lighting: Above average, most sections are well lit
 * Appliances: Lockable Doors, Valves, Breaker Boxes
 * Bonus Loot(?): None
-* Unique Gimmicks: 
-* Strategy/Summary: 
+* Unique Gimmicks: Generation is centred around the elevator shaft
+* Strategy/Summary: The lack of bonus loot is somewhat made up for due to the special generation, especially on later game moons. Since all floors connect to the central elevator shaft which has main near the base, the interior can be looted efficiently by clearing it one floor at a time, and dumping all the items found down the shaft, where it can then be easily taken back out through main. Fire exits can be used to begin looting on a higher floor and then work their way down, and flashlights may not be necessary due to the above average lighting. Enemies can also be locked on floors to confine them to that space, and spray paint being used to mark off cleared floors, allowing for an even easier time looting.
 
 </details>
 
