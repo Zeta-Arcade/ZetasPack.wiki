@@ -74,7 +74,7 @@ Interiors that (subjectively) feel close to that of vanilla, often lacking any k
 * Appliances: Lockable Doors, Valves, Breaker Boxes, Security Doors
 * Bonus Loot(?): Apparatus
 * Unique Gimmicks: Has some exclusive scraps. The swimming pool room can be drowned in.
-* Strategy/Summary: The looping nature of the interior often makes avoiding enemies and traps fairly easy, but makes isolating or trapping them harder. Since the loot rooms often spawn at the end of dead ends, it means that loot can be found pretty easily across the whole interior if you check each path and loot room. The parkour rooms also often contain lockers with loot. Corridors on the other hand are pretty devoid of loot. Security doors are less effective than normal for trapping enemies as they only spawn in the corridor sections which tend to loop in on each other, making trappable spaces rare. Sauna rooms might be possible to check for items before wasting a key on opening via a scan.
+* Strategy/Summary: The looping nature of the interior often makes avoiding enemies and traps fairly easy, but makes isolating or trapping them harder. Since the loot rooms often spawn at the end of dead ends, it means that loot can be found pretty easily across the whole interior if you check each path and loot room. The parkour rooms also often contain lockers with loot. Corridors on the other hand are pretty devoid of loot. Security doors are less effective than normal for trapping enemies as they only spawn in the corridor sections which tend to loop in on each other, making trappable spaces rare. Sauna rooms might be possible to check for items before wasting a key on opening via a scan. Similarly, toilets can be looted faster by just scanning by the doors rather than opening each door. 
 
 </details>
 
@@ -158,13 +158,13 @@ Interiors that are quite basic, even to the point of being less developed than v
 * Name(s): Dungeon, Castle, Medieval
 * Mod: Scoopys Variety Mod
 * Most Common Moons: N/A
-* Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
-* Strategy/Summary: 
+* Generation Shape: Bricky corridors that branch off frequently into split paths, with lots of vertical and large tiles, causing the interior to get very long and deep at times without much looping
+* Loot Distribution: Evenly spread out across the halls of the interior, slightly more concentrated in the dining rooms and jail cells
+* Lighting: Below average, flashlight recommended
+* Appliances: Lockable doors, Breaker Boxes
+* Bonus Loot(?): A crown in the Throne room
+* Unique Gimmicks: None
+* Strategy/Summary: Spray paint as well as a flashlight are strongly recommended to help loot the interior, as its easy to get lost or disorientated, and the lack of paths that actually loop in on each other means aimlessly running down a set of corridors is more likely to end up at a dead end rather than looping back to main.
 
 </details>
 
@@ -175,13 +175,13 @@ Interiors that are quite basic, even to the point of being less developed than v
 * Name(s): Chizra, Water Temple, Temple
 * Mod: Chizra Temple Interior & unreal interiors
 * Most Common Moons: N/A
-* Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
-* Strategy/Summary: 
+* Generation Shape: A mix of wider and more narrow blocky temple tunnels, with some less common wide rooms and staircases. Some sections have water that traps and slowly drowns the player indefinitely. Some verticality is present due to the staircases and ladder rooms, generally resulting in 2 floors.
+* Loot Distribution: Even across the halls due to a lack of loot rooms
+* Lighting: Slightly below average, but consistent. It has a constant weak-lighting which is darker than normal but still light enough to not really require a flashlight.
+* Appliances: Sliding doors, ladder
+* Bonus Loot(?): Golden mask
+* Unique Gimmicks: Golden mask spawns after completing a combat room (Bugged and mask tends to spawn at world origin). The current weather/moon may also affect the lighting of the interior, including cold ones freezing the water over making the interior safer.
+* Strategy/Summary: Not much special strategy outside of the normal looting strategy. The combat room if found can be completed to kill the enemy for slightly more loot as well as the Golden mask depending on where it spawns. The water should be avoided as deep sections are lethal to the player unless they are teleported out or have an extension ladder. The square room with ladders in the middle can be used to access a higher floor, and enemies seem unable to pathfind to the ladders, confining them to the floor they spawn on unless a staircase elsewhere connects them, making the room a good one to rest at and store loot.
 
 </details>
 
@@ -192,13 +192,13 @@ Interiors that are quite basic, even to the point of being less developed than v
 * Name(s): Red Apartments
 * Mod: Red Apartments Interior & oneshotinteriors
 * Most Common Moons: Experimentation (6%), Embrion (5%)
-* Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
-* Strategy/Summary: 
+* Generation Shape: A wide flat generation with no real verticality, with a set of corridors and rooms with many doors between them, creating very long hall sections and lots of looping in on itself
+* Loot Distribution: Slightly more concentrated in the various rooms rather than hallways
+* Lighting: Above average, consistently lit in most areas with a pink light. A few tiles though such as the one with grates are very dark and act as intersections between some halls.
+* Appliances: Breaker Boxes, Valves, Lockable Doors, Security Doors
+* Bonus Loot(?): Apparatus
+* Unique Gimmicks: None
+* Strategy/Summary: No special strategy due to the lack of gimmicks. The flat generation means that any sounds of nearby threats are more concerning as there is little possibility it could be in a "different" area to you. The abundance of rooms along with security doors could make it one of the easiest interiors to trap enemies in. The wide and long generation of the interior tends to cause the Apparatus to be as far from the Main as possible.
 
 </details>
 
@@ -209,13 +209,13 @@ Interiors that are quite basic, even to the point of being less developed than v
 * Name(s): Gray Apartments
 * Mod: Gray Apartments Interior & Dungeons Ultimately Lacking Liveliness
 * Most Common Moons: Experimentation (6%), Embrion (5%)
-* Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
-* Strategy/Summary: 
+* Generation Shape: Same as Red Apartments
+* Loot Distribution: Same as Red Apartments
+* Lighting: Above average, most areas are well lit and it doesn't use the pink lighting that Red Apartments does.
+* Appliances: Breaker Boxes, Valves, Lockable Doors, Security Doors
+* Bonus Loot(?): Apparatus
+* Unique Gimmicks: None
+* Strategy/Summary: Same as Red Apartments. The interior generates the same, it just has different assets and better lighting.
 
 </details>
 
@@ -230,7 +230,7 @@ Interiors that are quite basic, even to the point of being less developed than v
 * Loot Distribution: 
 * Lighting: 
 * Appliances: 
-* Bonus Loot(?): 
+* Bonus Loot(?): None
 * Unique Gimmicks: 
 * Strategy/Summary: 
 
