@@ -108,7 +108,7 @@ Interiors that (subjectively) feel close to that of vanilla, often lacking any k
 * Appliances: Lockable Doors, Valves, Breaker Boxes
 * Bonus Loot(?): Apparatus
 * Unique Gimmicks: A metal shutter at main
-* Strategy/Summary: Depending on the generation, the shutter at main can be used to trap a creature inside. The tight claustrophobic layout makes it hard to tell where enemies or traps are from audio alone. Depending on size, looting can be tricky due to the confusing layout and long paths. Spray paint is recommended, as well as lockpickers for the abundance of doors.
+* Strategy/Summary: Depending on the generation, the shutter at main can be used to trap a creature inside. The tight claustrophobic layout makes it hard to tell where enemies or traps are from audio alone. Depending on size, looting can be tricky due to the confusing layout and long paths. Spray paint is recommended, as well as lockpickers for the abundance of doors. Traps can be deadlier than normal if placed on a narrow path due to how tight the corridors are, with things like Spider Webs and Fans being practically unavoidable.
 ![4imageStorehouse](https://github.com/user-attachments/assets/2e99eefd-a9a3-48b1-a275-d48a0ce79d14)
 
 </details>
@@ -126,7 +126,7 @@ Interiors that (subjectively) feel close to that of vanilla, often lacking any k
 * Appliances: Security Doors, Lockable (sliding) doors, Breaker Boxes, Valves
 * Bonus Loot(?): Apparatus
 * Unique Gimmicks: Spray paint immune (Bug)
-* Strategy/Summary: Not much unique strategy, though the wider tiles make it a larger than average interior. Fighting enemies is impractical in the corridors due to the lack of props to use as cover, but is much easier in the large staircase room by simply duking them via ascending/jumping down the stairs. Enemies that are also deadly in small spaces like slimes and coilheads are less deadly on average in this interior due to the wider corridors, making evading enemies (as well as traps) generally easier.
+* Strategy/Summary: Not much unique strategy, though the wider tiles make it a larger than average interior. Fighting enemies is impractical in the corridors due to the lack of props to use as cover, but is much easier in the large staircase room by simply duking them via ascending/jumping down the stairs. Enemies that are also deadly in small spaces like slimes and coilheads are less deadly on average in this interior due to the wider corridors, making evading enemies (as well as traps) generally easier, though some like nutcrackers and turrets can inversely be far worse here.
 ![4imagewarehouse](https://github.com/user-attachments/assets/4f8ad19b-1b8a-4738-b788-cfe69689f60f)
 
 </details>
