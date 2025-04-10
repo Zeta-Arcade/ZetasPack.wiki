@@ -15,6 +15,8 @@ The standard set of interiors when the game isn't modded. Used as the baseline a
 * Bonus Loot(?): Apparatus
 * Unique Gimmicks: There is a fan above main, that when flown into kills the player.
 * Strategy/Summary: The standard interior of the game. The basic fundamentals apply; look for loot rooms but also check for loot in corridors, be watchful of long hallways that may have turrets further away, mind the parkour and dimly lit sections, and be careful when clearing steam valves due to hidden threats. An Apparatus is guaranteed to spawn, though Apparatus rooms tend to be easier to find in other interiors on average, as several different tiles here can have the Apparatus.
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=27819956&amp;format=image" width="600">
+
 ![4imageFacility](https://github.com/user-attachments/assets/2cc2ce60-b190-4299-94d3-ea14c025a6e0)
 
 </details>
