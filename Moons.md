@@ -228,23 +228,6 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 </details>
 
 <details>
-<summary>Quasara (Modded)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1208890300&format=image" width="480">
-
-* Name: Quasara (Modded)
-* Price: Free
-* Difficulty: B*
-* Item Count: 24-28
-* Outside Scrap: 0-3 Metal & Wooden Crates
-* Interior Size: x1.6
-* Outside Description: A very large barren wasteland island, mostly designed with the Cruiser in mind. Overall, the island can be simplified by thinking of it as a stretched donut shape, with the Ship in the bottom right corner, Main in the bottom left, 1 Fire Exit in the top left, and another top right. The centre and outside of the ring is filled with lethal water. On top of this, the bottom left section where main is can only be reached from the top / right via a dodgy bridge, making the cruiser unlikely fit to visit it. Instead, the cruiser is best used to reach the fire exits at the top of the map. Directly at the top there is also 2 Warehouses where loot can spawn inside. 
-* General Summary: Without a cruiser, the moon is best ignored, as the long trip to main or fire exits is hardly worth it. Its possible to walk, but the long trips will make 2-handed items a pain and makes the furthest fire exit basically useless. Some time can be saved by using a smart extension ladder placement to get to Fire exit quickly. Jimothys that spawn can also be ridden, and have been seen going up the hill to the nearest Fire Exit. With a cruiser however, players can be "dropped off" at the fire exits and walk to main, and then have the cruiser come around doing a pickup later, along with collecting crates and warehouse loot. Outside enemies can be a mix of all types, but the large size and cruiser use can make them easy to avoid. Inside enemies however get a little scary, with an abnormally high amount of stronger enemies like Coilheads being more present, at the trade-off of more loot than other moons.
-
-![image](https://github.com/user-attachments/assets/9adc0785-8222-4094-9ac6-26f7e2a1cf70)
-
-</details>
-
-<details>
 <summary>Asteroid-13 (Modded)</summary>
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1498710782&format=image" width="480">
 
@@ -409,22 +392,6 @@ Not much to say, they are in-between intermediate and premium. They generally of
 ![image](https://github.com/user-attachments/assets/419fd5f2-cc42-49ec-84e0-3d3518130e4b)
 ![image](https://github.com/user-attachments/assets/87ff1893-cfc2-4441-a0dd-4ef2bb9ff002)
 
-</details>
-
-<details>
-<summary>Hyve (Modded)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1008194211&format=image" width="480">
-
-* Name: Hyve (Modded)
-* Price: 500
-* Difficulty: A+
-* Item Count: 18-22
-* Outside Scrap: Lots of Beehives, 0-2 Wooden Crates
-* Interior Size: x1.1
-* Outside Description: A wide hilly open desert with giant Beehives nested into them with pockets of slowing honey. Main is at the large structure slightly to the right of the front of the ship, and the 3 fire exits are at 3 other structures near the edges of the map. One is to the left of the ship, another to the back left, and the last to the back right.
-* General Summary: Originally more of a joke moon, Asteroid-14 is notable for its very high spawn chance of Bees indoors and outdoors, as well as a high number of insect-like enemies and Butlers. The only other notable outdoor enemy is Lootbugs, which will steal hives causing the Bees to roam aggressively. The moon is naturally very dangerous due to the unpredictability of the Bees and Butlers, but makes the moon very profitable when taken advantage of properly. The large outside size and 3 Fire Exits makes the Cruiser surprisingly suitable for this moon, and the large size also means its easier to "ignore" roaming bees.
-![image](https://github.com/user-attachments/assets/a2842e28-7ddb-4229-828e-ad04e49821b0)
-![image](https://github.com/user-attachments/assets/c9c7522d-614c-49fa-a967-3f7a5859613e)
 </details>
 
 <details>
@@ -690,7 +657,7 @@ Whilst technically being more profitable than the Endgame moons, these moons are
 These moons are removed from the pack. The information here may be outdated or innaccurate, it is just for archival purposes and to give an idea of what they used to be like.
 
 <details>
-<summary><del>Maritopia (Modded)</del> (Removed due to the largely disliked parkour at the start, resulting in early deaths, and lack of enemies outside making it uninteresting)</summary>
+<summary><del>Maritopia</del> (Removed due to the largely disliked parkour at the start, resulting in early deaths, and lack of enemies outside making it uninteresting)</summary>
 
 * Name: Maritopia (Modded)
 * Price: Free
@@ -706,7 +673,7 @@ These moons are removed from the pack. The information here may be outdated or i
 </details>
 
 <details>
-<summary><del>EGypt (Modded)</del> (Removed due to the cat gimmick running its course, and difficulty to balance correctly for early game)</summary>
+<summary><del>EGypt</del> (Removed due to the cat gimmick running its course, and difficulty to balance correctly for early game)</summary>
 
 * Name: EGypt (Modded)
 * Price: 60
@@ -720,7 +687,7 @@ These moons are removed from the pack. The information here may be outdated or i
 </details>
 
 <details>
-<summary><del>Halation (Modded)</del> (Removed due to overlapping similarities with lots of moons in a similar tier)</summary>
+<summary><del>Halation</del> (Removed due to overlapping similarities with lots of moons in a similar tier)</summary>
 
 * Name: Halation (Modded)
 * Price: 100
@@ -736,7 +703,7 @@ These moons are removed from the pack. The information here may be outdated or i
 </details>
 
 <details>
-<summary><del>Black Mesa (Modded)</del> (Removed due to filesize)</summary>
+<summary><del>Black Mesa</del> (Removed due to filesize)</summary>
 
 * Name: Black Mesa (Modded)
 * Price: 250
@@ -748,5 +715,38 @@ These moons are removed from the pack. The information here may be outdated or i
 * General Summary: A very unique moon, notable for only housing the Black Mesa interior. The interior is naturally large, with various distinct sections and unique traps to encounter. This moons has as many items as some Endgame moons, which is offset by the sheer size of the interior and wild variety of enemies that can spawn. The moon is best visited when in larger lobbies to fully take advantage of the amount of items and large interior size, but its possible to "pick away" at sections near to the entrances and just grab a few items and leave without much hassle, making the moon extremely flexible. Dogs, Nutcrackers and other scary enemies can spawn inside however, making it chaotic and unpredictable at times.
 ![image](https://github.com/user-attachments/assets/1f2b0b39-877f-45ad-b621-a72df52f1fba)
 ![image](https://github.com/user-attachments/assets/616e0003-2e79-4bba-886c-97cdb0569d30)
+
+</details>
+
+<details>
+<summary><del>Hyve/Asteroid14</del> (Removed due to Bee gimmick being uninteresting, plenty of other moons with high bee spawns, annoying enemy spawns, frame drops)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1008194211&format=image" width="480">
+
+* Name: Hyve (Modded)
+* Price: 500
+* Difficulty: A+
+* Item Count: 18-22
+* Outside Scrap: Lots of Beehives, 0-2 Wooden Crates
+* Interior Size: x1.1
+* Outside Description: A wide hilly open desert with giant Beehives nested into them with pockets of slowing honey. Main is at the large structure slightly to the right of the front of the ship, and the 3 fire exits are at 3 other structures near the edges of the map. One is to the left of the ship, another to the back left, and the last to the back right.
+* General Summary: Originally more of a joke moon, Asteroid-14 is notable for its very high spawn chance of Bees indoors and outdoors, as well as a high number of insect-like enemies and Butlers. The only other notable outdoor enemy is Lootbugs, which will steal hives causing the Bees to roam aggressively. The moon is naturally very dangerous due to the unpredictability of the Bees and Butlers, but makes the moon very profitable when taken advantage of properly. The large outside size and 3 Fire Exits makes the Cruiser surprisingly suitable for this moon, and the large size also means its easier to "ignore" roaming bees.
+![image](https://github.com/user-attachments/assets/a2842e28-7ddb-4229-828e-ad04e49821b0)
+![image](https://github.com/user-attachments/assets/c9c7522d-614c-49fa-a967-3f7a5859613e)
+</details>
+
+<details>
+<summary><del>Quasara</del> (Removed due to Filesize, and a free-cruiser moon being too niche and never visited)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1208890300&format=image" width="480">
+
+* Name: Quasara (Modded)
+* Price: Free
+* Difficulty: B*
+* Item Count: 24-28
+* Outside Scrap: 0-3 Metal & Wooden Crates
+* Interior Size: x1.6
+* Outside Description: A very large barren wasteland island, mostly designed with the Cruiser in mind. Overall, the island can be simplified by thinking of it as a stretched donut shape, with the Ship in the bottom right corner, Main in the bottom left, 1 Fire Exit in the top left, and another top right. The centre and outside of the ring is filled with lethal water. On top of this, the bottom left section where main is can only be reached from the top / right via a dodgy bridge, making the cruiser unlikely fit to visit it. Instead, the cruiser is best used to reach the fire exits at the top of the map. Directly at the top there is also 2 Warehouses where loot can spawn inside. 
+* General Summary: Without a cruiser, the moon is best ignored, as the long trip to main or fire exits is hardly worth it. Its possible to walk, but the long trips will make 2-handed items a pain and makes the furthest fire exit basically useless. Some time can be saved by using a smart extension ladder placement to get to Fire exit quickly. Jimothys that spawn can also be ridden, and have been seen going up the hill to the nearest Fire Exit. With a cruiser however, players can be "dropped off" at the fire exits and walk to main, and then have the cruiser come around doing a pickup later, along with collecting crates and warehouse loot. Outside enemies can be a mix of all types, but the large size and cruiser use can make them easy to avoid. Inside enemies however get a little scary, with an abnormally high amount of stronger enemies like Coilheads being more present, at the trade-off of more loot than other moons.
+
+![image](https://github.com/user-attachments/assets/9adc0785-8222-4094-9ac6-26f7e2a1cf70)
 
 </details>
