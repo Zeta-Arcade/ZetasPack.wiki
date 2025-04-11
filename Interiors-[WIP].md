@@ -294,29 +294,11 @@ Interiors that introduce their own unique gimmicks, sometimes optional and other
 
 <details>
 
-<summary>Fortress of Flesh</summary>
+<summary><del>Mausoleum</del> (Removed)</summary>
 
-* Name(s): Fortress of Flesh, Halls of Flesh, Flesh, Castellum Carnis, Blood, Body
-* Mod: Castellum Carnis
-* Most Common Moons: Hyve (50%), Gorgonzola (25%), StarlancerZero (20%), Sorrow (12%)
-* Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
-* Strategy/Summary: 
-![4imageHallsOfFlesh](https://github.com/user-attachments/assets/49e7182f-556b-447e-975a-c022ec38118e)
-
-</details>
-
-<details>
-
-<summary>Liminal Pools</summary>
-
-* Name(s): Liminal Pool, Green Pool
-* Mod: LiminalPools
-* Most Common Moons: March (43%), Aquatis (33%)
+* Name(s): Mausoleum, Dungeon, Church, Crypt
+* Mod: Melanie Interiors MelanieMelicious
+* Most Common Moons: N/A
 * Generation Shape: 
 * Loot Distribution: 
 * Lighting: 
@@ -344,13 +326,32 @@ Interiors that introduce their own unique gimmicks, sometimes optional and other
 
 </details>
 
+
 <details>
 
-<summary><del>Mausoleum</del> (Removed)</summary>
+<summary>Fortress of Flesh</summary>
 
-* Name(s): Mausoleum, Dungeon, Church, Crypt
-* Mod: Melanie Interiors MelanieMelicious
-* Most Common Moons: N/A
+* Name(s): Fortress of Flesh, Halls of Flesh, Flesh, Castellum Carnis, Blood, Body
+* Mod: Castellum Carnis
+* Most Common Moons: Hyve (50%), Gorgonzola (25%), StarlancerZero (20%), Sorrow (12%)
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
+![4imageHallsOfFlesh](https://github.com/user-attachments/assets/49e7182f-556b-447e-975a-c022ec38118e)
+
+</details>
+
+<details>
+
+<summary>Liminal Pools</summary>
+
+* Name(s): Liminal Pool, Green Pool
+* Mod: LiminalPools
+* Most Common Moons: March (43%), Aquatis (33%)
 * Generation Shape: 
 * Loot Distribution: 
 * Lighting: 
