@@ -227,11 +227,11 @@ Interiors that are quite basic, even to the point of being less developed than v
 * Mod: Gothic Monastery Interior & ut99 interiors
 * Most Common Moons: Atlas Abyss (11%), Seichi (10%), Gloom (9%)
 * Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
+* Loot Distribution: Sparingly and random across the upper floor, but more concentrated in the basement
+* Lighting: Above average on the upper floor, but much darker than average in the basement
+* Appliances: Sliding Lockable Doors
 * Bonus Loot(?): None
-* Unique Gimmicks: 
+* Unique Gimmicks: At least 1 elevator will spawn connected to the basement
 * Strategy/Summary: 
 
 </details>
