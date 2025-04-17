@@ -112,7 +112,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Name: Solace (Modded)
 * Price: Free
 * Difficulty: D
-* Item Count: 12-15
+* Item Count: 14-17
 * Atmosphere: Breathable
 * Outside Hazards: 0-1 AC Units, 0-2 Beartrap Clusters
 * Outside Scrap: Occasional Beehives
@@ -192,7 +192,7 @@ A bit more tricky, not recommended for players who have barely played the game b
 * Name: Gorgonzola (Modded)
 * Price: Free
 * Difficulty: B-
-* Item Count: 12-17
+* Item Count: 8-16
 * Atmosphere: Thin Air
 * Outside Hazards: 0-1 AC Units, 0-6 Beartrap Clusters
 * Outside Scrap: Uncommon Beehives, 0-1 Metal & Wooden Crates
@@ -214,7 +214,7 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 * Name: Offense
 * Price: Free
 * Difficulty: A-
-* Item Count: 14-18
+* Item Count: 16-20
 * Atmosphere: Breathable
 * Outside Hazards: 0 AC Units, 0-6 Beartrap Clusters
 * Outside Scrap: 0-1 Metal & Wooden Crates
@@ -234,7 +234,7 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 * Name: Adamance
 * Price: Free
 * Difficulty: A
-* Item Count: 17-20
+* Item Count: 16-20
 * Atmosphere: Breathable
 * Outside Hazards: 0 AC Units, 0-5 Beartrap Clusters
 * Outside Scrap: Common Beehives, 0-1 Metal / Wooden Crates
@@ -279,7 +279,7 @@ Are worse than the intermediate moons, either because they are less profitable o
 * Name: Atlantica (Modded)
 * Price: 30
 * Difficulty: B*
-* Item Count: 17-20
+* Item Count: 18-20
 * Atmosphere: Breathable
 * Outside Hazards: 0-1 AC Units, 0-3 Beartrap Clusters
 * Outside Scrap: 0-1 Metal & Wooden Crates
@@ -299,7 +299,7 @@ Are worse than the intermediate moons, either because they are less profitable o
 * Name: Embrion
 * Price: 150
 * Difficulty: A
-* Item Count: 18-22
+* Item Count: 20-22
 * Atmosphere: Thin Air
 * Outside Hazards: 0-10 AC Units, 0-8 Beartrap Clusters
 * Outside Scrap: 0-2 Metal Crates, 0-4 Wooden Crates
@@ -398,7 +398,7 @@ Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most
 * Name: Scallg (Modded)
 * Price: 350
 * Difficulty: A*
-* Item Count: 26-30
+* Item Count: 30-36
 * Atmosphere: Breathable
 * Outside Hazards: 0-10 AC Units, 0-10 Beartrap Clusters
 * Outside Scrap: 0-4 Metal Crates, 0-3 Wooden Crates
@@ -456,7 +456,7 @@ Not much to say, they are in-between intermediate and premium. They generally of
 * Name: Sanguine (Modded)
 * Price: 500
 * Difficulty: A+
-* Item Count: 19-24
+* Item Count: 14-19
 * Atmosphere: Breathable
 * Outside Hazards: 0-1 AC Units, 0-6 Beartrap Clusters
 * Outside Scrap: 0-2 Metal & Wooden Crates
@@ -499,7 +499,7 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 * Name: Rend
 * Price: 750
 * Difficulty: A
-* Item Count: 18-26
+* Item Count: 23-28
 * Atmosphere: Thin Air
 * Outside Hazards: 0 AC Units, 0-2 Beartrap Clusters
 * Outside Scrap: 0-2 Metal Crates
@@ -539,7 +539,7 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 * Name: Pinnacle (Modded)
 * Price: 800
 * Difficulty: A*
-* Item Count: 36-40
+* Item Count: 40-44
 * Atmosphere: Thin Air
 * Outside Hazards: 0-1 AC Units, 0-8 Beartrap Clusters
 * Outside Scrap: 0-2 Metal Crates, 0-1 Wooden Crates
@@ -558,7 +558,7 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 * Name: Titan
 * Price: 900
 * Difficulty: A
-* Item Count: 23-40
+* Item Count: 28-40
 * Atmosphere: Thin Air
 * Outside Hazards: 0 AC Units, 0 Beartrap Clusters
 * Outside Scrap: None
@@ -647,7 +647,7 @@ The ideal final stage of moons to visit, essential for hitting much higher quota
 * Name: Auralis (Modded)
 * Price: 1200
 * Difficulty: S
-* Item Count: 29-42
+* Item Count: 35-45
 * Atmosphere: Thin Air
 * Outside Hazards: 0-1 AC Units, 0-10 Beartrap Clusters
 * Outside Scrap: 0-2 Metal & Wooden Crates
@@ -665,7 +665,7 @@ The ideal final stage of moons to visit, essential for hitting much higher quota
 * Name: Gloom (Modded)
 * Price: 1500
 * Difficulty: S++
-* Item Count: 35-40
+* Item Count: 40-45
 * Atmosphere: Breathable
 * Outside Hazards: 0 AC Units, 0-2 Beartrap Clusters
 * Outside Scrap: 0-3 Metal Crates
