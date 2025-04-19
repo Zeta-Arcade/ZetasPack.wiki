@@ -351,7 +351,7 @@ There are too many combined weathers to detail the strategy, counterplay and odd
 * Eclipsed + Rainy = +42.5%
 * Eclipsed + Snowfall = +55%
 * Eclipsed Flare (Eclipsed + Solar Flare) = +50%
-* Foggy + Blackout = +45%
+* Foggy + Blackout = +70%
 * Foggy + Eclipsed = +50%
 * Foggy + Flooded = +40%
 * Foggy + Rainy = +30%
