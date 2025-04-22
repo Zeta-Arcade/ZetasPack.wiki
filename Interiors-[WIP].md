@@ -105,10 +105,10 @@ Interiors that (subjectively) feel close to that of vanilla, often lacking any k
 * Generation Shape: A claustrophobic, blocky web of doorways and generally short corridors, often looping in on each other and tightly packed together. Staircase rooms bridge multiple floors together. Death pit elevator shafts can be found as well as rarer more open rooms
 * Loot Distribution: Pretty evenly spread across the corridors, with some concentrated in the loot rooms or at the end of paths
 * Lighting: Above average, most sections are well lit
-* Appliances: Lockable Doors, Valves, Breaker Boxes
+* Appliances: Lockable Doors, Valves, Breaker Boxes, Elevator Shaft
 * Bonus Loot(?): Apparatus
 * Unique Gimmicks: A metal shutter at main
-* Strategy/Summary: Depending on the generation, the shutter at main can be used to trap a creature inside. The tight claustrophobic layout makes it hard to tell where enemies or traps are from audio alone. Depending on size, looting can be tricky due to the confusing layout and long paths. Spray paint is recommended, as well as lockpickers for the abundance of doors. Traps can be deadlier than normal if placed on a narrow path due to how tight the corridors are, with things like Spider Webs and Fans being practically unavoidable.
+* Strategy/Summary: Depending on the generation, the shutter at main can be used to trap a creature inside. The tight claustrophobic layout makes it hard to tell where enemies or traps are from audio alone. Depending on size, looting can be tricky due to the confusing layout and long paths. Spray paint is recommended, as well as lockpickers for the abundance of doors. Traps can be deadlier than normal if placed on a narrow path due to how tight the corridors are, with things like Spider Webs and Fans being practically unavoidable. The rarer Elevator shaft tiles with a ladder can have scrap at the top, but must be ascended quickly before the elevator falls down and crushes the player.
 ![4imageStorehouse](https://github.com/user-attachments/assets/2e99eefd-a9a3-48b1-a275-d48a0ce79d14)
 
 </details>
