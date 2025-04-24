@@ -232,7 +232,7 @@ Interiors that are quite basic, even to the point of being less developed than v
 * Appliances: Sliding Lockable Doors
 * Bonus Loot(?): None
 * Unique Gimmicks: At least 1 elevator will spawn connected to the basement
-* Strategy/Summary: 
+* Strategy/Summary: ???
 
 </details>
 
@@ -243,13 +243,13 @@ Interiors that are quite basic, even to the point of being less developed than v
 * Name(s): Tomb, Egypt/Egyptian, Desert Temple, Fire Temple
 * Mod: Tomb
 * Most Common Moons: Arcadia (36%), Atlas Abyss (11%), Seichi (10%), Assurance (9%)
-* Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
-* Strategy/Summary: 
+* Generation Shape: ???
+* Loot Distribution: ???
+* Lighting: ???
+* Appliances: ???
+* Bonus Loot(?): ???
+* Unique Gimmicks: ???
+* Strategy/Summary: ???
 ![4imageTomb](https://github.com/user-attachments/assets/9eeb1108-8f81-435d-84f7-7ed18d292d70)
 
 
@@ -262,13 +262,13 @@ Interiors that are quite basic, even to the point of being less developed than v
 * Name(s): CabIn, Cabin, Wooden House, Lodge
 * Mod: CabIn
 * Most Common Moons: Solace (13%), Atlas Abyss (11%), Seichi (10%), Gloom (9%)
-* Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
-* Strategy/Summary: 
+* Generation Shape: ???
+* Loot Distribution: ???
+* Lighting: ???
+* Appliances: ???
+* Bonus Loot(?): ???
+* Unique Gimmicks: ???
+* Strategy/Summary: ???
 
 </details>
 
@@ -282,13 +282,13 @@ Interiors that introduce their own unique gimmicks, sometimes optional and other
 * Name(s): Sewer
 * Mod: Scoopys Variety Mod
 * Most Common Moon: N/A
-* Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
-* Strategy/Summary: 
+* Generation Shape: ???
+* Loot Distribution: ???
+* Lighting: ???
+* Appliances: ???
+* Bonus Loot(?): ???
+* Unique Gimmicks: ???
+* Strategy/Summary: ???
 
 </details>
 
@@ -299,13 +299,13 @@ Interiors that introduce their own unique gimmicks, sometimes optional and other
 * Name(s): Mausoleum, Dungeon, Church, Crypt
 * Mod: Melanie Interiors MelanieMelicious
 * Most Common Moons: N/A
-* Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
-* Strategy/Summary: 
+* Generation Shape: ???
+* Loot Distribution: ???
+* Lighting: ???
+* Appliances: ???
+* Bonus Loot(?): ???
+* Unique Gimmicks: ???
+* Strategy/Summary: ???
 
 </details>
 
@@ -316,13 +316,13 @@ Interiors that introduce their own unique gimmicks, sometimes optional and other
 * Name(s): Museum
 * Mod: Melanie Interiors MelanieMelicious
 * Most Common Moons: Pinnacle (42%), Solace (13%), Seichi (10%)
-* Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
-* Strategy/Summary: 
+* Generation Shape: ???
+* Loot Distribution: ???
+* Lighting: ???
+* Appliances: ???
+* Bonus Loot(?): ???
+* Unique Gimmicks: ???
+* Strategy/Summary: ???
 
 </details>
 
@@ -334,13 +334,13 @@ Interiors that introduce their own unique gimmicks, sometimes optional and other
 * Name(s): Fortress of Flesh, Halls of Flesh, Flesh, Castellum Carnis, Blood, Body
 * Mod: Castellum Carnis
 * Most Common Moons: Hyve (50%), Gorgonzola (25%), StarlancerZero (20%), Sorrow (12%)
-* Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
-* Strategy/Summary: 
+* Generation Shape: ???
+* Loot Distribution: ???
+* Lighting: ???
+* Appliances: ???
+* Bonus Loot(?): ???
+* Unique Gimmicks: ???
+* Strategy/Summary: ???
 ![4imageHallsOfFlesh](https://github.com/user-attachments/assets/49e7182f-556b-447e-975a-c022ec38118e)
 
 </details>
@@ -352,13 +352,13 @@ Interiors that introduce their own unique gimmicks, sometimes optional and other
 * Name(s): Liminal Pool, Green Pool
 * Mod: LiminalPools
 * Most Common Moons: March (43%), Aquatis (33%)
-* Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
-* Strategy/Summary: 
+* Generation Shape: ???
+* Loot Distribution: ???
+* Lighting: ???
+* Appliances: ???
+* Bonus Loot(?): ???
+* Unique Gimmicks: ???
+* Strategy/Summary: ???
 
 </details>
 
@@ -369,13 +369,13 @@ Interiors that introduce their own unique gimmicks, sometimes optional and other
 * Name(s): Slaughterhouse
 * Mod: Slaughterhouse
 * Most Common Moons: Adamance (39%), Gorgonzola (25%), Asteroid13 / Bozoros (18%)
-* Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
-* Strategy/Summary: 
+* Generation Shape: ???
+* Loot Distribution: ???
+* Lighting: ???
+* Appliances: ???
+* Bonus Loot(?): ???
+* Unique Gimmicks: ???
+* Strategy/Summary: ???
 ![4imageSlaughterhouse](https://github.com/user-attachments/assets/c4ddc00b-bd65-4a88-9b1c-95e75ad32b4b)
 
 </details>
@@ -387,13 +387,13 @@ Interiors that introduce their own unique gimmicks, sometimes optional and other
 * Name(s): Office, Elevator
 * Mod: LC Office
 * Most Common Moons: Artifice (29%), Hyve (25%), Scallg (24%), IKEA (20%)
-* Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
-* Strategy/Summary: 
+* Generation Shape: ???
+* Loot Distribution: ???
+* Lighting: ???
+* Appliances: ???
+* Bonus Loot(?): ???
+* Unique Gimmicks: ???
+* Strategy/Summary: ???
 
 </details>
 
@@ -404,13 +404,13 @@ Interiors that introduce their own unique gimmicks, sometimes optional and other
 * Name(s): SDM Foyer, SDM (Normal), Scarlet Devil Mansion, Touhou Interior
 * Mod: ScarletDevilMansion
 * Most Common Moons: Sanguine (50%), Auralis (25%), Rend (21%), Pinnacle (15%)
-* Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
-* Strategy/Summary: 
+* Generation Shape: ???
+* Loot Distribution: ???
+* Lighting: ???
+* Appliances: ???
+* Bonus Loot(?): ???
+* Unique Gimmicks: ???
+* Strategy/Summary: ???
 
 </details>
 
@@ -421,13 +421,13 @@ Interiors that introduce their own unique gimmicks, sometimes optional and other
 * Name(s): SDM Basement, Basement, SDM (Basement), Scarlet Devil Mansion, Touhou Basement
 * Mod: ScarletDevilMansion
 * Most Common Moons: Sanguine (50%), Dine (30%), Auralis (25%), Pinnacle (15%)
-* Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
-* Strategy/Summary: 
+* Generation Shape: ???
+* Loot Distribution: ???
+* Lighting: ???
+* Appliances: ???
+* Bonus Loot(?): ???
+* Unique Gimmicks: ???
+* Strategy/Summary: ???
 
 </details>
 
@@ -441,13 +441,13 @@ Same class as Gimmicky Interiors, just that they are all made by 1 mod author, W
 * Name(s): Atlantean Citadel, Atlantis, Atlantica (mixup with the moon), Citadel
 * Mod: WesleysInteriors
 * Most Common Moons: Atlantica (50%), Adamance (39%), Aquatis (33%)
-* Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
-* Strategy/Summary: 
+* Generation Shape: ???
+* Loot Distribution: ???
+* Lighting: ???
+* Appliances: ???
+* Bonus Loot(?): ???
+* Unique Gimmicks: ???
+* Strategy/Summary: ???
 
 </details>
 
@@ -458,13 +458,13 @@ Same class as Gimmicky Interiors, just that they are all made by 1 mod author, W
 * Name(s): Rubber Rooms, Insane Asylum, Spooky place
 * Mod: WesleysInteriors
 * Most Common Moons: StarlancerZero / IKEA (20%), Asteroid13 / Bozoros (18%), Gloom (9%)
-* Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
-* Strategy/Summary: 
+* Generation Shape: ???
+* Loot Distribution: ???
+* Lighting: ???
+* Appliances: ???
+* Bonus Loot(?): ???
+* Unique Gimmicks: ???
+* Strategy/Summary: ???
 
 </details>
 
@@ -475,13 +475,13 @@ Same class as Gimmicky Interiors, just that they are all made by 1 mod author, W
 * Name(s): Toy Store, Nutcracker Interior, Cake Interior
 * Mod: WesleysInteriors
 * Most Common Moons: Dine (42%), Solace (27%), Seichi (10%)
-* Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
-* Strategy/Summary: 
+* Generation Shape: ???
+* Loot Distribution: ???
+* Lighting: ???
+* Appliances: ???
+* Bonus Loot(?): ???
+* Unique Gimmicks: ???
+* Strategy/Summary: ???
 ![4imagetoystore](https://github.com/user-attachments/assets/936753e4-e018-472d-89cf-6544a61ebecb)
 
 </details>
@@ -493,13 +493,13 @@ Same class as Gimmicky Interiors, just that they are all made by 1 mod author, W
 * Name(s): Art Gallery, Gallery, Art Museum, Museum
 * Mod: WesleysInteriors
 * Most Common Moons: Atlas Abyss (44%), Artifice (23%), Seichi (10%)
-* Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
-* Strategy/Summary: 
+* Generation Shape: ???
+* Loot Distribution: ???
+* Lighting: ???
+* Appliances: ???
+* Bonus Loot(?): ???
+* Unique Gimmicks: ???
+* Strategy/Summary: ???
 
 </details>
 
@@ -510,13 +510,13 @@ Same class as Gimmicky Interiors, just that they are all made by 1 mod author, W
 * Name(s): Grand Armoury, Armoury, Giant Factory / Facility / Warehouse
 * Mod: WesleysInteriors
 * Most Common Moons: ScallG (49%), Gorgonzola (25%), StarlancerZero (20%), Bozoros (18%)
-* Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
-* Strategy/Summary: 
+* Generation Shape: ???
+* Loot Distribution: ???
+* Lighting: ???
+* Appliances: ???
+* Bonus Loot(?): ???
+* Unique Gimmicks: ???
+* Strategy/Summary: ???
 
 </details>
 
@@ -530,13 +530,13 @@ Rare interiors that only occur on very specific moons or scenarios within our mo
 * Name(s): Circus Facility, Bozo Facility, Bozoros Facility, Clown Facility, Facility Reskin
 * Mod: Bozoros
 * Most Common Moons: Bozoros (36%), Embrion (5%), Titan (3%), SecretLabs (0.5%)
-* Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
-* Strategy/Summary: 
+* Generation Shape: ???
+* Loot Distribution: ???
+* Lighting: ???
+* Appliances: ???
+* Bonus Loot(?): ???
+* Unique Gimmicks: ???
+* Strategy/Summary: ???
 
 </details>
 
@@ -547,13 +547,13 @@ Rare interiors that only occur on very specific moons or scenarios within our mo
 * Name(s): SCP Foundation, SCP Facility, SCP
 * Mod: SCPFoundationDungeon
 * Most Common Moons: SecretLabs (87%), Triskelion (6%), Embrion / Artifice (5%) 
-* Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
-* Strategy/Summary: 
+* Generation Shape: ???
+* Loot Distribution: ???
+* Lighting: ???
+* Appliances: ???
+* Bonus Loot(?): ???
+* Unique Gimmicks: ???
+* Strategy/Summary: ???
 
 </details>
 
@@ -564,12 +564,12 @@ Rare interiors that only occur on very specific moons or scenarios within our mo
 * Name(s): Backrooms, Liminal Facility
 * Mod: Generic Interiors
 * Most Common Moons: StarlancerZero / IKEA (20%), Gloom (9%), Titan / Valunarion / Assurance (3%), 
-* Generation Shape: 
+* Generation Shape: A bare, flat rendition of the backrooms, with random blocky maze wall sections being the only thing breaking up the repetitive appearance and layout. Main entrance is suspended above the interior with a false floor that the player falls through after wandering too much, with it mirroring the appearance of either the Facility or Mansion.
 * Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
-* Strategy/Summary: 
+* Lighting: ???
+* Appliances: Lockable Doors, Smoke Detectors
+* Bonus Loot(?): None
+* Unique Gimmicks: Main entrance is one-way, Fire Exit produces a white light and wind blowing noise. The Smoke Detectors don't go off, but their beeping can make Maneaters cry.
+* Strategy/Summary: ???
 
 </details>
