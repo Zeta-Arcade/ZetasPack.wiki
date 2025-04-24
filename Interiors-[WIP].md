@@ -564,12 +564,12 @@ Rare interiors that only occur on very specific moons or scenarios within our mo
 * Name(s): Backrooms, Liminal Facility
 * Mod: Generic Interiors
 * Most Common Moons: StarlancerZero / IKEA (20%), Gloom (9%), Titan / Valunarion / Assurance (3%), 
-* Generation Shape: A bare, flat rendition of the backrooms, with random blocky maze wall sections being the only thing breaking up the repetitive appearance and layout. Main entrance is suspended above the interior with a false floor that the player falls through after wandering too much, with it mirroring the appearance of either the Facility or Mansion.
-* Loot Distribution: 
-* Lighting: ???
+* Generation Shape: A bare, flat rendition of the backrooms, with random blocky maze wall sections being the only thing breaking up the repetitive appearance and layout. Main entrance is suspended above the interior with a false floor that the player falls through after wandering too much, with it mirroring the appearance of either the Facility or Mansion. There are sometimes gridded sections with Death-pits.
+* Loot Distribution: An even random spread across the Backrooms, slightly more common at dead end type areas. There are rare "loot" rooms with a single locked door that tend to have an item inside them.
+* Lighting: Very well lit across most areas in the Backrooms. The fake entrance area is very dark, which is usually how you can tell its a Backrooms.
 * Appliances: Lockable Doors, Smoke Detectors
 * Bonus Loot(?): None
 * Unique Gimmicks: Main entrance is one-way, Fire Exit produces a white light and wind blowing noise. The Smoke Detectors don't go off, but their beeping can make Maneaters cry.
-* Strategy/Summary: ???
+* Strategy/Summary: The Backrooms is a rare disruptive interior, that works by fooling players into thinking it is the Facility/Mansion and then getting them lost. As Main Entrance is one-way, loot must instead be dropped at the Fire Exit(s), so that should be the first thing players try to locate upon falling in. If a player manages to enter the interior first through a Fire Exit, or they come into main and realise it looks off, they can alert the rest of their team that it is a Backrooms before they are fooled. Once the Fire Exit is located and people are aware its a Backrooms, the strategy then just becomes locating items as normal. The interior can be very confusing and easy to get lost in making spray paint useful, but is generally well-lit. Since there are no levels, any sound of an enemy or hazard should be taken seriously as they are very likely to be in your immediate vicinity. 
 
 </details>
