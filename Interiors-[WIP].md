@@ -530,13 +530,13 @@ Rare interiors that only occur on very specific moons or scenarios within our mo
 * Name(s): Circus Facility, Bozo Facility, Bozoros Facility, Clown Facility, Facility Reskin
 * Mod: Bozoros
 * Most Common Moons: Bozoros (36%), Embrion (5%), Titan (3%), SecretLabs (0.5%)
-* Generation Shape: ???
-* Loot Distribution: ???
-* Lighting: ???
-* Appliances: ???
-* Bonus Loot(?): ???
-* Unique Gimmicks: ???
-* Strategy/Summary: ???
+* Generation Shape: Same as the Facility, just without the largest rooms and a few unique tiles
+* Loot Distribution: Same as the Facility
+* Lighting: Well-lit compared to the Facility with more pink-coloured lighting and better lit walls
+* Appliances: Lockable Doors, Security Doors, Valves, Breaker Boxes
+* Bonus Loot(?): Apparatus
+* Unique Gimmicks: Some unique tiles, including one with a twisty hallway, altering the gravity and rotation of players that go through it
+* Strategy/Summary: As its mostly a reskin of the Facility, the strategy is basically identical to it. The lack of a larger room tile naturally means the normal corridors are more common, making security doors more common, making it easier to trap enemies on this interior compared to the normal Facility.
 
 </details>
 
