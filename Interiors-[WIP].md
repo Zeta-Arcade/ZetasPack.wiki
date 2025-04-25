@@ -547,13 +547,13 @@ Rare interiors that only occur on very specific moons or scenarios within our mo
 * Name(s): SCP Foundation, SCP Facility, SCP
 * Mod: SCPFoundationDungeon
 * Most Common Moons: SecretLabs (87%), Triskelion (6%), Embrion / Artifice (5%) 
-* Generation Shape: ???
-* Loot Distribution: ???
-* Lighting: ???
-* Appliances: ???
-* Bonus Loot(?): ???
-* Unique Gimmicks: ???
-* Strategy/Summary: ???
+* Generation Shape: The interior is split into 2 sections, Light and Heavy Containment. Light Containment always spawns at the Main Entrance, whereas Heavy Containment is elsewhere in the Facility, often by the Fire Exits. Light Containment has white walls and SCP-914, whereas Heavy Containment has dark walls and the Apparatus. Main Entrance is a very tall room, with the door at the bottom, stairs in front leading up to the rest of the interior, and balconies on each side for players to drop items down into Main from. It branches off into a grid of usually straight slightly narrow corridors without many props. Said corridors tend to be lined with small side rooms with loot, and rarer larger rooms usually at the ends of corridors. Heavy Containment is darker with slightly more tightly packed corridors, with an elevator found that leads to the Apparatus in there. The interior overall uses special sliding doors opened via interacting with a button on the side of each door.
+* Loot Distribution: Spread out across the corridors, and fairly common in the side Loot Rooms of Light Containment.
+* Lighting: Very well lit in both the Light Containment and Heavy Containment
+* Appliances: Sliding Doors, SCP-914
+* Bonus Loot(?): Apparatus
+* Unique Gimmicks: Apparatus is found down an Elevator in Heavy Containment, and SCP-914 in Light Containment can have items put into it and be interacted with to alter their value or change properties of them.
+* Strategy/Summary: There isn't much special strategy for the interior outside of clearing every single corridor and room you can find. The loot seems to be slightly more common in Light Containment due to the abundance of side loot rooms, but Heavy Containment seems to have a fair amount of items spread out across its corridors as well. Since Apparatus is at Heavy Containment, its often advantageous to look for it from Fire Exits, and instead use main for looting all of Light Containment. Apparatus can be very easy to take if using a Dice to teleport back, as no enemies can spawn down inside the Apparatus room. Items can be dropped off at main easily by dropping them off the Balcony, saving some time. Enemies are not possible to trap in the interior as there are no Security Doors or Lockable doors. 
 
 </details>
 
