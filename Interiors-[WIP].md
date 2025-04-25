@@ -226,13 +226,13 @@ Interiors that are quite basic, even to the point of being less developed than v
 * Name(s): Gothic Monastery, Gothic, Monastery, Church
 * Mod: Gothic Monastery Interior & ut99 interiors
 * Most Common Moons: Atlas Abyss (11%), Seichi (10%), Gloom (9%)
-* Generation Shape: 
+* Generation Shape: Split into 2 sections, the Upper Cathedral area and a lower basement area accessed via elevator. The upper area has lots of rectangular hallways, sliding doors and occasional stairs and slightly separated "floors" thanks to stair tiles. The basement has no doors, a few death pit tiles, and generally more claustrophobic tunnels. Multiple elevators can spawn, sometimes connecting multiple upper areas to a single basement.
 * Loot Distribution: Sparingly and random across the upper floor, but more concentrated in the basement
 * Lighting: Above average on the upper floor, but much darker than average in the basement
-* Appliances: Sliding Lockable Doors
+* Appliances: Sliding Lockable Doors, Elevator
 * Bonus Loot(?): None
-* Unique Gimmicks: At least 1 elevator will spawn connected to the basement
-* Strategy/Summary: ???
+* Unique Gimmicks: At least 1 elevator will spawn connected to the basement. The open ceiling areas may change in visuals depending on the outside weather, and wet moons will cause the basement to be flooded slightly.
+* Strategy/Summary: As most loot is concentrated in the basement, locating the elevator is the most important strategy for this interior. Sometimes, additional elevators from the basement can lead up into other parts of the interior that can't be accessed directly through the upper area, making it even more important to explore to get full access to the interior. Loot does still spawn a fair amount outside the Basement though, so its still worth exploring all of the upper areas as well. Items do not ride up with the elevator though, so they must be physically held when going up to bring them up. Enemies also seem to struggle to pathfind between the upper area and basement, causing them to be restricted to whichever area they spawn in, which means they can be played around more easily by just confining yourself to an area they can't access. If the basement is flooded due to weather or a wet moon, it will be harder to traverse as movement is impaired.
 
 </details>
 
