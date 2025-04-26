@@ -369,13 +369,13 @@ Interiors that introduce their own unique gimmicks, sometimes optional and other
 * Name(s): Slaughterhouse
 * Mod: Slaughterhouse
 * Most Common Moons: Adamance (39%), Gorgonzola (25%), Asteroid13 / Bozoros (18%)
-* Generation Shape: ???
-* Loot Distribution: ???
-* Lighting: ???
-* Appliances: ???
-* Bonus Loot(?): ???
-* Unique Gimmicks: ???
-* Strategy/Summary: ???
+* Generation Shape: A large variety of different tiles mixed together. Main consists of one of the largest tiles with shutter doors to the side that can spawn scraps or traps. Leading ahead is a set of normal corridors, often with vents alongside them. Stable rooms can be found with lots of metal gate doors and poops inside them. The freezer rooms and large 2-story rooms often act as intersections between multiple paths. The vents spawning alongside the walls of all these rooms often lead to more rooms that may then branch of further.
+* Loot Distribution: An even spread between the corridors, with more concentrated in the loot rooms at the dead ends. The stable poop rooms are a concentration of loot due to the poops spawning scraps sometimes.
+* Lighting: A mix of much lighter areas such as the freezer rooms, paired with darker areas such as the vents and poop stable rooms, averaging out with a standard light level overall
+* Appliances: Lockable Doors (1-time use with Lockpickers), 
+* Bonus Loot(?): Apparatus, Meat Cube from the pig grinder room + potential loot from the extra enemy spawned, extra scraps spawned via the poops
+* Unique Gimmicks: Drownable bloody river in the Apparatus room, an enemy and meat cube scrap spawns from the pig grinder room when the pig is grinded, poops found in the stable areas commonly spawn scraps when looted, sliding metal shutters may come down killing entities underneath and block off parts of the interior which can be opened again, and the freezer rooms lock and open periodically. Vents are very common that connect do different areas, and usually enemies cannot pathfind into them. Due to a bug, Lockpickers are just 1-time use on the Lockable Doors here.
+* Strategy/Summary: The main strategy revolves around locating as many loot rooms (including the stable poop rooms), the apparatus, and the meat grinder room for as much as loot as possible. For this, its important to check every vent alongside the rooms as they often lead to more loot rooms. The sound from the Apparatus and grinder room can be used when near a wall to help locate the rooms and figure out how to access them via vents or other rooms. The shutters randomly coming down can be disruptive and its recommended to sprint under them to avoid getting crushed. They can then be opened again via a small switch to the side of them on each side. However, it may be advantageous to leave them shut if there is nothing left to loot on the other side and an enemy is contained in there. Intentionally causing a shutter to fall is tricky as it is random anytime someone goes under it. Similarly, it may be possible to bait an enemy into a freezer room to trap them for a bit, though they will inevitably escape as the doors open periodically. Enemies are much easier to fight in the corridors compared to the side rooms and freezer room, due to there being less props blocking vision and it being less claustrophobic. Vents can be used to avoid many enemies that cant fit inside, though traps can also spawn inside them making it very hard to navigate if this happens. Vents can be sprinted through, which helps explore them faster and avoid traps with quick reaction times.
 ![4imageSlaughterhouse](https://github.com/user-attachments/assets/c4ddc00b-bd65-4a88-9b1c-95e75ad32b4b)
 
 </details>
