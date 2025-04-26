@@ -349,16 +349,16 @@ Interiors that introduce their own unique gimmicks, sometimes optional and other
 
 <summary>Liminal Pools</summary>
 
-* Name(s): Liminal Pool, Green Pool
+* Name(s): Liminal Pool, Green Pool Rooms, White Pool Rooms
 * Mod: LiminalPools
 * Most Common Moons: March (43%), Aquatis (33%)
-* Generation Shape: ???
-* Loot Distribution: ???
-* Lighting: ???
-* Appliances: ???
-* Bonus Loot(?): ???
-* Unique Gimmicks: ???
-* Strategy/Summary: ???
+* Generation Shape: The interior mostly consists of slightly narrow straight pathways in simple right-angled turns without any height variations or different floors, with the walls of said corridors often being replaced with deep water death pits instead, creating a very grid-like layout. However these sections are sometimes interrupted with very tight narrow wall sections, small stair rooms flooded with water, a signature large room with lots of shallow water in it, smaller rooms with shallow water, and a rounded room with deep water in the middle. The large signature room always generates the same shape and rotation, but may or may not have doorways at the ends of it leading to more areas. The apparatus room is always a narrow bridge leading into a dark empty room filled with deep water, with the Apparatus glowing bright in the middle of it.
+* Loot Distribution: Pretty even across the corridors, with a bit more loot spawning at specific loot room-like tiles as well as the signature large flooded room in the side pockets of it.
+* Lighting: Very well lit across the interior generally, with the deeper pools of water being rather dark. The white tiles make things pop out even when the lights are out.
+* Appliances: Lockable Doors, Breaker Boxes, Slides
+* Bonus Loot(?): Apparatus
+* Unique Gimmicks: Areas with water slow down players, draining all their stamina and requiring the small stairs to escape when out of stamina. Some rooms contain very deep water in place of Death pits, acting as a slow death if someone falls in unless they get teleported out in time. The Red Slides found on top of a special spiral staircase tile teleport players to a random location when entered. Sometimes, Fire Exit may spawn inside of the large water room at an elevated position, making it one-way unless an Extension Ladder is brought.
+* Strategy/Summary: Outside of locating the Apparatus as normal, most strategy just revolves around exploring as much as possible due to the even loot distribution, with unique tiles being a higher priority due to their fairer chance of having items spawn in. The interior generally avoids looping in on itself, branching into more paths, meaning enemies tend to be more confined to whatever region they spawn in rather than being able to traverse far. Deep water should be treated the same as a Death pit, and even the shallow water can be dangerous as it disguises slimes well, makes traps and scraps harder to spot, and can make even the most simple enemies and traps such as Teslas and Loot Bugs far more deadly. Oxygen must be preserved for the deep water stair rooms, so that submerging in them doesn't kill the player. The teleporter slides can be used to escape being chased or to help explore more areas of the map. Apparatus tends to spawn as far from Main Entrance as possible, with the large water rooms almost always spawning somewhere in the middle of the path between Main and the Apparatus. The distance of Apparatus to Main naturally makes Fire Exits much better for locating the Apparatus.
 
 </details>
 
