@@ -316,13 +316,13 @@ Interiors that introduce their own unique gimmicks, sometimes optional and other
 * Name(s): Museum
 * Mod: Melanie Interiors MelanieMelicious
 * Most Common Moons: Pinnacle (42%), Solace (13%), Seichi (10%)
-* Generation Shape: ???
-* Loot Distribution: ???
-* Lighting: ???
-* Appliances: ???
-* Bonus Loot(?): ???
-* Unique Gimmicks: ???
-* Strategy/Summary: ???
+* Generation Shape: Main is made of a circular central room with branching paths on each of the 2 floor, ladders connecting the bottom floor to the second. From both floors, lots of corridors branch off with plenty of more open rectangular or square rooms connecting them, with stairs sometimes branching the interior into layers that loop in on each other.
+* Loot Distribution: Fairly random and even across the corridors, but slightly more concentrated in the dead ends and squared rooms. However, extra loot is found in the corridors due to the puzzles, and some of the larger round tiles contain Dinosaur bones which acts as additional scraps, so it really depends where they spawn too.
+* Lighting: Very well lit across the whole interior
+* Appliances: Sliding yellow metal bar doors, Puzzles contraptions
+* Bonus Loot(?): The Dinosaur skeleton that can be found in a large round room is made up of lots of little low-value scraps, and the puzzles can be completed to spawn additional scraps
+* Unique Gimmicks: The Dinosaur skeleton and puzzles make up the extra value from the interior. The Sliding yellow metal bar doors can be locked naturally, but cannot be locked via a lockpicker, preventing trapping enemies easily. The delay when opening them may also cause death in some situations.
+* Strategy/Summary: Besides bringing all the loot to the main big room and dropping them down into it to make it easier to loot, most strategy revolves around locating the puzzles / Dinosaur skeleton(s) and looting them as quick as possible before enemies spawn and make it more difficulty. The Dinosaur requires having a Cruiser to bring back the items effectively and more players to help carry each bone if it spawns far away from main. The Puzzles can be solved via making sure the top diagram's shape of light and dark matches with the bottom grid's layout of white and red squares (where the red squares represent what area needs to be darkened). Each tile when pressed will toggle it between light/dark, but will also toggle 1 or more other tiles. You can press each tile repeatedly to easily see what tiles it is connected to. From there, each other tile will be connected to the same one as earlier, as well as maybe more tiles. Sometimes the puzzle can be solved by just hitting every symbol it says in order at the top, though this seems to not always work. Instead, kind of like a Rubicks cube, the strategy revolves around changing the colour of each tile whilst trying to maintain the correct colour in the other tiles to match the image above. It is easy to get distracted by a puzzle and then killed by subsequent enemies nearby. Since enemies are not trappable in the interior and there is a lack of props to duke or cheese enemies with, the interior is harder than average for dealing with most enemies.
 
 </details>
 
@@ -334,13 +334,13 @@ Interiors that introduce their own unique gimmicks, sometimes optional and other
 * Name(s): Fortress of Flesh, Halls of Flesh, Flesh, Castellum Carnis, Blood, Body
 * Mod: Castellum Carnis
 * Most Common Moons: Hyve (50%), Gorgonzola (25%), StarlancerZero (20%), Sorrow (12%)
-* Generation Shape: ???
-* Loot Distribution: ???
-* Lighting: ???
-* Appliances: ???
-* Bonus Loot(?): ???
-* Unique Gimmicks: ???
-* Strategy/Summary: ???
+* Generation Shape: The interior is split into 3 parts: The main fleshy tunnels, loot rooms, and the Bone Cave. The fleshy tunnels make up the bulk of the interior are found from Main Entrance, with a mix of narrow corridors and rarer spiral staircase sections, small boney sections that have a path leading down to other levels, and larger ladder or more open areas. Loot rooms are either found at the end of the paths or bridge a connection between multiple fleshy areas, and consist of more visually distinct materials, such as looking like a "brain", set of membranes, a grassy area with acid pools etc. with unique lighting and sometimes a fog effect. The Bone Cave is a single section of the interior that concentrates most of the loot as well as the Apparatus, made of very narrow twisty tunnels and small vertical rooms with tendons connecting the floors. Death pits can be found connected to the Main fleshy area, but not in most Loot Rooms or in the Bone Cave. Fire Exits don't seem to spawn in the Bone Cave, but can spawn closer to it than main.
+* Loot Distribution: Loot is very sparse outside of Loot rooms and the Bone Cave, with the Apparatus seemingly always generating in the Bone Cave as well. Loot outside of the Bone Cave and Loot rooms may be found sometimes in the ladder rooms or on top of the weird rounded rooms with white thin bridges connecting up to the top of the central piece.
+* Lighting: Fairly dark in the main flesh area and Bone Cave, but quite well lit in the various unique tiles and loot rooms as well as Main Entrance. The Bone Cave itself is dark, but the white material still makes objects stand out easily nearby.
+* Appliances: Breaker Box
+* Bonus Loot(?): Apparatus, +6 extra scraps
+* Unique Gimmicks: Loot is concentrated inside the Bone Cave and Loot Rooms. Many different parts of the interior have unique sounds, aesthetics etc. to make them feel more distinct. The infected-looking loot rooms have blue-ish acid which quickly damages players inside. The aesthetic of some parts of the interior change once Apparatus is taken. Vents take the visual form of either metal contraptions inside the Bone Cave, or mouths in the fleshy areas.
+* Strategy/Summary: Much like the Mineshaft, the strategy focuses around locating the Bone Cave as soon as possible as that's where most scrap and the Apparatus is, although unlike a Mineshaft, the additional loot rooms found outside the Bone Cave can also be very profitable too. Enemies are generally easier to deal with in the Fleshy sections as the Bone Cave is really narrow, with clearing in the Loot Rooms being really open which helps with some enemies. In general traps are very oppressive, especially inside the Bone Cave. The lack of any doors or security doors does mean the full interior can be explored without much hinderances, but it also makes trapping enemies impossible. The shallow blood water should be scanned carefully as it can contain landmines or scraps that are easy to miss. The open fleshy rooms with white tendons connecting up to a higher area are notorious for players not realising scraps can spawn up there. Spray paint is highly recommended, as detours down any fleshy tunnel that don't lead to a loot room or the Bone Cave are a huge waste of a player's time, and so marking off dead routes is very important and helps with locating the Bone Cave as soon as possible. Fire Exits can be used to somewhat reliably spawn closer to the Bone Cave, and by extension the Apparatus.
 ![4imageHallsOfFlesh](https://github.com/user-attachments/assets/49e7182f-556b-447e-975a-c022ec38118e)
 
 </details>
