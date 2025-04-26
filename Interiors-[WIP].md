@@ -406,10 +406,10 @@ Interiors that introduce their own unique gimmicks, sometimes optional and other
 * Most Common Moons: Sanguine (50%), Auralis (25%), Rend (21%), Pinnacle (15%)
 * Generation Shape: ???
 * Loot Distribution: ???
-* Lighting: ???
-* Appliances: ???
-* Bonus Loot(?): ???
-* Unique Gimmicks: ???
+* Lighting: Slightly above average compared to most interiors
+* Appliances: Breakable/Lockable Doors
+* Bonus Loot(?): Paintings and special puzzle loot rooms can be found with additional scrap. When Paintings are taken, additional scraps may spawn in, as well as additional value from the enemy killed if possible. Extra Gifts spawn at main under the Christmas Trees.
+* Unique Gimmicks: Stealing the paintings results in the lights changing colour, the door to the painting being blocked by a barrier temporarily, and a random enemy spawning in before it opens again, along with extra scraps spawning nearby. Special Loot rooms can be found with a barrier already in placed preventing access to the very valuable items that spawn. The barrier can be lowered via a few methods, depending on what spawns adjacent: 1) A Painting (The painting must be taken), 2) a radio (The radio must be tuned to the right volume, frequency/channel etc. to open it, with the skulls above the door indicating how close it is), 3) a library (The 3 red books must be pushed) and 4) A time scribbled on the wall (The barrier will automatically lift once the time specified is reached). Dark Yukari-themed goo can be found in the pits of parkour sections, which have a chance to either kill or teleport players that fall in to a random location. Doors in the interior can be broken down with a shovel, or via enemies or other sources of damage hitting them repeatedly, including locked doors. Unlike many interiors, enemies can often pathfind easily on top of furniture to attack camping players.
 * Strategy/Summary: ???
 
 </details>
@@ -425,7 +425,7 @@ Interiors that introduce their own unique gimmicks, sometimes optional and other
 * Loot Distribution: ???
 * Lighting: ???
 * Appliances: ???
-* Bonus Loot(?): ???
+* Bonus Loot(?): Same as SDM Foyer, except main spawns a Gohei (special shovel skin that glows when enemies are nearby) instead of Gifts.
 * Unique Gimmicks: ???
 * Strategy/Summary: ???
 
