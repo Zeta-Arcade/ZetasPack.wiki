@@ -282,13 +282,13 @@ Interiors that introduce their own unique gimmicks, sometimes optional and other
 * Name(s): Sewer
 * Mod: Scoopys Variety Mod
 * Most Common Moon: N/A
-* Generation Shape: ???
-* Loot Distribution: ???
-* Lighting: ???
-* Appliances: ???
-* Bonus Loot(?): ???
-* Unique Gimmicks: ???
-* Strategy/Summary: ???
+* Generation Shape: The interior is split into 2 parts, the Main sewer "river" area, and the pipeworks tunnels and loot rooms. Main entrance is above the main area, which is accessed via either through the ladder or staircase (door to the staircase can be locked, staircase is required for 2-Handed items). The main area has very wide flat tunnels with lots of random props spread out across them, with the tunnels being very straight with 90 Degree turns and cross intersections, broken up by walls with 2 doors on them (often locked). Somewhere in here here there will be a tunnel in the side of the wall leading to the 2nd area, the pipeworks. The pipeworks area is made of dark, claushtrophobic tunnels, connected together via more open loot rooms and parkour rooms. Fire Exit tends to spawn somewhere in here, as well as most of the loot, including the keys needed to unlock the doors often found in the Main area.
+* Loot Distribution: Sparingly and randomly spread out in the main area and sewer pipe tunnels, but loot is more common in the rooms connected to the pipeworks areas, especially on top of the large boilers in the rounded rooms
+* Lighting: Very well lit in the main area, but very dark in the pipeworks areas
+* Appliances: Lockable Doors, Ladder up to main
+* Bonus Loot(?): None
+* Unique Gimmicks: The staircase at main is needed to carry 2-handed items out without Fire Exit, but the ladder can be used to enter/exit the interior faster.
+* Strategy/Summary: The odd generation of the interior makes locating the 2nd pipeworks area the highest priority, as it is where most of the loot tends to be, and if the Fire Exit is there then its easier to take items from since the ladder/staircase at main doesn't need to be played around. The main area has a bad habit of having lots of locked doors, and since most of the interior is actually the 2nd area, which can only be accessed via 1 tunnel from the main area (often BEHIND one of the locked doors), and keys can spawn mostly in the 2nd area, it creates lots of occasions where barely any loot can be found at main and there is no way to progress without bringing a lockpicker or additional keys. If Fire Exit is not an option or also spawns in the Main Area, bringing a lockpicker or key(s) is highly recommended to access the 2nd area with more loot. Enemies can be easier/harder to deal with in the interior due to the wide tunnels in the main area. For example, slimes are very easy to deal with, whereas Nutcrackers will be very oppressive. Same can apply to the spawn positions of the turrets and other traps. However, the 2nd pipeworks area is almost always bad for dealing with enemies and traps due to how claustrophobic and dark it is, further encouraging finding and looting it as soon as possible.
 
 </details>
 
@@ -299,13 +299,13 @@ Interiors that introduce their own unique gimmicks, sometimes optional and other
 * Name(s): Mausoleum, Dungeon, Church, Crypt
 * Mod: Melanie Interiors MelanieMelicious
 * Most Common Moons: N/A
-* Generation Shape: ???
-* Loot Distribution: ???
-* Lighting: ???
-* Appliances: ???
-* Bonus Loot(?): ???
-* Unique Gimmicks: ???
-* Strategy/Summary: ???
+* Generation Shape: A mix of very tall, long cathedral corridor sections, mixed in with more claushtrophobic underground dungeon type areas.
+* Loot Distribution: Pretty even across the whole interior, with a slight concentration down in the dungeon tunnel areas and catacomb loot rooms
+* Lighting: Darker than average, but consistent across the interior, with the upper area being much lighter
+* Appliances: Giant lockable doors in the upper area, openable coffins in place of lockers for loot, and some coffins acting as Vents
+* Bonus Loot(?): A large number of low-value 2-handed body scraps and low-value 1-handed bone scraps
+* Unique Gimmicks: The coffin "Vents" have a prompt of them warning you when an enemy is coming instead of the vent just visibly opening
+* Strategy/Summary: The upper area may be easier to deal with enemies due to not being as claushtrophobic as the lower dungeon areas. The abundance of low-value scraps makes the interior much easier to loot in a larger group or when using a Cruiser, but otherwise these scraps should mostly be avoided in favour of the actual loot that spawns in the map like normal.
 
 </details>
 
