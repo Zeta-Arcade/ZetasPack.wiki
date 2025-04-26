@@ -243,13 +243,13 @@ Interiors that are quite basic, even to the point of being less developed than v
 * Name(s): Tomb, Egypt/Egyptian, Desert Temple, Fire Temple
 * Mod: Tomb
 * Most Common Moons: Arcadia (36%), Atlas Abyss (11%), Seichi (10%), Assurance (9%)
-* Generation Shape: ???
-* Loot Distribution: ???
-* Lighting: ???
-* Appliances: ???
-* Bonus Loot(?): ???
-* Unique Gimmicks: ???
-* Strategy/Summary: ???
+* Generation Shape: A wide mostly-flat generation of straight rectangular halls and square intersection rooms, branching out widely without much height variation or looping. Apparatus tile is always one of these square intersection rooms. Stairs can be found uncommonly that create small height variations in the floors. Some halls are replaced with parkour sections either with instakill spikes or damage over time lava. Props spawn in the rectangular rooms but not in the halls much.
+* Loot Distribution: Pretty even across the floor, with slightly more loot spawning in the square intersection rooms or dead ends.
+* Lighting: Darker than average across the interior, but areas near the torches/lava are well lit.
+* Appliances: None
+* Bonus Loot(?): Apparatus
+* Unique Gimmicks: Spike Pit rooms that instakill, lava pits that kill over time, and torches that also damage when stood on.
+* Strategy/Summary: Due to the even loot distribution, its recommended to just explore every single passage possible. Apparatus Room being rectangular means it should be identified which of the 4 doorways from it actually leads to an exit before taking it. The flat non-looping generation means enemies and traps can be very oppressive, denying players passage through. This when paired with lethal parkour that doesn't affect enemies, no security doors or lockable doors either to trap enemies, makes enemies something that must be dealt with in order to loot effectively.
 ![4imageTomb](https://github.com/user-attachments/assets/9eeb1108-8f81-435d-84f7-7ed18d292d70)
 
 
@@ -262,13 +262,13 @@ Interiors that are quite basic, even to the point of being less developed than v
 * Name(s): CabIn, Cabin, Wooden House, Lodge
 * Mod: CabIn
 * Most Common Moons: Solace (13%), Atlas Abyss (11%), Seichi (10%), Gloom (9%)
-* Generation Shape: ???
-* Loot Distribution: ???
-* Lighting: ???
-* Appliances: ???
-* Bonus Loot(?): ???
-* Unique Gimmicks: ???
-* Strategy/Summary: ???
+* Generation Shape: Like the mansion, it has quite a few stair tiles connecting to long, flat and wide corridor sections with loot rooms in-between them. The corridors are much wider than Facility corridors like those in the Mansion. Some death pit rooms can be found in place of the shelf rooms.
+* Loot Distribution: Mostly concentrated in the various rooms such as the kitchens, shelf rooms and bathrooms, though some loot is also found in the corridors
+* Lighting: Above average in some rooms, but generally darker than average
+* Appliances: Lockable Doors
+* Bonus Loot(?): None
+* Unique Gimmicks: None
+* Strategy/Summary: There isn't much special strategy outside exploring as much as possible and locating the loot rooms. The abundance of lockable doors connecting to the various loot rooms and dead-ends creates lots of opportunities to trap enemies with a lockpicker. The variety of props found in the interior can be used to hide from and duke enemies, as well as the common rectangular-spiral staircase tiles by jumping down the middle when being chased up them.
 
 </details>
 
