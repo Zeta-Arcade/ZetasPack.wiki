@@ -511,9 +511,9 @@ Same class as Gimmicky Interiors, just that they are all made by 1 mod author, W
 * Mod: WesleysInteriors
 * Most Common Moons: ScallG (49%), Gorgonzola (25%), StarlancerZero (20%), Bozoros (18%)
 * Generation Shape: ???
-* Loot Distribution: ???
-* Lighting: ???
-* Appliances: ???
+* Loot Distribution: Very heavily concentrated inside the loot rooms often inside lockers, with scraps outside being extremely rare, only seen on flat tiles acting as small "outdoor" loot rooms or near the Apparatus. Loot is very rare on the floor of the interior outside of the Elevator tile.
+* Lighting: The floor area is poorly lit, but the platforms and loot rooms are generally very well lit, making flashlights only useful on the floor.
+* Appliances: Lockable Doors, Breaker Boxes, Flame Traps, Elevators, Power Switches, Charging Station, Fire Exit Shutters, Apparatus false floor
 * Bonus Loot(?): ???
 * Unique Gimmicks: ???
 * Strategy/Summary: ???
