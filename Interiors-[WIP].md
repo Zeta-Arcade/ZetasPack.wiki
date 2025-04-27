@@ -364,6 +364,22 @@ Interiors that introduce their own unique gimmicks, sometimes optional and other
 
 <details>
 
+<summary>Vehicle Hangar</summary>
+
+* Name(s): Vehicle Hangar, Hangar, Ship Factory, Small Armoury
+* Mod: Vehicle Hangar
+* Most Common Moons: ???
+* Generation Shape: A set of very wide, tall, open, rectangular rooms connected together either through equally tall passes or smaller tunnel sections. Each large room is usually filled with random assortments of Fans, shipping containers, replica ships, and other large objects. Some ships are suspended in the air, and may be accessed via the fans or large ladders. Ladders sometimes lead up to catwalks, and some pits can also be found usually with a fan in them to get out. Some areas have shutters in the walls that can be opened.
+* Lighting: Very well lit compared to most interiors, making flashlights not much use outside of going in the shutter rooms
+* Appliances: Ladders, Fans, Metal Shutters, Breaker Boxes, Valves
+* Bonus Loot(?): None
+* Unique Gimmicks: The unique fans that spawn here can be ridden on to ascend to higher areas
+* Strategy/Summary: This interior is very open like the Grand Armoury, which drastically makes most enemies either really easy (slimes) or much more deadly than normal (Turrets, Shy Guy etc.). However, it lacks the insane verticality and sheer size the Grand Armoury has, meaning the looting process is more familiar to that of other interiors. When looting, each storage container and other significant prop should be checked to see if items have spawned on it, as well as any metal shutters or pits that might have items inside. The Elevated areas could be good for camping out most enemies. 
+
+</details>
+
+<details>
+
 <summary>Slaughterhouse</summary>
 
 * Name(s): Slaughterhouse
