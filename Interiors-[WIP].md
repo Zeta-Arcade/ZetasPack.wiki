@@ -457,13 +457,13 @@ Same class as Gimmicky Interiors, just that they are all made by 1 mod author, W
 * Name(s): Atlantean Citadel, Atlantis, Atlantica (mixup with the moon), Citadel
 * Mod: WesleysInteriors
 * Most Common Moons: Atlantica (50%), Adamance (39%), Aquatis (33%)
-* Generation Shape: ???
-* Loot Distribution: ???
-* Lighting: ???
-* Appliances: ???
-* Bonus Loot(?): ???
-* Unique Gimmicks: ???
-* Strategy/Summary: ???
+* Generation Shape: It is made of 3 distinct sections: The Main hall, Caves, and Side halls. The Main hall is a tall hallway connected to Main Entrance, sometimes straight and sometimes with bends, made up of a bottom floor with a balcony on each side with stairs at the beginning, with both floors having doorways to the side. From there, Caves and the Side Halls are found connected to the Main hall. Caves act as connections between the Main Hall and the Side Halls, with tight passages that must be crouched through (though enemies can traverse them freely). The Side Halls make up the bulk of the interior, with sets of library rooms, spiral staircases leading to Ceiling Grates, and 2 Giant temple doors leading to the 2 Apparatus objects. This is where the Fire Exits almost always spawn.
+* Loot Distribution: Some scrap are found in the Main Hall, none in the cave tunnels themselves, but mostly the bulk of it is found in the Side Halls, especially inside the Chests that spawn there. Some scrap can also be found in the dead-end rooms found in the Cave.
+* Lighting: Above-average in the Side Halls, but quite dark in the Main Hall
+* Appliances: Ceiling Grates, Chests
+* Bonus Loot(?): Dungeon Keys, 2 Apparatus
+* Unique Gimmicks: Ceiling Grates can be pushed to create air pockets, mostly for use on the Atlantica Moon or when the Apparatus is taken. 2 Apparatus rooms spawn in the Side Halls, requiring a Dungeon Key (special scrap exclusive to this interior) to open, with a chance to flood the interior upon being taken. Chests can be found with loot inside in the Side Halls. During wet weather, water flows down through the skylights.
+* Strategy/Summary: Due to the heavy loot concentration, Apparatus rooms, better props to fight enemies around, Fire Exit locations and staircases to avoid flooding, the Side Halls are the main area players should be exploring, with the Main hall and caves just being used to reach them sooner, though some loot can be found in the cave dead-ends and Main hall too. Spray paint may be of use as the layout can be very confusing, especially in the caves and with Main having many dead-ends connected to it. Flashlights are also good for making exploring Main easier. Main itself can be very dangerous with Nutcrackers or Turrets due to extremely long sight-lines, with the Caves being deadly from most traps or enemies. If possible, it's a good idea to try to take both Apparatus' simultaneously in your team to ensure you can get out with both of them. The Apparatus rooms can be opened anytime with a Dungeon Key, which will keep them open permanently and not trigger meltdown/flooding until they are actually taken. The Spiral staircases in the Side Halls can be used to duke enemies easily.
 
 </details>
 
