@@ -471,7 +471,7 @@ Same class as Gimmicky Interiors, just that they are all made by 1 mod author, W
 
 <summary>Rubber Rooms</summary>
 
-* Name(s): Rubber Rooms, Insane Asylum, Spooky place
+* Name(s): Rubber Rooms, Insane Asylum, Spooky place, Mental Hospital
 * Mod: WesleysInteriors
 * Most Common Moons: StarlancerZero / IKEA (20%), Asteroid13 / Bozoros (18%), Gloom (9%)
 * Generation Shape: ???
@@ -479,7 +479,7 @@ Same class as Gimmicky Interiors, just that they are all made by 1 mod author, W
 * Lighting: Darker than average compared to most interiors
 * Appliances: Lockable Doors, Breaker Boxes, Valves
 * Bonus Loot(?): Apparatus
-* Unique Gimmicks: The hallway leading to the Apparatus is one-way, trapping players that go inside until they take the Apparatus, upon which instakill tendrils spawn and chase the player out of the Apparatus room. The instakill doors
+* Unique Gimmicks: The hallway leading to the Apparatus is one-way, trapping players that go inside until they take the Apparatus, upon which instakill tendrils spawn and chase the player out of the Apparatus room. The instakill doors have been disabled in our modpacks, along with the jumpscare event.
 * Strategy/Summary: ???
 
 </details>
