@@ -138,8 +138,8 @@ Interiors that (subjectively) feel close to that of vanilla, often lacking any k
 * Name(s): Tower
 * Mod: Generic Interiors
 * Most Common Moons: ???
-* Generation Shape: Generates as an empty elevator shaft with a staircase going up alongside it. Main is always 1 floor up from the base of the elevator, and fire exits generally generate near the top of the interior. The elevator doors to the empty shaft can sometimes generate blocked. No staircases connecting floors generate outside of the main staircase itself, keeping each floor as a flat set of branching corridors.
-* Loot Distribution: ???
+* Generation Shape: Generates as an empty elevator shaft with a staircase going up alongside it. Main is always 1 floor up from the base of the elevator, and fire exits generally generate near the top of the interior. The elevator doors to the empty shaft can sometimes generate blocked. No staircases connecting floors generate outside of the main staircase itself, keeping each floor as a flat set of branching corridors, occasionally broken up by kitchens and other small loot rooms.
+* Loot Distribution: Even across all floors, with a slightly higher concentration in the kitchens and other loot rooms
 * Lighting: Above average, most sections are well lit
 * Appliances: Lockable Doors, Valves, Breaker Boxes
 * Bonus Loot(?): None
