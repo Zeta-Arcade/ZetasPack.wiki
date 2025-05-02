@@ -474,13 +474,13 @@ Same class as Gimmicky Interiors, just that they are all made by 1 mod author, W
 * Name(s): Rubber Rooms, Insane Asylum, Spooky place, Mental Hospital
 * Mod: WesleysInteriors
 * Most Common Moons: StarlancerZero / IKEA (20%), Asteroid13 / Bozoros (18%), Gloom (9%)
-* Generation Shape: ???
-* Loot Distribution: ???
+* Generation Shape: Main starts as a theatre booth, branching off to the sides and behind the counter. Paths normally consist of a mix of blocky corridors broken up by library rooms and maze-like hospital rooms, and small sections of asylum themed confinement cells. However, there are separate pocket dimension parts of the interior accessed via smoky fog areas and fake Fire Exits.
+* Loot Distribution: Even across the various rooms and corridors, with items being rare inside the confinement cells, and some items being found inside the pocket dimension areas.
 * Lighting: Darker than average compared to most interiors
 * Appliances: Lockable Doors, Breaker Boxes, Valves
 * Bonus Loot(?): Apparatus
-* Unique Gimmicks: The hallway leading to the Apparatus is one-way, trapping players that go inside until they take the Apparatus, upon which instakill tendrils spawn and chase the player out of the Apparatus room. The instakill doors have been disabled in our modpacks, along with the jumpscare event.
-* Strategy/Summary: ???
+* Unique Gimmicks: Fake Fire Exits can be found, which teleport the player to a dangerous pocket dimension type area. Fog can be found which traps players in a maze like area or teleports them to a pocket dimension area. The hallway leading to the Apparatus is one-way, trapping players that go inside until they take the Apparatus, upon which instakill tendrils spawn and chase the player out of the Apparatus room. Minor jumpscares occur such as windows breaking and tables flipping in some rooms. The instakill doors have been disabled in our modpacks, along with the jumpscare event.
+* Strategy/Summary: The interior lacks any kind of special strategy as the gimmicks don't have much counterplay. The fake Fire Exit area can be entered as a gamble to try to earn "extra" loot, but at the risk of the player being killed. The Fake Fire exits can be played around via spray paint or making sure to leave items near the real exits. The maze sections in general should be avoided unless necessary for extra loot.
 
 </details>
 
