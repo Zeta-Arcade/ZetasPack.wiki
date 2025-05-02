@@ -509,13 +509,13 @@ Same class as Gimmicky Interiors, just that they are all made by 1 mod author, W
 * Name(s): Art Gallery, Gallery, Art Museum, Museum
 * Mod: WesleysInteriors
 * Most Common Moons: Atlas Abyss (44%), Artifice (23%), Seichi (10%)
-* Generation Shape: ???
-* Loot Distribution: ???
-* Lighting: ???
-* Appliances: ???
-* Bonus Loot(?): ???
-* Unique Gimmicks: ???
-* Strategy/Summary: ???
+* Generation Shape: The interior is broken into 3 floors/regions, that being the Gallery, Museum and Square Room areas, where the Elevator in the interior connects the 3 floors, with each floor usually having a different region to the others. Unlike other Elevator interiors though, the Elevator spawns at a random location, normally near a Fire Exit as opposed to near main entrance. Generally, Main generates in the Gallery area, which is a large open blocky area, normally filled with lots of Mysterious paintings and white pillars, usually with lots of space in the middle of the rooms. The Museum area meanwhile is more tight and linear, lined with statues and Glass Display Cases. Lastly, the Square Rooms have green tables in the middle, and are usually made of tightly packed together square rooms with several doors on each side, acting like a maze which usually connects to the Painting (Apparatus) room.
+* Loot Distribution: A fair and even spread across the floor, though with more loot concentrated inside the Glass Display Cases in the Museum section, though with plenty of loot also found in the Square rooms as well as randomly across the Gallery or on top of the white pillars in there.
+* Lighting: Generally above average, especially in the Square rooms and most of the Gallery area, though much darker than usual down in the Museum area.
+* Appliances: Lockable Doors, Breaker Boxes, Mysterious Paintings, Ceiling Lassos, Elevator, Glass Display Cases, Laser Alarm System
+* Bonus Loot(?): Painting (Apparatus)
+* Unique Gimmicks: An elevator can be found, that connects the 3 floors. Glass boxes can be found on the bottom floor, that when broken reveal scraps inside. The lasso tendrils may emerge from holes in the ceiling and instakill players that touch them. The various mysterious paintings found around the interior may have a picture of Lasso man appear inside them. When he is fully in the frame, going in front of the painting at all causing him to lunge outwards and kill players in a huge area in front of the painting (including through walls), before he then dissapears inside and the painting resets to normal. Lasso man appears to slowly cycle between all the paintings in the interior. A large painting can be found in a security room, that has multiple laser alarm systems. If the alarm is tripped, the painting will start to be shredded, but the painting can still be saved if the player grabs it quickly. It also seems to bug out and still be collectable after being shredded between hosts/clients sometimes. Once taken, it behaves like the Apparatus and triggers Meltdown.
+* Strategy/Summary: The Elevator grants access to all sections of the interior (namely the Museum where most items seem to be), so locating it and clearing a path to it should be as important (if not more) than locating the Apparatus on most interiors. Unlike other interiors with Elevators, it is usually near a Fire Exit instead of Main, so it might be a good idea to primarily loot from the Fire Exit to take advantage of it. Flashlights are very useful for spotting hanging lassos and mysterious paintings, or else these things can randomly instakill you if you don't notice them. Spray paint can help make looting the interior much faster as well as avoid danger more easily. Paintings can also be avoided by going behind them or quickly sprinting past them with enough stamina.
 
 </details>
 
