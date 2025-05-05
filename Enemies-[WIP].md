@@ -364,69 +364,6 @@
 
 <details>
 
-<summary>Butler</summary>
-
-* Name(s): Hoarding Bug
-* Mod: Vanilla
-* Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
-* Body Value: 
-* Damage: 
-* Behaviour: 
-* Most Common Moon(s):
-* Modpack Changes:
-* Strategy/Summary: 
-
-</details>
-
-<details>
-
-<summary>Maid</summary>
-
-* Name(s): Hoarding Bug
-* Mod: Vanilla
-* Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
-* Body Value: 
-* Damage: 
-* Behaviour: 
-* Most Common Moon(s):
-* Modpack Changes:
-* Strategy/Summary: 
-
-</details>
-
-<details>
-
-<summary>Ghost Knight</summary>
-
-* Name(s): Hoarding Bug
-* Mod: Vanilla
-* Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
-* Body Value: 
-* Damage: 
-* Behaviour: 
-* Most Common Moon(s):
-* Modpack Changes:
-* Strategy/Summary: 
-
-</details>
-
-<details>
-
 <summary>Coil-Head</summary>
 
 * Name(s): Hoarding Bug
@@ -490,6 +427,90 @@
 
 <details>
 
+<summary>Butler</summary>
+
+* Name(s): Hoarding Bug
+* Mod: Vanilla
+* Appearance: 
+* Power Level: 
+* Spawn Cap: 
+* Spawn No.: 
+* Spawn Curves: 
+* Health: 
+* Body Value: 
+* Damage: 
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Maid</summary>
+
+* Name(s): Hoarding Bug
+* Mod: Vanilla
+* Appearance: 
+* Power Level: 
+* Spawn Cap: 
+* Spawn No.: 
+* Spawn Curves: 
+* Health: 
+* Body Value: 
+* Damage: 
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Ghost Knight</summary>
+
+* Name(s): Hoarding Bug
+* Mod: Vanilla
+* Appearance: 
+* Power Level: 
+* Spawn Cap: 
+* Spawn No.: 
+* Spawn Curves: 
+* Health: 
+* Body Value: 
+* Damage: 
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Masked</summary>
+
+* Name(s): Hoarding Bug
+* Mod: Vanilla
+* Appearance: 
+* Power Level: 
+* Spawn Cap: 
+* Spawn No.: 
+* Spawn Curves: 
+* Health: 
+* Body Value: 
+* Damage: 
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
 <summary>Shy Guy (SCP 96)</summary>
 
 * Name(s): Hoarding Bug
@@ -512,27 +533,6 @@
 <details>
 
 <summary>Harp Ghost</summary>
-
-* Name(s): Hoarding Bug
-* Mod: Vanilla
-* Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
-* Body Value: 
-* Damage: 
-* Behaviour: 
-* Most Common Moon(s):
-* Modpack Changes:
-* Strategy/Summary: 
-
-</details>
-
-<details>
-
-<summary>Masked</summary>
 
 * Name(s): Hoarding Bug
 * Mod: Vanilla
@@ -618,133 +618,7 @@
 
 <details>
 
-<summary>Puppet</summary>
-
-* Name(s): Hoarding Bug
-* Mod: Vanilla
-* Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
-* Body Value: 
-* Damage: 
-* Behaviour: 
-* Most Common Moon(s):
-* Modpack Changes:
-* Strategy/Summary: 
-
-</details>
-
-<details>
-
-<summary>Country Roads Creature</summary>
-
-* Name(s): Hoarding Bug
-* Mod: Vanilla
-* Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
-* Body Value: 
-* Damage: 
-* Behaviour: 
-* Most Common Moon(s):
-* Modpack Changes:
-* Strategy/Summary: 
-
-</details>
-
-<details>
-
 <summary>Maneater</summary>
-
-* Name(s): Hoarding Bug
-* Mod: Vanilla
-* Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
-* Body Value: 
-* Damage: 
-* Behaviour: 
-* Most Common Moon(s):
-* Modpack Changes:
-* Strategy/Summary: 
-
-</details>
-
-<details>
-
-<summary>Mario</summary>
-
-* Name(s): Hoarding Bug
-* Mod: Vanilla
-* Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
-* Body Value: 
-* Damage: 
-* Behaviour: 
-* Most Common Moon(s):
-* Modpack Changes:
-* Strategy/Summary: 
-
-</details>
-
-<details>
-
-<summary>Oni</summary>
-
-* Name(s): Hoarding Bug
-* Mod: Vanilla
-* Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
-* Body Value: 
-* Damage: 
-* Behaviour: 
-* Most Common Moon(s):
-* Modpack Changes:
-* Strategy/Summary: 
-
-</details>
-
-<details>
-
-<summary>Duck</summary>
-
-* Name(s): Hoarding Bug
-* Mod: Vanilla
-* Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
-* Body Value: 
-* Damage: 
-* Behaviour: 
-* Most Common Moon(s):
-* Modpack Changes:
-* Strategy/Summary: 
-
-</details>
-
-<details>
-
-<summary>Ethereal Enforcer</summary>
 
 * Name(s): Hoarding Bug
 * Mod: Vanilla
@@ -828,6 +702,90 @@
 
 <details>
 
+<summary>Country Roads Creature</summary>
+
+* Name(s): Hoarding Bug
+* Mod: Vanilla
+* Appearance: 
+* Power Level: 
+* Spawn Cap: 
+* Spawn No.: 
+* Spawn Curves: 
+* Health: 
+* Body Value: 
+* Damage: 
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Duck</summary>
+
+* Name(s): Hoarding Bug
+* Mod: Vanilla
+* Appearance: 
+* Power Level: 
+* Spawn Cap: 
+* Spawn No.: 
+* Spawn Curves: 
+* Health: 
+* Body Value: 
+* Damage: 
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Ethereal Enforcer</summary>
+
+* Name(s): Hoarding Bug
+* Mod: Vanilla
+* Appearance: 
+* Power Level: 
+* Spawn Cap: 
+* Spawn No.: 
+* Spawn Curves: 
+* Health: 
+* Body Value: 
+* Damage: 
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Puppet</summary>
+
+* Name(s): Hoarding Bug
+* Mod: Vanilla
+* Appearance: 
+* Power Level: 
+* Spawn Cap: 
+* Spawn No.: 
+* Spawn Curves: 
+* Health: 
+* Body Value: 
+* Damage: 
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
 <summary>Slenderman</summary>
 
 * Name(s): Hoarding Bug
@@ -850,6 +808,48 @@
 <details>
 
 <summary>SCP 173</summary>
+
+* Name(s): Hoarding Bug
+* Mod: Vanilla
+* Appearance: 
+* Power Level: 
+* Spawn Cap: 
+* Spawn No.: 
+* Spawn Curves: 
+* Health: 
+* Body Value: 
+* Damage: 
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Oni</summary>
+
+* Name(s): Hoarding Bug
+* Mod: Vanilla
+* Appearance: 
+* Power Level: 
+* Spawn Cap: 
+* Spawn No.: 
+* Spawn Curves: 
+* Health: 
+* Body Value: 
+* Damage: 
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Mario</summary>
 
 * Name(s): Hoarding Bug
 * Mod: Vanilla
@@ -916,6 +916,48 @@
 
 <details>
 
+<summary>Tulip Snake</summary>
+
+* Name(s): Hoarding Bug
+* Mod: Vanilla
+* Appearance: 
+* Power Level: 
+* Spawn Cap: 
+* Spawn No.: 
+* Spawn Curves: 
+* Health: 
+* Body Value: 
+* Damage: 
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Horseshoot Crab</summary>
+
+* Name(s): Hoarding Bug
+* Mod: Vanilla
+* Appearance: 
+* Power Level: 
+* Spawn Cap: 
+* Spawn No.: 
+* Spawn Curves: 
+* Health: 
+* Body Value: 
+* Damage: 
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
 <summary>Peepers</summary>
 
 * Name(s): Hoarding Bug
@@ -958,27 +1000,6 @@
 
 <details>
 
-<summary>Tulip Snake</summary>
-
-* Name(s): Hoarding Bug
-* Mod: Vanilla
-* Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
-* Body Value: 
-* Damage: 
-* Behaviour: 
-* Most Common Moon(s):
-* Modpack Changes:
-* Strategy/Summary: 
-
-</details>
-
-<details>
-
 <summary>Nemo</summary>
 
 * Name(s): Hoarding Bug
@@ -1001,27 +1022,6 @@
 <details>
 
 <summary>Urchin</summary>
-
-* Name(s): Hoarding Bug
-* Mod: Vanilla
-* Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
-* Body Value: 
-* Damage: 
-* Behaviour: 
-* Most Common Moon(s):
-* Modpack Changes:
-* Strategy/Summary: 
-
-</details>
-
-<details>
-
-<summary>Horseshoot Crab</summary>
 
 * Name(s): Hoarding Bug
 * Mod: Vanilla
@@ -1086,48 +1086,6 @@
 
 <details>
 
-<summary>Ogopogo</summary>
-
-* Name(s): Hoarding Bug
-* Mod: Vanilla
-* Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
-* Body Value: 
-* Damage: 
-* Behaviour: 
-* Most Common Moon(s):
-* Modpack Changes:
-* Strategy/Summary: 
-
-</details>
-
-<details>
-
-<summary>Vermin</summary>
-
-* Name(s): Hoarding Bug
-* Mod: Vanilla
-* Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
-* Body Value: 
-* Damage: 
-* Behaviour: 
-* Most Common Moon(s):
-* Modpack Changes:
-* Strategy/Summary: 
-
-</details>
-
-<details>
-
 <summary>Baboon Hawk</summary>
 
 * Name(s): Hoarding Bug
@@ -1150,6 +1108,48 @@
 <details>
 
 <summary>Earth Leviathan</summary>
+
+* Name(s): Hoarding Bug
+* Mod: Vanilla
+* Appearance: 
+* Power Level: 
+* Spawn Cap: 
+* Spawn No.: 
+* Spawn Curves: 
+* Health: 
+* Body Value: 
+* Damage: 
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Ogopogo</summary>
+
+* Name(s): Hoarding Bug
+* Mod: Vanilla
+* Appearance: 
+* Power Level: 
+* Spawn Cap: 
+* Spawn No.: 
+* Spawn Curves: 
+* Health: 
+* Body Value: 
+* Damage: 
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Vermin</summary>
 
 * Name(s): Hoarding Bug
 * Mod: Vanilla
@@ -1214,7 +1214,7 @@
 
 <details>
 
-<summary>Forest Giant</summary>
+<summary>Eyeless Dog</summary>
 
 * Name(s): Hoarding Bug
 * Mod: Vanilla
@@ -1235,7 +1235,7 @@
 
 <details>
 
-<summary>Eyeless Dog</summary>
+<summary>Forest Giant</summary>
 
 * Name(s): Hoarding Bug
 * Mod: Vanilla
