@@ -1,7 +1,7 @@
 # Inside Enemies
 ???
 
-### Low-Threat Enemies
+## Low-Threat Enemies
 
 <details>
 
@@ -318,7 +318,7 @@
 
 </details>
 
-### Medium-Threat Enemies
+## Medium-Threat Enemies
 
 <details>
 
@@ -572,7 +572,7 @@
 
 </details>
 
-### High-Threat Enemies
+## High-Threat Enemies
 
 <details>
 
@@ -870,7 +870,7 @@
 
 # Outside Enemies
 
-### Low-Threat Enemies
+## Low-Threat Enemies
 
 <details>
 
@@ -1061,7 +1061,7 @@
 
 </details>
 
-### Medium-Threat Enemies
+## Medium-Threat Enemies
 
 <details>
 
@@ -1210,7 +1210,7 @@
 
 </details>
 
-### High-Threat Enemies
+## High-Threat Enemies
 
 <details>
 
