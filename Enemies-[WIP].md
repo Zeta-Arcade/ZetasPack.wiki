@@ -5,6 +5,27 @@
 
 <details>
 
+<summary>Snare Flea</summary>
+
+* Name(s): Hoarding Bug
+* Mod: Vanilla
+* Appearance: 
+* Power Level: 
+* Spawn Cap: 
+* Spawn No.: 
+* Spawn Curves: 
+* Health: 
+* Body Value: 
+* Damage: 
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
 <summary>Hoarding Bug</summary>
 
 * Name(s): Hoarding Bug
@@ -26,7 +47,112 @@
 
 <details>
 
+<summary>Hydrogere</summary>
+
+* Name(s): Hoarding Bug
+* Mod: Vanilla
+* Appearance: 
+* Power Level: 
+* Spawn Cap: 
+* Spawn No.: 
+* Spawn Curves: 
+* Health: 
+* Body Value: 
+* Damage: 
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Spore Lizard</summary>
+
+* Name(s): Hoarding Bug
+* Mod: Vanilla
+* Appearance: 
+* Power Level: 
+* Spawn Cap: 
+* Spawn No.: 
+* Spawn Curves: 
+* Health: 
+* Body Value: 
+* Damage: 
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Butler Bees</summary>
+
+* Name(s): Hoarding Bug
+* Mod: Vanilla
+* Appearance: 
+* Power Level: 
+* Spawn Cap: 
+* Spawn No.: 
+* Spawn Curves: 
+* Health: 
+* Body Value: 
+* Damage: 
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Boomba</summary>
+
+* Name(s): Hoarding Bug
+* Mod: Vanilla
+* Appearance: 
+* Power Level: 
+* Spawn Cap: 
+* Spawn No.: 
+* Spawn Curves: 
+* Health: 
+* Body Value: 
+* Damage: 
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
 <summary>Aloe</summary>
+
+* Name(s): Hoarding Bug
+* Mod: Vanilla
+* Appearance: 
+* Power Level: 
+* Spawn Cap: 
+* Spawn No.: 
+* Spawn Curves: 
+* Health: 
+* Body Value: 
+* Damage: 
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Prototax</summary>
 
 * Name(s): Hoarding Bug
 * Mod: Vanilla
@@ -89,7 +215,7 @@
 
 <details>
 
-<summary>Boomba</summary>
+<summary>Mantis Shrimp</summary>
 
 * Name(s): Hoarding Bug
 * Mod: Vanilla
@@ -110,7 +236,7 @@
 
 <details>
 
-<summary>Snare Flea</summary>
+<summary>Locker</summary>
 
 * Name(s): Hoarding Bug
 * Mod: Vanilla
@@ -152,48 +278,6 @@
 
 <details>
 
-<summary>Butler Bees</summary>
-
-* Name(s): Hoarding Bug
-* Mod: Vanilla
-* Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
-* Body Value: 
-* Damage: 
-* Behaviour: 
-* Most Common Moon(s):
-* Modpack Changes:
-* Strategy/Summary: 
-
-</details>
-
-<details>
-
-<summary>Prototax</summary>
-
-* Name(s): Hoarding Bug
-* Mod: Vanilla
-* Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
-* Body Value: 
-* Damage: 
-* Behaviour: 
-* Most Common Moon(s):
-* Modpack Changes:
-* Strategy/Summary: 
-
-</details>
-
-<details>
-
 <summary>Blue Lobster</summary>
 
 * Name(s): Hoarding Bug
@@ -215,91 +299,7 @@
 
 <details>
 
-<summary>Hydrogere</summary>
-
-* Name(s): Hoarding Bug
-* Mod: Vanilla
-* Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
-* Body Value: 
-* Damage: 
-* Behaviour: 
-* Most Common Moon(s):
-* Modpack Changes:
-* Strategy/Summary: 
-
-</details>
-
-<details>
-
-<summary>Lockers</summary>
-
-* Name(s): Hoarding Bug
-* Mod: Vanilla
-* Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
-* Body Value: 
-* Damage: 
-* Behaviour: 
-* Most Common Moon(s):
-* Modpack Changes:
-* Strategy/Summary: 
-
-</details>
-
-<details>
-
-<summary>Spore Lizard</summary>
-
-* Name(s): Hoarding Bug
-* Mod: Vanilla
-* Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
-* Body Value: 
-* Damage: 
-* Behaviour: 
-* Most Common Moon(s):
-* Modpack Changes:
-* Strategy/Summary: 
-
-</details>
-
-<details>
-
 <summary>Bagpipe Ghost</summary>
-
-* Name(s): Hoarding Bug
-* Mod: Vanilla
-* Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
-* Body Value: 
-* Damage: 
-* Behaviour: 
-* Most Common Moon(s):
-* Modpack Changes:
-* Strategy/Summary: 
-
-</details>
-
-<details>
-
-<summary>Mantis Shrimp</summary>
 
 * Name(s): Hoarding Bug
 * Mod: Vanilla
