@@ -228,6 +228,19 @@ These are various objects or things that you can interact with in some way. Park
 
 <details>
 
+<summary>Cake</summary>
+
+* Name(s): Breaker Box
+* Mod: Vanilla
+* Appearance: A small grey box with
+* Ability: 
+* Changes to Vanilla:
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
 <summary>SDM Painting</summary>
 
 * Name(s): Breaker Box
@@ -889,6 +902,45 @@ These are various objects or things that you can interact with in some way. Park
 <details>
 
 <summary>Rubber Rooms Smoke</summary>
+
+* Name(s): Breaker Box
+* Mod: Vanilla
+* Appearance: A small grey box with
+* Ability: 
+* Changes to Vanilla:
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Liminal Pool Water</summary>
+
+* Name(s): Breaker Box
+* Mod: Vanilla
+* Appearance: A small grey box with
+* Ability: 
+* Changes to Vanilla:
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Cave Water</summary>
+
+* Name(s): Breaker Box
+* Mod: Vanilla
+* Appearance: A small grey box with
+* Ability: 
+* Changes to Vanilla:
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Cake</summary>
 
 * Name(s): Breaker Box
 * Mod: Vanilla
