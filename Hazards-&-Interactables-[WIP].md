@@ -68,6 +68,32 @@ These are various objects or things that you can interact with in some way. Park
 
 </details>
 
+<details>
+
+<summary>Wooden Crate</summary>
+
+* Name(s): Ladder
+* Mod: Vanilla
+* Appearance: 
+* Ability: 
+* Modpack Changes:
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Metal Crate</summary>
+
+* Name(s): Ladder
+* Mod: Vanilla
+* Appearance: 
+* Ability: 
+* Modpack Changes:
+* Strategy/Summary: 
+
+</details>
+
 ## Interior Specific Interactables
 
 <details>
