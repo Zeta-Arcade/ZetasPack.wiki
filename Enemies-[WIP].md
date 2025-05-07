@@ -22,7 +22,7 @@ Here are what the stats for each monster mean:
 
 <summary>Snare Flea</summary>
 
-* Name(s): Hoarding Bug
+* Name(s): Snare Flea, Centipede
 * Mod: Vanilla
 * Appearance: 
 * Power Level: 
@@ -43,9 +43,9 @@ Here are what the stats for each monster mean:
 
 <summary>Hoarding Bug</summary>
 
-* Name(s): Hoarding Bug
+* Name(s): Hoarding Bug, Loot Bug
 * Mod: Vanilla
-* Appearance: 
+* Appearance: A small green bug, with 4 legs, little pincer hands and red eyes. It walks around whilst passive, and flies when aggro'd.
 * Power Level: 1
 * Spawn Cap: 8
 * Spawn No.: 1
