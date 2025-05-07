@@ -361,7 +361,7 @@ Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most
 * Price: 300
 * Difficulty: A
 * Item Count: 20-24
-* Atmosphere: Breathable
+* Atmosphere: Thin Air
 * Outside Hazards: 0 AC Units, 0-2 Beartrap Clusters
 * Outside Scrap: 0-1 Metal Crates
 * Interior Size: x2
@@ -442,10 +442,13 @@ Not much to say, they are in-between intermediate and premium. They generally of
 * Item Count: 22-26
 * Atmosphere: Thin Air
 * Outside Hazards: 0-1 AC Units, 0-6 Beartrap Clusters
-* Outside Scrap: 0-2 Metal Crates, 0-2 Wooden Crates
+* Outside Scrap: 0-2 Metal Crates, 0-2 Wooden Crates, occasional bees
 * Interior Size: x1.29
-* Outside Description: ???
-* General Summary: ???
+* Outside Description: A dark, foggy, blood red forest with bushes blocking vision and red valley death pits splitting through it. Main can be found directly in front of the ship past some foliage and after pushing 2 trees over. 1 Fire exit is to the left of the ship, whilst the other 2 are to the right, with one being straight to the right and the other further right, around a corner. Several dead trees are next to the valleys, which can be pushed to create bridges across, and are necessary to reach the Fire Exits and Main (Enemies are unaffected and will teleport across the valleys). Meanwhile, several giant red eye creatures that act like Searchlights scan the same areas slowly, rapidly damaging players inside. The light itself seems to attract dogs, but only harms players. The light doesn't seem to react to or track players, it just coincidentally damages players that happen to be in its way.
+* General Summary: A much scarier alternative to Triskelion, Desolation boasts a slightly higher item count, chances for bees, and a decently high nutcracker chance inside and outside allowing for consistent earlier acquiring of a shotgun, along with the flesh interior being common which boasts an Apparatus as well as 6 extra scraps, in exchange for an incredibly dangerous outside environment when combining the search lights, bees, bear traps, fairly-early spawning Dogs + Nutcrackers outside, and dangerous enemies indoors as well. Fire Exits are easy to get lost in for those unfamiliar with the moon due to how "samey" everything looks. Spray paint is strongly recommended to fully take advantage of the Flesh interior + item spawns, as well as to help maximise getting loot as soon as possible to avoid issues with the Nutcrackers spawning later. Not much can be done to avoid aggro'ing outside Nutcrackers due to their far eyesight and fog covering the area, making the only option if someone notices they are being fired at to just run and pray they don't run into something else. The lack of cover outside also makes fighting Nutcrackers very impractical away from the ship, so its recommended to only engage with them if you already have a Shotgun.
+
+![image](https://github.com/user-attachments/assets/411f0418-ea52-465d-a2b3-b28b5e61c457)
+![image](https://github.com/user-attachments/assets/0629a52b-30e8-430d-be3e-c9a56d0432e9)
 
 </details>
 
@@ -519,7 +522,7 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 * Name: Dine
 * Price: 800
 * Difficulty: A+
-* Item Count: 30-38
+* Item Count: 34-38
 * Atmosphere: Thin Air
 * Outside Hazards: 0 AC Units, 0-2 Beartrap Clusters
 * Outside Scrap: 0-2 Metal & Wooden Crates
@@ -604,7 +607,7 @@ Same as the above, these ones just aren't a snowy climate but serve the same pur
 * Price: 800
 * Difficulty: A+
 * Item Count: 20-35
-* Atmosphere: Breathable
+* Atmosphere: Thin Air
 * Outside Hazards: 0 AC Units, 0-8 Beartrap Clusters
 * Outside Scrap: 0-2 Wooden Crates
 * Interior Size: x2
