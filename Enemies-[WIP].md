@@ -31,16 +31,20 @@
 * Name(s): Hoarding Bug
 * Mod: Vanilla
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
-* Body Value: 
-* Damage: 
+* Power Level: 1
+* Spawn Cap: 8
+* Spawn No.: 1
+* Time Spawn Curve: Consistent across the day
+* Group Spawn Curve: Slightly increases its chance from 1x --> 1.1x when between 0-3 are alive, then goes down to 0.5x between 3-10 being alive
+* Health: 3
+* Body Value: 15-30
+* Damage: 30
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Can use items at random it is holding
+> * Can Enter/Leave the Facility at random intervals
+> * Can disperse away from its nest when others are nearby to prevent crowding
 * Strategy/Summary: 
 
 </details>
