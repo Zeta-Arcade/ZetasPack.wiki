@@ -50,7 +50,7 @@ Here are what the stats for each monster mean:
 * Spawn Cap: 8
 * Spawn No.: 1
 * Time Spawn Curve: Consistent across the day
-* Group Spawn Curve: Slightly increases its chance from 1x --> 1.1x when between 0-3 are alive, then goes down to 0.5x between 3-10 being alive
+* Group Spawn Curve: Slightly increases its chance from 1x --> 1.1x when between 0-3 are alive, then gradually goes down to 0.5x between 3-10 being alive
 * Health: 3
 * Body Value: 15-30
 * Damage: 30
