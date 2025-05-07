@@ -1,5 +1,20 @@
 # Inside Enemies
-???
+Here are what the stats for each monster mean:
+* Name(s): The name(s) commonly used or known for the creature
+* Mod: What mod it comes from, or if it is vanilla
+* Appearance: How it looks
+* Power Level: How much Monster power the creature takes up. Generally later game moons have more power, meaning more things can spawn, and monsters with larger power occupy more space in the pool
+* Spawn Cap: Max spawn limit of the creature normally
+* Spawn No: How many of this creature spawn in at once
+* Time Spawn Curve: How the spawn rate of the creature is affected by the time of day
+* Group Spawn Curve: How the spawn rate of the creature is affected by how many of it's fellow same-monsters are alive currently
+* Health: How much damage is needed to kill it, in terms of Shovel hits
+* Body Value: How much it's body sells for, if it drops one
+* Damage: How much damage it deals to players, in terms of player HP
+* Behaviour: The general AI of the creature
+* Most Common Moon(s): The most common moons they spawn on
+* Modpack Changes: A list of things that our modpack does that alter the behaviour or stats of a creature compared to its vanilla counterpart / default mod configs
+* Strategy/Summary: How you can play around / deal with the creature
 
 ## Low-Threat Enemies
 
