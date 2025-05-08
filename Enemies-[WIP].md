@@ -32,7 +32,7 @@ Here are what the stats for each monster mean:
 * Spawn No.: 1
 * Time Spawn Curve: Consistent across the day
 * Group Spawn Curve: N/A
-* Health: 3
+* Health: 3, 1% chance to be instakilled by a LethalHands punch
 * Body Value: 
 * Damage: 
 * Behaviour: 
@@ -989,7 +989,7 @@ Here are what the stats for each monster mean:
 * Spawn No.: 
 * Time Spawn Curve: 
 * Group Spawn Curve: 
-* Health: 
+* Health: 1, 1% chance to be instakilled by a LethalHands punch
 * Body Value: 
 * Damage: 
 * Behaviour: 
