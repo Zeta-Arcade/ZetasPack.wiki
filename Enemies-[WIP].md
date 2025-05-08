@@ -800,7 +800,7 @@ Here are what the stats for each monster mean:
 <summary>Ethereal Enforcer</summary>
 
 * Name(s): Ethereal Enforcer, Enforcer Ghost, Green Ghost, Shield Ghost, Shotgun Ghost, Bodyguard Ghost
-* Mod: Vanilla
+* Mod: Haunted Harpist
 * Appearance: 
 * Power Level: 2.5
 * Spawn Cap: 3
