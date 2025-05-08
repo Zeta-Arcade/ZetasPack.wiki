@@ -357,12 +357,12 @@ Here are what the stats for each monster mean:
 
 <summary>Bunker Spider</summary>
 
-* Name(s): Hoarding Bug
+* Name(s): Bunker Spider, Spider, Sand Spider
 * Mod: Vanilla
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
+* Power Level: 2
+* Spawn Cap: 1
+* Spawn No.: 1
 * Time Spawn Curve: 
 * Group Spawn Curve: 
 * Health: 
