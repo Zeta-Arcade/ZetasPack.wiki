@@ -1,4 +1,3 @@
-# Inside Enemies
 Here are what the stats for each monster mean:
 * Name(s): The name(s) commonly used or known for the creature
 * Mod: What mod it comes from, or if it is vanilla
@@ -15,6 +14,9 @@ Here are what the stats for each monster mean:
 * Most Common Moon(s): The most common moons they spawn on
 * Modpack Changes: A list of things that our modpack does that alter the behaviour or stats of a creature compared to its vanilla counterpart / default mod configs
 * Strategy/Summary: How you can play around / deal with the creature
+
+
+# Inside Enemies
 
 ## Low-Threat Enemies
 
