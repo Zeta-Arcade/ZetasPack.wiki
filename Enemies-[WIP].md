@@ -453,7 +453,9 @@ Here are what the stats for each monster mean:
 * Power Level: 1
 * Spawn Cap: 3
 * Spawn No.: 1
-* Time Spawn Curve: 1x at the start of the day, gradually increasing to 1.3x by 1/3 of the day, then going back down to 1x by 2/3 of the day
+* Time Spawn Curve: (Inside) 1x at the start of the day, gradually increasing to 1.3x by 1/3 of the day, then going back down to 1x by 2/3 of the day
+(Outside) 1x at the start of the day, increasing to 1.1x by 1/4 of the day, then shooting up to 1.5x between halfway across the day and 3/4 of the day, then going down to 1x again by the end of the day
+(Daytime) 1x at the start of the day, increasing to 1.5x 1/4 through the day, then gradually falling off to 1x again by the end of the day
 * Group Spawn Curve: N/A
 * Health: Invincible
 * Body Value: 
