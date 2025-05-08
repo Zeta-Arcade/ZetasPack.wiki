@@ -363,11 +363,11 @@ Here are what the stats for each monster mean:
 * Power Level: 2
 * Spawn Cap: 1
 * Spawn No.: 1
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Time Spawn Curve: Consistent across the day
+* Group Spawn Curve: N/A
+* Health: 6
 * Body Value: 
-* Damage: 
+* Damage: 30
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
@@ -379,15 +379,15 @@ Here are what the stats for each monster mean:
 
 <summary>Thumper</summary>
 
-* Name(s): Hoarding Bug
+* Name(s): Thumper, Crawler
 * Mod: Vanilla
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 3
+* Spawn Cap: 4
+* Spawn No.: 1
+* Time Spawn Curve: Consistent across the day
+* Group Spawn Curve: N/A
+* Health: 4
 * Body Value: 
 * Damage: 
 * Behaviour: 
@@ -401,15 +401,15 @@ Here are what the stats for each monster mean:
 
 <summary>Coil-Head</summary>
 
-* Name(s): Hoarding Bug
+* Name(s): Coil-head, Coil
 * Mod: Vanilla
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 1
+* Spawn Cap: 5
+* Spawn No.: 1
+* Time Spawn Curve: Consistent across the day
+* Group Spawn Curve: N/A
+* Health: Invincible, but dies to 3 Knife Hits
 * Body Value: 
 * Damage: 
 * Behaviour: 
@@ -423,18 +423,18 @@ Here are what the stats for each monster mean:
 
 <summary>Knight</summary>
 
-* Name(s): Hoarding Bug
+* Name(s): Knight, Statue, Coil-head
 * Mod: Vanilla
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 1
+* Spawn Cap: 5
+* Spawn No.: 1
+* Time Spawn Curve: N/A
+* Group Spawn Curve: N/A
+* Health: Invincible
 * Body Value: 
 * Damage: 
-* Behaviour: 
+* Behaviour: 75% Coilhead spawn steal
 * Most Common Moon(s):
 * Modpack Changes:
 * Strategy/Summary: 
@@ -445,15 +445,15 @@ Here are what the stats for each monster mean:
 
 <summary>Rolling Giant</summary>
 
-* Name(s): Hoarding Bug
-* Mod: Vanilla
+* Name(s): Rolling Giant, Moist Critical
+* Mod: RollingGiant
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 1
+* Spawn Cap: 3
+* Spawn No.: 1
+* Time Spawn Curve: 1x at the start of the day, gradually increasing to 1.3x by 1/3 of the day, then going back down to 1x by 2/3 of the day
+* Group Spawn Curve: N/A
+* Health: Invincible
 * Body Value: 
 * Damage: 
 * Behaviour: 
@@ -467,15 +467,15 @@ Here are what the stats for each monster mean:
 
 <summary>Butler</summary>
 
-* Name(s): Hoarding Bug
+* Name(s): Butler
 * Mod: Vanilla
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 2
+* Spawn Cap: 7
+* Spawn No.: 1
+* Time Spawn Curve: Consistent across the day
+* Group Spawn Curve: N/A
+* Health: 8
 * Body Value: 
 * Damage: 
 * Behaviour: 
@@ -489,15 +489,15 @@ Here are what the stats for each monster mean:
 
 <summary>Maid</summary>
 
-* Name(s): Hoarding Bug
+* Name(s): Maid, Sakuya, Butler
 * Mod: Vanilla
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 2
+* Spawn Cap: 7
+* Spawn No.: 1
+* Time Spawn Curve: Consistent across the day
+* Group Spawn Curve: N/A
+* Health: 6
 * Body Value: 
 * Damage: 
 * Behaviour: 
@@ -511,15 +511,15 @@ Here are what the stats for each monster mean:
 
 <summary>Ghost Knight</summary>
 
-* Name(s): Hoarding Bug
+* Name(s): Ghost Knight, Red Knight, Fake Knight
 * Mod: Vanilla
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 0
+* Spawn Cap: 5
+* Spawn No.: 1
+* Time Spawn Curve: Consistent across the day
+* Group Spawn Curve: N/A
+* Health: Invincible, disappears after 1 attack
 * Body Value: 
 * Damage: 
 * Behaviour: 
@@ -533,17 +533,17 @@ Here are what the stats for each monster mean:
 
 <summary>Masked</summary>
 
-* Name(s): Hoarding Bug
+* Name(s): Masked, Mimic, Zombie, Fake Player
 * Mod: Vanilla
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 1
+* Spawn Cap: 10
+* Spawn No.: 1
+* Time Spawn Curve: Consistent across the day
+* Group Spawn Curve: Starting at 1x at 0 alive, gradually increasing up to 2.8x up to 7 being alive, then dropping to 1x between 7-10 being alive.
+* Health: 4
 * Body Value: 
-* Damage: 
+* Damage: Instakill once grab attack is complete
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
@@ -555,17 +555,17 @@ Here are what the stats for each monster mean:
 
 <summary>Shy Guy (SCP 96)</summary>
 
-* Name(s): Hoarding Bug
-* Mod: Vanilla
+* Name(s): Shy Guy, SCP 096, 096
+* Mod: Scopophobia
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 1? 3?
+* Spawn Cap: 1
+* Spawn No.: 1
+* Time Spawn Curve: Consistent across the day?
+* Group Spawn Curve: N/A
+* Health: Invincible
 * Body Value: 
-* Damage: 
+* Damage: Instakill
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
@@ -577,17 +577,17 @@ Here are what the stats for each monster mean:
 
 <summary>Harp Ghost</summary>
 
-* Name(s): Hoarding Bug
-* Mod: Vanilla
+* Name(s): Harp Ghost, Harp, Ghost
+* Mod: Haunted Harpist
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 1
+* Spawn Cap: 2
+* Spawn No.: 1
+* Time Spawn Curve: Starting at 1x at the start of the day, gradually decreasing down to 0.7x by 2/5 of the day, then dipping to 0.3x by 2/3 of the day, then decreasing to 0x by the end of the day.
+* Group Spawn Curve: 1x between 0-1 being alive, then gradually decreasing down to 0.7x as up to 3 are alive, then down to 0.5x
+* Health: 4
 * Body Value: 
-* Damage: 
+* Damage: 45
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
@@ -599,15 +599,15 @@ Here are what the stats for each monster mean:
 
 <summary>Manor Lord</summary>
 
-* Name(s): Hoarding Bug
-* Mod: Vanilla
+* Name(s): Manor Lord
+* Mod: CodeRebirth
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 3
+* Spawn Cap: 2
+* Spawn No.: 1
+* Time Spawn Curve: Starting at 0.8x at the start of the day, increasing to 1x by 1/3 of the day up to halfway through the day, then falling off to 0x by the end of the day
+* Group Spawn Curve: N/A
+* Health: 10, with an i-frame mechanic and invincibility prior to being aggro'd
 * Body Value: 
 * Damage: 
 * Behaviour: 
@@ -623,15 +623,15 @@ Here are what the stats for each monster mean:
 
 <summary>Bracken</summary>
 
-* Name(s): Hoarding Bug
+* Name(s): Bracken, Flowerman
 * Mod: Vanilla
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 3
+* Spawn Cap: 1
+* Spawn No.: 1
+* Time Spawn Curve: Starting at 0.45x at the start of the day, gradually increasing to 1x by 2/5 of the day and remaining there
+* Group Spawn Curve: N/A
+* Health: 5
 * Body Value: 
 * Damage: 
 * Behaviour: 
@@ -645,15 +645,15 @@ Here are what the stats for each monster mean:
 
 <summary>Barber</summary>
 
-* Name(s): Hoarding Bug
+* Name(s): Barber, Clay Surgeon, Invisible Man, Scissor Guy
 * Mod: Vanilla
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 1
+* Spawn Cap: 1
+* Spawn No.: 1
+* Time Spawn Curve: Starting at 1x at the start of the day, gradually decreasing to 0x by the end of the day
+* Group Spawn Curve: N/A
+* Health: Invincible
 * Body Value: 
 * Damage: 
 * Behaviour: 
@@ -667,14 +667,14 @@ Here are what the stats for each monster mean:
 
 <summary>Maneater</summary>
 
-* Name(s): Hoarding Bug
+* Name(s): Maneater, Baby
 * Mod: Vanilla
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
+* Power Level: 2
+* Spawn Cap: 1
+* Spawn No.: 1
+* Time Spawn Curve: Consistent across the day
+* Group Spawn Curve: N/A
 * Health: 
 * Body Value: 
 * Damage: 
@@ -689,15 +689,15 @@ Here are what the stats for each monster mean:
 
 <summary>Nutcracker</summary>
 
-* Name(s): Hoarding Bug
+* Name(s): Nutcracker
 * Mod: Vanilla
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 1
+* Spawn Cap: 10
+* Spawn No.: 1
+* Time Spawn Curve: Consistent across the day
+* Group Spawn Curve: 1x at 0 being alive, decreasing slightly to 0.88x at 1 being alive, increasing up to 1.7x at up to between 5-8 being alive, then decreasing down to 1x at 8-10 being alive.
+* Health: 5, but invincible whilst the eye is covered
 * Body Value: 
 * Damage: 
 * Behaviour: 
@@ -711,17 +711,17 @@ Here are what the stats for each monster mean:
 
 <summary>Jester</summary>
 
-* Name(s): Hoarding Bug
+* Name(s): Jester, Jack in a Box
 * Mod: Vanilla
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 3
+* Spawn Cap: 1
+* Spawn No.: 1
+* Time Spawn Curve: 0.8x at the start of the day, gradually increasing up to 1x by the end of the day
+* Group Spawn Curve: N/A
+* Health: Invincible
 * Body Value: 
-* Damage: 
+* Damage: Instakill
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
@@ -733,15 +733,15 @@ Here are what the stats for each monster mean:
 
 <summary>Ghost Girl</summary>
 
-* Name(s): Hoarding Bug
+* Name(s): Ghost Girl, Girl, Dress Girl
 * Mod: Vanilla
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 2
+* Spawn Cap: 1
+* Spawn No.: 1
+* Time Spawn Curve: Consistent across the day
+* Group Spawn Curve: N/A
+* Health: Invincible, even to Earth Leviathans
 * Body Value: 
 * Damage: 
 * Behaviour: 
@@ -755,17 +755,17 @@ Here are what the stats for each monster mean:
 
 <summary>Country Roads Creature</summary>
 
-* Name(s): Hoarding Bug
-* Mod: Vanilla
+* Name(s): Country Roads Creature, Skinny Man, Daddy Long Legs, The Creature
+* Mod: CountryRoadCreature
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 3
+* Spawn Cap: 1
+* Spawn No.: 1
+* Time Spawn Curve: Consistent across the day
+* Group Spawn Curve: N/A
+* Health: Invincible
 * Body Value: 
-* Damage: 
+* Damage: Instakill after the grab animation
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
@@ -777,17 +777,17 @@ Here are what the stats for each monster mean:
 
 <summary>Duck</summary>
 
-* Name(s): Hoarding Bug
-* Mod: Vanilla
+* Name(s): Duck
+* Mod: CodeRebirth
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 2
+* Spawn Cap: 2
+* Spawn No.: 1
+* Time Spawn Curve: Starting at 0.7x at the start of the day, increasing up to 1x by 2/5 of the day, gradually decreasing down to 0.84x by the end of the day
+* Group Spawn Curve: N/A
+* Health: Invincible
 * Body Value: 
-* Damage: 
+* Damage: Instakill if the task is failed
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
@@ -799,15 +799,15 @@ Here are what the stats for each monster mean:
 
 <summary>Ethereal Enforcer</summary>
 
-* Name(s): Hoarding Bug
+* Name(s): Ethereal Enforcer, Enforcer Ghost, Green Ghost, Shield Ghost, Shotgun Ghost, Bodyguard Ghost
 * Mod: Vanilla
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 2.5
+* Spawn Cap: 3
+* Spawn No.: 3
+* Time Spawn Curve: 0x at the start of the day, gradually increasing up to 0.3x by 3/4 of the day, shooting up to 1x by the end of the day
+* Group Spawn Curve: N/A
+* Health: 3 + a shield with 1 hit that regenerates every 25s
 * Body Value: 
 * Damage: 
 * Behaviour: 
@@ -821,15 +821,15 @@ Here are what the stats for each monster mean:
 
 <summary>Puppet</summary>
 
-* Name(s): Hoarding Bug
-* Mod: Vanilla
+* Name(s): Puppet, Doll, Mannequin
+* Mod: CodeRebirth
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: N/A
+* Spawn Cap: N/A
+* Spawn No.: 1
+* Time Spawn Curve: N/A
+* Group Spawn Curve: N/A
+* Health: N/A
 * Body Value: 
 * Damage: 
 * Behaviour: 
@@ -843,17 +843,17 @@ Here are what the stats for each monster mean:
 
 <summary>Slenderman</summary>
 
-* Name(s): Hoarding Bug
-* Mod: Vanilla
+* Name(s): Slenderman
+* Mod: FacelessStalker
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 1
+* Spawn Cap: 1
+* Spawn No.: 1
+* Time Spawn Curve: N/A
+* Group Spawn Curve: N/A
+* Health: Invincible
 * Body Value: 
-* Damage: 
+* Damage: Instakill
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
@@ -865,17 +865,17 @@ Here are what the stats for each monster mean:
 
 <summary>SCP 173</summary>
 
-* Name(s): Hoarding Bug
-* Mod: Vanilla
+* Name(s): SCP 173, 173, Statue, Peanut
+* Mod: SCP173
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 4
+* Spawn Cap: 1
+* Spawn No.: 1
+* Time Spawn Curve: x0.5 at the start of the day, increasing up to 1x by the end of the day
+* Group Spawn Curve: N/A
+* Health: Invincible
 * Body Value: 
-* Damage: 
+* Damage: Instakill
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
@@ -887,17 +887,17 @@ Here are what the stats for each monster mean:
 
 <summary>Oni</summary>
 
-* Name(s): Hoarding Bug
-* Mod: Vanilla
+* Name(s): Oni, Masked, Buffed Mask, Red Mask, Samuari Masked, Seichi Masked
+* Mod: Seichi
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 1
+* Spawn Cap: 8
+* Spawn No.: 1
+* Time Spawn Curve: Consistent across the day
+* Group Spawn Curve: 1x when 0 are alive, increasing up to 2.8x up to 8 being alive, and then decreasing down to 1x again between 8-10 being alive
+* Health: 5
 * Body Value: 
-* Damage: 
+* Damage: Instakill once grab animation is done
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
@@ -909,17 +909,17 @@ Here are what the stats for each monster mean:
 
 <summary>Mario</summary>
 
-* Name(s): Hoarding Bug
-* Mod: Vanilla
+* Name(s): Mario, Super Mario
+* Mod:ReindogAndFriends
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 2
+* Spawn Cap: 1
+* Spawn No.: 1
+* Time Spawn Curve: 0.3x at the start of the day, increasing up to 0.7x by 7/10 of the day, decreasing to 0x by the end of the day
+* Group Spawn Curve: N/A
+* Health: 10
 * Body Value: 
-* Damage: 
+* Damage: 45
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
@@ -935,7 +935,7 @@ Here are what the stats for each monster mean:
 
 <summary>Manticoil</summary>
 
-* Name(s): Hoarding Bug
+* Name(s): Manticoil, Bird
 * Mod: Vanilla
 * Appearance: 
 * Power Level: 
@@ -957,7 +957,7 @@ Here are what the stats for each monster mean:
 
 <summary>Roaming Locust</summary>
 
-* Name(s): Hoarding Bug
+* Name(s): Roaming Locust, Bugs
 * Mod: Vanilla
 * Appearance: 
 * Power Level: 
@@ -979,7 +979,7 @@ Here are what the stats for each monster mean:
 
 <summary>Tulip Snake</summary>
 
-* Name(s): Hoarding Bug
+* Name(s): Tulip Snake
 * Mod: Vanilla
 * Appearance: 
 * Power Level: 
@@ -1001,8 +1001,8 @@ Here are what the stats for each monster mean:
 
 <summary>Horseshoot Crab</summary>
 
-* Name(s): Hoarding Bug
-* Mod: Vanilla
+* Name(s): Horseshoot Crab, Horseshoot, Horseshoe Crab
+* Mod: Surfaced
 * Appearance: 
 * Power Level: 
 * Spawn Cap: 
@@ -1023,12 +1023,12 @@ Here are what the stats for each monster mean:
 
 <summary>Peepers</summary>
 
-* Name(s): Hoarding Bug
-* Mod: Vanilla
+* Name(s): Peepers, Starfish, Eyes
+* Mod: Peepers
 * Appearance: 
 * Power Level: 
 * Spawn Cap: 
-* Spawn No.: 
+* Spawn No.: 4
 * Time Spawn Curve: 
 * Group Spawn Curve: 
 * Health: 
@@ -1045,8 +1045,8 @@ Here are what the stats for each monster mean:
 
 <summary>Boom Bird</summary>
 
-* Name(s): Hoarding Bug
-* Mod: Vanilla
+* Name(s): Boom Bird, Mic Birds
+* Mod: Biodiversity
 * Appearance: 
 * Power Level: 
 * Spawn Cap: 
@@ -1067,8 +1067,8 @@ Here are what the stats for each monster mean:
 
 <summary>Nemo</summary>
 
-* Name(s): Hoarding Bug
-* Mod: Vanilla
+* Name(s): Nemo, Fish, Clownhorn Fish
+* Mod: Surfaced
 * Appearance: 
 * Power Level: 
 * Spawn Cap: 
@@ -1089,8 +1089,8 @@ Here are what the stats for each monster mean:
 
 <summary>Urchin</summary>
 
-* Name(s): Hoarding Bug
-* Mod: Vanilla
+* Name(s): Urchin
+* Mod: Surfaced
 * Appearance: 
 * Power Level: 
 * Spawn Cap: 
@@ -1111,8 +1111,8 @@ Here are what the stats for each monster mean:
 
 <summary>Redwood Giant</summary>
 
-* Name(s): Hoarding Bug
-* Mod: Vanilla
+* Name(s): Redwood Giant, Red Giant, Redwood
+* Mod: CodeRebirth
 * Appearance: 
 * Power Level: 
 * Spawn Cap: 
@@ -1135,7 +1135,7 @@ Here are what the stats for each monster mean:
 
 <summary>Circuit Bees</summary>
 
-* Name(s): Hoarding Bug
+* Name(s): Circuit Bees, Red Locust Bees, Bees
 * Mod: Vanilla
 * Appearance: 
 * Power Level: 
@@ -1157,7 +1157,7 @@ Here are what the stats for each monster mean:
 
 <summary>Baboon Hawk</summary>
 
-* Name(s): Hoarding Bug
+* Name(s): Baboon Hawk
 * Mod: Vanilla
 * Appearance: 
 * Power Level: 
@@ -1179,7 +1179,7 @@ Here are what the stats for each monster mean:
 
 <summary>Earth Leviathan</summary>
 
-* Name(s): Hoarding Bug
+* Name(s): Earth Leviathan, Worm
 * Mod: Vanilla
 * Appearance: 
 * Power Level: 
@@ -1201,8 +1201,8 @@ Here are what the stats for each monster mean:
 
 <summary>Ogopogo</summary>
 
-* Name(s): Hoarding Bug
-* Mod: Vanilla
+* Name(s): Ogopogo, Nessie, Sea Worm, Lake Monster, Loch Ness
+* Mod: Biodiversity
 * Appearance: 
 * Power Level: 
 * Spawn Cap: 
@@ -1223,8 +1223,8 @@ Here are what the stats for each monster mean:
 
 <summary>Vermin</summary>
 
-* Name(s): Hoarding Bug
-* Mod: Vanilla
+* Name(s): Vermin, Sea Leaches
+* Mod: Biodiversity
 * Appearance: 
 * Power Level: 
 * Spawn Cap: 
@@ -1245,8 +1245,8 @@ Here are what the stats for each monster mean:
 
 <summary>Bruce</summary>
 
-* Name(s): Hoarding Bug
-* Mod: Vanilla
+* Name(s): Bruce, Shark
+* Mod: Surfaced
 * Appearance: 
 * Power Level: 
 * Spawn Cap: 
@@ -1267,8 +1267,8 @@ Here are what the stats for each monster mean:
 
 <summary>Driftwood Giant</summary>
 
-* Name(s): Hoarding Bug
-* Mod: Vanilla
+* Name(s): Driftwood Giant
+* Mod: TheGiantSpecimens
 * Appearance: 
 * Power Level: 
 * Spawn Cap: 
@@ -1291,7 +1291,7 @@ Here are what the stats for each monster mean:
 
 <summary>Eyeless Dog</summary>
 
-* Name(s): Hoarding Bug
+* Name(s): Eyeless Dog, Dog, Blind Dog, Mouth Dog
 * Mod: Vanilla
 * Appearance: 
 * Power Level: 
@@ -1313,7 +1313,7 @@ Here are what the stats for each monster mean:
 
 <summary>Forest Giant</summary>
 
-* Name(s): Hoarding Bug
+* Name(s): Forest Giant, Forest Keeper, Giant
 * Mod: Vanilla
 * Appearance: 
 * Power Level: 
@@ -1335,7 +1335,7 @@ Here are what the stats for each monster mean:
 
 <summary>Old Bird</summary>
 
-* Name(s): Hoarding Bug
+* Name(s): Old Bird, Robot, Giant Robot
 * Mod: Vanilla
 * Appearance: 
 * Power Level: 
