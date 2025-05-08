@@ -7,9 +7,9 @@ Here are what the stats for each monster mean:
 * Spawn Cap: Max spawn limit of the creature normally
 * Spawn No: How many of this creature spawn in at once
 * Time Spawn Curve: How the spawn rate of the creature is affected by the time of day
-* Group Spawn Curve: How the spawn rate of the creature is affected by how many of it's fellow same-monsters are alive currently
+* Group Spawn Curve: How the spawn rate of the creature is affected by how many of it's fellow same-monsters are alive currently. If its N/A, then how many are currently alive doesn't affect it.
 * Health: How much damage is needed to kill it, in terms of Shovel hits
-* Body Value: How much it's body sells for, if it drops one
+* Body Value: How much it's body sells for, if it drops one. Invincible enemies can still drop a body if killed via Seamine Gal, but not from being eaten by Earth Leviathans.
 * Damage: How much damage it deals to players, in terms of player HP
 * Behaviour: The general AI of the creature
 * Most Common Moon(s): The most common moons they spawn on
@@ -25,11 +25,12 @@ Here are what the stats for each monster mean:
 * Name(s): Snare Flea, Centipede
 * Mod: Vanilla
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
+* Power Level: 1
+* Spawn Cap: 4
+* Spawn No.: 1
+* Time Spawn Curve: Consistent across the day
+* Group Spawn Curve: N/A
+* Health: 3
 * Body Value: 
 * Damage: 
 * Behaviour: 
@@ -66,16 +67,17 @@ Here are what the stats for each monster mean:
 
 <details>
 
-<summary>Hydrogere</summary>
+<summary>Hygrodere</summary>
 
-* Name(s): Hoarding Bug
+* Name(s): Hygrodere, Slime, Blob
 * Mod: Vanilla
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
+* Power Level: 1
+* Spawn Cap: 2
+* Spawn No.: 1
+* Time Spawn Curve: Consistent across the day
+* Group Spawn Curve: N/A
+* Health: Invincible
 * Body Value: 
 * Damage: 
 * Behaviour: 
@@ -89,14 +91,15 @@ Here are what the stats for each monster mean:
 
 <summary>Spore Lizard</summary>
 
-* Name(s): Hoarding Bug
+* Name(s): Spore Lizard, Puffer
 * Mod: Vanilla
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
+* Power Level: 1
+* Spawn Cap: 2
+* Spawn No.: 1
+* Time Spawn Curve: Consistent across the day
+* Group Spawn Curve: N/A
+* Health: Invincible
 * Body Value: 
 * Damage: 
 * Behaviour: 
@@ -110,14 +113,15 @@ Here are what the stats for each monster mean:
 
 <summary>Butler Bees</summary>
 
-* Name(s): Hoarding Bug
+* Name(s): Butler Bees, Mask Hornets
 * Mod: Vanilla
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
+* Power Level: 2 (No effect unless it spawns via a vent)
+* Spawn Cap: 1 (No effect unless it spawns via a vent)
+* Spawn No.: 1
+* Time Spawn Curve: Consistent across the day
+* Group Spawn Curve: N/A
+* Health: Invincible
 * Body Value: 
 * Damage: 
 * Behaviour: 
@@ -131,16 +135,17 @@ Here are what the stats for each monster mean:
 
 <summary>Boomba</summary>
 
-* Name(s): Hoarding Bug
-* Mod: Vanilla
+* Name(s): Boomba, Roomba, Moving Landmine
+* Mod: LethalThings
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
+* Power Level: 1
+* Spawn Cap: 4
+* Spawn No.: 1
+* Time Spawn Curve: Consistent across the day
+* Group Spawn Curve: N/A
+* Health: Invincible, but blows up upon being stepped on
 * Body Value: 
-* Damage: 
+* Damage: Same as a Landmine
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
@@ -152,14 +157,15 @@ Here are what the stats for each monster mean:
 
 <summary>Aloe</summary>
 
-* Name(s): Hoarding Bug
-* Mod: Vanilla
+* Name(s): Aloe
+* Mod: Biodiversity
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
+* Power Level: 1
+* Spawn Cap: 1
+* Spawn No.: 1
+* Time Spawn Curve: Low at the start of the day, peaks at 1x 1/3 through the day, gradually falls off to 0 at the end of the day
+* Group Spawn Curve: Normal between 0-1 alive, then gradually drops off at 2, and becomes very rare once 3 are alive. No effect since they are capped at 1.
+* Health: 6
 * Body Value: 
 * Damage: 
 * Behaviour: 
@@ -173,14 +179,15 @@ Here are what the stats for each monster mean:
 
 <summary>Prototax</summary>
 
-* Name(s): Hoarding Bug
-* Mod: Vanilla
+* Name(s): Prototax, Penis thing, weird mushroom thing
+* Mod: Biodiversity
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
+* Power Level: 0.5
+* Spawn Cap: 2
+* Spawn No.: 1
+* Time Spawn Curve: Consistent across the day
+* Group Spawn Curve: 1x when none are alive, gradually decreases to 0x leading up to 10 being alive
+* Health: Invincible
 * Body Value: 
 * Damage: 
 * Behaviour: 
@@ -194,16 +201,17 @@ Here are what the stats for each monster mean:
 
 <summary>Jimothy</summary>
 
-* Name(s): Hoarding Bug
-* Mod: Vanilla
+* Name(s): Jimothy, Forklift, Transporter
+* Mod: CodeRebirth
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
+* Power Level: 1
+* Spawn Cap: 4
+* Spawn No.: 1
+* Time Spawn Curve: 2.5x at first 1/4 of the day, rapidly falling off to 0x at 1/3 of the day and remaining there
+* Group Spawn Curve: Unknown, presumably N/A
+* Health: Invincible
 * Body Value: 
-* Damage: 
+* Damage: N/A
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
@@ -215,14 +223,15 @@ Here are what the stats for each monster mean:
 
 <summary>Bell Crab</summary>
 
-* Name(s): Hoarding Bug
-* Mod: Vanilla
+* Name(s): Bell Crab, Bell Mimic, Fake Bell
+* Mod: Surfaced
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
+* Power Level: 0.5
+* Spawn Cap: 5
+* Spawn No.: 1
+* Time Spawn Curve: 1x at the start of the day, rising to 1.7x by 2/3 of the day, and then falling off to 1x again by the end of the day
+* Group Spawn Curve: 1x when none are alive, gradually decreasing by 10% for each one alive, down to 0x when 10 are alive
+* Health: 3
 * Body Value: 
 * Damage: 
 * Behaviour: 
@@ -236,16 +245,17 @@ Here are what the stats for each monster mean:
 
 <summary>Mantis Shrimp</summary>
 
-* Name(s): Hoarding Bug
-* Mod: Vanilla
+* Name(s): Mantis Shrimp, Shrimp
+* Mod: Surfaced
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
+* Power Level: 0.5
+* Spawn Cap: 8
+* Spawn No.: 2
+* Time Spawn Curve: 0.5x at the start of the day, peaking at 1x at 1/5 through the day, gradually falling off to 0x by the end of the day
+* Group Spawn Curve: 1x when none are alive, gradually decreasing by 10% for each one alive, down to 0x when 10 are alive
+* Health: Invincible
 * Body Value: 
-* Damage: 
+* Damage: Instakill
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
@@ -257,16 +267,17 @@ Here are what the stats for each monster mean:
 
 <summary>Locker</summary>
 
-* Name(s): Hoarding Bug
-* Mod: Vanilla
+* Name(s): Locker
+* Mod: Locker
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
+* Power Level: 1
+* Spawn Cap: 4
+* Spawn No.: 1
+* Time Spawn Curve: 1x at the start of the day, gradually falling off to 0x by the end of the day
+* Group Spawn Curve: N/A
+* Health: Invincible, though they die if 2 crash into each other
 * Body Value: 
-* Damage: 
+* Damage: Instakill
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
@@ -278,14 +289,15 @@ Here are what the stats for each monster mean:
 
 <summary>SCP 999</summary>
 
-* Name(s): Hoarding Bug
-* Mod: Vanilla
+* Name(s): SCP 999, 999, Slime, Friendly Slime, Yellow Slime
+* Mod: SCP999
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
+* Power Level: 0
+* Spawn Cap: 1
+* Spawn No.: 1
+* Time Spawn Curve: Consistent across the day
+* Group Spawn Curve: 1x when none are alive, gradually decreasing by 10% for each one alive, down to 0x when 10 are alive
+* Health: Invincible, though can be collected with a Jar
 * Body Value: 
 * Damage: 
 * Behaviour: 
@@ -299,16 +311,17 @@ Here are what the stats for each monster mean:
 
 <summary>Blue Lobster</summary>
 
-* Name(s): Hoarding Bug
-* Mod: Vanilla
+* Name(s): Blue Lobster, Scary, Lobster, Meme Lobster, FEAR INCARNATE
+* Mod: Surfaced
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
+* Power Level: 2
+* Spawn Cap: 1
+* Spawn No.: 1
+* Time Spawn Curve: Consistent across the day
+* Group Spawn Curve: 1x when none are alive, gradually decreasing by 10% for each one alive, down to 0x when 10 are alive
+* Health: Invincible
 * Body Value: 
-* Damage: 
+* Damage: N/A
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
@@ -320,16 +333,17 @@ Here are what the stats for each monster mean:
 
 <summary>Bagpipe Ghost</summary>
 
-* Name(s): Hoarding Bug
-* Mod: Vanilla
+* Name(s): Bagpipe Ghost, Blue Ghost, Scottish Ghost, Phantom Piper
+* Mod: Haunted Harpist
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Spawn Curves: 
-* Health: 
+* Power Level: 1
+* Spawn Cap: 1
+* Spawn No.: 1
+* Time Spawn Curve: Starts at 0.5x at the start of the day, gradually decreasing down to 0x by the end of the day
+* Group Spawn Curve: 1x when none are alive, gradually decreasing down to 0.25x when 3 are alive, then going down to 0x leading up to 10 being alive.
+* Health: 6
 * Body Value: 
-* Damage: 
+* Damage: N/A
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
@@ -349,7 +363,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -370,7 +385,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -391,7 +407,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -412,7 +429,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -433,7 +451,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -454,7 +473,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -475,7 +495,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -496,7 +517,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -517,7 +539,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -538,7 +561,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -559,7 +583,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -580,7 +605,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -603,7 +629,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -624,7 +651,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -645,7 +673,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -666,7 +695,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -687,7 +717,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -708,7 +739,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -729,7 +761,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -750,7 +783,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -771,7 +805,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -792,7 +827,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -813,7 +849,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -834,7 +871,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -855,7 +893,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -876,7 +915,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -901,7 +941,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -922,7 +963,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -943,7 +985,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -964,7 +1007,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -985,7 +1029,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -1006,7 +1051,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -1027,7 +1073,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -1048,7 +1095,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -1069,7 +1117,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -1092,7 +1141,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -1113,7 +1163,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -1134,7 +1185,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -1155,7 +1207,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -1176,7 +1229,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -1197,7 +1251,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -1218,7 +1273,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -1241,7 +1297,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -1262,7 +1319,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
@@ -1283,7 +1341,8 @@ Here are what the stats for each monster mean:
 * Power Level: 
 * Spawn Cap: 
 * Spawn No.: 
-* Spawn Curves: 
+* Time Spawn Curve: 
+* Group Spawn Curve: 
 * Health: 
 * Body Value: 
 * Damage: 
