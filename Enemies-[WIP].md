@@ -940,14 +940,14 @@ Here are what the stats for each monster mean:
 * Name(s): Manticoil, Bird
 * Mod: Vanilla
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 1
+* Spawn Cap: 16
+* Spawn No.: 1
+* Time Spawn Curve: (Daytime) 1x at the start of the day, rising to 1.1x by 1/3 of the day, then rapidly decreasing to 0x by the end of the day
+* Group Spawn Curve: N/A
+* Health: 2
 * Body Value: 
-* Damage: 
+* Damage: N/A, but has a 2% chance to spawn with a turret on it's head
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
@@ -962,11 +962,11 @@ Here are what the stats for each monster mean:
 * Name(s): Roaming Locust, Bugs
 * Mod: Vanilla
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
+* Power Level: 1
+* Spawn Cap: 5
+* Spawn No.: 1
+* Time Spawn Curve: (Daytime) 0.5x at the start of the day, rising to 1x by the middle of the day, then cutting off
+* Group Spawn Curve: N/A
 * Health: 
 * Body Value: 
 * Damage: 
@@ -984,14 +984,14 @@ Here are what the stats for each monster mean:
 * Name(s): Tulip Snake
 * Mod: Vanilla
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
+* Power Level: 0.5
+* Spawn Cap: 12
+* Spawn No.: 4
+* Time Spawn Curve: (Daytime) 0.5x at the start of the day, rising to 0.85x by 1/3 of the day, then gradually increasing to 1x by the end of the day 
+* Group Spawn Curve: N/A
 * Health: 1, 1% chance to be instakilled by a LethalHands punch
 * Body Value: 
-* Damage: 
+* Damage: N/A, though dropping players can cause fall damage, as well as jetpack damage when ramming into a wall quickly
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
@@ -1003,17 +1003,17 @@ Here are what the stats for each monster mean:
 
 <summary>Horseshoot Crab</summary>
 
-* Name(s): Horseshoot Crab, Horseshoot, Horseshoe Crab
+* Name(s): Horseshoot Crab, Horseshoot, Horseshoe Crab, Horse
 * Mod: Surfaced
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 0.1
+* Spawn Cap: 3
+* Spawn No.: 5
+* Time Spawn Curve: (Daytime) 1x at the start of the day, gradually decreasing down to 0.5x by the end of the day
+* Group Spawn Curve: N/A
+* Health: Invincible
 * Body Value: 
-* Damage: 
+* Damage: N/A, but the launch can deal fall damage
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
@@ -1028,14 +1028,14 @@ Here are what the stats for each monster mean:
 * Name(s): Peepers, Starfish, Eyes
 * Mod: Peepers
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
+* Power Level: 0
+* Spawn Cap: N/A
 * Spawn No.: 4
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Time Spawn Curve: N/A, uses custom spawning logic, presumably a high spawn chance at the start of the day that drops off
+* Group Spawn Curve: N/A
+* Health: 1, also dies to stuns like Stun Grenades and Radar Boosters, as well as Laser Pointers
 * Body Value: 
-* Damage: 
+* Damage: None, but slows the player down
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
@@ -1050,14 +1050,14 @@ Here are what the stats for each monster mean:
 * Name(s): Boom Bird, Mic Birds
 * Mod: Biodiversity
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 1
+* Spawn Cap: N/A
+* Spawn No.: 1
+* Time Spawn Curve: (Daytime) 1x in the first 1/4 of the day, gradually decreasing to 0x by the end of the day
+* Group Spawn Curve: N/A, but overtime they duplicate and spawn more, with a very high cap
+* Health: 3 hits, regardless of the damage source
 * Body Value: 
-* Damage: 
+* Damage: N/A
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
@@ -1072,14 +1072,14 @@ Here are what the stats for each monster mean:
 * Name(s): Nemo, Fish, Clownhorn Fish
 * Mod: Surfaced
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 1
+* Spawn Cap: 2
+* Spawn No.: 1
+* Time Spawn Curve: (Daytime, though can also be found inside too) 1x at the start of the day, decreasing down to 0x by the end of the day
+* Group Spawn Curve: Starting at 1x when 0 are alive, gradually decreasing down to 0x by 10 being alive
+* Health: 4, Explodes when squeezed
 * Body Value: 
-* Damage: 
+* Damage: 0, though can inflict debuffs at random and triggers an explosion on death similar to that of an easter egg which deals damage
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
@@ -1094,13 +1094,13 @@ Here are what the stats for each monster mean:
 * Name(s): Urchin
 * Mod: Surfaced
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
-* Body Value: 
+* Power Level: 0
+* Spawn Cap: 4, but often exceeds it
+* Spawn No.: 1
+* Time Spawn Curve: (Daytime) 1x at the start of the day, gradually decreasing to 0x by the end of the day
+* Group Spawn Curve: N/A
+* Health: 3, though big ones split into 2 more
+* Body Value: N/A
 * Damage: 
 * Behaviour: 
 * Most Common Moon(s):
@@ -1111,17 +1111,17 @@ Here are what the stats for each monster mean:
 
 <details>
 
-<summary>Redwood Giant</summary>
+<summary>Redwood Titan</summary>
 
-* Name(s): Redwood Giant, Red Giant, Redwood
+* Name(s): Redwood Titan, Redwood Giant, Red Giant, Redwood
 * Mod: CodeRebirth
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 3
+* Spawn Cap: 2
+* Spawn No.: 1
+* Time Spawn Curve: 0.3x at the start of the day, mostly increasing up to 1x halfway through the day, then gradually falling off to 0.8x by the end of the day
+* Group Spawn Curve: N/A
+* Health: 69
 * Body Value: 
 * Damage: 
 * Behaviour: 
@@ -1140,12 +1140,12 @@ Here are what the stats for each monster mean:
 * Name(s): Circuit Bees, Red Locust Bees, Bees
 * Mod: Vanilla
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 1
+* Spawn Cap: 6
+* Spawn No.: 1
+* Time Spawn Curve: 1x for the first 1/10 of the day, then instantly shoots down to 0x for the rest of the day
+* Group Spawn Curve: N/A
+* Health: Invincible
 * Body Value: 
 * Damage: 
 * Behaviour: 
@@ -1162,12 +1162,12 @@ Here are what the stats for each monster mean:
 * Name(s): Baboon Hawk
 * Mod: Vanilla
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 0.5
+* Spawn Cap: 15
+* Spawn No.: 2
+* Time Spawn Curve: (Outside) Consistent across the day
+* Group Spawn Curve: 1x at 0 being alive, increasing to 2x when 1 is alive, then 2.3x when 2 are alive, then gradually falling off to 1x at 4 being alive, then falling off further to 0.21x by up to 10 being alive.
+* Health: 4
 * Body Value: 
 * Damage: 
 * Behaviour: 
@@ -1184,12 +1184,12 @@ Here are what the stats for each monster mean:
 * Name(s): Earth Leviathan, Worm
 * Mod: Vanilla
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 2
+* Spawn Cap: 3
+* Spawn No.: 1
+* Time Spawn Curve: (Outside) Consistent across the day
+* Group Spawn Curve: N/A
+* Health: Invincible
 * Body Value: 
 * Damage: 
 * Behaviour: 
@@ -1206,14 +1206,14 @@ Here are what the stats for each monster mean:
 * Name(s): Ogopogo, Nessie, Sea Worm, Lake Monster, Loch Ness
 * Mod: Biodiversity
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 2
+* Spawn Cap: 1, though varies between moons
+* Spawn No.: 1
+* Time Spawn Curve: (Outside) 1x at the start of the day, gradually falling off to 0x by the end of the day
+* Group Spawn Curve: N/A
+* Health: Invincible
 * Body Value: 
-* Damage: 
+* Damage: Technically none, but normally kills players via fall damage (instakill usually) or drowning
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
@@ -1228,12 +1228,12 @@ Here are what the stats for each monster mean:
 * Name(s): Vermin, Sea Leaches
 * Mod: Biodiversity
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 0
+* Spawn Cap: 8
+* Spawn No.: 1, though several are spawned by Ogopogo following an attack
+* Time Spawn Curve: N/A
+* Group Spawn Curve: N/A
+* Health: Invincible
 * Body Value: 
 * Damage: 
 * Behaviour: 
@@ -1250,14 +1250,14 @@ Here are what the stats for each monster mean:
 * Name(s): Bruce, Shark
 * Mod: Surfaced
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 3
+* Spawn Cap: 1
+* Spawn No.: 1
+* Time Spawn Curve: (Outside) 0.2x at the start of the day, peaking at 1x halfway through the day, then falling off slightly to 0.8x by the end of the day
+* Group Spawn Curve: N/A
+* Health: Invincible
 * Body Value: 
-* Damage: 
+* Damage: Instakill
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
@@ -1269,15 +1269,15 @@ Here are what the stats for each monster mean:
 
 <summary>Driftwood Giant</summary>
 
-* Name(s): Driftwood Giant
+* Name(s): Driftwood Giant, Driftwood, Orange Giant, Throwing Giant
 * Mod: TheGiantSpecimens
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 1
+* Spawn Cap: 4
+* Spawn No.: 1
+* Time Spawn Curve: (Outside) 1x from the start of the day until 4/5 of the day, then shooting down to 0x for the last 1/5 of the day
+* Group Spawn Curve: 1x at 0 being alive, gradually decreasing down to 0x at 10 being alive
+* Health: 30
 * Body Value: 
 * Damage: 
 * Behaviour: 
@@ -1296,14 +1296,14 @@ Here are what the stats for each monster mean:
 * Name(s): Eyeless Dog, Dog, Blind Dog, Mouth Dog
 * Mod: Vanilla
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 2
+* Spawn Cap: 8
+* Spawn No.: 1
+* Time Spawn Curve: (Outside) Consistent across the day
+* Group Spawn Curve: N/A
+* Health: 12
 * Body Value: 
-* Damage: 
+* Damage: Instakill on players, 3 shovel hits to enemies
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
@@ -1318,14 +1318,14 @@ Here are what the stats for each monster mean:
 * Name(s): Forest Giant, Forest Keeper, Giant
 * Mod: Vanilla
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 3
+* Spawn Cap: 3
+* Spawn No.: 1
+* Time Spawn Curve: (Outside) Consistent across the day
+* Group Spawn Curve: N/A
+* Health: 38
 * Body Value: 
-* Damage: 
+* Damage: Instakill once grab animation is done
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
@@ -1340,12 +1340,12 @@ Here are what the stats for each monster mean:
 * Name(s): Old Bird, Robot, Giant Robot
 * Mod: Vanilla
 * Appearance: 
-* Power Level: 
-* Spawn Cap: 
-* Spawn No.: 
-* Time Spawn Curve: 
-* Group Spawn Curve: 
-* Health: 
+* Power Level: 3
+* Spawn Cap: 20
+* Spawn No.: 1
+* Time Spawn Curve: 0.23x at the start of the day, gradually increasing to 1.18x by the end of the day. Note that this is the chance for one to "spawn" by replacing an "asleep" Old Bird with an "Awake" one. Because of this, the Old Birds are already "spawned" onto the map at the start of the day.
+* Group Spawn Curve: N/A
+* Health: Invincible
 * Body Value: 
 * Damage: 
 * Behaviour: 
