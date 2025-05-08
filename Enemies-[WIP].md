@@ -5,7 +5,7 @@ Here are what the stats for each monster mean:
 * Power Level: How much Monster power the creature takes up. Generally later game moons have more power, meaning more things can spawn, and monsters with larger power occupy more space in the pool
 * Spawn Cap: Max spawn limit of the creature normally
 * Spawn No: How many of this creature spawn in at once
-* Time Spawn Curve: How the spawn rate of the creature is affected by the time of day
+* Time Spawn Curve: How the spawn rate of the creature is affected by the time of day. If unspecified, then the enemy spawns in the Indoor pool. If it says "Daytime" or "Outside", that is the morning and night-time spawns respectively.
 * Group Spawn Curve: How the spawn rate of the creature is affected by how many of it's fellow same-monsters are alive currently. If its N/A, then how many are currently alive doesn't affect it.
 * Health: How much damage is needed to kill it, in terms of Shovel hits
 * Body Value: How much it's body sells for, if it drops one. Invincible enemies can still drop a body if killed via Seamine Gal, but not from being eaten by Earth Leviathans.
