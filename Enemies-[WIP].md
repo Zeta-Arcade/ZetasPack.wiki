@@ -49,6 +49,9 @@ Here are what the stats for each monster mean:
 * Name(s): Hoarding Bug, Loot Bug
 * Mod: Vanilla
 * Appearance: A small green bug, with 4 legs, little pincer hands and red eyes. It walks around whilst passive, and flies when aggro'd.
+
+![image](https://github.com/user-attachments/assets/47cd2969-1907-4269-a5a0-5c69d93c40d1)
+
 * Power Level: 1
 * Spawn Cap: 8
 * Spawn No.: 1
@@ -63,6 +66,7 @@ Here are what the stats for each monster mean:
 > * Can use items at random it is holding
 > * Can Enter/Leave the Facility at random intervals
 > * Can disperse away from its nest when others are nearby to prevent crowding
+> * Can sometimes spawn outside on some moons
 * Strategy/Summary: 
 
 </details>
