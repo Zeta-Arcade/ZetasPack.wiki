@@ -730,6 +730,7 @@ Here are what the stats for each monster mean:
 * Most Common Moon(s):
 * Modpack Changes:
 > * Can mimic player voices
+> * Random damage such as stray bullets from Nutcrackers will no longer insta-aggro the Bracken
 > * Drops a body on death
 * Strategy/Summary: 
 
@@ -807,6 +808,7 @@ Here are what the stats for each monster mean:
 * Most Common Moon(s):
 * Modpack Changes:
 > * Drops a body on death
+> * Can set off Boombas / Big Berthas
 * Strategy/Summary: 
 
 </details>
@@ -829,6 +831,9 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Can mimic player voices
+> * The animation for the hand cranking speeds up as it gets closer to popping (No effect on winding speed)
+> * Can set off Landmines / Boombas / Big Berthas
 > * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
@@ -853,6 +858,8 @@ Here are what the stats for each monster mean:
 * Most Common Moon(s):
 * Modpack Changes:
 > * Drops a body on death (via Seamine Gal)
+> * Can mimic player voices
+> * Once spawned on any moon that isn't classed as "Haunted", Hauntings will begin to happen, such as the ship doors malfunctioning, lights flickering, signal translator messages appearing etc.
 * Strategy/Summary: 
 
 </details>
@@ -875,6 +882,9 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Can mimic player voices
+> * Can set off Landmines / Boombas / Big Berthas
+> * Max speed multiplier increased from x2.4 --> 3x
 > * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
@@ -899,6 +909,7 @@ Here are what the stats for each monster mean:
 * Most Common Moon(s):
 * Modpack Changes:
 > * Drops a body on death (via Seamine Gal)
+> * Decreased power level
 * Strategy/Summary: 
 
 </details>
@@ -921,6 +932,8 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Increased turn speed as it was too slow
+> * Decreased health from 6 to 3
 * Strategy/Summary: 
 
 </details>
@@ -942,7 +955,7 @@ Here are what the stats for each monster mean:
 * Damage: 
 * Behaviour: 
 * Most Common Moon(s):
-* Modpack Changes:
+* Modpack Changes: N/A
 * Strategy/Summary: 
 
 </details>
@@ -965,7 +978,13 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Can mimic player voices
 > * Drops a body on death (via Seamine Gal)
+> * Only spawns from pages being taken
+> * It finds a place to stalk players from faster
+> * It stalks players for only half as long before it starts chasing
+> * It chases players for only half as long before disappearing
+> * The chance for it to play a noise when it finds a stalking spot as well as when it starts approaching a player is increased to 100%
 * Strategy/Summary: 
 
 </details>
@@ -988,6 +1007,7 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Can mimic player voices
 > * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
@@ -1011,6 +1031,15 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Copies player skins, including Model Replacements
+> * Can mimic player voices, will do so much more than other similar enemies, and will only mimic the voice of the player's skin it is using
+> * Can spawn holding items, which have a 20% chance to be dropped
+> * No longer has the arms-out zombie animation
+> * Can spawn outside of Seichi in rare situations, such as from SDM paintings and Gifts
+> * Can showup on the monitor as holding an item, and no longer spin on the monitor
+> * Paths better, particularly when hiding in the ship, or when using exits
+> * Can set off Landmines / Boombas / Big Berthas
+> * Is targeted and killed by Turrets
 * Strategy/Summary: 
 
 </details>
@@ -1034,6 +1063,7 @@ Here are what the stats for each monster mean:
 * Most Common Moon(s):
 * Modpack Changes:
 > * Only drops 1 1-Up Mushroom instead of 1-3
+> * Can set off Landmines / Boombas / Big Berthas
 * Strategy/Summary: 
 
 </details>
