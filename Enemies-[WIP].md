@@ -385,6 +385,7 @@ Here are what the stats for each monster mean:
 * Most Common Moon(s):
 * Modpack Changes:
 > * Reduced Bagpipe value down to 200-350 from 225-380
+> * Massively reduced Bagpipe volume
 * Strategy/Summary: 
 
 </details>
