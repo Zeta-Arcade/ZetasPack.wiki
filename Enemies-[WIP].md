@@ -58,12 +58,12 @@ Here are what the stats for each monster mean:
 * Power Level: 1
 * Spawn Cap: 8
 * Spawn No.: 1
-* Time Spawn Curve: Consistent across the day
+* Time Spawn Curve: Consistent across the day. Has a chance to spawn as an Infestation, replacing most of the initial enemies on the moon with Hoarding Bugs.
 * Group Spawn Curve: Slightly increases its chance from 1x --> 1.1x when between 0-3 are alive, then gradually goes down to 0.5x between 3-10 being alive
 * Health: 3
 * Body Value: 15-30
 * Damage: 30
-* Behaviour: 
+* Behaviour: Patrols around the interior, gradually exploring further, and taking any scraps it finds back to it's nest. When it sees or hears a player near its nest, it will run back to it and guard it. It becomes hostile upon being attacked, upon a player picking up a scrap it deems as "their" own, or when a player hangs around them or their nest too long. It can become passive again when given a scrap. When holding scraps or items, it may attempt to use them at random. It may enter/leave the facility at random. When aggro'd, they fly at the player and orbit around them, swopping in to attack.
 * Most Common Moon(s):
 * Modpack Changes:
 > * Drops a body on death
@@ -71,7 +71,7 @@ Here are what the stats for each monster mean:
 > * Can Enter/Leave the Facility at random intervals
 > * Can disperse away from its nest when others are nearby to prevent crowding
 > * Can sometimes spawn outside on some moons
-* Strategy/Summary: 
+* Strategy/Summary: Whilst not very dangerous on their own, Hoarding bugs become much more problematic in numbers or when one unexpectedly turns hostile. They can finish off a weakened player or waste a more healthy player's health before having to deal with more dangerous threats. They also are relatively easy to kill on their own, and their tendency to steal scraps all culminates in it being best to kill them as soon as possible to prevent further issues. In some cases, it might be advantageous to leave them alive (assuming you are able to kill them) if players are struggling to find scraps, as they will naturally find more and bring them to the nest, from which they can then be killed and stolen from later.
 
 </details>
 
