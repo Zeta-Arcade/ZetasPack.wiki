@@ -1061,6 +1061,8 @@ Here are what the stats for each monster mean:
 * Most Common Moon(s):
 * Modpack Changes:
 > * Drops a body on death
+> * Can setoff Landmines / Boombas / Big Berthas should it ever find itself in the presence of one
+> * Is targeted and killed by Turrets
 * Strategy/Summary: 
 
 </details>
@@ -1106,6 +1108,9 @@ Here are what the stats for each monster mean:
 * Most Common Moon(s):
 * Modpack Changes:
 > * Drops a body on death
+> * Can setoff Landmines / Boombas / Big Berthas should it ever find itself in the presence of one
+> * Is targeted and killed by Turrets
+> * Has a 1% chance to die to LethalHands punches
 * Strategy/Summary: 
 
 </details>
@@ -1127,7 +1132,7 @@ Here are what the stats for each monster mean:
 * Damage: N/A, but the launch can deal fall damage
 * Behaviour: 
 * Most Common Moon(s):
-* Modpack Changes:
+* Modpack Changes: N/A
 * Strategy/Summary: 
 
 </details>
@@ -1151,6 +1156,9 @@ Here are what the stats for each monster mean:
 * Most Common Moon(s):
 * Modpack Changes:
 > * Drops a body on death
+> * Since it can be spectated and spoken through, it can act as a way for dead players to reliably communicate with alive ones
+> * Can setoff Landmines / Boombas / Big Berthas should it ever find itself in the presence of one
+> * Is targeted and killed by Turrets
 * Strategy/Summary: 
 
 </details>
@@ -1173,6 +1181,8 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Can setoff Landmines / Boombas / Big Berthas should it ever find itself in the presence of one
+> * Is targeted and killed by Turrets
 * Strategy/Summary: 
 
 </details>
@@ -1196,6 +1206,11 @@ Here are what the stats for each monster mean:
 * Most Common Moon(s):
 * Modpack Changes:
 > * Drops a body on death
+> * Has its HP doubled to prevent accidental kills with a shovel
+> * Has its spawn cap increased to 2
+> * Is made much much rarer than normal
+> * Mostly spawns daytime outside on moons rather than inside
+> * Since it can be spectated and spoken through, it can act as a way for dead players to reliably communicate with alive ones
 * Strategy/Summary: 
 
 </details>
@@ -1218,6 +1233,9 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Will path to and can Enter/Leave the Facility at random intervals
+> * Can setoff Landmines / Boombas / Big Berthas
+> * Is targeted and killed by Turrets
 * Strategy/Summary: 
 
 </details>
@@ -1241,6 +1259,9 @@ Here are what the stats for each monster mean:
 * Most Common Moon(s):
 * Modpack Changes:
 > * Drops a body on death
+> * Can setoff Landmines / Boombas / Big Berthas should it ever find itself in the presence of one
+> * Is targeted and killed by Turrets
+> * Spawn cap increased from 1 to 2
 * Strategy/Summary: 
 
 </details>
@@ -1289,6 +1310,10 @@ Here are what the stats for each monster mean:
 * Most Common Moon(s):
 * Modpack Changes:
 > * Drops a body on death
+> * Can Enter/Leave the Facility at random intervals, resulting in them looting parts of the facility and bringing items back to their nest
+> * Can setoff Landmines / Boombas / Big Berthas
+> * Is targeted and killed by Turrets
+> * Their nests are patched to spawn in better without being blocked
 * Strategy/Summary: 
 
 </details>
@@ -1335,6 +1360,10 @@ Here are what the stats for each monster mean:
 * Most Common Moon(s):
 * Modpack Changes:
 > * Drops a body on death (via Seamine Gal)
+> * It's lose range is extended slightly, meaning players need to get a bit further away for it to forget them
+> * Makes ambient noise inside the Mineshaft much more often
+> * Can spawn more than once on the same moon
+> * Removed from Gorgonzola due to being too oppressive at the Main Entrance
 * Strategy/Summary: 
 
 </details>
@@ -1357,6 +1386,7 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Don't spawn naturally, only from when Ogopogo pulls someone into the water
 * Strategy/Summary: 
 
 </details>
@@ -1380,6 +1410,8 @@ Here are what the stats for each monster mean:
 * Most Common Moon(s):
 * Modpack Changes:
 > * Drops a body on death (via Seamine Gal)
+> * Can setoff Landmines / Boombas / Big Berthas should it ever find itself in the presence of one
+> * Range for chasing players at 80 HP or below is massively reduced, with the 50 HP and 20 HP range being reduced slightly as well
 * Strategy/Summary: 
 
 </details>
@@ -1402,6 +1434,9 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Can setoff Landmines / Boombas / Big Berthas should it ever find itself in the presence of one
+> * Is targeted and killed by Turrets
+> * Scream range is reduced slightly
 * Strategy/Summary: 
 
 </details>
@@ -1432,6 +1467,7 @@ Here are what the stats for each monster mean:
 > * Is targeted and killed by Turrets
 > * Can now hear players using tech chat thanks to the text-to-speech
 > * Can now hear players jumping, preventing sprint-jumping cheese
+> * Very rarely spawns indoors on some moons
 * Strategy/Summary: 
 
 </details>
@@ -1459,6 +1495,7 @@ Here are what the stats for each monster mean:
 > * Is targeted and killed by Turrets
 > * It's AI is patched, so it correctly loses aggro on a player after they remain out of sight rather than aggro'ing instantly
 > * Will use a different texture on Snowy moons
+> * Forest Giants are preyed on by Redwood Titans, which also boost the spawn rates of Forest Giants when one is alive
 * Strategy/Summary: 
 
 </details>
@@ -1483,6 +1520,7 @@ Here are what the stats for each monster mean:
 * Modpack Changes:
 > * Drops a body on death (via Seamine Gal)
 > * Can setoff Landmines / Boombas / Big Berthas should it ever find itself in the presence of one
+> * Solar Flare weather will cause Old Birds to randomly malfunction, waking up earlier or being turned off periodically
 * Strategy/Summary: 
 
 </details>
