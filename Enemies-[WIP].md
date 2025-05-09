@@ -36,7 +36,7 @@ Here are what the stats for each monster mean:
 * Body Value: 
 * Damage: 
 * Behaviour: 
-* Most Common Moon(s):
+* Most Common Moon(s): Assurance (18% inside), Experimentation (13% inside), Arcadia (12% inside)
 * Modpack Changes:
 > * Can mimic player voices
 > * Drops a body on death
@@ -91,7 +91,7 @@ Here are what the stats for each monster mean:
 * Body Value: 
 * Damage: 
 * Behaviour: 
-* Most Common Moon(s):
+* Most Common Moon(s): Gorgonzola (18% inside, 13% outside), Atlantica (10% inside), Experimentation (8% inside)
 * Modpack Changes:
 > * Can mimic player voices
 > * Drops a body on death (via Seamine Gal)
@@ -116,7 +116,7 @@ Here are what the stats for each monster mean:
 * Body Value: 
 * Damage: 
 * Behaviour: 
-* Most Common Moon(s):
+* Most Common Moon(s): Solace (22% outside), Atlantica (7% inside)
 * Modpack Changes:
 > * Can spawn outside on some moons, such as Solace
 > * Can Enter/Leave the Facility at random intervals
@@ -141,7 +141,7 @@ Here are what the stats for each monster mean:
 * Body Value: 
 * Damage: 
 * Behaviour: 
-* Most Common Moon(s):
+* Most Common Moon(s): N/A, same as a Butler's moons
 * Modpack Changes:
 > * Cannot open doors anymore, meaning it can be trapped more easily
 > * Drops a body on death (via Seamine Gal)
@@ -165,7 +165,7 @@ Here are what the stats for each monster mean:
 * Body Value: 
 * Damage: Same as a Landmine
 * Behaviour: 
-* Most Common Moon(s):
+* Most Common Moon(s): Assurance (10% inside), Experimentation (8% inside)
 * Modpack Changes:
 > * Can be setoff by some enemies running over it
 * Strategy/Summary: 
@@ -188,7 +188,7 @@ Here are what the stats for each monster mean:
 * Body Value: 
 * Damage: 
 * Behaviour: 
-* Most Common Moon(s):
+* Most Common Moon(s): Vow (10% inside), Sorrow/March (6% inside)
 * Modpack Changes:
 > * Can mimic player voices
 > * Moves much faster than usual
@@ -213,7 +213,7 @@ Here are what the stats for each monster mean:
 * Body Value: 
 * Damage: 
 * Behaviour: 
-* Most Common Moon(s):
+* Most Common Moon(s): Solace (27% outside)
 * Modpack Changes: 
 > * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
@@ -236,7 +236,7 @@ Here are what the stats for each monster mean:
 * Body Value: 
 * Damage: N/A
 * Behaviour: 
-* Most Common Moon(s):
+* Most Common Moon(s): Valunarion (12% inside + reduced power level, 26% daytime + reduced power level), Derelict (3% Inside, 7% daytime)
 * Modpack Changes:
 > * Spawns in pairs on some moons
 > * Can spawn outside on some moons
@@ -262,7 +262,7 @@ Here are what the stats for each monster mean:
 * Body Value: 
 * Damage: 
 * Behaviour: 
-* Most Common Moon(s):
+* Most Common Moon(s): Aquatis (6% inside), Gorgonzola (5% inside)
 * Modpack Changes: N/A
 * Strategy/Summary: 
 
@@ -284,7 +284,7 @@ Here are what the stats for each monster mean:
 * Body Value: 
 * Damage: Instakill
 * Behaviour: 
-* Most Common Moon(s):
+* Most Common Moon(s): Aquatis (11% inside, 12% daytime) Atlantica (10% inside, 30% outside)
 * Modpack Changes:
 > * Can spawn outside on some moons
 > * Spawns in slightly smaller groups
@@ -309,7 +309,7 @@ Here are what the stats for each monster mean:
 * Body Value: 
 * Damage: Instakill
 * Behaviour: 
-* Most Common Moon(s):
+* Most Common Moon(s): Experimentation (10% inside), Triskelion/Aquatis (6% inside)
 * Modpack Changes: 
 > * Can mimic player voices
 > * Can setoff Mines and Big Berthas
@@ -334,7 +334,7 @@ Here are what the stats for each monster mean:
 * Body Value: 
 * Damage: 
 * Behaviour: 
-* Most Common Moon(s):
+* Most Common Moon(s): Secret Labs (6% inside), Experimentation/Solace (5% inside)
 * Modpack Changes:
 > * Nerfed healing to be much slower
 > * Drops a body on death (via Seamine Gal)
@@ -358,7 +358,7 @@ Here are what the stats for each monster mean:
 * Body Value: 
 * Damage: N/A
 * Behaviour: 
-* Most Common Moon(s):
+* Most Common Moon(s): Dine (0.85% inside)
 * Modpack Changes:
 > * Can mimic player voices
 > * Drops a body on death (via Seamine Gal)
@@ -382,7 +382,7 @@ Here are what the stats for each monster mean:
 * Body Value: 
 * Damage: N/A
 * Behaviour: 
-* Most Common Moon(s):
+* Most Common Moon(s): Auralis (5% inside), Solace/Rend/Dine (3% inside)
 * Modpack Changes:
 > * Reduced Bagpipe value down to 200-350 from 225-380
 > * Massively reduced Bagpipe volume
