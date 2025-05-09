@@ -10,8 +10,8 @@ Here are what the stats for each monster mean:
 * Health: How much damage is needed to kill it, in terms of Shovel hits
 * Body Value: How much it's body sells for, if it drops one. Invincible enemies can still drop a body if killed via Seamine Gal, but not from being eaten by Earth Leviathans.
 * Damage: How much damage it deals to players, in terms of player HP
-* Behaviour: The general AI of the creature
-* Most Common Moon(s): The most common moons they spawn on
+* Behaviour: The general AI of the creature. For a more comprehensive breakdown of the AI, usually the vanilla wiki pages / mod pages cover it better.
+* Most Common Moon(s): The most common moons they spawn on. Note the percentages are approximations and based on the v1.0.4 of the main pack, and can change a lot between releases, but should roughly stay about the same.
 * Modpack Changes: A list of things that our modpack does that alter the behaviour or stats of a creature compared to its vanilla counterpart / default mod configs
 * Strategy/Summary: How you can play around / deal with the creature
 
