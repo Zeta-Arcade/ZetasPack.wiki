@@ -64,7 +64,7 @@ Here are what the stats for each monster mean:
 * Body Value: 15-30
 * Damage: 30
 * Behaviour: Patrols around the interior, gradually exploring further, and taking any scraps it finds back to it's nest. When it sees or hears a player near its nest, it will run back to it and guard it. It becomes hostile upon being attacked, upon a player picking up a scrap it deems as "their" own, or when a player hangs around them or their nest too long. It can become passive again when given a scrap. When holding scraps or items, it may attempt to use them at random. It may enter/leave the facility at random. When aggro'd, they fly at the player and orbit around them, swopping in to attack.
-* Most Common Moon(s):
+* Most Common Moon(s): Assurance (15% inside), Atlantica (12% inside, 32% outside), Derelict (12% inside, 14% daytime), Solace/Adamance/Valunarion (11% inside)
 * Modpack Changes:
 > * Drops a body on death
 > * Can use items at random it is holding
