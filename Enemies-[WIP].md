@@ -38,6 +38,9 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Can mimic player voices
+> * Drops a body on death
+> * Has a 1% chance to die to LethalHands punches
 * Strategy/Summary: 
 
 </details>
@@ -63,6 +66,7 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Drops a body on death
 > * Can use items at random it is holding
 > * Can Enter/Leave the Facility at random intervals
 > * Can disperse away from its nest when others are nearby to prevent crowding
@@ -89,6 +93,9 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Can mimic player voices
+> * Drops a body on death (via Seamine Gal)
+> * Boombox is patched to correctly make it passive
 * Strategy/Summary: 
 
 </details>
@@ -111,6 +118,9 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Can spawn outside on some moons, such as Solace
+> * Can Enter/Leave the Facility at random intervals
+> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
@@ -133,6 +143,8 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Cannot open doors anymore, meaning it can be trapped more easily
+> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
@@ -155,6 +167,7 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Can be setoff by some enemies running over it
 * Strategy/Summary: 
 
 </details>
@@ -177,6 +190,9 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Can mimic player voices
+> * Moves much faster than usual
+> * Drops a body on death
 * Strategy/Summary: 
 
 </details>
@@ -198,7 +214,8 @@ Here are what the stats for each monster mean:
 * Damage: 
 * Behaviour: 
 * Most Common Moon(s):
-* Modpack Changes:
+* Modpack Changes: 
+> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
@@ -221,6 +238,10 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Spawns in pairs on some moons
+> * Can spawn outside on some moons
+> * Power Level is reduced
+> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
@@ -242,7 +263,7 @@ Here are what the stats for each monster mean:
 * Damage: 
 * Behaviour: 
 * Most Common Moon(s):
-* Modpack Changes:
+* Modpack Changes: N/A
 * Strategy/Summary: 
 
 </details>
@@ -265,6 +286,9 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Can spawn outside on some moons
+> * Spawns in slightly smaller groups
+> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
@@ -286,7 +310,10 @@ Here are what the stats for each monster mean:
 * Damage: Instakill
 * Behaviour: 
 * Most Common Moon(s):
-* Modpack Changes:
+* Modpack Changes: 
+> * Can mimic player voices
+> * Can setoff Mines and Big Berthas
+> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
@@ -309,6 +336,8 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Nerfed healing to be much slower
+> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
@@ -331,6 +360,8 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Can mimic player voices
+> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
@@ -352,7 +383,7 @@ Here are what the stats for each monster mean:
 * Damage: N/A
 * Behaviour: 
 * Most Common Moon(s):
-* Modpack Changes:
+* Modpack Changes: N/A
 * Strategy/Summary: 
 
 </details>
@@ -377,6 +408,13 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Can mimic player voices
+> * Drops a body on death
+> * It creates larger, more elaborate nests and places more webs
+> * Nests contain NPC human bodies, making it hard to tell if an ally has died to one or not
+> * Increased move speed and health
+> * Reduced contact damage
+> * Is better at climbing walls and not getting stuck on Geometry
 * Strategy/Summary: 
 
 </details>
@@ -399,6 +437,8 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Can setoff Big Berthas and Boombas
+> * Drops a body on death
 * Strategy/Summary: 
 
 </details>
@@ -421,6 +461,11 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Can mimic player voices
+> * Can set off Landmines, Boombas and Big Berthas
+> * Is replaced 75% of the time by a Knight on SDM interiors when a Coil-head tries to spawn
+> * Can be killed via a Butler Knife, causing it to explode and drop a scrap
+> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
@@ -443,6 +488,11 @@ Here are what the stats for each monster mean:
 * Behaviour: 75% Coilhead spawn steal
 * Most Common Moon(s):
 * Modpack Changes:
+> * Can mimic player voices
+> * Can set off Landmines, Boombas and Big Berthas
+> * Spawns in by replacing Coil-heads 75% of the time on SDM interiors
+> * Can escape outside to chase players (Unintended bug from StarlancerEnemyEscape)
+> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
@@ -467,6 +517,10 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Can mimic player voices
+> * Can set off Landmines, Boombas and Big Berthas
+> * Only uses the Coilhead, ReverseCoilhead and RandomlyMoveWhenLooking AI types
+> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
@@ -489,6 +543,10 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Can mimic player voices
+> * Bees spawned by the Butler can be trapped behind doors, making it less annoying
+> * Butler knives can be used to kill Coil-heads or disable turrets, adding value to killing Butlers
+> * Silly sound effect replacements (Clientside)
 * Strategy/Summary: 
 
 </details>
@@ -511,6 +569,9 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Can mimic player voices
+> * Knives can be used to kill Coil-heads or disable turrets, adding value to killing Maids
+> * Can escape outside to chase players (Unintended bug from StarlancerEnemyEscape)
 * Strategy/Summary: 
 
 </details>
@@ -532,7 +593,8 @@ Here are what the stats for each monster mean:
 * Damage: 
 * Behaviour: 
 * Most Common Moon(s):
-* Modpack Changes:
+* Modpack Changes: 
+> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
@@ -555,6 +617,15 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Copies player skins, including Model Replacements
+> * Can mimic player voices, will do so much more than other similar enemies, and will only mimic the voice of the player's skin it is using
+> * Can spawn holding items, which have a 20% chance to be dropped
+> * No longer has the arms-out zombie animation
+> * Can spawn on all moons
+> * Can showup on the monitor as holding an item, and no longer spin on the monitor
+> * Paths better, particularly when hiding in the ship, or when using exits
+> * Can set off Landmines / Boombas / Big Berthas
+> * Is targeted and killed by Turrets
 * Strategy/Summary: 
 
 </details>
@@ -577,6 +648,13 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Can mimic player voices
+> * Can set off Landmines, Boombas and Big Berthas
+> * Chases players that spot it almost immediately after being seen
+> * It's spawn curve patched so it can spawn more easily
+> * It's power level reduced so it can spawn more easily and because it is not a very oppressive enemy
+> * Has the grace period for looking at it reduced from half a second to a third of a second
+> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
@@ -599,6 +677,9 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * It's rage mode speed is slightly reduced
+> * The Harp volume is reduced slightly
+> * The Harp value is massively reduced down to 70-150 from 150-300
 * Strategy/Summary: 
 
 </details>
@@ -621,6 +702,9 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Can mimic player voices
+> * It's power level is increased
+> * It's spawn cap is reduced
 * Strategy/Summary: 
 
 </details>
@@ -645,6 +729,8 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Can mimic player voices
+> * Drops a body on death
 * Strategy/Summary: 
 
 </details>
@@ -667,6 +753,10 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Can set off Landmines, Boombas and Big Berthas
+> * Multiple Barbers now function properly
+> * Can now open doors properly, and their drumroll is no longer desynced from their movement
+> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
@@ -689,6 +779,11 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Can mimic player voices
+> * Can set off Big Berthas
+> * Have their HP normalised to be 5 shovel hits or 1-2 shotguns blasts depending on range, instead of 12 hits regardless of damage source, making most damage sources more viable but the Knife less viable
+> * Spawn with random little cosmetics, and say "Yippee"
+> * Drops a body on death
 * Strategy/Summary: 
 
 </details>
@@ -711,6 +806,7 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Drops a body on death
 * Strategy/Summary: 
 
 </details>
@@ -733,6 +829,7 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
@@ -755,6 +852,7 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
@@ -777,6 +875,7 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
@@ -799,6 +898,7 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
@@ -865,6 +965,7 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
@@ -887,6 +988,7 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
@@ -931,6 +1033,7 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Only drops 1 1-Up Mushroom instead of 1-3
 * Strategy/Summary: 
 
 </details>
@@ -957,6 +1060,7 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Drops a body on death
 * Strategy/Summary: 
 
 </details>
@@ -978,7 +1082,7 @@ Here are what the stats for each monster mean:
 * Damage: 
 * Behaviour: 
 * Most Common Moon(s):
-* Modpack Changes:
+* Modpack Changes: N/A
 * Strategy/Summary: 
 
 </details>
@@ -1001,6 +1105,7 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Drops a body on death
 * Strategy/Summary: 
 
 </details>
@@ -1045,6 +1150,7 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Drops a body on death
 * Strategy/Summary: 
 
 </details>
@@ -1089,6 +1195,7 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Drops a body on death
 * Strategy/Summary: 
 
 </details>
@@ -1133,6 +1240,7 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Drops a body on death
 * Strategy/Summary: 
 
 </details>
@@ -1157,6 +1265,7 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
@@ -1179,6 +1288,7 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Drops a body on death
 * Strategy/Summary: 
 
 </details>
@@ -1201,6 +1311,7 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
@@ -1223,6 +1334,7 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
@@ -1267,6 +1379,7 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
@@ -1313,6 +1426,12 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Can mimic player voices
+> * Drops a body on death
+> * Can setoff Landmines / Boombas / Big Berthas should it ever find itself in the presence of one
+> * Is targeted and killed by Turrets
+> * Can now hear players using tech chat thanks to the text-to-speech
+> * Can now hear players jumping, preventing sprint-jumping cheese
 * Strategy/Summary: 
 
 </details>
@@ -1335,6 +1454,11 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Drops a body on death
+> * Can setoff Landmines / Boombas / Big Berthas should it ever find itself in the presence of one
+> * Is targeted and killed by Turrets
+> * It's AI is patched, so it correctly loses aggro on a player after they remain out of sight rather than aggro'ing instantly
+> * Will use a different texture on Snowy moons
 * Strategy/Summary: 
 
 </details>
@@ -1357,6 +1481,8 @@ Here are what the stats for each monster mean:
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * Drops a body on death (via Seamine Gal)
+> * Can setoff Landmines / Boombas / Big Berthas should it ever find itself in the presence of one
 * Strategy/Summary: 
 
 </details>
