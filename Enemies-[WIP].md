@@ -1017,6 +1017,28 @@ Here are what the stats for each monster mean:
 
 <details>
 
+<summary>Stalker</summary>
+
+* Name(s): Stalker, Men Stalker
+* Mod: men stalker
+* Appearance: 
+* Power Level: 3
+* Spawn Cap: 1
+* Spawn No.: 1
+* Time Spawn Curve: 2x at the start of the day, increasing to 3x by the end of the day
+* Group Spawn Curve: 1x at 0 alive, falling off to 0x by 10 being alive
+* Health: 5
+* Body Value: 
+* Damage: 
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
 <summary>Oni</summary>
 
 * Name(s): Oni, Masked, Buffed Mask, Red Mask, Samuari Masked, Seichi Masked
