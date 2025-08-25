@@ -94,7 +94,7 @@ Fog multiplies the danger from outside enemies, bees, quicksand etc. as you have
 <br/><br/>
 
 * Mod: Vanilla
-* Scrap Value: +30%
+* Scrap Value: +35%
 * Most likely preceding weather: Rainy (19% to Flooded)
 * Most likely following weather: Foggy (22% to Foggy) / Stormy (17% to Stormy)
 * Weather conditions: Occurs after most Wet weathers. Cannot occur after Warm weathers
@@ -157,7 +157,7 @@ Since the lightning literally comes down to try to hit its target, it can be blo
 <br/><br/>
 
 * Mod: Dusted (Technically Vanilla but unused)
-* Scrap Value: +5%
+* Scrap Value: +10%
 * Most likely preceding weather: Clear (22% to Dust Clouds) / Meteor Shower (21% to Dust Clouds)
 * Most likely following weather: Heatwave (17% to Heatwave) / Dust Clouds (17% to Dust Clouds again) / Clear (17% to Clear)
 * Weather conditions: Cannot occur after Wet / Cold Weathers except Windy. Has a fairly high chance to occur after most other weathers. 
@@ -200,7 +200,7 @@ These weathers tend to follow Cloudy like the wet weathers, however they have a 
 <br/><br/>
 
 * Mod: LethalElementsBeta
-* Scrap Value: +25%
+* Scrap Value: +30%
 * Most likely preceding weather: Blizzard (29% to Snowfall) / Snowfall (22% to Snowfall again) / Cloudy (22% to Snowfall)
 * Most likely following weather: Blizzard (22% to Blizzard) / Snowfall (22% to Snowfall again) / Cloudy (22% to Cloudy)
 * Weather conditions: Very low chance to occur after some weathers, but mostly only occurs after Cloudy, another Snowfall, or a Blizzard. Cannot occur after a Warm weather, Toxic Smog, or any Wet weathers besides Rainy and Foggy.
@@ -220,7 +220,7 @@ These weathers tend to follow Cloudy like the wet weathers, however they have a 
 <br/><br/>
 
 * Mod: LethalElementsBeta
-* Scrap Value: +40%
+* Scrap Value: +45%
 * Most likely preceding weather: Blizzard (29% to Blizzard again) / Snowfall (22% to Blizzard)
 * Most likely following weather: Blizzard (29% to Blizzard Again) / Snowfall (29% to Snowfall)
 * Weather conditions: Very low chance to occur after some weathers, but mostly only occurs after a Snowfall or another Blizzard. Cannot occur after a Warm weather, Toxic Smog or Flooded.
@@ -323,7 +323,7 @@ Meteor Showers are more impactful on smaller moons due to a smaller area where t
 <br/><br/>
 
 * Mod: LethalElementsBeta
-* Scrap Value: +30%
+* Scrap Value: +35%
 * Most likely preceding weather: Meteor Shower (21% to Toxic Smog)
 * Most likely following weather: Clear (18% to Clear) / Rainy (18% to Rainy) / DustClouds (18% to DustClouds)
 * Weather conditions: Very low chance following most weathers. Much higher chance to occur after a Meteor Shower or another Toxic Smog. Cannot occur after Windy, Snowfall or Blizzard. 
