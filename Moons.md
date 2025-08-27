@@ -148,25 +148,6 @@ A bit more tricky, not recommended for players who have barely played the game b
 </details>
 
 <details>
-<summary>Derelict (Modded)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=2093267787&format=image" width="480">
-
-* Name: Derelict (Modded)
-* Price: Free
-* Difficulty: C-
-* Item Count: 10-16
-* Atmosphere: Thin Air
-* Outside Hazards: 0-3 AC Units, 0-4 Beartrap Clusters
-* Outside Scrap: 0-2 Metal & Wooden Crates
-* Interior Size: x1.4
-* Outside Description: Medium sized scrapyard. Main can be found by following the "path" upwards in front of the ship around to the right leading to a big facility door at the top. 1 Fire exit can be found directly behind the ship past an acid lake against a wall. The 2nd fire exit is up to the left in front of the ship, requiring going around the side slightly to get up there or using a thin bridge of scrap. A giant contraption in the sky periodically moves around and dumps junk altering the terrain. AC units are common, and there are clouds of poisonous gas inside and outside.
-* General Summary: A more chaotic but still easy early game moon. The terrain outside can be tricky, but there isnt much outside enemies besides Bruce, which can be deadly especially if you have already taken damage from the gas clouds around randomly. The scrap pool inside notably has several shitpost scraps, which are decent value but if they are roaming ones then they're troublesome to handle. Enemies are a mix of lootbugs and other common enemies, but there is a chance for Marios to spawn, which basically only spawn here. Ducks also spawn more here than usual.
-![image](https://github.com/user-attachments/assets/d781f0cd-7ec0-4087-8f14-9fdd0e7c0b11)
-![image](https://github.com/user-attachments/assets/364d8e26-0b4a-457e-b219-7ddbe7ab6fd3)
-
-</details>
-
-<details>
 <summary>Aquatis (Modded)</summary>
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=2104430446&format=image" width="480">
 
@@ -309,25 +290,6 @@ Are worse than the intermediate moons, either because they are less profitable o
 
 ![image](https://github.com/user-attachments/assets/5b24b033-d468-4a97-adfb-c9d3f6fbb60f)
 ![image](https://github.com/user-attachments/assets/a7ec4e39-9dad-49e5-a7cb-78f1076b2e20)
-
-</details>
-
-<details>
-<summary>Valunarion (Modded)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1979022446&format=image" width="480">
-
-* Name: Valunarion
-* Price: 175
-* Difficulty: D
-* Item Count: 18-21
-* Atmosphere: Breathable
-* Outside Hazards: 0 AC Units, 0-4 Beartrap Clusters
-* Outside Scrap: 0-3 Metal & Wooden Crates
-* Interior Size: x1.8
-* Outside Description: A big factory next to a lake, which can be accessed either quickly on foot via a dodgy bridge, or the long route all around the edge of the lake, ideally with the Cruiser in mind. The "footbridge" route can be found directly in front of the ship, leading to a cliffside with a ladder leading up to Main. The cruiser road route is found behind the ship, leading all the way around the cliff to Main, and is also where the Crates and Beehives are most likely to spawn. 1 Fire exit can be found further up the building, accessed via a staircase and ladder.
-* General Summary: A pretty simple moon, Valunarion plays out like a free moon, except with more items and crates than free moons. It doesn't have much inside enemies, and the outside enemies are a mix of the average night-time creatures, which have a tendency to spawn along the long cruiser route (along with the crates), meaning they don't usually threaten the players much who take the walking route. However, this moon has the highest Jimothy spawn rate. Jimothys will bring crates and other traps inside/outside at random, which can either make the experience easier or harder depending on what they choose to do. The only other "issue" is occasional notches in the terrain where its easy to get stuck. The most notable is the slope immediately in front of the ship, and a gap between the shipping container and wall at the ladder to main. Falling in there can take a while to get out of and waste time.
-![image](https://github.com/user-attachments/assets/8754d8ba-db1e-4771-8713-77c6601ee61e)
-![image](https://github.com/user-attachments/assets/e1bd14ad-1b48-4fb5-bce7-186888f8f2a0)
 
 </details>
 
@@ -834,5 +796,42 @@ These moons are removed from the pack. The information here may be outdated or i
 * General Summary: Without a cruiser, the moon is best ignored, as the long trip to main or fire exits is hardly worth it. Its possible to walk, but the long trips will make 2-handed items a pain and makes the furthest fire exit basically useless. Some time can be saved by using a smart extension ladder placement to get to Fire exit quickly. Jimothys that spawn can also be ridden, and have been seen going up the hill to the nearest Fire Exit. With a cruiser however, players can be "dropped off" at the fire exits and walk to main, and then have the cruiser come around doing a pickup later, along with collecting crates and warehouse loot. Outside enemies can be a mix of all types, but the large size and cruiser use can make them easy to avoid. Inside enemies however get a little scary, with an abnormally high amount of stronger enemies like Coilheads being more present, at the trade-off of more loot than other moons.
 
 ![image](https://github.com/user-attachments/assets/9adc0785-8222-4094-9ac6-26f7e2a1cf70)
+
+</details>
+
+<details>
+<summary><del>Derelict (Modded)</del> (Removed due to breaking in v70)</summary>
+
+* Name: Derelict (Modded)
+* Price: Free
+* Difficulty: C-
+* Item Count: 10-16
+* Atmosphere: Thin Air
+* Outside Hazards: 0-3 AC Units, 0-4 Beartrap Clusters
+* Outside Scrap: 0-2 Metal & Wooden Crates
+* Interior Size: x1.4
+* Outside Description: Medium sized scrapyard. Main can be found by following the "path" upwards in front of the ship around to the right leading to a big facility door at the top. 1 Fire exit can be found directly behind the ship past an acid lake against a wall. The 2nd fire exit is up to the left in front of the ship, requiring going around the side slightly to get up there or using a thin bridge of scrap. A giant contraption in the sky periodically moves around and dumps junk altering the terrain. AC units are common, and there are clouds of poisonous gas inside and outside.
+* General Summary: A more chaotic but still easy early game moon. The terrain outside can be tricky, but there isnt much outside enemies besides Bruce, which can be deadly especially if you have already taken damage from the gas clouds around randomly. The scrap pool inside notably has several shitpost scraps, which are decent value but if they are roaming ones then they're troublesome to handle. Enemies are a mix of lootbugs and other common enemies, but there is a chance for Marios to spawn, which basically only spawn here. Ducks also spawn more here than usual.
+![image](https://github.com/user-attachments/assets/d781f0cd-7ec0-4087-8f14-9fdd0e7c0b11)
+![image](https://github.com/user-attachments/assets/364d8e26-0b4a-457e-b219-7ddbe7ab6fd3)
+
+</details>
+
+<details>
+<summary><del>Valunarion (Modded)</del> (Removed due to large filesize, balancing issues with a cheap easy profitable moon, annoying janky parkour)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1979022446&format=image" width="480">
+
+* Name: Valunarion
+* Price: 175
+* Difficulty: D
+* Item Count: 18-21
+* Atmosphere: Breathable
+* Outside Hazards: 0 AC Units, 0-4 Beartrap Clusters
+* Outside Scrap: 0-3 Metal & Wooden Crates
+* Interior Size: x1.8
+* Outside Description: A big factory next to a lake, which can be accessed either quickly on foot via a dodgy bridge, or the long route all around the edge of the lake, ideally with the Cruiser in mind. The "footbridge" route can be found directly in front of the ship, leading to a cliffside with a ladder leading up to Main. The cruiser road route is found behind the ship, leading all the way around the cliff to Main, and is also where the Crates and Beehives are most likely to spawn. 1 Fire exit can be found further up the building, accessed via a staircase and ladder.
+* General Summary: A pretty simple moon, Valunarion plays out like a free moon, except with more items and crates than free moons. It doesn't have much inside enemies, and the outside enemies are a mix of the average night-time creatures, which have a tendency to spawn along the long cruiser route (along with the crates), meaning they don't usually threaten the players much who take the walking route. However, this moon has the highest Jimothy spawn rate. Jimothys will bring crates and other traps inside/outside at random, which can either make the experience easier or harder depending on what they choose to do. The only other "issue" is occasional notches in the terrain where its easy to get stuck. The most notable is the slope immediately in front of the ship, and a gap between the shipping container and wall at the ladder to main. Falling in there can take a while to get out of and waste time.
+![image](https://github.com/user-attachments/assets/8754d8ba-db1e-4771-8713-77c6601ee61e)
+![image](https://github.com/user-attachments/assets/e1bd14ad-1b48-4fb5-bce7-186888f8f2a0)
 
 </details>
