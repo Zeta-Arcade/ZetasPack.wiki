@@ -353,25 +353,6 @@ Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most
 
 </details>
 
-<details>
-<summary>Scallg (Modded)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1920000743&format=image" width="480">
-
-* Name: Scallg (Modded)
-* Price: 350
-* Difficulty: A*
-* Item Count: 30-36
-* Atmosphere: Breathable
-* Outside Hazards: 0-10 AC Units, 0-10 Beartrap Clusters
-* Outside Scrap: 0-4 Metal Crates, 0-3 Wooden Crates
-* Interior Size: x1.6
-* Outside Description: A very large cruiser moon, a forested set of roads leading to several industrial warehouse areas, surrounded by hills and with a large river cutting through. With the ship positioned at the start of the road, the road leads to the 1st intersection, with the left leading to a dead-end with an empty Warehouse, and right going over a bridge leading to where all the outside points of interest are at. Once past the bridge, there is a 4-way intersection. Left leads immediately to 2 Warehouses that have interactable doors and loot inside, straight ahead leads to Main, a crashed ship with an item spawn outside and the 1st Fire exit, and the right road leads to the 2nd Fire Exit. At the Main building upon arriving from the road, the Main door can be seen to the right, the crashed ship can be seen to the left, and the Fire exit can be found at the top of the staircase behind crashed ship. The 2nd Fire exit down the other road can also be found up a staircase.
-* General Summary: A deceptively chaotic moon, this moon is notable not just for its large size making the Cruiser or Jetpacks almost compulsory, but also due to the concerning amount of "inside" enemies that spawn outside, such as Brackens, Jesters etc. as well as outside enemies spawning during daytime, further making travel on foot even more deadly. This is offset by above average loot compared to other moons around this tier, as well as the possibility of killing some outside enemies for even more loot and the loot found outside already from the Warehouses, crashed ship and Crates. Since the chance of making it back to the ship safely in time is lower than probably any other moon if you don't have the Cruiser or Jetpack still, it may be a good idea to always have someone stay back at ship to prevent a wipe if something unfortunate happens to the Cruiser. The inside enemies are about average, not easy but not extremely deadly either, at least for this tier of moon.
-![image](https://github.com/user-attachments/assets/50e04427-8ab5-4852-8349-ae1f906904b4)
-![image](https://github.com/user-attachments/assets/aaa09c45-42e1-4cdc-9041-c5a2858de408)
-
-</details>
-
 ## Almost Premium Moons
 Not much to say, they are in-between intermediate and premium. They generally offer more items or benefits than the intermediate ones, but still generally aren't quite as good as the premium moons. They are very good candidates to downgrade to from a high tier moon when trying to dodge bad weather or play it safe, as the amount of loot is still pretty close to premium moons, and they don't generally have as much risk as intermediate moons.
 
@@ -833,5 +814,24 @@ These moons are removed from the pack. The information here may be outdated or i
 * General Summary: A pretty simple moon, Valunarion plays out like a free moon, except with more items and crates than free moons. It doesn't have much inside enemies, and the outside enemies are a mix of the average night-time creatures, which have a tendency to spawn along the long cruiser route (along with the crates), meaning they don't usually threaten the players much who take the walking route. However, this moon has the highest Jimothy spawn rate. Jimothys will bring crates and other traps inside/outside at random, which can either make the experience easier or harder depending on what they choose to do. The only other "issue" is occasional notches in the terrain where its easy to get stuck. The most notable is the slope immediately in front of the ship, and a gap between the shipping container and wall at the ladder to main. Falling in there can take a while to get out of and waste time.
 ![image](https://github.com/user-attachments/assets/8754d8ba-db1e-4771-8713-77c6601ee61e)
 ![image](https://github.com/user-attachments/assets/e1bd14ad-1b48-4fb5-bce7-186888f8f2a0)
+
+</details>
+
+<details>
+<summary><del>Scallg (Modded)</del> (Removed due to large filesize, abundance of Cruiser moons, and the moon being unplayable without cruiser)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1920000743&format=image" width="480">
+
+* Name: Scallg (Modded)
+* Price: 350
+* Difficulty: A*
+* Item Count: 30-36
+* Atmosphere: Breathable
+* Outside Hazards: 0-10 AC Units, 0-10 Beartrap Clusters
+* Outside Scrap: 0-4 Metal Crates, 0-3 Wooden Crates
+* Interior Size: x1.6
+* Outside Description: A very large cruiser moon, a forested set of roads leading to several industrial warehouse areas, surrounded by hills and with a large river cutting through. With the ship positioned at the start of the road, the road leads to the 1st intersection, with the left leading to a dead-end with an empty Warehouse, and right going over a bridge leading to where all the outside points of interest are at. Once past the bridge, there is a 4-way intersection. Left leads immediately to 2 Warehouses that have interactable doors and loot inside, straight ahead leads to Main, a crashed ship with an item spawn outside and the 1st Fire exit, and the right road leads to the 2nd Fire Exit. At the Main building upon arriving from the road, the Main door can be seen to the right, the crashed ship can be seen to the left, and the Fire exit can be found at the top of the staircase behind crashed ship. The 2nd Fire exit down the other road can also be found up a staircase.
+* General Summary: A deceptively chaotic moon, this moon is notable not just for its large size making the Cruiser or Jetpacks almost compulsory, but also due to the concerning amount of "inside" enemies that spawn outside, such as Brackens, Jesters etc. as well as outside enemies spawning during daytime, further making travel on foot even more deadly. This is offset by above average loot compared to other moons around this tier, as well as the possibility of killing some outside enemies for even more loot and the loot found outside already from the Warehouses, crashed ship and Crates. Since the chance of making it back to the ship safely in time is lower than probably any other moon if you don't have the Cruiser or Jetpack still, it may be a good idea to always have someone stay back at ship to prevent a wipe if something unfortunate happens to the Cruiser. The inside enemies are about average, not easy but not extremely deadly either, at least for this tier of moon.
+![image](https://github.com/user-attachments/assets/50e04427-8ab5-4852-8349-ae1f906904b4)
+![image](https://github.com/user-attachments/assets/aaa09c45-42e1-4cdc-9041-c5a2858de408)
 
 </details>
