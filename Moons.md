@@ -414,24 +414,6 @@ Not much to say, they are in-between intermediate and premium. They generally of
 
 </details>
 
-<details>
-<summary>Synthesis (Modded)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1708601191&format=image" width="480">
-
-* Name: Synthesis (Modded)
-* Price: 550
-* Difficulty: A
-* Item Count: 28-36
-* Atmosphere: Breathable
-* Outside Hazards: 0 AC Units, 0-8 Beartrap Clusters
-* Outside Scrap: 0-1 Metal & Wooden Crates
-* Interior Size: x2
-* Outside Description: A partially foggy forested moon. Main can be found at a large building in front of the ship past a valley with a bridge and fallen tree crossing it. It requires going up a staircase and into a room, where an orange apparatus that spawns there must be placed into an elevator which then leads down to main. Not activating the elevator will make main inaccessible to the surface. There is 1 Fire Exit found in the opposite direction behind the ship. Beehives may spawn outside alongside crates. There is a cabin around the edge of the pit near the ship that can be used for refuge against enemies.
-* General Summary: Due to the lack of entrances, a decision should be made whether to activate the main entrance or not, and this should be done early in the day, especially since Giants can spawn very early outside along with other enemies. If main entrance is not opened, Fire Exit should be treated as the main entrance, as its also more practical to bring the Cruiser there than main (if a cruiser is being used). This may be a good idea even if main is opened, because the bridge to main can collapse and the area can naturally be very tricky to avoid enemies in, along with the elevator and stairs at main taking extra time to traverse. Other than that, the interior and inside spawns are pretty simple, though it has a noticeably higher chance for dangerous enemies to spawn such as Barbers / Jesters, but makes up for it with a large number of items.
-![image](https://github.com/user-attachments/assets/1523e9d1-ddce-4e15-9f4f-072e49e1a969)
-![image](https://github.com/user-attachments/assets/8511849f-b463-4e0f-86ee-77e14bd517bd)
-</details>
-
 ***
 # Tier 3 [Premium Moons]
 
@@ -523,43 +505,6 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 
 ## Non-Snowy Moons
 Same as the above, these ones just aren't a snowy climate but serve the same purpose as the snowy premium moons.
-
-<details>
-<summary>Seichi (Modded)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1642573763&format=image" width="480">
-
-* Name: Seichi (Modded)
-* Price: 600
-* Difficulty: S-
-* Item Count: 25-28
-* Atmosphere: Breathable
-* Outside Hazards: 0 AC Units, 0-8 Beartrap Clusters
-* Outside Scrap: Common Beehives, 0-3 Metal Crates, 0-2 Wooden Crates
-* Interior Size: x1.69
-* Outside Description: An oriental garden type area, that changes appearance slightly due to different weather/interior conditions, but is generally a cherry blossom garden. Main can be found by going straight ahead to the Hachiman statue and then going right over the bridge to the large building. 1 Fire Exit can instead be found by going left, another at the back left side of the ship past another bridge to a small island, and the last can be found at the back right side of the ship, past the forest and into a valley that leads into a hidden area. Mailboxes can be found outside sometimes that temporarily trap players and play an easter egg cutscene sequence. The Hachiman statue at main is currently passive, but the sword in front of it will quickly kill any players that touch it and it has a chance to activate when a player comes near, spinning around and killing everyone in its radius. The water behind Hachiman can also have an Ogopogo guarding it. There is an easter egg area near the right corner fire exit with some dancing figures.
-* General Summary: Seichi is a cheaper but a far more deadly alternative to Rend. It has decent scrap, crate and beehive spawns, but is paired with a large amount of inside and outside enemies. In particular, a unique variant of masked can spawn here called "Onis" that boast higher health stats and can spawn immediately outside. The loot inside is decent, though still not as good as some other moons in this tier, so Seichi behaves as a budget higher-risk alternative. Focus should be put on eliminating as many outside threats as possible, as if the Onis amass near the ship it can be very hard to try to remove them all at once later when other outside enemies become present.
-![image](https://github.com/user-attachments/assets/e1f14143-da07-4492-9713-1841282afb89)
-![image](https://github.com/user-attachments/assets/d29b0d37-8e10-46be-9b56-438396547887)
-</details>
-
-<details>
-<summary>Secret Labs (Modded)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=465160578&format=image" width="480">
-
-* Name: Secret Labs (Modded)
-* Price: 800
-* Difficulty: A+
-* Item Count: 20-35
-* Atmosphere: Thin Air
-* Outside Hazards: 0 AC Units, 0-8 Beartrap Clusters
-* Outside Scrap: 0-2 Wooden Crates
-* Interior Size: x2
-* Outside Description: An enclosed facility with a road cutting through. Main can be found by going along the path next to the ship into the tunnel on the right, with 1 Fire exit found behind the ship after following a path off to the side, and another Fire exit found by going past the tunnel in front of the ship, heading up some stairs and then continuing to the right over to a door.
-* General Summary: Secret Labs is most known for its very high chance for the SCP Foundation interior to spawn, which is very rare outside this moon, but it also has a 13% chance to give you any other interior in the game, sort of like Titan. The loot here is quite good in amount and quality, but the interior can also be fairly large, and the enemy spawns are likely slightly deadlier than other moons in this tier, with an noticeably higher spawn chance of Shy Guy, 173 and 999. The main benefit this moon has over others is the outside is chill throughout most of the day, with just a few dogs and occasional old birds later in the day. However, there is also a chance for the Shy Guy to spawn outdoors, so be careful when angling your camera outside to avoid aggro'ing him. This makes bringing items back and forth fairly hassle free.
-![image](https://github.com/user-attachments/assets/3cb56a3c-217f-41b0-8e56-cb170ec4f9c2)
-![image](https://github.com/user-attachments/assets/9da5a5f5-141d-4f8c-95f8-fe5b55886e35)
-
-</details>
 
 <details>
 <summary>Sorrow (Modded)</summary>
@@ -833,5 +778,60 @@ These moons are removed from the pack. The information here may be outdated or i
 * General Summary: A deceptively chaotic moon, this moon is notable not just for its large size making the Cruiser or Jetpacks almost compulsory, but also due to the concerning amount of "inside" enemies that spawn outside, such as Brackens, Jesters etc. as well as outside enemies spawning during daytime, further making travel on foot even more deadly. This is offset by above average loot compared to other moons around this tier, as well as the possibility of killing some outside enemies for even more loot and the loot found outside already from the Warehouses, crashed ship and Crates. Since the chance of making it back to the ship safely in time is lower than probably any other moon if you don't have the Cruiser or Jetpack still, it may be a good idea to always have someone stay back at ship to prevent a wipe if something unfortunate happens to the Cruiser. The inside enemies are about average, not easy but not extremely deadly either, at least for this tier of moon.
 ![image](https://github.com/user-attachments/assets/50e04427-8ab5-4852-8349-ae1f906904b4)
 ![image](https://github.com/user-attachments/assets/aaa09c45-42e1-4cdc-9041-c5a2858de408)
+
+</details>
+
+<details>
+<summary><del>Synthesis (Modded)</del> (Removed due to filesize, wasn't very fun to play around the giants, the bumpy terrain making cruiser impractical despite the large moon size, the 1-way main entrance and only 1 fire exit making strategy annoying)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1708601191&format=image" width="480">
+
+* Name: Synthesis (Modded)
+* Price: 550
+* Difficulty: A
+* Item Count: 28-36
+* Atmosphere: Breathable
+* Outside Hazards: 0 AC Units, 0-8 Beartrap Clusters
+* Outside Scrap: 0-1 Metal & Wooden Crates
+* Interior Size: x2
+* Outside Description: A partially foggy forested moon. Main can be found at a large building in front of the ship past a valley with a bridge and fallen tree crossing it. It requires going up a staircase and into a room, where an orange apparatus that spawns there must be placed into an elevator which then leads down to main. Not activating the elevator will make main inaccessible to the surface. There is 1 Fire Exit found in the opposite direction behind the ship. Beehives may spawn outside alongside crates. There is a cabin around the edge of the pit near the ship that can be used for refuge against enemies.
+* General Summary: Due to the lack of entrances, a decision should be made whether to activate the main entrance or not, and this should be done early in the day, especially since Giants can spawn very early outside along with other enemies. If main entrance is not opened, Fire Exit should be treated as the main entrance, as its also more practical to bring the Cruiser there than main (if a cruiser is being used). This may be a good idea even if main is opened, because the bridge to main can collapse and the area can naturally be very tricky to avoid enemies in, along with the elevator and stairs at main taking extra time to traverse. Other than that, the interior and inside spawns are pretty simple, though it has a noticeably higher chance for dangerous enemies to spawn such as Barbers / Jesters, but makes up for it with a large number of items.
+![image](https://github.com/user-attachments/assets/1523e9d1-ddce-4e15-9f4f-072e49e1a969)
+![image](https://github.com/user-attachments/assets/8511849f-b463-4e0f-86ee-77e14bd517bd)
+</details>
+
+<details>
+<summary><del>Seichi (Modded)</del> (Removed due to Filesize, extra dependencies, performance, buggy enemies, unpopular within our group and failing to compete well against Rend)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1642573763&format=image" width="480">
+
+* Name: Seichi (Modded)
+* Price: 600
+* Difficulty: S-
+* Item Count: 25-28
+* Atmosphere: Breathable
+* Outside Hazards: 0 AC Units, 0-8 Beartrap Clusters
+* Outside Scrap: Common Beehives, 0-3 Metal Crates, 0-2 Wooden Crates
+* Interior Size: x1.69
+* Outside Description: An oriental garden type area, that changes appearance slightly due to different weather/interior conditions, but is generally a cherry blossom garden. Main can be found by going straight ahead to the Hachiman statue and then going right over the bridge to the large building. 1 Fire Exit can instead be found by going left, another at the back left side of the ship past another bridge to a small island, and the last can be found at the back right side of the ship, past the forest and into a valley that leads into a hidden area. Mailboxes can be found outside sometimes that temporarily trap players and play an easter egg cutscene sequence. The Hachiman statue at main is currently passive, but the sword in front of it will quickly kill any players that touch it and it has a chance to activate when a player comes near, spinning around and killing everyone in its radius. The water behind Hachiman can also have an Ogopogo guarding it. There is an easter egg area near the right corner fire exit with some dancing figures.
+* General Summary: Seichi is a cheaper but a far more deadly alternative to Rend. It has decent scrap, crate and beehive spawns, but is paired with a large amount of inside and outside enemies. In particular, a unique variant of masked can spawn here called "Onis" that boast higher health stats and can spawn immediately outside. The loot inside is decent, though still not as good as some other moons in this tier, so Seichi behaves as a budget higher-risk alternative. Focus should be put on eliminating as many outside threats as possible, as if the Onis amass near the ship it can be very hard to try to remove them all at once later when other outside enemies become present.
+![image](https://github.com/user-attachments/assets/e1f14143-da07-4492-9713-1841282afb89)
+![image](https://github.com/user-attachments/assets/d29b0d37-8e10-46be-9b56-438396547887)
+</details>
+
+<details>
+<summary><del>Secret Labs (Modded)</del> (Removed due to Filesize, lack of suitable interiors outside of SCP, and with that interior getting repetitive)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=465160578&format=image" width="480">
+
+* Name: Secret Labs (Modded)
+* Price: 800
+* Difficulty: A+
+* Item Count: 20-35
+* Atmosphere: Thin Air
+* Outside Hazards: 0 AC Units, 0-8 Beartrap Clusters
+* Outside Scrap: 0-2 Wooden Crates
+* Interior Size: x2
+* Outside Description: An enclosed facility with a road cutting through. Main can be found by going along the path next to the ship into the tunnel on the right, with 1 Fire exit found behind the ship after following a path off to the side, and another Fire exit found by going past the tunnel in front of the ship, heading up some stairs and then continuing to the right over to a door.
+* General Summary: Secret Labs is most known for its very high chance for the SCP Foundation interior to spawn, which is very rare outside this moon, but it also has a 13% chance to give you any other interior in the game, sort of like Titan. The loot here is quite good in amount and quality, but the interior can also be fairly large, and the enemy spawns are likely slightly deadlier than other moons in this tier, with an noticeably higher spawn chance of Shy Guy, 173 and 999. The main benefit this moon has over others is the outside is chill throughout most of the day, with just a few dogs and occasional old birds later in the day. However, there is also a chance for the Shy Guy to spawn outdoors, so be careful when angling your camera outside to avoid aggro'ing him. This makes bringing items back and forth fairly hassle free.
+![image](https://github.com/user-attachments/assets/3cb56a3c-217f-41b0-8e56-cb170ec4f9c2)
+![image](https://github.com/user-attachments/assets/9da5a5f5-141d-4f8c-95f8-fe5b55886e35)
 
 </details>
