@@ -109,7 +109,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Difficulty: E
 * Item Count: 8-12
 * Atmosphere: Breathable
-* Outside Hazards: 0 AC Units or SAMs, 0 Beartrap Clusters, 10% chance for 1 Crane
+* Outside Hazards: 0 AC Units or SAMs, 0 Beartrap Clusters, 10% chance for 1 Crane, Cacti
 * Outside Scrap: Rare Beehives, 3 Wooden Crates
 * Day Cycle Speed: 1x
 * Interior Size: 1x
@@ -129,7 +129,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Difficulty: D
 * Item Count: 13-16
 * Atmosphere: Breathable
-* Outside Hazards: 0 AC Units or SAMs, 0 Beartrap Clusters, 10% chance for 1 Crane
+* Outside Hazards: 0 AC Units or SAMs, 0 Beartrap Clusters, 10% chance for 1 Crane, Cacti
 * Outside Scrap: Rare Beehives, 1 Metal & Wooden Crate
 * Day Cycle Speed: 1x
 * Interior Size: 1x
@@ -235,7 +235,7 @@ A bit more tricky, not recommended for players who have barely played the game b
 * Difficulty: B-
 * Item Count: 8-16
 * Atmosphere: Thin Air
-* Outside Hazards: 1 AC Unit, 0 SAMs, 1 Beartrap Cluster, 1 Crane
+* Outside Hazards: 1 AC Unit, 0 SAMs, 1 Beartrap Cluster, 1 Crane, Cheese Cacti, Cheese River
 * Outside Scrap: Uncommon Beehives, 1 Metal & Wooden Crate
 * Day Cycle Speed: 1x
 * Interior Size: x1.4
@@ -258,7 +258,7 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 * Difficulty: A-
 * Item Count: 16-20
 * Atmosphere: Breathable
-* Outside Hazards: 0 AC Units, 1 SAM, 1 Beartrap Clusters, 50% chance for 1 Crane
+* Outside Hazards: 0 AC Units, 1 SAM, 1 Beartrap Clusters, 50% chance for 1 Crane, Cacti
 * Outside Scrap: 1 Metal & Wooden Crate
 * Day Cycle Speed: 1x
 * Interior Size: x1.25
@@ -387,7 +387,7 @@ Are worse than the intermediate moons, either because they are less profitable o
 * Difficulty: B
 * Item Count: 24-26
 * Atmosphere: Breathable
-* Outside Hazards: 2 AC Units, 2 SAMs, 6 Beartrap Clusters, 1-2 Cranes
+* Outside Hazards: 2 AC Units, 2 SAMs, 6 Beartrap Clusters, 1-2 Cranes, Cacti
 * Outside Scrap: 3 Metal Crates, 2 Wooden Crates
 * Day Cycle Speed: 1x
 * Interior Size: x1.35
@@ -430,7 +430,7 @@ Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most
 * Difficulty: B-
 * Item Count: 18-22
 * Atmosphere: Breathable
-* Outside Hazards: 1 AC Unit, 0 SAMs, 1 Beartrap Cluster, 0 Cranes
+* Outside Hazards: 1 AC Unit, 0 SAMs, 1 Beartrap Cluster, 0 Cranes, Banana Peels, Rollercoaster, Ferris Wheel
 * Outside Scrap: Common Beehives, 1 Metal & Wooden Crate
 * Day Cycle Speed: 1x
 * Interior Size: x1.8
@@ -453,7 +453,7 @@ Not much to say, they are in-between intermediate and premium. They generally of
 * Difficulty: B-
 * Item Count: 22-25
 * Atmosphere: Thin Air
-* Outside Hazards: 2 AC Units, 2 SAMs, 0 Beartrap Clusters, 50% chance for 1 Crane
+* Outside Hazards: 2 AC Units, 2 SAMs, 0 Beartrap Clusters, 50% chance for 1 Crane, False Floors
 * Outside Scrap: 1 Metal Crates, 3 Wooden Crates
 * Day Cycle Speed: 1x
 * Interior Size: x1.5
@@ -473,8 +473,8 @@ Not much to say, they are in-between intermediate and premium. They generally of
 * Difficulty: A+
 * Item Count: 22-26
 * Atmosphere: Thin Air
-* Outside Hazards: 1 AC Unit, 1 SAM, 2 Beartrap Clusters, 0 Cranes
-* Outside Scrap: 2 Metal & Wooden Crates, occasional bees
+* Outside Hazards: 1 AC Unit, 1 SAM, 2 Beartrap Clusters, 0 Cranes, Red Searchlights, Crate Mimics
+* Outside Scrap: 2 Metal & Wooden Crates, Occasional bees
 * Day Cycle Speed: 1x
 * Interior Size: x1.29
 * Outside Description: A dark, foggy, blood red forest with bushes blocking vision and red valley death pits splitting through it. Main can be found directly in front of the ship past some foliage and after pushing 2 trees over. 1 Fire exit is to the left of the ship, whilst the other 2 are to the right, with one being straight to the right and the other further right, around a corner. Several dead trees are next to the valleys, which can be pushed to create bridges across, and are necessary to reach the Fire Exits and Main (Enemies are unaffected and will teleport across the valleys). Meanwhile, several giant red eye creatures that act like Searchlights scan the same areas slowly, rapidly damaging players inside. The light itself seems to attract dogs, but only harms players. The light doesn't seem to react to or track players, it just coincidentally damages players that happen to be in its way.
@@ -649,7 +649,7 @@ Same as the above, these ones just aren't a snowy climate but serve the same pur
 * Difficulty: S+
 * Item Count: 26-29
 * Atmosphere: Breathable
-* Outside Hazards: ???
+* Outside Hazards: Cacti
 * Outside Scrap: ???
 * Day Cycle Speed: 1x
 * Interior Size: x1.6
@@ -712,7 +712,7 @@ The ideal final stage of moons to visit, essential for hitting much higher quota
 * Difficulty: S+
 * Item Count: 40-50
 * Atmosphere: Breathable
-* Outside Hazards: 2 AC Units, 2 SAMs, 1 Beartrap Cluster, 50% chance for 1 Crane
+* Outside Hazards: 2 AC Units, 2 SAMs, 1 Beartrap Cluster, 50% chance for 1 Crane, Cacti
 * Outside Scrap: 1 Metal & Wooden Crate
 * Day Cycle Speed: 0.75x
 * Interior Size: x2
