@@ -642,7 +642,7 @@ Same as the above, these ones just aren't a snowy climate but serve the same pur
 
 <details>
 <summary>Etern (Modded)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1708601191&format=image" width="480">
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1462206268&format=image" width="480">
 
 * Name: Etern
 * Price: 1000
