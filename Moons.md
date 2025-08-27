@@ -39,6 +39,60 @@ This is a quick list of all the moons, showing their basic stats, cost and inter
 ## Tier 4
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=177221622&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1667644262&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1088415208&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=238250479&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1232964531&format=image" width="240">
 
+# Tier 0 [Company Moons]
+These Moons exist for players to sell Scraps at to meet the Quota. Visiting these moons does not count as a day (unless it is the last day of a Quota). They lack charts here, as they dont have any interiors or item spawns to detail. 
+
+<details>
+
+<summary>Gordion (Company)</summary>
+
+* Name: Gordion (Company)
+* Price: Free
+* Difficulty: F
+* Atmosphere: Breathable
+* Outside Hazards: None
+* Outside Scrap: None
+* Outside Description: A dark metallic platform suspended above a stormy see, with passive rain in effect and a giant Concrete wall. The selling desk is in front of the ship to the left slightly, with the Casino spawning on the right, and the item dropship landing back on the far-left. A hidden area can be found via ladder near the item dropship area, that leads down to a currently unused area.
+* General Summary: The standard moon to sell at. The only dangers here are from falling off the map, making too much noise near the Company creature, or from enemies spawned via Gifts players bring. Enemies spawned here are known to sometimes desync positions, making them especially deadly. The Casino can be used to extract value from scraps into chips, which can then be sold separately or gambled, allowing the original scrap to be kept, useful for weapons or other useful scrap.
+
+</details>
+
+<details>
+
+<summary>Oxyde</summary>
+
+* Name: Oxyde
+* Price: 100, and Locked
+* Difficulty: B
+* Atmosphere: Breathable
+* Outside Hazards: Multiple AC Units, SAMs, Quicksand, 2 Cranes, Shredder, Mimic Crates
+* Outside Scrap: Random lore documents spread out, Jimothy Core, Bird Eggs.
+* Outside Description: A large desert Quarry with giant concrete walls surrounding it. The ship is caught by a Crane on landing, and can then be dropped down to the ledge of the Quarry. The item dropship spawns to the right of the ship, and is replaced by a drill vehicle that comes out of the Quicksand in the ground. Further to the right corner is a Giant cannon on top of a ledge, which is where compacted scraps are placed to be sold at. Scraps are compacted at the Compactor, found in the middle of the Quarry, guarded by a Crane. Scraps can only be compacted once they are shredded, with the Shredder being found at the ledge opposite from the Ship, and shredded scraps being launched by it near the middle of the Quarry. Under the Shredder is a shop with a Guardsman defending it, with unique scraps and items that can only be exchanged via coins collected with a Wayfarer's Wallet. Above the Shop is the Director's Cabin, which has a tutorial video for how to sell on Oxyde, a Workbench for getting Gal Ship Upgrades, and a Red Button to finish the selling process. Pipes can be found around the edges of the moon, which is where enemies spawn from.
+* General Summary: Oxyde has a complicated routine for selling, in exchange for a 3x selling rate. To sell, players must first drop the ship to the floor, via climbing the ladder on top of the ship and hitting the lever inside the Crane. They must then take scraps to the Shredder, Shred them, then collect the shreds below and take them to the Compactor, compact them, and then take the compacted cube up to the cannon to load, to then hit the fire button inside the Director's Cabin. With coordination, this process can be sped up and simplified. The main challenge comes from the enemies that spawn overtime, who will attack players trying to sell, though they can also be killed for extra profit. The presence of SAMs makes jetpacks non-viable, though the Cruiser may be of use to get shredded scraps from the centre to the compactor, or to kill enemies with. The Jimothy Core will also spawn in a few random locations, which can then be picked up and placed into an empty forklift near the ship, to help with transporting items to be sold. Oxyde can also be visited outside of the final day just to use the Gal Upgrade Workbench, or to the visit the shop. The Gal Workbench works by placing "Assembly Parts" or a "Jar of 999" onto it and using it, which then unlocks the respective Ship Upgrade. The shop sells special powerful equipment that can only be obtained here, as well as other random things. Stealing from the shopkeeper is a bad idea, as from that point onwards, the next time you leave the Moon, it will destroy the ship, rendering all your efforts pointless.
+* Unlocking Condition: Oxyde is unlocked via using a Oxyde Tablet. These can be obtained 3 ways:
+
+> Found randomly and rarely inside as scrap. Higher chance than usual on Bozoros
+
+> Found from a Crate
+
+> Always spawns inside a Crashed Ship, which can randomly spawn outside on a moon during the day, at a roughly 33% chance. The Crashed Ship has a 100% chance to spawn on Embrion if it hasn't been found yet.
+
+</details>
+
+<details>
+
+<summary>Galetry (Wesley Journey's Only)</summary>
+
+* Name: Galetry
+* Price: Free
+* Difficulty: F
+* Atmosphere: Breathable
+* Outside Hazards: None
+* Outside Scrap: None
+* Outside Description: A large gallery in the side of a small mountain/forested area. Inside is a selling area to the right similar to the one at Gordion. Upstairs is a Theatre area, where tapes can be played to unlock new moons. Several tapes can be found around the Theatre itself, and a hidden passageway can be found by turning a Lootbug statue, leading to a hidden area with a Butler on guard, where unique Wesley Moon Apparatuses can be placed to unlock the final moon in that pack. A small store can be found to the right of the ship, where some exclusive scraps can be bought.
+* General Summary: Outside of the unique gimmicks specific to the Wesley Journeys progression, the moon functions largely the same as the default Company, minus the Casino.
+
+</details>
 
 # Tier 1 [Free Moons]
 
