@@ -94,7 +94,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Difficulty: D+
 * Item Count: 12-15
 * Atmosphere: Breathable
-* Outside Hazards: 0-2 AC Units, 0 Beartrap Clusters, 50% chance for 1 Crane
+* Outside Hazards: 2 AC Units, 0 Beartrap Clusters, 50% chance for 1 Crane
 * Outside Scrap: Common Beehives, 1 Metal & Wooden Crate
 * Interior Size: 1.15x
 * Outside Description: Early game small forest moon, a sort of counterpart to Assurance. The ship faces the top edge of the map, with main being directly to the right (east) of the ship. A river surrounds the map, with main being a dried up riverbed with a Dam in the way. The Dam is a stable bridge to main, whilst the bridge in the middle can break. Fire exit is found at the bottom of the Dam.
@@ -114,7 +114,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Difficulty: D
 * Item Count: 14-17
 * Atmosphere: Breathable
-* Outside Hazards: 0-1 AC Units, 10% chance for 1 Beartrap Cluster, 10% chance for 1 Crane
+* Outside Hazards: 10% chance for 1 AC Unit, 10% chance for 1 Beartrap Cluster, 10% chance for 1 Crane
 * Outside Scrap: Occasional Beehives, 10% chance for 1 Metal Crate
 * Interior Size: 1.65x
 * Outside Description: Coastal forest with a mansion on the hill. Main is straight ahead from the ship at the mansion front door. 1 fire exit is around the back of the mansion, whilst another is above main on the balcony requiring an extension ladder. The remaining 2 fire exits are at a lighthouse to the back left of the ship, and the bottom of a shack at the top of the hill behind the ship. The water surrounding the map and in the pool by main can drown players.
@@ -136,7 +136,7 @@ A bit more tricky, not recommended for players who have barely played the game b
 * Difficulty: C
 * Item Count: 14-17
 * Atmosphere: Breathable
-* Outside Hazards: 0-2 AC Units, 2 Beartrap Clusters, 50-50 chance for no Cranes or 2 Cranes
+* Outside Hazards: 2 AC Units, 2 Beartrap Clusters, 50-50 chance for no Cranes or 2 Cranes
 * Outside Scrap: High chance of Beehives, 2 Metal Crates, 1 Wooden Crate
 * Interior Size: x1.4
 * Outside Description: Larger early game medium forested moon with pits and lots of fire exits. Main is straight ahead of the ship, requiring going around a giant pit. 1 Fire exit is behind the ship around the back of a hill, another is to the left of the ship down in a pit, and the last is to the left of main entrance from the front of the ship's pov. There is some permanent patches of quicksand as well around the map.
@@ -156,7 +156,7 @@ A bit more tricky, not recommended for players who have barely played the game b
 * Difficulty: C*
 * Item Count: 12-14
 * Atmosphere: Breathable
-* Outside Hazards: 0-2 AC Units, 2 Beartrap Clusters, 10% chance for 1 Crane
+* Outside Hazards: 2 AC Units, 2 Beartrap Clusters, 10% chance for 1 Crane
 * Outside Scrap: Occasional Beehives, 2 Metal Crates
 * Interior Size: x1
 * Outside Description: Small beach island moon with a shipwreck. Main entrace is a hatch in the floor in some grass ahead of the ship, whilst the 1 fire exit is a hatch on the far end of the island past main, and the other is past a bridge onto a smaller island. The bridge is fairly sturdy but can still break. A boombox can be found past the bridge at the tip of the Fire Exit island by some beach chairs. Ogopgo can spawn in the water near the bridge.
@@ -175,7 +175,7 @@ A bit more tricky, not recommended for players who have barely played the game b
 * Difficulty: B-
 * Item Count: 8-16
 * Atmosphere: Thin Air
-* Outside Hazards: 0-1 AC Units, 1 Beartrap Cluster, 1 Crane
+* Outside Hazards: 1 AC Unit, 1 Beartrap Cluster, 1 Crane
 * Outside Scrap: Uncommon Beehives, 1 Metal & Wooden Crate
 * Interior Size: x1.4
 * Outside Description: An open cheese themed desert. Main can be found in front of the ship at the front of the large building. 1 Fire exit is on the roof of the building, requiring a ladder to get up there. Another is found to the far right at a shack past the lake. The 3rd fire exit is inside a warehouse to the back left of the ship. The warehouse door requires opening from the outside, or else players cant leave from the fire exit. The cheese river and lake is lethal to players and easy to slip into. The cheese cacti outside can also be eaten, which seems to have a high chance to instakill the player after a short delay. A stationary Radio can be found playing music in the corner of the map near the far fire exit.
@@ -237,7 +237,7 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 * Difficulty: B*
 * Item Count: 25-28
 * Atmosphere: Unbreathable
-* Outside Hazards: 0-4 AC Units, 2 Beartrap Clusters, 10% chance for 1 Crane
+* Outside Hazards: 4 AC Units, 2 Beartrap Clusters, 10% chance for 1 Crane
 * Outside Scrap: 2 Metal Crates
 * Interior Size: x1.3
 * Outside Description: A dark traditional moon/asteroid surface. To the right of the Ship around a hill is a power switch which lights up the entire outside. There is a fire exit directly in front the ship, and main can be found to the left around another hill with lights in front. The 2nd fire exit can be found past main in the corner of the map, to the right of main.
@@ -262,7 +262,7 @@ Are worse than the intermediate moons, either because they are less profitable o
 * Difficulty: B*
 * Item Count: 18-20
 * Atmosphere: Breathable
-* Outside Hazards: 0-1 AC Units, 1 Beartrap Cluster, 0 Cranes
+* Outside Hazards: 1 AC Unit, 1 Beartrap Cluster, 0 Cranes
 * Outside Scrap: 1 Metal & Wooden Crate
 * Interior Size: x1.23
 * Outside Description: A series of small coastal islands with temples above, connected with both temple bridges and landmass bridges between the islands. Main is at the large temple to the slight left of the ship, and the 2 fire exits are found at the far large dome structures to the right of the ship. Immediately next to the ship is a raised bridge, that can be lowered by going around past some parkour or through some islands, that then makes trips to the Fire Exit easier. Periodically throughout the day, it floods inside, rising from the floor up to the ceiling, and then drains again. The timing for this is different depending on the day cycle speed of the modpack, but in general it occurs in 30 minute (in-game clock time) intervals. For example, at 10am a noise is heard and the water begins rising, 10:30 the water rises to floor height, at 11 a boom sound is heard and then it rises fully (meaning players must either leave the interior or find high ground), and then at 11:30 another boom is heard and the water begins draining fully. There is then a break, and then at 1pm a gush is heard and the water begins rising, at 1:30 the floor is flooded again etc. and it repeats throughout the day, timings may vary slightly. In addition to this, during the day main sinks outside and eventually becomes submerged at 3pm, becoming inaccessible until 8.30pm where it rises again enough for people to be able to escape main, and at 9.30pm it has risen enough so players can enter main again. The islands outside in general have very steep slopes so its easy to slip in and drown.
@@ -282,7 +282,7 @@ Are worse than the intermediate moons, either because they are less profitable o
 * Difficulty: A
 * Item Count: 20-22
 * Atmosphere: Thin Air
-* Outside Hazards: 0-10 AC Units, 2 Beartrap Clusters, 1-2 Cranes
+* Outside Hazards: 10 AC Units, 2 Beartrap Clusters, 1-2 Cranes
 * Outside Scrap: 2 Metal Crates, 4 Wooden Crates
 * Interior Size: x1.1
 * Outside Description: A wide open barren wasteland with lots of Old Birds. Main is seen directly in front of the ship, whilst fire exit is off to the right of main slightly past some hills.
@@ -302,7 +302,7 @@ Are worse than the intermediate moons, either because they are less profitable o
 * Difficulty: B
 * Item Count: 24-26
 * Atmosphere: Breathable
-* Outside Hazards: 0-2 AC Units, 6 Beartrap Clusters, 1-2 Cranes
+* Outside Hazards: 2 AC Units, 6 Beartrap Clusters, 1-2 Cranes
 * Outside Scrap: 3 Metal Crates, 2 Wooden Crates
 * Interior Size: x1.35
 * Outside Description: A wide desert with 2 Biodomes that feels bigger than it is due to the constant heatwave effect, which slows players down outside when exposed to it too long, combined with occasional pockets of quicksand. The biodome nearest to the ship contains a small jungle area with a bridge leading to main. One fire exit can be found far out to the right past some solar panels, and the other can be found at the far end of the second Biodome.
@@ -343,7 +343,7 @@ Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most
 * Difficulty: B-
 * Item Count: 18-22
 * Atmosphere: Breathable
-* Outside Hazards: 0-1 AC Units, 1 Beartrap Cluster, 0 Cranes
+* Outside Hazards: 1 AC Unit, 1 Beartrap Cluster, 0 Cranes
 * Outside Scrap: Common Beehives, 1 Metal & Wooden Crate
 * Interior Size: x1.8
 * Outside Description: A wide open circus park with a large lake in the middle (water invisible in the map picture). Main can be found in front of the path from the ship at the green/white tent. 1 Fire exit is at the pink polka dot house to the left of main near the Ferris wheel, another at the red/white tent by the cannon to the left of the Ferris wheel, and then another behind the ship around the corner of the big red/white tent to the right of the ship. The last 4th fire exit can be found locked inside one of the Ferris wheel carriages. Multiple Balloon carts can be found around, which can be paid into to provide a Balloon bundle which can be grabbed to fly a fair distance across the map wherever the player steers. A weird glowy anomaly of unknown function can be found at the base of the Cannon.
@@ -365,7 +365,7 @@ Not much to say, they are in-between intermediate and premium. They generally of
 * Difficulty: B-
 * Item Count: 22-25
 * Atmosphere: Thin Air
-* Outside Hazards: 0-2 AC Units, 0 Beartrap Clusters, 50% chance for 1 Crane
+* Outside Hazards: 2 AC Units, 0 Beartrap Clusters, 50% chance for 1 Crane
 * Outside Scrap: 1 Metal Crates, 3 Wooden Crates
 * Interior Size: x1.5
 * Outside Description: A small set of catwalks suspended above an acidic ocean. Main can be found directly in front of the ship, with the fire exits around to the right set of catwalks. One is pushed to the far end of the catwalk, whilst the other two are on the rightmost wall on top of each other, with the top one requiring a tricky jump or Extension ladder to reach. The catwalk tiles can sometimes creak and randomly break, suddenly giving way and dropping you into the lethal acid under the map. This can be slightly avoided by walking in-between them so that *hopefully* you don't fall in.
@@ -384,7 +384,7 @@ Not much to say, they are in-between intermediate and premium. They generally of
 * Difficulty: A+
 * Item Count: 22-26
 * Atmosphere: Thin Air
-* Outside Hazards: 0-1 AC Units, 2 Beartrap Clusters, 0 Cranes
+* Outside Hazards: 1 AC Unit, 2 Beartrap Clusters, 0 Cranes
 * Outside Scrap: 2 Metal & Wooden Crates, occasional bees
 * Interior Size: x1.29
 * Outside Description: A dark, foggy, blood red forest with bushes blocking vision and red valley death pits splitting through it. Main can be found directly in front of the ship past some foliage and after pushing 2 trees over. 1 Fire exit is to the left of the ship, whilst the other 2 are to the right, with one being straight to the right and the other further right, around a corner. Several dead trees are next to the valleys, which can be pushed to create bridges across, and are necessary to reach the Fire Exits and Main (Enemies are unaffected and will teleport across the valleys). Meanwhile, several giant red eye creatures that act like Searchlights scan the same areas slowly, rapidly damaging players inside. The light itself seems to attract dogs, but only harms players. The light doesn't seem to react to or track players, it just coincidentally damages players that happen to be in its way.
@@ -404,7 +404,7 @@ Not much to say, they are in-between intermediate and premium. They generally of
 * Difficulty: A+
 * Item Count: 14-19
 * Atmosphere: Breathable
-* Outside Hazards: 0-1 AC Units, 1 Beartrap Cluster, 0 Cranes
+* Outside Hazards: 1 AC Unit, 1 Beartrap Cluster, 0 Cranes
 * Outside Scrap: 2 Metal & Wooden Crates
 * Interior Size: x1.5
 * Outside Description: A heavily forested area with a mansion at the centre. The ship lands facing the opposite way to the mansion. The path from the ship leads to the mansion, where the main entrance is. 1 Fire exit is immediately above main requiring an extension ladder, the other is found in a cabin in the woods out to the far right of the ship/mansion. The skybox turns red once you enter the mansion grounds.
@@ -469,7 +469,7 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 * Difficulty: A*
 * Item Count: 40-44
 * Atmosphere: Thin Air
-* Outside Hazards: 0-1 AC Units, 2 Beartrap Clusters, 1-2 Cranes
+* Outside Hazards: 1 AC Unit, 2 Beartrap Clusters, 1-2 Cranes
 * Outside Scrap: 2 Metal Crates, 1 Wooden Crate
 * Interior Size: x2.6
 * Outside Description: A very large snowy moon situated on a mountain and cliffside. Main can be found by following a long cruiser trail in front of the ship, going all the way around the mountain clockwise. 1 Fire Exit can be found above main via a ladder and walking around to an upper area. The other Fire Exit can be found by instead going anti-clockwise around the mountain from the ship, leading to a Security Door with the Fire Exit behind it. This door can spawn in closed, requiring the terminal or a hacking tool to open. There is also a parked ship next to main, that comes with a charging station.
@@ -515,7 +515,7 @@ Same as the above, these ones just aren't a snowy climate but serve the same pur
 * Difficulty: S-
 * Item Count: 35-40
 * Atmosphere: Thin Air
-* Outside Hazards: 0-2 AC Units, 3 Beartrap Clusters, 1-2 Cranes
+* Outside Hazards: 2 AC Units, 3 Beartrap Clusters, 1-2 Cranes
 * Outside Scrap: 3 Metal & Wooden Crates
 * Interior Size: x1.75
 * Outside Description: A large dark mushroom forest on some hills. Main can be found on top of the hill in front the ship, either from going straight ahead and up the fallen giant tree trunk, or by going to the right slightly and going up the hill. The 1 Fire exit can be found directly behind the ship down a pit at the base of the Dam next to the river. The dark is illuminated by the giant mushrooms. An easter egg radio can be found alongside the river behind the Dam. The moon uniquely changes more depending on the weather than other moons. Whenever a wet weather is present such as Rainy, Stormy etc. the low-down area by the fire exit will become semi-flooded, and large patches of quicksand will spawn outside, most noticeable at the ends of the tree trunk making it inaccessible.
@@ -540,7 +540,7 @@ The ideal final stage of moons to visit, essential for hitting much higher quota
 * Difficulty: S
 * Item Count: 35-45
 * Atmosphere: Thin Air
-* Outside Hazards: 0-1 AC Units, 2 Beartrap Clusters, 50-50 chance of 0 Cranes and 2 Cranes
+* Outside Hazards: 1 AC Unit, 2 Beartrap Clusters, 50-50 chance of 0 Cranes and 2 Cranes
 * Outside Scrap: 2 Metal & Wooden Crates
 * Interior Size: x1.8
 * Outside Description: A large snowy moon, main can be found by following the lights straight ahead of the ship and going up a staircase. 1 Fire exit can be found to the immediate right of the ship at the top of a hill with a lit-up hatch, and the other can be found at the back-right of the ship by following some parkour on ice over the water around to another door. The water damages players overtime in it. The hills surrounding each of these routes have lots of trees, providing cover for enemies and players alike, whereas the middle paths themselves are very out in the open.
@@ -576,7 +576,7 @@ The ideal final stage of moons to visit, essential for hitting much higher quota
 * Difficulty: S+
 * Item Count: 40-50
 * Atmosphere: Breathable
-* Outside Hazards: 0-2 AC Units, 1 Beartrap Cluster, 50% chance for 1 Crane
+* Outside Hazards: 2 AC Units, 1 Beartrap Cluster, 50% chance for 1 Crane
 * Outside Scrap: 1 Metal & Wooden Crate
 * Interior Size: x2
 * Outside Description: A small barren desert-like area with a set of Warehouses surrounded by a fence, with some pits outside. Main can be found straight ahead past the Warehouses. Fire Exit is immediately to the right of main around the corner. A shack can be found on the far right of the fence that can be used to sneak into the Warehouse area without going through the middle. The Warehouse doors can be opened/closed to trap enemies inside. Each Warehouse has a small door at the back that can be used to escape once the big door is sealed, or to open the big door if it is already shut. Each Warehouse door can spawn in open/closed randomly at the start of the day, which may already have Old Birds trapped inside.
@@ -599,7 +599,7 @@ Whilst technically being more profitable than the Endgame moons, these moons are
 * Difficulty: X
 * Item Count: 50-60
 * Atmosphere: Thin Air
-* Outside Hazards: 0-4 AC Units, 2 Beartrap Clusters, 1-8 Cranes
+* Outside Hazards: 4 AC Units, 2 Beartrap Clusters, 1-8 Cranes
 * Outside Scrap: 2 Metal Crates, 4 Wooden Crates
 * Interior Size: x2
 * Outside Description: A trippy, dark, slightly foggy landscape, split into 2 sections. The first section in front of the ship consists of a giant monolith/pyramid that can be scaled with Main on top of it, surrounded by some lethal lakes and small bridges leading to it. The second area is a "forest" of fake Fire Exits paired with 2 real ones, further out to the left side of the ship, most practical with the cruiser in mind. The Fake Fire Exits rotate to face the player, whilst the real ones stay put.
@@ -618,7 +618,7 @@ Whilst technically being more profitable than the Endgame moons, these moons are
 * Difficulty: X
 * Item Count: 3-4
 * Atmosphere: Breathable
-* Outside Hazards: 0-20 AC Units, 0 Beartrap Clusters, 1-8 Cranes
+* Outside Hazards: 1-20 AC Units, 0 Beartrap Clusters, 1-8 Cranes
 * Outside Scrap: None
 * Interior Size: x2
 * Outside Description: A very small moon, with the ship landing in an empty IKEA car park, with Main at the front entrance of the IKEA, and 1 Fire exit on each side of the IKEA. The Fire Exit on the left is up some stairs, whereas the one on the right is further around the building against the wall.
