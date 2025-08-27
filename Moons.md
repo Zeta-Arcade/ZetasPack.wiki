@@ -292,6 +292,25 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 </details>
 
 <details>
+<summary>Thallasic (Modded)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=2093267787&format=image" width="480">
+
+* Name: Thallasic
+* Price: Free
+* Difficulty: A+
+* Item Count: 15-22
+* Atmosphere: Breathable
+* Outside Hazards: ???
+* Outside Scrap: ???
+* Day Cycle Speed: 1x
+* Interior Size: x1.4
+* Outside Description: ???
+* General Summary: ???
+
+
+</details>
+
+<details>
 <summary>Asteroid-13 (Modded)</summary>
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1498710782&format=image" width="480">
 
@@ -486,6 +505,25 @@ Not much to say, they are in-between intermediate and premium. They generally of
 
 </details>
 
+<details>
+<summary>Gratar (Modded)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1708601191&format=image" width="480">
+
+* Name: Gratar
+* Price: 550
+* Difficulty: A+
+* Item Count: 24-26
+* Atmosphere: Breathable
+* Outside Hazards: ???
+* Outside Scrap: ???
+* Day Cycle Speed: 1x
+* Interior Size: x1.3
+* Outside Description: ???
+* General Summary: ???
+
+
+</details>
+
 ***
 # Tier 3 [Premium Moons]
 
@@ -599,6 +637,25 @@ Same as the above, these ones just aren't a snowy climate but serve the same pur
 * General Summary: A cruiser-optional moon, Sorrow is possible to loot well without the cruiser, but is very restrictive due to the distance you must travel outside, which is bad when combined with the high spawn rates of enemies outside early in the day, and the presence of Anti-air traps denying Jetpack usage. The positioning of the Fire exit is also brutal due to requiring the player to either walk through a valley chokepoint which can be very tricky if Giants camp the area, or requiring the use of the ladder and staircase, which is slightly slower and makes bringing back 2 handed items more tricky. The moon also boasts a high spawn rate of Brackens, along with the Bracken spawn cap increased above 1 and Brackens also able to spawn outdoors, making the moon especially deadly, but more manageable with the cruiser since the outside Brackens and Giants can simply be ran over. The weather effects also hurt the moon more by making the faster routes to the entrance more tricky, again further incentivising using the Cruiser. The interiors for this moon are uniquely more of the facility-like interiors rather than mansion-like interiors seen on other moons at this tier. There is also a fairly high chance for Nutcrackers to spawn, potentially leading to Rend-like profit from visiting here, as well as extra value since Shotguns are very effective for dealing with Brackens.
 ![image](https://github.com/user-attachments/assets/e9e0a543-4dcb-4bc4-9b03-2d15972d37cf)
 ![image](https://github.com/user-attachments/assets/a7ba9213-4d53-453c-aa80-d07e6b8b7585)
+
+</details>
+
+<details>
+<summary>Etern (Modded)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1708601191&format=image" width="480">
+
+* Name: Etern
+* Price: 1000
+* Difficulty: S+
+* Item Count: 26-29
+* Atmosphere: Breathable
+* Outside Hazards: ???
+* Outside Scrap: ???
+* Day Cycle Speed: 1x
+* Interior Size: x1.6
+* Outside Description: ???
+* General Summary: ???
+
 
 </details>
 
