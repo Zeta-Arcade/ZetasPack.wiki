@@ -300,12 +300,12 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 * Difficulty: A+
 * Item Count: 15-22
 * Atmosphere: Breathable
-* Outside Hazards: ???
-* Outside Scrap: Very common Sapsucker Eggs, Occasional Beehives
+* Outside Hazards: 0 AC Units and SAMs, 8 Beartrap Clusters, 50% Chance for 2 Cranes
+* Outside Scrap: Very Common Sapsucker Eggs, Occasional Beehives, 3 Metal Crates
 * Day Cycle Speed: 1x
 * Interior Size: x1.4
-* Outside Description: ???
-* General Summary: ???
+* Outside Description: A set of several small beach islands, connected via bridges. The main island is where the ship lands, facing away from the others. From the back of the ship, to the left is the island with Main Entrance at a building, that requires parkour or swimming to reach. Enemies struggle to pathfind from here to the main island. The other islands are to the right, connected via bridges that lead to the 1 Fire Exit.
+* General Summary: Early game risky moon, combining elements from Offense, Adamance and Aquatis. It has a high inside spawn rate like Offense, high outside spawn rate like Adamance, and is coastal with lots of Safes outside like Aquatis. It boasts a higher loot count than the other moons to compensate for this. It is also the moon with the highest Sapsucker spawn rate, and the Cruiser is usable on it, making it the best moon for getting consistent Sapsucker kills. Shovels are mandatory here due to the amount of enemies and Safes.
 
 
 </details>
@@ -367,11 +367,11 @@ Are worse than the intermediate moons, either because they are less profitable o
 * Item Count: 20-22
 * Atmosphere: Thin Air
 * Outside Hazards: 10 AC Units, 10% chance for 1 SAM, 2 Beartrap Clusters, 1-2 Cranes
-* Outside Scrap: 2 Metal Crates, 4 Wooden Crates
+* Outside Scrap: 2 Metal Crates, 4 Wooden Crates, Guaranteed Oxyde Ship
 * Day Cycle Speed: 1x
 * Interior Size: x1.1
 * Outside Description: A wide open barren wasteland with lots of Old Birds. Main is seen directly in front of the ship, whilst fire exit is off to the right of main slightly past some hills.
-* General Summary: A hidden moon in vanilla, Embrion is a very brutal but fairly cheap and above average value moon to visit. It is characterized by its sheer number of Old Birds outside, every interior being an Apparatus one (which when taken wakes up all the Old Birds), and the inside has very high trap spawn rates. This creates a very deadly moon, where theoretically the value is high due to guaranteed apparatus, a fair amount of crates of ok amounts of scrap, but the random placements of traps, only 1 fire exit even further away from the ship than main, and chaotic movements of awake Old Birds means it can be very easy to leave with nothing in smaller parties.
+* General Summary: A hidden moon in vanilla, Embrion is a very brutal but fairly cheap and above average value moon to visit. It is characterized by its sheer number of Old Birds outside, every interior being an Apparatus one (which when taken wakes up all the Old Birds), and the inside has very high trap spawn rates. This creates a very deadly moon, where theoretically the value is high due to guaranteed apparatus, a fair amount of crates of ok amounts of scrap, but the random placements of traps, only 1 fire exit even further away from the ship than main, and chaotic movements of awake Old Birds means it can be very easy to leave with nothing in smaller parties. However, the Crashed Ship to unlock Oxyde is guaranteed to spawn here if it hasn't already, and if you're lucky enough for a SAM to spawn, it will shoot down Old Birds it sees in the air, making the moon sometimes worth visiting still.
 
 ![image](https://github.com/user-attachments/assets/5b24b033-d468-4a97-adfb-c9d3f6fbb60f)
 ![image](https://github.com/user-attachments/assets/a7ec4e39-9dad-49e5-a7cb-78f1076b2e20)
@@ -514,12 +514,12 @@ Not much to say, they are in-between intermediate and premium. They generally of
 * Difficulty: A+
 * Item Count: 24-26
 * Atmosphere: Breathable
-* Outside Hazards: ???
-* Outside Scrap: Occasional Beehives and Sapsucker Eggs
+* Outside Hazards: 1 Beartrap Cluster
+* Outside Scrap: Occasional Beehives and Sapsucker Eggs, 1 Metal Crate & 2 Wooden Crates
 * Day Cycle Speed: 1x
 * Interior Size: x1.3
-* Outside Description: ???
-* General Summary: ???
+* Outside Description: A set of small bunkers housing the Main entrance and many Fire Exits, all on tops of small mountains, seperated and connected together via rope bridges. Main Entrance is found across the bridge immediately behind the ship, and then around + up the mound there. 1 Fire Exit can be found to the left of main, another on top of the same mound next to main, and then 2 more past a different bridge linking to the ship's mountain. An additional fire exit can be found on top of the mountain next to the ship, and several other fire exits are inaccessible from the main area, only accessible via _each other_, once encountered in the Facility, effectively just acting as links between parts of the interior rather than a link to the outside moon. Late in the game, the Facility will explode, which appears to mostly be a cosmetic effect. There is a swing at Main Entrance, that when pushed, falls down onto the Ship's mountain, allowing for a quick 1-way 1-time trip back to the ship, ideal at the end of the day or when carrying lots of 2-handed items.
+* General Summary: Gratar's main strengths as a almost-premium paid moon is a fair amount of items, a relatively safe outside area, and the closest ship to entrance distance in the entire modpack (The Fire Exit above the ship just requires climbing the ship ladder, jumping to the ledge, and then using an extension ladder). It also boasts having the Office and Tower interior as it's main interiors, which both involve pooling all the items into Main easily via an Elevator shaft. The swing outside Main Entrance then allows for taking all these items back easily. The main challenges on Gratar are the abundance of traps, and what happens if something deadly ends up camping the Main area. The outside area can also be dangerous with weather and enemies, due to how claustrophobic it is, though it is still trivial compared to the outside areas of most later-game moons.
 
 
 </details>
@@ -649,12 +649,12 @@ Same as the above, these ones just aren't a snowy climate but serve the same pur
 * Difficulty: S+
 * Item Count: 26-29
 * Atmosphere: Breathable
-* Outside Hazards: Cacti
-* Outside Scrap: Common Beees & Occasional Sapsucker Eggs
+* Outside Hazards: 8 AC Units, 8 SAMs, 3 Beartrap Clusters, 50% chance for 2 Cranes, Cacti
+* Outside Scrap: Common Beees & Occasional Sapsucker Eggs, 3 Metal Crates & 2 Wooden Crates
 * Day Cycle Speed: 1x
 * Interior Size: x1.6
-* Outside Description: ???
-* General Summary: ???
+* Outside Description: A relatively small desert/mesa moon, with several valleys and crevaces to hide in to avoid the line-of-sight of Giants and Nutcrackers alike. Fire Exit is found right next to Main, with Main being past the valley to the left of the ship.
+* General Summary: Etern's standout feature is its abundance of Nutcrackers, even more than Rend. They are common both inside and outside, with the Toy Store being a common interior here which further seals the deal. This makes the moon dangerous but very profitable once you acquire of shotgun of your own. Paired with the Nutcrackers outside are frequent Giants. Unless you come prepared to kill them, its best to use the various bits of rocky terrain as cover to help sneak past them. Later in the day, a Nuke goes off, which appears to mostly be cosmetic and just adds fog and a reskin to the outside area. 
 
 
 </details>
