@@ -833,7 +833,6 @@ These moons are removed from the pack. The information here may be outdated or i
 
 <details>
 <summary><del>Hyve/Asteroid14</del> (Removed due to Bee gimmick being uninteresting, plenty of other moons with high bee spawns, annoying enemy spawns, frame drops)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1008194211&format=image" width="480">
 
 * Name: Hyve (Modded)
 * Price: 500
@@ -849,7 +848,6 @@ These moons are removed from the pack. The information here may be outdated or i
 
 <details>
 <summary><del>Quasara</del> (Removed due to Filesize, and a free-cruiser moon being too niche and never visited)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1208890300&format=image" width="480">
 
 * Name: Quasara (Modded)
 * Price: Free
@@ -884,7 +882,6 @@ These moons are removed from the pack. The information here may be outdated or i
 
 <details>
 <summary><del>Valunarion (Modded)</del> (Removed due to large filesize, balancing issues with a cheap easy profitable moon, annoying janky parkour)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1979022446&format=image" width="480">
 
 * Name: Valunarion
 * Price: 175
@@ -903,7 +900,6 @@ These moons are removed from the pack. The information here may be outdated or i
 
 <details>
 <summary><del>Scallg (Modded)</del> (Removed due to large filesize, abundance of Cruiser moons, and the moon being unplayable without cruiser)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1920000743&format=image" width="480">
 
 * Name: Scallg (Modded)
 * Price: 350
@@ -922,7 +918,6 @@ These moons are removed from the pack. The information here may be outdated or i
 
 <details>
 <summary><del>Synthesis (Modded)</del> (Removed due to filesize, wasn't very fun to play around the giants, the bumpy terrain making cruiser impractical despite the large moon size, the 1-way main entrance and only 1 fire exit making strategy annoying)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1708601191&format=image" width="480">
 
 * Name: Synthesis (Modded)
 * Price: 550
@@ -940,7 +935,6 @@ These moons are removed from the pack. The information here may be outdated or i
 
 <details>
 <summary><del>Seichi (Modded)</del> (Removed due to Filesize, extra dependencies, performance, buggy enemies, unpopular within our group and failing to compete well against Rend)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1642573763&format=image" width="480">
 
 * Name: Seichi (Modded)
 * Price: 600
@@ -958,7 +952,6 @@ These moons are removed from the pack. The information here may be outdated or i
 
 <details>
 <summary><del>Secret Labs (Modded)</del> (Removed due to Filesize, lack of suitable interiors outside of SCP, and with that interior getting repetitive)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=465160578&format=image" width="480">
 
 * Name: Secret Labs (Modded)
 * Price: 800
