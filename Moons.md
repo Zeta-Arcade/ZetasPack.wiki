@@ -441,9 +441,6 @@ Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most
 
 </details>
 
-## Almost Premium Moons
-Not much to say, they are in-between intermediate and premium. They generally offer more items or benefits than the intermediate ones, but still generally aren't quite as good as the premium moons. They are very good candidates to downgrade to from a high tier moon when trying to dodge bad weather or play it safe, as the amount of loot is still pretty close to premium moons, and they don't generally have as much risk as intermediate moons.
-
 <details>
 <summary>Triskelion (Modded)</summary>
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1054527270&format=image" width="480">
@@ -463,6 +460,9 @@ Not much to say, they are in-between intermediate and premium. They generally of
 ![image](https://github.com/user-attachments/assets/87ff1893-cfc2-4441-a0dd-4ef2bb9ff002)
 
 </details>
+
+## Almost Premium Moons
+Not much to say, they are in-between intermediate and premium. They generally offer more items or benefits than the intermediate ones, but still generally aren't quite as good as the premium moons. They are very good candidates to downgrade to from a high tier moon when trying to dodge bad weather or play it safe, as the amount of loot is still pretty close to premium moons, and they don't generally have as much risk as intermediate moons.
 
 <details>
 <summary>Desolation (Modded)</summary>
