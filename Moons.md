@@ -104,6 +104,11 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 <summary>Experimentation</summary>
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=2081608420&format=image" width="480">
 
+<details>
+<summary>(v9 Interiors)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1593226132&format=image" width="480">
+</details>
+
 * Name: Experimentation
 * Price: Free
 * Difficulty: E
@@ -118,11 +123,17 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 
 ![image](https://github.com/user-attachments/assets/506e50a7-8489-4ac4-a715-6dc71bfd2805)
 ![image](https://github.com/user-attachments/assets/6424197f-515a-4803-b6f9-fea0f453bca6)
+
 </details>
 
 <details>
 <summary>Assurance</summary>
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=125044950&format=image" width="480">
+
+<details>
+<summary>(v9 Interiors)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=2011675906&format=image" width="480">
+</details>
 
 * Name: Assurance
 * Price: Free
@@ -144,6 +155,11 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 <details>
 <summary>Vow</summary>
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=277322252&format=image" width="480">
+
+<details>
+<summary>(v9 Interiors)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1315089249&format=image" width="480">
+</details>
 
 * Name: Vow
 * Price: Free
@@ -189,6 +205,11 @@ A bit more tricky, not recommended for players who have barely played the game b
 <summary>March</summary>
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=881196974&format=image" width="480">
 
+<details>
+<summary>(v9 Interiors)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=531983319&format=image" width="480">
+</details>
+
 * Name: March
 * Price: Free
 * Difficulty: C
@@ -230,6 +251,11 @@ A bit more tricky, not recommended for players who have barely played the game b
 <summary>Gorgonzola (Modded)</summary>
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=2147177544&format=image" width="480">
 
+<details>
+<summary>(v9 Interiors)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1328286731&format=image" width="480">
+</details>
+
 * Name: Gorgonzola (Modded)
 * Price: Free
 * Difficulty: B-
@@ -253,6 +279,11 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 <summary>Offense</summary>
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1680035831&format=image" width="480">
 
+<details>
+<summary>(v9 Interiors)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1741475780&format=image" width="480">
+</details>
+
 * Name: Offense
 * Price: Free
 * Difficulty: A-
@@ -273,6 +304,11 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 <details>
 <summary>Adamance</summary>
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1248444411&format=image" width="480">
+
+<details>
+<summary>(v9 Interiors)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1791520782&format=image" width="480">
+</details>
 
 * Name: Adamance
 * Price: Free
@@ -360,6 +396,11 @@ Are worse than the intermediate moons, either because they are less profitable o
 <details>
 <summary>Embrion</summary>
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=210749682&format=image" width="480">
+
+<details>
+<summary>(v9 Interiors)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1445479197&format=image" width="480">
+</details>
 
 * Name: Embrion
 * Price: 150
@@ -534,6 +575,11 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 <summary>Rend</summary>
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1567800717&format=image" width="480">
 
+<details>
+<summary>(v9 Interiors)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=909711481&format=image" width="480">
+</details>
+
 * Name: Rend
 * Price: 750
 * Difficulty: A
@@ -554,6 +600,11 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 <details>
 <summary>Dine</summary>
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=526856531&format=image" width="480">
+
+<details>
+<summary>(v9 Interiors)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=484356215&format=image" width="480">
+</details>
 
 * Name: Dine
 * Price: 800
@@ -595,6 +646,11 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 <details>
 <summary>Titan</summary>
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1609715516&format=image" width="480">
+
+<details>
+<summary>(v9 Interiors)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1316509072&format=image" width="480">
+</details>
 
 * Name: Titan
 * Price: 900
@@ -706,6 +762,11 @@ The ideal final stage of moons to visit, essential for hitting much higher quota
 <details>
 <summary>Artifice</summary>
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1088415208&format=image" width="480">
+
+<details>
+<summary>(v9 Interiors)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1282346716&format=image" width="480">
+</details>
 
 * Name: Artifice
 * Price: 1750
