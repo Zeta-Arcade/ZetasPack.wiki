@@ -589,3 +589,6 @@ Rare interiors that only occur on very specific moons or scenarios within our mo
 * Strategy/Summary: The Backrooms is a rare disruptive interior, that works by fooling players into thinking it is the Facility/Mansion and then getting them lost. As Main Entrance is one-way, loot must instead be dropped at the Fire Exit(s), so that should be the first thing players try to locate upon falling in. If a player manages to enter the interior first through a Fire Exit, or they come into main and realise it looks off, they can alert the rest of their team that it is a Backrooms before they are fooled. Once the Fire Exit is located and people are aware its a Backrooms, the strategy then just becomes locating items as normal. The interior can be very confusing and easy to get lost in making spray paint useful, but is generally well-lit. Since there are no levels, any sound of an enemy or hazard should be taken seriously as they are very likely to be in your immediate vicinity. 
 
 </details>
+
+# Removed Interiors
+Interiors no longer in the modpack.
