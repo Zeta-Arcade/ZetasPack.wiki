@@ -80,7 +80,7 @@ These weathers tend to follow after Cloudy as well as each other, with a variety
 * Moon filter: On most moons
 * Effects: Fog covers the landscape, impairing vision of players and slightly that of enemies
 * Strategy: Fog should be avoided as much as possible on moons that players are unfamiliar with the layout of unless they have a map open or else it is very easy to get lost, wasting time and increasing the chance of falling into danger or into enemies
-Fog multiplies the danger from outside enemies, bees, quicksand etc. as you have less time to react to them. Fog does not fully impair the vision of enemies like giants, making it more in the enemies' favour. Fog is less impactful on smaller moons due to less distance needed to travel in the fog
+Fog multiplies the danger from outside enemies, bees, quicksand etc. as you have less time to react to them. Fog does not fully impair the vision of enemies like giants, making it more in the enemies' favour. Fog is less impactful on smaller moons due to less distance needed to travel in the fog. a Foghorn item can be bought from the store on Oxyde, which clears all the fog as well.
 * Forecast Strategy: It can lead into more deadly/profitable weathers, but generally leads back into more calm weathers like Cloudy and Rainy, making Foggy generally a safe bet but not likely to lead into anything profitable.
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1858271516&format=image" width="480">
 
@@ -122,7 +122,7 @@ Obviously routes on high ground should be kept clear and utilised as much as pos
 * Moon filter: On most moons
 * Effects: Lightning periodically strikes conductive scraps and equipment outside, killing players or enemies caught in the way. Lightning striking the ship will toggle the lights and monitor screen off.
 * Strategy: Players must listen and watch carefully for items that begin sparking in the inventory or on the ground. When this happens, they should be dropped and backed away from until the lightning strikes. The lighting can sometimes immediately charge and strike the same thing again, so pay close attention. Avoid dumping metal items in dumb spots like directly in front of entrances or the ship to avoid unexpected deaths. When using a cruiser, be careful as lighting will strike the roof where the item was a split second ago.
-Since the lightning literally comes down to try to hit its target, it can be blocked via ceiling, or sometimes if the player hugs a tree or other tall object, causing it to hit the top of that instead. Lightning randomly strikes around the map, dealing half the damage it does normally. Not much can be done about this. Lightning can also be used to kill enemies. Bait them over conductive things about to be struck to kill them. Stormy is less impactful on smaller moons due to less distance needed to travel with conductive items.
+Since the lightning literally comes down to try to hit its target, it can be blocked via ceiling, or sometimes if the player hugs a tree or other tall object, causing it to hit the top of that instead. Lightning randomly strikes around the map, dealing half the damage it does normally. Not much can be done about this. Lightning can also be used to kill enemies. Bait them over conductive things about to be struck to kill them. This is especially useful against Sapsuckers, as they move very predictably and once killed, all their eggs are free to steal. Stormy is less impactful on smaller moons due to less distance needed to travel with conductive items.
 * Forecast Strategy: Profitable and leads into other profitable wet weathers often, making it slightly risky but worth it if you are confident
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=329556044&format=image" width="480">
 
@@ -162,8 +162,8 @@ Since the lightning literally comes down to try to hit its target, it can be blo
 * Most likely following weather: Heatwave (17% to Heatwave) / Dust Clouds (17% to Dust Clouds again) / Clear (17% to Clear)
 * Weather conditions: Cannot occur after Wet / Cold Weathers except Windy. Has a fairly high chance to occur after most other weathers. 
 * Moon filter: Cannot occur on Snowy Moons.
-* Effects: A very minor beige fog over the landscape, which can be very hard to notice on some moons, similar to the one seen on Experimentation. Enemies are not affected by it.
-* Strategy: The weather is so minor it can basically be ignored or considered as Clear, so its a free +5% scrap value.
+* Effects: A minor beige fog over the landscape that fluctuates in intensity, which can be very hard to notice on some moons, similar to the one seen on Experimentation. Enemies are not affected by it. It also massively increases the spawn rate of Monarchs.
+* Strategy: The weather is a less impactful version of Foggy. The fog "rolls" in and out overtime, meaning you can see things further away if you wait slightly. The boosted Monarch spawn rate also makes them more of a threat on deset moons, as they chase players easily and have a powerful laser attack, yet killing them can net plenty of rewards.
 * Forecast Strategy: Most Wet / Cold Weathers do not occur after this one. Its a safe bet it will either transition to another Dust Clouds / Heatwave, or into Stormy / Tornado / Foggy, all of which are fairly profitable, so it could be worth landing on first day for those better weathers later.
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1837214708&format=image" width="480">
 
@@ -205,8 +205,8 @@ These weathers tend to follow Cloudy like the wet weathers, however they have a 
 * Most likely following weather: Blizzard (22% to Blizzard) / Snowfall (22% to Snowfall again) / Cloudy (22% to Cloudy)
 * Weather conditions: Very low chance to occur after some weathers, but mostly only occurs after Cloudy, another Snowfall, or a Blizzard. Cannot occur after a Warm weather, Toxic Smog, or any Wet weathers besides Rainy and Foggy.
 * Moon filter: Cannot occur on Desert moons, Embrion, Asteroid13, Derelict, Triskelion, Halation, Maritopia, Auralis (Bug), Gloom, Atlas Abyss, or Secret Labs. It is mostly only seen on Forested / Snowy Moons.
-* Effects: Snow falls onto the landscape, gradually building up. Snow slows players and reduces visibility but does not effect enemies at all. Water is also frozen, meaning players can walk over it. Snow can be cleared somewhat through repeatedly walking through, using a shovel or using a cruiser. Snow also changes the outside spawns so that Bees, other insects, Carnivorous plants, Ogopogo and slimes cannot spawn, naturally increasing the chance for generally more deadly outside enemies, though this depends on the moon.
-* Strategy: Functionally the weather is effectively less severe flooded. The same principles apply: You want to loot quickly before it builds up, and its more impactful on larger moons. Unlike flooded however, entire entrances don't begin submerged on some moons, and the frozen water can sometimes be useful for avoiding otherwise fatal slips. Shovelling or Cruising a route from ship to entrance(s) can make traversal much easier outside. A mental note should be made of any hazards or loot on the floor before the snow covers them up.
+* Effects: Snow falls onto the landscape, gradually building up. Snow slows players and reduces visibility but does not effect enemies at all. Water is also frozen, meaning players can walk over it. Snow can be cleared somewhat through repeatedly walking through, using a shovel or using a cruiser.
+* Strategy: Functionally the weather is effectively less severe flooded. The same principles apply: You want to loot quickly before it builds up, and its more impactful on larger moons. Unlike flooded however, entire entrances don't begin submerged on some moons, and the frozen water can sometimes be useful for avoiding otherwise fatal slips. Shovelling or Cruising a route from ship to entrance(s) can make traversal much easier outside. A mental note should be made of any hazards or loot on the floor before the snow covers them up, and in general Beartraps are hard to avoid in this weather.
 * Forecast Strategy: Snowfall frequently leads into itself, Blizzard and Cloudy. Because of this, it can reliably be quite profitable and worth going to as long as you are comfortable with the cold weathers. Cloudy will lead into Rainy which is less profitable than Snowfall and Blizzard, but still better than nothing, and generally not too dangerous.
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1432487623&format=image" width="480">
 
@@ -332,6 +332,23 @@ Meteor Showers are more impactful on smaller moons due to a smaller area where t
 * Strategy: The outside strategy remains the same as Foggy, except you should now avoid the gas pockets too. Inside however is worse, as the gas pockets make staying near them dangerous, which can cause problems on small claustrophobic interiors, when dealing with enemies, or when avoiding other traps. On larger interiors and moons, the weather is less impactful due to the gas being spread out, yet the fog is easier to deal with on smaller moons due to less distance needing to be covered.
 * Forecast Strategy: The following weather here is usually "reset", meaning it tends to go back to Clear / Rainy / DustClouds / Cloudy. This means that whilst Toxic Smog itself is very fairly profitable, the following days are unlikely to be but will also be much safer. However, the chance for another Toxic Smog is increased (now 9%), so its possible it could loop on itself slightly. Generally though, the following weather will be safer.
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=878273517&format=image" width="480">
+
+</details>
+
+<details>
+<summary><img src="https://github.com/user-attachments/assets/f5a16f2d-cd7b-48f4-aea0-79792a5c52b3" width="32" align="left">Night Shift</summary>
+<img src="https://github.com/user-attachments/assets/f5a16f2d-cd7b-48f4-aea0-79792a5c52b3" width="64" align="left">
+<br/><br/>
+
+* Mod: CodeRebirth
+* Scrap Value: N/A
+* Most likely preceding weather: N/A
+* Most likely following weather: N/A
+* Weather conditions: Only appears on Oxyde, 100% of the time, as long as it isn't the last day
+* Moon filter: Only appears on Oxyde
+* Effects: Makes the entire moon dark like with Blackout, and causes outside enemies to spawn immediately and constantly
+* Strategy: Since it only occurs on Oxyde, all strategy is specific to the moon itself. All Night Shift does is makes navigating harder, and causes enemies to spawn much more. It exists as a deterrent to players to avoid visiting Oxyde outside of selling day. If you do still plan to visit when Night Shift is active, then you can still sell or visit the shop / upgrade station, just be fast and avoid the enemies as best as you can.
+* Forecast Strategy: N/A
 
 </details>
 
