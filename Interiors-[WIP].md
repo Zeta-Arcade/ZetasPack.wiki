@@ -63,6 +63,23 @@ Interiors that (subjectively) feel close to that of vanilla, often lacking any k
 
 <details>
 
+<summary>Fractured Complex</summary>
+
+* Name(s): Fractured Complex, Wesley Facility
+* Mod: WesleysInteriors
+* Most Common Moons: 
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
 <summary>Pool Rooms</summary>
 
 * Name(s): Pool Rooms, Pool, Blue Pool
@@ -115,75 +132,23 @@ Interiors that (subjectively) feel close to that of vanilla, often lacking any k
 
 <details>
 
-<summary>Warehouse</summary>
+<summary>Deepcore Mines</summary>
 
-* Name(s): Warehouse
-* Mod: StarlancerWarehouse
-* Most Common Moons: Valunarion (41%), StarlancerZero / IKEA (20%), Asteroid13 (18%)
-* Generation Shape: Larger than average due to large tiles, a collection of wide blocky tunnels connecting to very large rooms, often with stairs and railings connecting to higher floors. The corridors generally don't loop in on themselves 
-* Loot Distribution: Even across the corridors, sometimes more common in loot rooms / dead ends
-* Lighting: Much darker than average, flashlight recommended
-* Appliances: Security Doors, Lockable (sliding) doors, Breaker Boxes, Valves
-* Bonus Loot(?): Apparatus
-* Unique Gimmicks: Spray paint immune (Bug)
-* Strategy/Summary: Not much unique strategy, though the wider tiles make it a larger than average interior. Fighting enemies is impractical in the corridors due to the lack of props to use as cover, but is much easier in the large staircase room by simply duking them via ascending/jumping down the stairs. Enemies that are also deadly in small spaces like slimes and coilheads are less deadly on average in this interior due to the wider corridors, making evading enemies (as well as traps) generally easier, though some like nutcrackers and turrets can inversely be far worse here.
-![4imagewarehouse](https://github.com/user-attachments/assets/4f8ad19b-1b8a-4738-b788-cfe69689f60f)
-
-</details>
-
-<details>
-
-<summary>Tower</summary>
-
-* Name(s): Tower
-* Mod: Generic Interiors
-* Most Common Moons: ???
-* Generation Shape: Generates as an empty elevator shaft with a staircase going up alongside it. Main is always 1 floor up from the base of the elevator, and fire exits generally generate near the top of the interior. The elevator doors to the empty shaft can sometimes generate blocked. No staircases connecting floors generate outside of the main staircase itself, keeping each floor as a flat set of branching corridors, occasionally broken up by kitchens and other small loot rooms.
-* Loot Distribution: Even across all floors, with a slightly higher concentration in the kitchens and other loot rooms
-* Lighting: Above average, most sections are well lit
-* Appliances: Lockable Doors, Valves, Breaker Boxes
-* Bonus Loot(?): +4 Scraps
-* Unique Gimmicks: Generation is centred around the elevator shaft
-* Strategy/Summary: The lack of bonus loot is somewhat made up for due to the special generation, especially on later game moons. Since all floors connect to the central elevator shaft which has main near the base, the interior can be looted efficiently by clearing it one floor at a time, and dumping all the items found down the shaft, where it can then be easily taken back out through main. Fire exits can be used to begin looting on a higher floor and then work their way down, and flashlights may not be necessary due to the above average lighting. Enemies can also be locked on floors to confine them to that space, and spray paint being used to mark off cleared floors, allowing for an even easier time looting.
+* Name(s): Fractured Complex, Wesley Facility
+* Mod: WesleysInteriors
+* Most Common Moons: 
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
 
 </details>
 
 # Simple Interiors
 Interiors that are quite basic, even to the point of being less developed than vanilla interiors generally speaking. What they lack for in terms of mechanics they make up for in their aesthetic or just adding some variety to a moon, but generally don't have high spawn rates as they tend to bore players.
-
-<details>
-
-<summary><del>Dungeon</del> (Removed)</summary>
-
-* Name(s): Dungeon, Castle, Medieval
-* Mod: Scoopys Variety Mod
-* Most Common Moons: N/A
-* Generation Shape: Bricky corridors that branch off frequently into split paths, with lots of vertical and large tiles, causing the interior to get very long and deep at times without much looping
-* Loot Distribution: Evenly spread out across the halls of the interior, slightly more concentrated in the dining rooms and jail cells
-* Lighting: Below average, flashlight recommended
-* Appliances: Lockable doors, Breaker Boxes
-* Bonus Loot(?): A crown in the Throne room
-* Unique Gimmicks: None
-* Strategy/Summary: Spray paint as well as a flashlight are strongly recommended to help loot the interior, as its easy to get lost or disorientated, and the lack of paths that actually loop in on each other means aimlessly running down a set of corridors is more likely to end up at a dead end rather than looping back to main.
-
-</details>
-
-<details>
-
-<summary><del>Chizra</del> (Removed)</summary>
-
-* Name(s): Chizra, Water Temple, Temple
-* Mod: Chizra Temple Interior & unreal interiors
-* Most Common Moons: N/A
-* Generation Shape: A mix of wider and more narrow blocky temple tunnels, with some less common wide rooms and staircases. Some sections have water that traps and slowly drowns the player indefinitely. Some verticality is present due to the staircases and ladder rooms, generally resulting in 2 floors.
-* Loot Distribution: Even across the halls due to a lack of loot rooms
-* Lighting: Slightly below average, but consistent. It has a constant weak-lighting which is darker than normal but still light enough to not really require a flashlight.
-* Appliances: Sliding doors, ladder
-* Bonus Loot(?): Golden mask
-* Unique Gimmicks: Golden mask spawns after completing a combat room (Bugged and mask tends to spawn at world origin). The current weather/moon may also affect the lighting of the interior, including cold ones freezing the water over making the interior safer.
-* Strategy/Summary: Not much special strategy outside of the normal looting strategy. The combat room if found can be completed to kill the enemy for slightly more loot as well as the Golden mask depending on where it spawns. The water should be avoided as deep sections are lethal to the player unless they are teleported out or have an extension ladder. The square room with ladders in the middle can be used to access a higher floor, and enemies seem unable to pathfind to the ladders, confining them to the floor they spawn on unless a staircase elsewhere connects them, making the room a good one to rest at and store loot.
-
-</details>
 
 <details>
 
@@ -199,23 +164,6 @@ Interiors that are quite basic, even to the point of being less developed than v
 * Bonus Loot(?): Apparatus
 * Unique Gimmicks: None
 * Strategy/Summary: No special strategy due to the lack of gimmicks. The flat generation means that any sounds of nearby threats are more concerning as there is little possibility it could be in a "different" area to you. The abundance of rooms along with security doors could make it one of the easiest interiors to trap enemies in. The wide and long generation of the interior tends to cause the Apparatus to be as far from the Main as possible.
-
-</details>
-
-<details>
-
-<summary>Gray Apartments</summary>
-
-* Name(s): Gray Apartments
-* Mod: Gray Apartments Interior & Dungeons Ultimately Lacking Liveliness
-* Most Common Moons: Experimentation (6%), Embrion (5%)
-* Generation Shape: Same as Red Apartments
-* Loot Distribution: Same as Red Apartments
-* Lighting: Above average, most areas are well lit and it doesn't use the pink lighting that Red Apartments does.
-* Appliances: Breaker Boxes, Valves, Lockable Doors, Security Doors
-* Bonus Loot(?): Apparatus
-* Unique Gimmicks: None
-* Strategy/Summary: Same as Red Apartments. The interior generates the same, it just has different assets and better lighting.
 
 </details>
 
@@ -238,76 +186,23 @@ Interiors that are quite basic, even to the point of being less developed than v
 
 <details>
 
-<summary>Tomb</summary>
+<summary>Liminal House</summary>
 
-* Name(s): Tomb, Egypt/Egyptian, Desert Temple, Fire Temple
-* Mod: Tomb
-* Most Common Moons: Arcadia (36%), Atlas Abyss (11%), Seichi (10%), Assurance (9%)
-* Generation Shape: A wide mostly-flat generation of straight rectangular halls and square intersection rooms, branching out widely without much height variation or looping. Apparatus tile is always one of these square intersection rooms. Stairs can be found uncommonly that create small height variations in the floors. Some halls are replaced with parkour sections either with instakill spikes or damage over time lava. Props spawn in the rectangular rooms but not in the halls much.
-* Loot Distribution: Pretty even across the floor, with slightly more loot spawning in the square intersection rooms or dead ends.
-* Lighting: Darker than average across the interior, but areas near the torches/lava are well lit.
-* Appliances: None
-* Bonus Loot(?): Apparatus
-* Unique Gimmicks: Spike Pit rooms that instakill, lava pits that kill over time, and torches that also damage when stood on.
-* Strategy/Summary: Due to the even loot distribution, its recommended to just explore every single passage possible. Apparatus Room being rectangular means it should be identified which of the 4 doorways from it actually leads to an exit before taking it. The flat non-looping generation means enemies and traps can be very oppressive, denying players passage through. This when paired with lethal parkour that doesn't affect enemies, no security doors or lockable doors either to trap enemies, makes enemies something that must be dealt with in order to loot effectively.
-![4imageTomb](https://github.com/user-attachments/assets/9eeb1108-8f81-435d-84f7-7ed18d292d70)
-
-
-</details>
-
-<details>
-
-<summary>CabIn</summary>
-
-* Name(s): CabIn, Cabin, Wooden House, Lodge
-* Mod: CabIn
-* Most Common Moons: Solace (13%), Atlas Abyss (11%), Seichi (10%), Gloom (9%)
-* Generation Shape: Like the mansion, it has quite a few stair tiles connecting to long, flat and wide corridor sections with loot rooms in-between them. The corridors are much wider than Facility corridors like those in the Mansion. Some death pit rooms can be found in place of the shelf rooms.
-* Loot Distribution: Mostly concentrated in the various rooms such as the kitchens, shelf rooms and bathrooms, though some loot is also found in the corridors
-* Lighting: Above average in some rooms, but generally darker than average
-* Appliances: Lockable Doors
-* Bonus Loot(?): None
-* Unique Gimmicks: None
-* Strategy/Summary: There isn't much special strategy outside exploring as much as possible and locating the loot rooms. The abundance of lockable doors connecting to the various loot rooms and dead-ends creates lots of opportunities to trap enemies with a lockpicker. The variety of props found in the interior can be used to hide from and duke enemies, as well as the common rectangular-spiral staircase tiles by jumping down the middle when being chased up them.
+* Name(s): Liminal House, Small House, House, Light Mansion, Small Map
+* Mod: Liminal House
+* Most Common Moons: 
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
 
 </details>
 
 # Gimmicky Interiors
 Interiors that introduce their own unique gimmicks, sometimes optional and other times baked into the entire design/generation of the interior, offering a more unique experience. They also stylistically diverge much more from vanilla. These are sort-of ordered from least gimmicky down to most gimmicky.
-
-<details>
-
-<summary><del>Sewer</del> (Removed)</summary>
-
-* Name(s): Sewer
-* Mod: Scoopys Variety Mod
-* Most Common Moon: N/A
-* Generation Shape: The interior is split into 2 parts, the Main sewer "river" area, and the pipeworks tunnels and loot rooms. Main entrance is above the main area, which is accessed via either through the ladder or staircase (door to the staircase can be locked, staircase is required for 2-Handed items). The main area has very wide flat tunnels with lots of random props spread out across them, with the tunnels being very straight with 90 Degree turns and cross intersections, broken up by walls with 2 doors on them (often locked). Somewhere in here here there will be a tunnel in the side of the wall leading to the 2nd area, the pipeworks. The pipeworks area is made of dark, claushtrophobic tunnels, connected together via more open loot rooms and parkour rooms. Fire Exit tends to spawn somewhere in here, as well as most of the loot, including the keys needed to unlock the doors often found in the Main area.
-* Loot Distribution: Sparingly and randomly spread out in the main area and sewer pipe tunnels, but loot is more common in the rooms connected to the pipeworks areas, especially on top of the large boilers in the rounded rooms
-* Lighting: Very well lit in the main area, but very dark in the pipeworks areas
-* Appliances: Lockable Doors, Ladder up to main
-* Bonus Loot(?): None
-* Unique Gimmicks: The staircase at main is needed to carry 2-handed items out without Fire Exit, but the ladder can be used to enter/exit the interior faster.
-* Strategy/Summary: The odd generation of the interior makes locating the 2nd pipeworks area the highest priority, as it is where most of the loot tends to be, and if the Fire Exit is there then its easier to take items from since the ladder/staircase at main doesn't need to be played around. The main area has a bad habit of having lots of locked doors, and since most of the interior is actually the 2nd area, which can only be accessed via 1 tunnel from the main area (often BEHIND one of the locked doors), and keys can spawn mostly in the 2nd area, it creates lots of occasions where barely any loot can be found at main and there is no way to progress without bringing a lockpicker or additional keys. If Fire Exit is not an option or also spawns in the Main Area, bringing a lockpicker or key(s) is highly recommended to access the 2nd area with more loot. Enemies can be easier/harder to deal with in the interior due to the wide tunnels in the main area. For example, slimes are very easy to deal with, whereas Nutcrackers will be very oppressive. Same can apply to the spawn positions of the turrets and other traps. However, the 2nd pipeworks area is almost always bad for dealing with enemies and traps due to how claustrophobic and dark it is, further encouraging finding and looting it as soon as possible.
-
-</details>
-
-<details>
-
-<summary><del>Mausoleum</del> (Removed)</summary>
-
-* Name(s): Mausoleum, Dungeon, Church, Crypt
-* Mod: Melanie Interiors MelanieMelicious
-* Most Common Moons: N/A
-* Generation Shape: A mix of very tall, long cathedral corridor sections, mixed in with more claushtrophobic underground dungeon type areas.
-* Loot Distribution: Pretty even across the whole interior, with a slight concentration down in the dungeon tunnel areas and catacomb loot rooms
-* Lighting: Darker than average, but consistent across the interior, with the upper area being much lighter
-* Appliances: Giant lockable doors in the upper area, openable coffins in place of lockers for loot, and some coffins acting as Vents
-* Bonus Loot(?): A large number of low-value 2-handed body scraps and low-value 1-handed bone scraps
-* Unique Gimmicks: The coffin "Vents" have a prompt of them warning you when an enemy is coming instead of the vent just visibly opening
-* Strategy/Summary: The upper area may be easier to deal with enemies due to not being as claushtrophobic as the lower dungeon areas. The abundance of low-value scraps makes the interior much easier to loot in a larger group or when using a Cruiser, but otherwise these scraps should mostly be avoided in favour of the actual loot that spawns in the map like normal.
-
-</details>
 
 <details>
 
@@ -364,17 +259,18 @@ Interiors that introduce their own unique gimmicks, sometimes optional and other
 
 <details>
 
-<summary>Vehicle Hangar</summary>
+<summary>Dam</summary>
 
-* Name(s): Vehicle Hangar, Hangar, Ship Factory, Small Armoury
-* Mod: Vehicle Hangar
-* Most Common Moons: ???
-* Generation Shape: A set of very wide, tall, open, rectangular rooms connected together either through equally tall passes or smaller tunnel sections. Each large room is usually filled with random assortments of Fans, shipping containers, replica ships, and other large objects. Some ships are suspended in the air, and may be accessed via the fans or large ladders. Ladders sometimes lead up to catwalks, and some pits can also be found usually with a fan in them to get out. Some areas have shutters in the walls that can be opened.
-* Lighting: Very well lit compared to most interiors, making flashlights not much use outside of going in the shutter rooms
-* Appliances: Ladders, Fans, Metal Shutters, Breaker Boxes, Valves
-* Bonus Loot(?): None
-* Unique Gimmicks: The unique fans that spawn here can be ridden on to ascend to higher areas
-* Strategy/Summary: This interior is very open like the Grand Armoury, which drastically makes most enemies either really easy (slimes) or much more deadly than normal (Turrets, Shy Guy etc.). However, it lacks the insane verticality and sheer size the Grand Armoury has, meaning the looting process is more familiar to that of other interiors. When looting, each storage container and other significant prop should be checked to see if items have spawned on it, as well as any metal shutters or pits that might have items inside. The Elevated areas could be good for camping out most enemies. 
+* Name(s): Dam, The Dam, Water Facility, Water Plant, Sewer
+* Mod: The Dam
+* Most Common Moons: 
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
 
 </details>
 
@@ -398,6 +294,23 @@ Interiors that introduce their own unique gimmicks, sometimes optional and other
 
 <details>
 
+<summary>PlayZone</summary>
+
+* Name(s): PlayZone, Funhouse, Kid's Area
+* Mod: PlayZone
+* Most Common Moons: 
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
 <summary>Office</summary>
 
 * Name(s): Office, Elevator
@@ -410,6 +323,23 @@ Interiors that introduce their own unique gimmicks, sometimes optional and other
 * Bonus Loot(?): Apparatus
 * Unique Gimmicks: Outside of the unique generation, the Elevator itself is the main gimmick, connecting the 3 floors and acting as the central place to drop off loot. The Elevator can be moved via buttons inside it, buttons on each floor, or from the ship terminal via a command. Upon Apparatus being taken, the Elevator loses power and falls to the bottom floor. Any Apparatus can be inserted back into it to restore the power, and then removed again to make it fall again. With this, the stolen Apparatus can be used to reactivate the Elevator enough to escape.
 * Strategy/Summary: The Elevator acts as the centre of both the interior physically and strategy around it. Players should split up on each of the 3 floors, looting each corridor and room they find, and then bring the items back to the Elevator room on the floor, and then call the Elevator and deposit all their items inside. Then at the end of the day, the items can be taken out of the Elevator on the middle floor to be taken through Main Entrance. Enemies are mostly confined to the floors they spawn on outside of if a staircase connects the floors, meaning they can be easily avoided and forgotten about by just not going to those floors. For this reason, enemies such as a Maneater can be purposefully contained on a looted floor by just dumping them there as they are unable to use the Elevator. Jesters may be unable to cover and wipe the whole interior if there is no staircase connecting it, and so they could be ignored even once popped. For extra efficiency, a terminal guy might be able to move the Elevator up and down in-time with their teammates dropping off loot. In the event the Elevator cannot be used, one-handed items could be more slowly transported via the ladder in the Elevator shaft. On the bottom floor, the Elevator itself can act as a great piece of cover for avoiding or fighting enemies. In the large office cubicle rooms, care must be taken to scan each desk carefully as items have a habit of spawning on them. Care must be taken the Apparatus is taken as this deactivates the Elevator until one is placed inside it. The looted Apparatus can therefore be used to re-activate the Elevator enough to escape and then taken again, or another Apparatus with its value taken off could be brought to the moon to use exclusively for powering the Elevator.
+
+</details>
+
+<details>
+
+<summary>Tower</summary>
+
+* Name(s): Tower
+* Mod: Generic Interiors
+* Most Common Moons: ???
+* Generation Shape: Generates as an empty elevator shaft with a staircase going up alongside it. Main is always 1 floor up from the base of the elevator, and fire exits generally generate near the top of the interior. The elevator doors to the empty shaft can sometimes generate blocked. No staircases connecting floors generate outside of the main staircase itself, keeping each floor as a flat set of branching corridors, occasionally broken up by kitchens and other small loot rooms.
+* Loot Distribution: Even across all floors, with a slightly higher concentration in the kitchens and other loot rooms
+* Lighting: Above average, most sections are well lit
+* Appliances: Lockable Doors, Valves, Breaker Boxes
+* Bonus Loot(?): +4 Scraps
+* Unique Gimmicks: Generation is centred around the elevator shaft
+* Strategy/Summary: The lack of bonus loot is somewhat made up for due to the special generation, especially on later game moons. Since all floors connect to the central elevator shaft which has main near the base, the interior can be looted efficiently by clearing it one floor at a time, and dumping all the items found down the shaft, where it can then be easily taken back out through main. Fire exits can be used to begin looting on a higher floor and then work their way down, and flashlights may not be necessary due to the above average lighting. Enemies can also be locked on floors to confine them to that space, and spray paint being used to mark off cleared floors, allowing for an even easier time looting.
 
 </details>
 
@@ -448,7 +378,7 @@ Interiors that introduce their own unique gimmicks, sometimes optional and other
 </details>
 
 # Wesley Interiors
-Same class as Gimmicky Interiors, just that they are all made by 1 mod author, Wesley. They're notable for being quite polished but also more cruel and challenging than the other Gimmicky interiors. These are sort-of ordered from least gimmicky down to most gimmicky.
+Same class as Gimmicky Interiors, just that they are all made by 1 mod author, Wesley. They're notable for being quite polished but also more cruel and challenging than the other Gimmicky interiors. These are sort-of ordered from least gimmicky down to most gimmicky. Note that Fractured Complex __is__ a Wesley interior, but it is specifically designed to be vanilla-like, so it is not included here.
 
 <details>
 
@@ -521,6 +451,23 @@ Same class as Gimmicky Interiors, just that they are all made by 1 mod author, W
 
 <details>
 
+<summary>Greenhouse</summary>
+
+* Name(s): Greenhouse, Garden, Corn Field, Corn Maze
+* Mod: WesleysInteriors
+* Most Common Moons: 
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
 <summary>Grand Armoury</summary>
 
 * Name(s): Grand Armoury, Armoury, Giant Factory / Facility / Warehouse
@@ -558,23 +505,6 @@ Rare interiors that only occur on very specific moons or scenarios within our mo
 
 <details>
 
-<summary>SCP Foundation</summary>
-
-* Name(s): SCP Foundation, SCP Facility, SCP
-* Mod: SCPFoundationDungeon
-* Most Common Moons: SecretLabs (87%), Triskelion (6%), Embrion / Artifice (5%) 
-* Generation Shape: The interior is split into 2 sections, Light and Heavy Containment. Light Containment always spawns at the Main Entrance, whereas Heavy Containment is elsewhere in the Facility, often by the Fire Exits. Light Containment has white walls and SCP-914, whereas Heavy Containment has dark walls and the Apparatus. Main Entrance is a very tall room, with the door at the bottom, stairs in front leading up to the rest of the interior, and balconies on each side for players to drop items down into Main from. It branches off into a grid of usually straight slightly narrow corridors without many props. Said corridors tend to be lined with small side rooms with loot, and rarer larger rooms usually at the ends of corridors. Heavy Containment is darker with slightly more tightly packed corridors, with an elevator found that leads to the Apparatus in there. The interior overall uses special sliding doors opened via interacting with a button on the side of each door.
-* Loot Distribution: Spread out across the corridors, and fairly common in the side Loot Rooms of Light Containment.
-* Lighting: Very well lit in both the Light Containment and Heavy Containment
-* Appliances: Sliding Doors, SCP-914
-* Bonus Loot(?): Apparatus
-* Unique Gimmicks: Apparatus is found down an Elevator in Heavy Containment, and SCP-914 in Light Containment can have items put into it and be interacted with to alter their value or change properties of them.
-* Strategy/Summary: There isn't much special strategy for the interior outside of clearing every single corridor and room you can find. The loot seems to be slightly more common in Light Containment due to the abundance of side loot rooms, but Heavy Containment seems to have a fair amount of items spread out across its corridors as well. Since Apparatus is at Heavy Containment, its often advantageous to look for it from Fire Exits, and instead use main for looting all of Light Containment. Apparatus can be very easy to take if using a Dice to teleport back, as no enemies can spawn down inside the Apparatus room. Items can be dropped off at main easily by dropping them off the Balcony, saving some time. Enemies are not possible to trap in the interior as there are no Security Doors or Lockable doors. 
-
-</details>
-
-<details>
-
 <summary>Backrooms</summary>
 
 * Name(s): Backrooms, Liminal Facility
@@ -592,3 +522,175 @@ Rare interiors that only occur on very specific moons or scenarios within our mo
 
 # Removed Interiors
 Interiors no longer in the modpack.
+
+<details>
+
+<summary><del>Warehouse</del> (Removed due to Entrance teleporter bug, failure to fix Spray Paint not working for a long time, longstanding issues of turrets shooting through walls, lack of unique mechanics, enemies being very easy to loop in the large stair rooms, and being much darker compared to other interiors creating an unneccesary disadvantage)</summary>
+
+* Name(s): Warehouse
+* Mod: StarlancerWarehouse
+* Most Common Moons: Valunarion (41%), StarlancerZero / IKEA (20%), Asteroid13 (18%)
+* Generation Shape: Larger than average due to large tiles, a collection of wide blocky tunnels connecting to very large rooms, often with stairs and railings connecting to higher floors. The corridors generally don't loop in on themselves 
+* Loot Distribution: Even across the corridors, sometimes more common in loot rooms / dead ends
+* Lighting: Much darker than average, flashlight recommended
+* Appliances: Security Doors, Lockable (sliding) doors, Breaker Boxes, Valves
+* Bonus Loot(?): Apparatus
+* Unique Gimmicks: Spray paint immune (Bug)
+* Strategy/Summary: Not much unique strategy, though the wider tiles make it a larger than average interior. Fighting enemies is impractical in the corridors due to the lack of props to use as cover, but is much easier in the large staircase room by simply duking them via ascending/jumping down the stairs. Enemies that are also deadly in small spaces like slimes and coilheads are less deadly on average in this interior due to the wider corridors, making evading enemies (as well as traps) generally easier, though some like nutcrackers and turrets can inversely be far worse here.
+![4imagewarehouse](https://github.com/user-attachments/assets/4f8ad19b-1b8a-4738-b788-cfe69689f60f)
+
+</details>
+
+<details>
+
+<summary><del>Dungeon</del> (Removed due to it being an old buggy mod, lack of suitable moons or interesting mechanics, annoyingly dark)</summary>
+
+* Name(s): Dungeon, Castle, Medieval
+* Mod: Scoopys Variety Mod
+* Most Common Moons: N/A
+* Generation Shape: Bricky corridors that branch off frequently into split paths, with lots of vertical and large tiles, causing the interior to get very long and deep at times without much looping
+* Loot Distribution: Evenly spread out across the halls of the interior, slightly more concentrated in the dining rooms and jail cells
+* Lighting: Below average, flashlight recommended
+* Appliances: Lockable doors, Breaker Boxes
+* Bonus Loot(?): A crown in the Throne room
+* Unique Gimmicks: None
+* Strategy/Summary: Spray paint as well as a flashlight are strongly recommended to help loot the interior, as its easy to get lost or disorientated, and the lack of paths that actually loop in on each other means aimlessly running down a set of corridors is more likely to end up at a dead end rather than looping back to main.
+
+</details>
+
+<details>
+
+<summary><del>Chizra</del> (Removed due to buggy mechanics with the enemy summoning event, annoying water that slowly drowns players or forces them to jump forever instead of just instakilling)</summary>
+
+* Name(s): Chizra, Water Temple, Temple
+* Mod: Chizra Temple Interior & unreal interiors
+* Most Common Moons: N/A
+* Generation Shape: A mix of wider and more narrow blocky temple tunnels, with some less common wide rooms and staircases. Some sections have water that traps and slowly drowns the player indefinitely. Some verticality is present due to the staircases and ladder rooms, generally resulting in 2 floors.
+* Loot Distribution: Even across the halls due to a lack of loot rooms
+* Lighting: Slightly below average, but consistent. It has a constant weak-lighting which is darker than normal but still light enough to not really require a flashlight.
+* Appliances: Sliding doors, ladder
+* Bonus Loot(?): Golden mask
+* Unique Gimmicks: Golden mask spawns after completing a combat room (Bugged and mask tends to spawn at world origin). The current weather/moon may also affect the lighting of the interior, including cold ones freezing the water over making the interior safer.
+* Strategy/Summary: Not much special strategy outside of the normal looting strategy. The combat room if found can be completed to kill the enemy for slightly more loot as well as the Golden mask depending on where it spawns. The water should be avoided as deep sections are lethal to the player unless they are teleported out or have an extension ladder. The square room with ladders in the middle can be used to access a higher floor, and enemies seem unable to pathfind to the ladders, confining them to the floor they spawn on unless a staircase elsewhere connects them, making the room a good one to rest at and store loot.
+
+</details>
+
+<details>
+
+<summary><del>Gray Apartments</del> (Removed due to bloat, identical in gameplay to Red Apartments whilst being several times the filesize)</summary>
+
+* Name(s): Gray Apartments
+* Mod: Gray Apartments Interior & Dungeons Ultimately Lacking Liveliness
+* Most Common Moons: Experimentation (6%), Embrion (5%)
+* Generation Shape: Same as Red Apartments
+* Loot Distribution: Same as Red Apartments
+* Lighting: Above average, most areas are well lit and it doesn't use the pink lighting that Red Apartments does.
+* Appliances: Breaker Boxes, Valves, Lockable Doors, Security Doors
+* Bonus Loot(?): Apparatus
+* Unique Gimmicks: None
+* Strategy/Summary: Same as Red Apartments. The interior generates the same, it just has different assets and better lighting.
+
+</details>
+
+<details>
+
+<summary><del>Vehicle Hangar</del> (Removed due to being unfinished and barely updated, bugs with scraps spawning in walls, Grand Armoury has a similar gimmick of being large and open but with better loot distribution and mechanics)</summary>
+
+* Name(s): Vehicle Hangar, Hangar, Ship Factory, Small Armoury
+* Mod: Vehicle Hangar
+* Most Common Moons: ???
+* Generation Shape: A set of very wide, tall, open, rectangular rooms connected together either through equally tall passes or smaller tunnel sections. Each large room is usually filled with random assortments of Fans, shipping containers, replica ships, and other large objects. Some ships are suspended in the air, and may be accessed via the fans or large ladders. Ladders sometimes lead up to catwalks, and some pits can also be found usually with a fan in them to get out. Some areas have shutters in the walls that can be opened.
+* Lighting: Very well lit compared to most interiors, making flashlights not much use outside of going in the shutter rooms
+* Appliances: Ladders, Fans, Metal Shutters, Breaker Boxes, Valves
+* Bonus Loot(?): None
+* Unique Gimmicks: The unique fans that spawn here can be ridden on to ascend to higher areas
+* Strategy/Summary: This interior is very open like the Grand Armoury, which drastically makes most enemies either really easy (slimes) or much more deadly than normal (Turrets, Shy Guy etc.). However, it lacks the insane verticality and sheer size the Grand Armoury has, meaning the looting process is more familiar to that of other interiors. When looting, each storage container and other significant prop should be checked to see if items have spawned on it, as well as any metal shutters or pits that might have items inside. The Elevated areas could be good for camping out most enemies. 
+
+</details>
+
+<details>
+
+<summary><del>Tomb</del> (Removed due to Filesize, lack of suitable moons, annoying parkour, Entrance teleporter bug)</summary>
+
+* Name(s): Tomb, Egypt/Egyptian, Desert Temple, Fire Temple
+* Mod: Tomb
+* Most Common Moons: Arcadia (36%), Atlas Abyss (11%), Seichi (10%), Assurance (9%)
+* Generation Shape: A wide mostly-flat generation of straight rectangular halls and square intersection rooms, branching out widely without much height variation or looping. Apparatus tile is always one of these square intersection rooms. Stairs can be found uncommonly that create small height variations in the floors. Some halls are replaced with parkour sections either with instakill spikes or damage over time lava. Props spawn in the rectangular rooms but not in the halls much.
+* Loot Distribution: Pretty even across the floor, with slightly more loot spawning in the square intersection rooms or dead ends.
+* Lighting: Darker than average across the interior, but areas near the torches/lava are well lit.
+* Appliances: None
+* Bonus Loot(?): Apparatus
+* Unique Gimmicks: Spike Pit rooms that instakill, lava pits that kill over time, and torches that also damage when stood on.
+* Strategy/Summary: Due to the even loot distribution, its recommended to just explore every single passage possible. Apparatus Room being rectangular means it should be identified which of the 4 doorways from it actually leads to an exit before taking it. The flat non-looping generation means enemies and traps can be very oppressive, denying players passage through. This when paired with lethal parkour that doesn't affect enemies, no security doors or lockable doors either to trap enemies, makes enemies something that must be dealt with in order to loot effectively.
+![4imageTomb](https://github.com/user-attachments/assets/9eeb1108-8f81-435d-84f7-7ed18d292d70)
+
+
+</details>
+
+<details>
+
+<summary><del>CabIn</del> (Removed due to lack of interesting mechanics or gameplay, filesize, too similar to Liminal House and Mansion)</summary>
+
+* Name(s): CabIn, Cabin, Wooden House, Lodge
+* Mod: CabIn
+* Most Common Moons: Solace (13%), Atlas Abyss (11%), Seichi (10%), Gloom (9%)
+* Generation Shape: Like the mansion, it has quite a few stair tiles connecting to long, flat and wide corridor sections with loot rooms in-between them. The corridors are much wider than Facility corridors like those in the Mansion. Some death pit rooms can be found in place of the shelf rooms.
+* Loot Distribution: Mostly concentrated in the various rooms such as the kitchens, shelf rooms and bathrooms, though some loot is also found in the corridors
+* Lighting: Above average in some rooms, but generally darker than average
+* Appliances: Lockable Doors
+* Bonus Loot(?): None
+* Unique Gimmicks: None
+* Strategy/Summary: There isn't much special strategy outside exploring as much as possible and locating the loot rooms. The abundance of lockable doors connecting to the various loot rooms and dead-ends creates lots of opportunities to trap enemies with a lockpicker. The variety of props found in the interior can be used to hide from and duke enemies, as well as the common rectangular-spiral staircase tiles by jumping down the middle when being chased up them.
+
+</details>
+
+<details>
+
+<summary><del>Mausoleum</del> (Removed due to lack of interesting mechanics, boring aesthetic and annoying low-value 2-handed object spam)</summary>
+
+* Name(s): Mausoleum, Dungeon, Church, Crypt
+* Mod: Melanie Interiors MelanieMelicious
+* Most Common Moons: N/A
+* Generation Shape: A mix of very tall, long cathedral corridor sections, mixed in with more claushtrophobic underground dungeon type areas.
+* Loot Distribution: Pretty even across the whole interior, with a slight concentration down in the dungeon tunnel areas and catacomb loot rooms
+* Lighting: Darker than average, but consistent across the interior, with the upper area being much lighter
+* Appliances: Giant lockable doors in the upper area, openable coffins in place of lockers for loot, and some coffins acting as Vents
+* Bonus Loot(?): A large number of low-value 2-handed body scraps and low-value 1-handed bone scraps
+* Unique Gimmicks: The coffin "Vents" have a prompt of them warning you when an enemy is coming instead of the vent just visibly opening
+* Strategy/Summary: The upper area may be easier to deal with enemies due to not being as claushtrophobic as the lower dungeon areas. The abundance of low-value scraps makes the interior much easier to loot in a larger group or when using a Cruiser, but otherwise these scraps should mostly be avoided in favour of the actual loot that spawns in the map like normal.
+
+</details>
+
+<details>
+
+<summary><del>Sewer</del> (Removed due to it being an old buggy mod)</summary>
+
+* Name(s): Sewer
+* Mod: Scoopys Variety Mod
+* Most Common Moon: N/A
+* Generation Shape: The interior is split into 2 parts, the Main sewer "river" area, and the pipeworks tunnels and loot rooms. Main entrance is above the main area, which is accessed via either through the ladder or staircase (door to the staircase can be locked, staircase is required for 2-Handed items). The main area has very wide flat tunnels with lots of random props spread out across them, with the tunnels being very straight with 90 Degree turns and cross intersections, broken up by walls with 2 doors on them (often locked). Somewhere in here here there will be a tunnel in the side of the wall leading to the 2nd area, the pipeworks. The pipeworks area is made of dark, claushtrophobic tunnels, connected together via more open loot rooms and parkour rooms. Fire Exit tends to spawn somewhere in here, as well as most of the loot, including the keys needed to unlock the doors often found in the Main area.
+* Loot Distribution: Sparingly and randomly spread out in the main area and sewer pipe tunnels, but loot is more common in the rooms connected to the pipeworks areas, especially on top of the large boilers in the rounded rooms
+* Lighting: Very well lit in the main area, but very dark in the pipeworks areas
+* Appliances: Lockable Doors, Ladder up to main
+* Bonus Loot(?): None
+* Unique Gimmicks: The staircase at main is needed to carry 2-handed items out without Fire Exit, but the ladder can be used to enter/exit the interior faster.
+* Strategy/Summary: The odd generation of the interior makes locating the 2nd pipeworks area the highest priority, as it is where most of the loot tends to be, and if the Fire Exit is there then its easier to take items from since the ladder/staircase at main doesn't need to be played around. The main area has a bad habit of having lots of locked doors, and since most of the interior is actually the 2nd area, which can only be accessed via 1 tunnel from the main area (often BEHIND one of the locked doors), and keys can spawn mostly in the 2nd area, it creates lots of occasions where barely any loot can be found at main and there is no way to progress without bringing a lockpicker or additional keys. If Fire Exit is not an option or also spawns in the Main Area, bringing a lockpicker or key(s) is highly recommended to access the 2nd area with more loot. Enemies can be easier/harder to deal with in the interior due to the wide tunnels in the main area. For example, slimes are very easy to deal with, whereas Nutcrackers will be very oppressive. Same can apply to the spawn positions of the turrets and other traps. However, the 2nd pipeworks area is almost always bad for dealing with enemies and traps due to how claustrophobic and dark it is, further encouraging finding and looting it as soon as possible.
+
+</details>
+
+<details>
+
+<summary><del>SCP Foundation</del> (Removed due to Filesize, didn't fit in outside of SecretLabs which was removed, lack of interesting gameplay)</summary>
+
+* Name(s): SCP Foundation, SCP Facility, SCP
+* Mod: SCPFoundationDungeon
+* Most Common Moons: SecretLabs (87%), Triskelion (6%), Embrion / Artifice (5%) 
+* Generation Shape: The interior is split into 2 sections, Light and Heavy Containment. Light Containment always spawns at the Main Entrance, whereas Heavy Containment is elsewhere in the Facility, often by the Fire Exits. Light Containment has white walls and SCP-914, whereas Heavy Containment has dark walls and the Apparatus. Main Entrance is a very tall room, with the door at the bottom, stairs in front leading up to the rest of the interior, and balconies on each side for players to drop items down into Main from. It branches off into a grid of usually straight slightly narrow corridors without many props. Said corridors tend to be lined with small side rooms with loot, and rarer larger rooms usually at the ends of corridors. Heavy Containment is darker with slightly more tightly packed corridors, with an elevator found that leads to the Apparatus in there. The interior overall uses special sliding doors opened via interacting with a button on the side of each door.
+* Loot Distribution: Spread out across the corridors, and fairly common in the side Loot Rooms of Light Containment.
+* Lighting: Very well lit in both the Light Containment and Heavy Containment
+* Appliances: Sliding Doors, SCP-914
+* Bonus Loot(?): Apparatus
+* Unique Gimmicks: Apparatus is found down an Elevator in Heavy Containment, and SCP-914 in Light Containment can have items put into it and be interacted with to alter their value or change properties of them.
+* Strategy/Summary: There isn't much special strategy for the interior outside of clearing every single corridor and room you can find. The loot seems to be slightly more common in Light Containment due to the abundance of side loot rooms, but Heavy Containment seems to have a fair amount of items spread out across its corridors as well. Since Apparatus is at Heavy Containment, its often advantageous to look for it from Fire Exits, and instead use main for looting all of Light Containment. Apparatus can be very easy to take if using a Dice to teleport back, as no enemies can spawn down inside the Apparatus room. Items can be dropped off at main easily by dropping them off the Balcony, saving some time. Enemies are not possible to trap in the interior as there are no Security Doors or Lockable doors. 
+
+</details>
