@@ -113,7 +113,6 @@ Interiors that (subjectively) feel close to that of vanilla, often lacking any k
 * Strategy/Summary: Mostly the standard of just locating as many loot rooms whilst checking each corridor. The very narrow nature of it makes traps more deadly than normal. Big Berthas are almost guaranteed to block off a pathway. The ladder rooms are still traversable with 2-handed objects thanks to the pipe parkour nearby, and both can be used to duke or camp out enemies. The shutter doors allow for a quick and easy way to trap enemies or section off parts of the interior that are looted to isolate potential threats. 
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=385571156&format=image" width="600">
 
-
 </details>
 
 <details>
@@ -170,7 +169,6 @@ Interiors that are quite basic, even to the point of being less developed than v
 * Unique Gimmicks: None
 * Strategy/Summary: No special strategy due to the lack of gimmicks. The flat generation means that any sounds of nearby threats are more concerning as there is little possibility it could be in a "different" area to you. The abundance of rooms along with security doors could make it one of the easiest interiors to trap enemies in. The wide and long generation of the interior tends to cause the Apparatus to be as far from the Main as possible.
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1801307211&format=image" width="600">
-
 
 </details>
 
@@ -468,6 +466,7 @@ Same class as Gimmicky Interiors, just that they are all made by 1 mod author, W
 * Strategy/Summary: The Elevator grants access to all sections of the interior (namely the Museum where most items seem to be), so locating it and clearing a path to it should be as important (if not more) than locating the Apparatus on most interiors. Unlike other interiors with Elevators, it is usually near a Fire Exit instead of Main, so it might be a good idea to primarily loot from the Fire Exit to take advantage of it. Flashlights are very useful for spotting hanging lassos and mysterious paintings, or else these things can randomly instakill you if you don't notice them. Spray paint can help make looting the interior much faster as well as avoid danger more easily. Paintings can also be avoided by going behind them or quickly sprinting past them with enough stamina.
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=397575757&format=image" width="600">
 
+![4imagewarehouse](https://github.com/user-attachments/assets/d9dffb26-9436-41c9-8bad-b6f30a4f91e8)
 
 </details>
 
@@ -542,7 +541,7 @@ Rare interiors that only occur on very specific moons or scenarios within our mo
 * Unique Gimmicks: Main entrance is one-way, Fire Exit produces a white light and wind blowing noise. The Smoke Detectors don't go off, but their beeping can make Maneaters cry.
 * Strategy/Summary: The Backrooms is a rare disruptive interior, that works by fooling players into thinking it is the Facility/Mansion and then getting them lost. As Main Entrance is one-way, loot must instead be dropped at the Fire Exit(s), so that should be the first thing players try to locate upon falling in. If a player manages to enter the interior first through a Fire Exit, or they come into main and realise it looks off, they can alert the rest of their team that it is a Backrooms before they are fooled. Once the Fire Exit is located and people are aware its a Backrooms, the strategy then just becomes locating items as normal. The interior can be very confusing and easy to get lost in making spray paint useful, but is generally well-lit. Since there are no levels, any sound of an enemy or hazard should be taken seriously as they are very likely to be in your immediate vicinity. 
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=741136678&format=image" width="600">
-
+![4imagewarehouse](https://github.com/user-attachments/assets/bf64ed24-f3ed-4e2b-acb2-f36585d8f477)
 
 </details>
 
@@ -611,6 +610,7 @@ Interiors no longer in the modpack.
 * Bonus Loot(?): Apparatus
 * Unique Gimmicks: None
 * Strategy/Summary: Same as Red Apartments. The interior generates the same, it just has different assets and better lighting.
+![4imagewarehouse](https://github.com/user-attachments/assets/a3a1cebe-14f6-43fa-b4cf-d55cc1a2562e)
 
 </details>
 
@@ -708,5 +708,7 @@ Interiors no longer in the modpack.
 * Bonus Loot(?): Apparatus
 * Unique Gimmicks: Apparatus is found down an Elevator in Heavy Containment, and SCP-914 in Light Containment can have items put into it and be interacted with to alter their value or change properties of them.
 * Strategy/Summary: There isn't much special strategy for the interior outside of clearing every single corridor and room you can find. The loot seems to be slightly more common in Light Containment due to the abundance of side loot rooms, but Heavy Containment seems to have a fair amount of items spread out across its corridors as well. Since Apparatus is at Heavy Containment, its often advantageous to look for it from Fire Exits, and instead use main for looting all of Light Containment. Apparatus can be very easy to take if using a Dice to teleport back, as no enemies can spawn down inside the Apparatus room. Items can be dropped off at main easily by dropping them off the Balcony, saving some time. Enemies are not possible to trap in the interior as there are no Security Doors or Lockable doors. 
+
+![4imageFacility](https://github.com/user-attachments/assets/28c8301b-9b0a-46cc-90bf-fbd040f34f38)
 
 </details>
