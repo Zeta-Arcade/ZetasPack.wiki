@@ -254,10 +254,10 @@ Interiors that introduce their own unique gimmicks, sometimes optional and other
 * Name(s): Dam, The Dam, Water Facility, Water Plant, Sewer
 * Mod: The Dam
 * Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
+* Loot Distribution: Fairly even across the entire interior
+* Lighting: Slightly below average but consistent across the entire interior
+* Appliances: Lockable Doors, Breaker Box, Deadly Spools, Fans, Exposed Plugs, Parkour Pipes, Parkour Door, Rushing Water, Grinders, Apparatus Electricity
+* Bonus Loot(?): Apparatus, +4 Scraps
 * Unique Gimmicks: 
 * Strategy/Summary: 
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1570613618&format=image" width="600">
