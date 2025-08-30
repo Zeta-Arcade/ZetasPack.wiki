@@ -221,25 +221,6 @@ Interiors that introduce their own unique gimmicks, sometimes optional and other
 
 </details>
 
-
-<details>
-
-<summary>Fortress of Flesh</summary>
-
-* Name(s): Fortress of Flesh, Halls of Flesh, Flesh, Castellum Carnis, Blood, Body
-* Mod: Castellum Carnis
-* Most Common Moons: Hyve (50%), Gorgonzola (25%), StarlancerZero (20%), Sorrow (12%)
-* Generation Shape: The interior is split into 3 parts: The main fleshy tunnels, loot rooms, and the Bone Cave. The fleshy tunnels make up the bulk of the interior are found from Main Entrance, with a mix of narrow corridors and rarer spiral staircase sections, small boney sections that have a path leading down to other levels, and larger ladder or more open areas. Loot rooms are either found at the end of the paths or bridge a connection between multiple fleshy areas, and consist of more visually distinct materials, such as looking like a "brain", set of membranes, a grassy area with acid pools etc. with unique lighting and sometimes a fog effect. The Bone Cave is a single section of the interior that concentrates most of the loot as well as the Apparatus, made of very narrow twisty tunnels and small vertical rooms with tendons connecting the floors. Death pits can be found connected to the Main fleshy area, but not in most Loot Rooms or in the Bone Cave. Fire Exits don't seem to spawn in the Bone Cave, but can spawn closer to it than main.
-* Loot Distribution: Loot is very sparse outside of Loot rooms and the Bone Cave, with the Apparatus seemingly always generating in the Bone Cave as well. Loot outside of the Bone Cave and Loot rooms may be found sometimes in the ladder rooms or on top of the weird rounded rooms with white thin bridges connecting up to the top of the central piece.
-* Lighting: Fairly dark in the main flesh area and Bone Cave, but quite well lit in the various unique tiles and loot rooms as well as Main Entrance. The Bone Cave itself is dark, but the white material still makes objects stand out easily nearby.
-* Appliances: Breaker Box
-* Bonus Loot(?): Apparatus, +6 Scraps
-* Unique Gimmicks: Loot is concentrated inside the Bone Cave and Loot Rooms. Many different parts of the interior have unique sounds, aesthetics etc. to make them feel more distinct. The infected-looking loot rooms have blue-ish acid which quickly damages players inside. The aesthetic of some parts of the interior change once Apparatus is taken. Vents take the visual form of either metal contraptions inside the Bone Cave, or mouths in the fleshy areas.
-* Strategy/Summary: Much like the Mineshaft, the strategy focuses around locating the Bone Cave as soon as possible as that's where most scrap and the Apparatus is, although unlike a Mineshaft, the additional loot rooms found outside the Bone Cave can also be very profitable too. Enemies are generally easier to deal with in the Fleshy sections as the Bone Cave is really narrow, with clearing in the Loot Rooms being really open which helps with some enemies. In general traps are very oppressive, especially inside the Bone Cave. The lack of any doors or security doors does mean the full interior can be explored without much hinderances, but it also makes trapping enemies impossible. The shallow blood water should be scanned carefully as it can contain landmines or scraps that are easy to miss. The open fleshy rooms with white tendons connecting up to a higher area are notorious for players not realising scraps can spawn up there. Spray paint is highly recommended, as detours down any fleshy tunnel that don't lead to a loot room or the Bone Cave are a huge waste of a player's time, and so marking off dead routes is very important and helps with locating the Bone Cave as soon as possible. Fire Exits can be used to somewhat reliably spawn closer to the Bone Cave, and by extension the Apparatus.
-![4imageHallsOfFlesh](https://github.com/user-attachments/assets/49e7182f-556b-447e-975a-c022ec38118e)
-
-</details>
-
 <details>
 
 <summary>Liminal Pools</summary>
@@ -276,6 +257,24 @@ Interiors that introduce their own unique gimmicks, sometimes optional and other
 
 <details>
 
+<summary>Fortress of Flesh</summary>
+
+* Name(s): Fortress of Flesh, Halls of Flesh, Flesh, Castellum Carnis, Blood, Body
+* Mod: Castellum Carnis
+* Most Common Moons: Hyve (50%), Gorgonzola (25%), StarlancerZero (20%), Sorrow (12%)
+* Generation Shape: The interior is split into 3 parts: The main fleshy tunnels, loot rooms, and the Bone Cave. The fleshy tunnels make up the bulk of the interior are found from Main Entrance, with a mix of narrow corridors and rarer spiral staircase sections, small boney sections that have a path leading down to other levels, and larger ladder or more open areas. Loot rooms are either found at the end of the paths or bridge a connection between multiple fleshy areas, and consist of more visually distinct materials, such as looking like a "brain", set of membranes, a grassy area with acid pools etc. with unique lighting and sometimes a fog effect. The Bone Cave is a single section of the interior that concentrates most of the loot as well as the Apparatus, made of very narrow twisty tunnels and small vertical rooms with tendons connecting the floors. Death pits can be found connected to the Main fleshy area, but not in most Loot Rooms or in the Bone Cave. Fire Exits don't seem to spawn in the Bone Cave, but can spawn closer to it than main.
+* Loot Distribution: Loot is very sparse outside of Loot rooms and the Bone Cave, with the Apparatus seemingly always generating in the Bone Cave as well. Loot outside of the Bone Cave and Loot rooms may be found sometimes in the ladder rooms or on top of the weird rounded rooms with white thin bridges connecting up to the top of the central piece.
+* Lighting: Fairly dark in the main flesh area and Bone Cave, but quite well lit in the various unique tiles and loot rooms as well as Main Entrance. The Bone Cave itself is dark, but the white material still makes objects stand out easily nearby.
+* Appliances: Breaker Box
+* Bonus Loot(?): Apparatus, +6 Scraps
+* Unique Gimmicks: Loot is concentrated inside the Bone Cave and Loot Rooms. Many different parts of the interior have unique sounds, aesthetics etc. to make them feel more distinct. The infected-looking loot rooms have blue-ish acid which quickly damages players inside. The aesthetic of some parts of the interior change once Apparatus is taken. Vents take the visual form of either metal contraptions inside the Bone Cave, or mouths in the fleshy areas.
+* Strategy/Summary: Much like the Mineshaft, the strategy focuses around locating the Bone Cave as soon as possible as that's where most scrap and the Apparatus is, although unlike a Mineshaft, the additional loot rooms found outside the Bone Cave can also be very profitable too. Enemies are generally easier to deal with in the Fleshy sections as the Bone Cave is really narrow, with clearing in the Loot Rooms being really open which helps with some enemies. In general traps are very oppressive, especially inside the Bone Cave. The lack of any doors or security doors does mean the full interior can be explored without much hinderances, but it also makes trapping enemies impossible. The shallow blood water should be scanned carefully as it can contain landmines or scraps that are easy to miss. The open fleshy rooms with white tendons connecting up to a higher area are notorious for players not realising scraps can spawn up there. Spray paint is highly recommended, as detours down any fleshy tunnel that don't lead to a loot room or the Bone Cave are a huge waste of a player's time, and so marking off dead routes is very important and helps with locating the Bone Cave as soon as possible. Fire Exits can be used to somewhat reliably spawn closer to the Bone Cave, and by extension the Apparatus.
+![4imageHallsOfFlesh](https://github.com/user-attachments/assets/49e7182f-556b-447e-975a-c022ec38118e)
+
+</details>
+
+<details>
+
 <summary>Slaughterhouse</summary>
 
 * Name(s): Slaughterhouse
@@ -294,18 +293,18 @@ Interiors that introduce their own unique gimmicks, sometimes optional and other
 
 <details>
 
-<summary>PlayZone</summary>
+<summary>Tower</summary>
 
-* Name(s): PlayZone, Funhouse, Kid's Area
-* Mod: PlayZone
-* Most Common Moons: 
-* Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
-* Strategy/Summary: 
+* Name(s): Tower
+* Mod: Generic Interiors
+* Most Common Moons: ???
+* Generation Shape: Generates as an empty elevator shaft with a staircase going up alongside it. Main is always 1 floor up from the base of the elevator, and fire exits generally generate near the top of the interior. The elevator doors to the empty shaft can sometimes generate blocked. No staircases connecting floors generate outside of the main staircase itself, keeping each floor as a flat set of branching corridors, occasionally broken up by kitchens and other small loot rooms.
+* Loot Distribution: Even across all floors, with a slightly higher concentration in the kitchens and other loot rooms
+* Lighting: Above average, most sections are well lit
+* Appliances: Lockable Doors, Valves, Breaker Boxes
+* Bonus Loot(?): +4 Scraps
+* Unique Gimmicks: Generation is centred around the elevator shaft
+* Strategy/Summary: The lack of bonus loot is somewhat made up for due to the special generation, especially on later game moons. Since all floors connect to the central elevator shaft which has main near the base, the interior can be looted efficiently by clearing it one floor at a time, and dumping all the items found down the shaft, where it can then be easily taken back out through main. Fire exits can be used to begin looting on a higher floor and then work their way down, and flashlights may not be necessary due to the above average lighting. Enemies can also be locked on floors to confine them to that space, and spray paint being used to mark off cleared floors, allowing for an even easier time looting.
 
 </details>
 
@@ -328,18 +327,18 @@ Interiors that introduce their own unique gimmicks, sometimes optional and other
 
 <details>
 
-<summary>Tower</summary>
+<summary>PlayZone</summary>
 
-* Name(s): Tower
-* Mod: Generic Interiors
-* Most Common Moons: ???
-* Generation Shape: Generates as an empty elevator shaft with a staircase going up alongside it. Main is always 1 floor up from the base of the elevator, and fire exits generally generate near the top of the interior. The elevator doors to the empty shaft can sometimes generate blocked. No staircases connecting floors generate outside of the main staircase itself, keeping each floor as a flat set of branching corridors, occasionally broken up by kitchens and other small loot rooms.
-* Loot Distribution: Even across all floors, with a slightly higher concentration in the kitchens and other loot rooms
-* Lighting: Above average, most sections are well lit
-* Appliances: Lockable Doors, Valves, Breaker Boxes
-* Bonus Loot(?): +4 Scraps
-* Unique Gimmicks: Generation is centred around the elevator shaft
-* Strategy/Summary: The lack of bonus loot is somewhat made up for due to the special generation, especially on later game moons. Since all floors connect to the central elevator shaft which has main near the base, the interior can be looted efficiently by clearing it one floor at a time, and dumping all the items found down the shaft, where it can then be easily taken back out through main. Fire exits can be used to begin looting on a higher floor and then work their way down, and flashlights may not be necessary due to the above average lighting. Enemies can also be locked on floors to confine them to that space, and spray paint being used to mark off cleared floors, allowing for an even easier time looting.
+* Name(s): PlayZone, Funhouse, Kid's Area
+* Mod: PlayZone
+* Most Common Moons: 
+* Generation Shape: 
+* Loot Distribution: 
+* Lighting: 
+* Appliances: 
+* Bonus Loot(?): 
+* Unique Gimmicks: 
+* Strategy/Summary: 
 
 </details>
 
