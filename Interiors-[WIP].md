@@ -541,6 +541,7 @@ Rare interiors that only occur on very specific moons or scenarios within our mo
 * Unique Gimmicks: Main entrance is one-way, Fire Exit produces a white light and wind blowing noise. The Smoke Detectors don't go off, but their beeping can make Maneaters cry.
 * Strategy/Summary: The Backrooms is a rare disruptive interior, that works by fooling players into thinking it is the Facility/Mansion and then getting them lost. As Main Entrance is one-way, loot must instead be dropped at the Fire Exit(s), so that should be the first thing players try to locate upon falling in. If a player manages to enter the interior first through a Fire Exit, or they come into main and realise it looks off, they can alert the rest of their team that it is a Backrooms before they are fooled. Once the Fire Exit is located and people are aware its a Backrooms, the strategy then just becomes locating items as normal. The interior can be very confusing and easy to get lost in making spray paint useful, but is generally well-lit. Since there are no levels, any sound of an enemy or hazard should be taken seriously as they are very likely to be in your immediate vicinity. 
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=741136678&format=image" width="600">
+
 ![4imagewarehouse](https://github.com/user-attachments/assets/bf64ed24-f3ed-4e2b-acb2-f36585d8f477)
 
 </details>
