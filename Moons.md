@@ -55,6 +55,9 @@ These Moons exist for players to sell Scraps at to meet the Quota. Visiting thes
 * Outside Description: A dark metallic platform suspended above a stormy see, with passive rain in effect and a giant Concrete wall. The selling desk is in front of the ship to the left slightly, with the Casino spawning on the right, and the item dropship landing back on the far-left. A hidden area can be found via ladder near the item dropship area, that leads down to a currently unused area.
 * General Summary: The standard moon to sell at. The only dangers here are from falling off the map, making too much noise near the Company creature, or from enemies spawned via Gifts players bring. Enemies spawned here are known to sometimes desync positions, making them especially deadly. The Casino can be used to extract value from scraps into chips, which can then be sold separately or gambled, allowing the original scrap to be kept, useful for weapons or other useful scrap.
 
+![image](https://github.com/user-attachments/assets/76f30450-e2e2-4461-af93-9dfa83dfe69c)
+![image](https://github.com/user-attachments/assets/b35066e2-d791-4623-9407-5df3e44e1afa)
+
 </details>
 
 <details>
@@ -76,6 +79,10 @@ These Moons exist for players to sell Scraps at to meet the Quota. Visiting thes
 > Found from a Crate
 
 > Always spawns inside a Crashed Ship, which can randomly spawn outside on a moon during the day, at a roughly 33% chance. The Crashed Ship has a 100% chance to spawn on Embrion if it hasn't been found yet.
+
+![image](https://github.com/user-attachments/assets/6b5c91d4-4ca9-4917-b69c-ed3d07ba1df8)
+![image](https://github.com/user-attachments/assets/51ca64b0-ad7c-4553-9b00-2aa30463c391)
+
 
 </details>
 
@@ -343,6 +350,8 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 * Outside Description: A set of several small beach islands, connected via bridges. The main island is where the ship lands, facing away from the others. From the back of the ship, to the left is the island with Main Entrance at a building, that requires parkour or swimming to reach. Enemies struggle to pathfind from here to the main island. The other islands are to the right, connected via bridges that lead to the 1 Fire Exit.
 * General Summary: Early game risky moon, combining elements from Offense, Adamance and Aquatis. It has a high inside spawn rate like Offense, high outside spawn rate like Adamance, and is coastal with lots of Safes outside like Aquatis. It boasts a higher loot count than the other moons to compensate for this. It is also the moon with the highest Sapsucker spawn rate, and the Cruiser is usable on it, making it the best moon for getting consistent Sapsucker kills. Shovels are mandatory here due to the amount of enemies and Safes.
 
+![image](https://github.com/user-attachments/assets/3ed488e9-8223-47cc-8e44-804066bc1a14)
+![image](https://github.com/user-attachments/assets/cfc495b5-c207-4207-95ab-e01fdf01fbf1)
 
 </details>
 
@@ -712,6 +721,8 @@ Same as the above, these ones just aren't a snowy climate but serve the same pur
 * Outside Description: A relatively small desert/mesa moon, with several valleys and crevaces to hide in to avoid the line-of-sight of Giants and Nutcrackers alike. Fire Exit is found right next to Main, with Main being past the valley to the left of the ship.
 * General Summary: Etern's standout feature is its abundance of Nutcrackers, even more than Rend. They are common both inside and outside, with the Toy Store being a common interior here which further seals the deal. This makes the moon dangerous but very profitable once you acquire of shotgun of your own. Paired with the Nutcrackers outside are frequent Giants. Unless you come prepared to kill them, its best to use the various bits of rocky terrain as cover to help sneak past them. Later in the day, a Nuke goes off, which appears to mostly be cosmetic and just adds fog and a reskin to the outside area. 
 
+![image](https://github.com/user-attachments/assets/bf43dc39-3a7e-4e5f-b21f-12085813cba9)
+![image](https://github.com/user-attachments/assets/850fe4b2-fa52-4dac-99c7-2035c63cf7d6)
 
 </details>
 
