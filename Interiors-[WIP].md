@@ -68,13 +68,13 @@ Interiors that (subjectively) feel close to that of vanilla, often lacking any k
 
 * Name(s): Fractured Complex, Wesley Facility
 * Mod: WesleysInteriors
-* Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
-* Strategy/Summary: 
+* Generation Shape: A mix between a few concrete corridors connecting to larger square rooms, and much tighter metal catwalk sidepaths that connect different areas. Apparatus is always connected to a concrete corridor or larger room.
+* Loot Distribution: Poorer than the Facility, with more of it being concentrated in the Apparatus and Conveyor belt rooms.
+* Lighting: Above average, fairly well lit across the entire interior
+* Appliances: Lockable Doors, Breaker Box, Sliding Doors
+* Bonus Loot(?): Apparatus
+* Unique Gimmicks: Special Sliding Doors that cannot be opened by enemies, triggered with a button
+* Strategy/Summary: Largely the same as the Facility. The abundance of slight vertical arounds allow for duking of enemies more easily, and enemies can also be trapped using the sliding doors. Loot is more heavily concentrated in the loot rooms (conveyor belt rooms) and Apparatus room compared to most interiors.
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1684684701&format=image" width="600">
 
 
@@ -140,13 +140,13 @@ Interiors that (subjectively) feel close to that of vanilla, often lacking any k
 
 * Name(s): Deepcore Mines, Vertical Mines, Elevator Mines
 * Mod: Deepcore Mines
-* Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
-* Strategy/Summary: 
+* Generation Shape: Main is a tall vertical room with an elevator running down the middle from the top floor to the bottom, with 5 floors in total. Ladders connect each floor, allowing for traversal to the middle floors. Each floor has caves going off in either direction, which is where all the loot is. Fire exits spawn deeper inside the Caves of the floors. The caves are usually linear, but sometimes split into multiple paths. They do not seem to connect between multiple floors.
+* Loot Distribution: Randomly spread across all the floors, especially towards the ends of each cave area
+* Lighting: Above average around main, below average in all the caves, though still lighter than the Vanilla Mineshaft
+* Appliances: Elevator, Ladders, Dynamite
+* Bonus Loot(?): +4 Scraps
+* Unique Gimmicks: Enemies can navigate between all the floors via using the Ladders at main. All items can be dropped down the middle mineshaft to then be put into the Elevator. Dynamite can be found which when damaged will start a fuse and then explode, which can be used to kill enemies.
+* Strategy/Summary: Similar to the Office and Tower interiors, all loot should be dropped down into main, so that it can all be collected at the end via the Elevator. Securing this area from enemies is important, and using the different floors to generally avoid threats is a good idea, though many enemies can use the ladders at main to get between the floors. Similar to the Mineshaft, all loot is concentrated in the caves, but since the caves are split into 5 floors, getting to each part of the cave to fully loot it is much easier. Whilst the Dynamite can be used to kill enemies, it generally isn't practical since the timing is tricky and it would make more sense to just kill the enemy yourself with the Shovel or avoid it.
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=291813766&format=image" width="600">
 
 
@@ -196,13 +196,13 @@ Interiors that are quite basic, even to the point of being less developed than v
 
 * Name(s): Liminal House, Small House, House, Light Mansion, Small Map
 * Mod: Liminal House 
-* Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
-* Strategy/Summary: 
+* Generation Shape: A set of very tight, claustrophobic rooms and corridors that generally branch out and don't loop in on themselves much
+* Loot Distribution: Very easy to find due to the small size, but often hidden inside furniture that must be opened
+* Lighting: Very good across the entire interior, almost no dark areas
+* Appliances: None
+* Bonus Loot(?): +4 Scraps
+* Unique Gimmicks: None
+* Strategy/Summary: Whilst looting quickly and trapping enemies you don't want to deal with is the strat for all interiors, it is especially important here due to how claustrophobic it is. Even the most simple enemies like Slimes can be incredibly problematic due to how tight every corridor is and the lack of side-routes you can take with the linear generation. Fighting enemies like Nutcrackers is very hard with no furniture that can be used effectively as cover. There is also no Apparatus to hunt, so it is indeed about locating as much scrap as quickly as possible and then getting out before the enemies become a problem. This naturally makes problematic scraps like Nukes, Slenderman Pages and Shy Guy Paintings more problematic. The upside of the interior is that locating loot is fairly easy, due to its small size and heavy concentration inside of the furniture.
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1383108667&format=image" width="600">
 
 
