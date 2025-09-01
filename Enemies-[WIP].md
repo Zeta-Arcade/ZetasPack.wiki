@@ -390,6 +390,56 @@ Here are what the stats for each monster mean:
 
 </details>
 
+</details>
+
+<details>
+
+<summary>Janitor</summary>
+
+* Name(s): ?
+* Mod: CodeRebirth
+* Appearance: 
+* Power Level: ?
+* Spawn Cap: 2
+* Spawn No.: 1
+* Time Spawn Curve: ?
+* Group Spawn Curve: N/A
+* Health: ?
+* Body Value: 
+* Damage: 
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+> * ?
+* Strategy/Summary: 
+
+</details>
+
+</details>
+
+<details>
+
+<summary>Peacekeeper</summary>
+
+* Name(s): ?
+* Mod: CodeRebirth
+* Appearance: 
+* Power Level: ?
+* Spawn Cap: 2
+* Spawn No.: 1
+* Time Spawn Curve: ?
+* Group Spawn Curve: N/A
+* Health: ?
+* Body Value: 
+* Damage: 
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+> * ?
+* Strategy/Summary: 
+
+</details>
+
 ## Medium-Threat Enemies
 
 <details>
@@ -711,6 +761,54 @@ Here are what the stats for each monster mean:
 
 </details>
 
+<details>
+
+<summary>Rabbit Magician</summary>
+
+* Name(s): ?
+* Mod: CodeRebirth
+* Appearance: 
+* Power Level: ?
+* Spawn Cap: 2
+* Spawn No.: 1
+* Time Spawn Curve: ?
+* Group Spawn Curve: N/A
+* Health: ?
+* Body Value: 
+* Damage: 
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+> * ?
+* Strategy/Summary: 
+
+</details>
+
+</details>
+
+<details>
+
+<summary>Cabinet</summary>
+
+* Name(s): ?
+* Mod: CodeRebirth
+* Appearance: 
+* Power Level: ?
+* Spawn Cap: 2
+* Spawn No.: 1
+* Time Spawn Curve: ?
+* Group Spawn Curve: N/A
+* Health: ?
+* Body Value: 
+* Damage: 
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+> * ?
+* Strategy/Summary: 
+
+</details>
+
 ## High-Threat Enemies
 
 <details>
@@ -991,103 +1089,73 @@ Here are what the stats for each monster mean:
 
 </details>
 
-<details>
-
-<summary>SCP 173</summary>
-
-* Name(s): SCP 173, 173, Statue, Peanut
-* Mod: SCP173
-* Appearance: 
-* Power Level: 4
-* Spawn Cap: 1
-* Spawn No.: 1
-* Time Spawn Curve: x0.5 at the start of the day, increasing up to 1x by the end of the day
-* Group Spawn Curve: N/A
-* Health: Invincible
-* Body Value: 
-* Damage: Instakill
-* Behaviour: 
-* Most Common Moon(s):
-* Modpack Changes:
-> * Can mimic player voices
-> * Drops a body on death (via Seamine Gal)
-* Strategy/Summary: 
-
 </details>
 
 <details>
 
-<summary>Stalker</summary>
+<summary>Mistress</summary>
 
-* Name(s): Stalker, Men Stalker
-* Mod: men stalker
+* Name(s): ?
+* Mod: CodeRebirth
 * Appearance: 
-* Power Level: 3
-* Spawn Cap: 1
+* Power Level: ?
+* Spawn Cap: 2
 * Spawn No.: 1
-* Time Spawn Curve: 2x at the start of the day, increasing to 3x by the end of the day
-* Group Spawn Curve: 1x at 0 alive, falling off to 0x by 10 being alive
-* Health: 5
+* Time Spawn Curve: ?
+* Group Spawn Curve: N/A
+* Health: ?
 * Body Value: 
 * Damage: 
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
+> * ?
 * Strategy/Summary: 
 
 </details>
 
 <details>
 
-<summary>Oni</summary>
+<summary>Dark Springman</summary>
 
-* Name(s): Oni, Masked, Buffed Mask, Red Mask, Samuari Masked, Seichi Masked
-* Mod: Seichi
+* Name(s): ?
+* Mod: CodeRebirth
 * Appearance: 
-* Power Level: 1
-* Spawn Cap: 8
+* Power Level: ?
+* Spawn Cap: 2
 * Spawn No.: 1
-* Time Spawn Curve: Consistent across the day
-* Group Spawn Curve: 1x when 0 are alive, increasing up to 2.8x up to 8 being alive, and then decreasing down to 1x again between 8-10 being alive
-* Health: 5
-* Body Value: 
-* Damage: Instakill once grab animation is done
-* Behaviour: 
-* Most Common Moon(s):
-* Modpack Changes:
-> * Copies player skins, including Model Replacements
-> * Can mimic player voices, will do so much more than other similar enemies, and will only mimic the voice of the player's skin it is using
-> * Can spawn holding items, which have a 20% chance to be dropped
-> * No longer has the arms-out zombie animation
-> * Can spawn outside of Seichi in rare situations, such as from SDM paintings and Gifts
-> * Can showup on the monitor as holding an item, and no longer spin on the monitor
-> * Paths better, particularly when hiding in the ship, or when using exits
-> * Can set off Landmines / Boombas / Big Berthas
-> * Is targeted and killed by Turrets
-* Strategy/Summary: 
-
-</details>
-
-<details>
-
-<summary>Mario</summary>
-
-* Name(s): Mario, Super Mario
-* Mod:ReindogAndFriends
-* Appearance: 
-* Power Level: 2
-* Spawn Cap: 1
-* Spawn No.: 1
-* Time Spawn Curve: 0.3x at the start of the day, increasing up to 0.7x by 7/10 of the day, decreasing to 0x by the end of the day
+* Time Spawn Curve: ?
 * Group Spawn Curve: N/A
-* Health: 10
+* Health: ?
 * Body Value: 
-* Damage: 45
+* Damage: 
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
-> * Only drops 1 1-Up Mushroom instead of 1-3
-> * Can set off Landmines / Boombas / Big Berthas
+> * ?
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Red Pill</summary>
+
+* Name(s): ?
+* Mod: CodeRebirth
+* Appearance: 
+* Power Level: ?
+* Spawn Cap: 2
+* Spawn No.: 1
+* Time Spawn Curve: ?
+* Group Spawn Curve: N/A
+* Health: ?
+* Body Value: 
+* Damage: 
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+> * ?
 * Strategy/Summary: 
 
 </details>
@@ -1320,6 +1388,75 @@ Here are what the stats for each monster mean:
 
 </details>
 
+<details>
+
+<summary>Guardsman</summary>
+
+* Name(s): ?
+* Mod: CodeRebirth
+* Appearance: 
+* Power Level: ?
+* Spawn Cap: 2
+* Spawn No.: 1
+* Time Spawn Curve: ?
+* Group Spawn Curve: N/A
+* Health: ?
+* Body Value: 
+* Damage: 
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+> * ?
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Cutiefly</summary>
+
+* Name(s): ?
+* Mod: CodeRebirth
+* Appearance: 
+* Power Level: ?
+* Spawn Cap: 2
+* Spawn No.: 1
+* Time Spawn Curve: ?
+* Group Spawn Curve: N/A
+* Health: ?
+* Body Value: 
+* Damage: 
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+> * ?
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Cactus Giant</summary>
+
+* Name(s): ?
+* Mod: CodeRebirth
+* Appearance: 
+* Power Level: ?
+* Spawn Cap: 2
+* Spawn No.: 1
+* Time Spawn Curve: ?
+* Group Spawn Curve: N/A
+* Health: ?
+* Body Value: 
+* Damage: 
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+> * ?
+* Strategy/Summary: 
+
+</details>
+
 ## Medium-Threat Enemies
 
 <details>
@@ -1495,6 +1632,52 @@ Here are what the stats for each monster mean:
 
 </details>
 
+<details>
+
+<summary>Giant Sapsucker</summary>
+
+* Name(s): ?
+* Mod: CodeRebirth
+* Appearance: 
+* Power Level: ?
+* Spawn Cap: 2
+* Spawn No.: 1
+* Time Spawn Curve: ?
+* Group Spawn Curve: N/A
+* Health: ?
+* Body Value: 
+* Damage: 
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+> * ?
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Kidnapper Fox</summary>
+
+* Name(s): ?
+* Mod: CodeRebirth
+* Appearance: 
+* Power Level: ?
+* Spawn Cap: 2
+* Spawn No.: 1
+* Time Spawn Curve: ?
+* Group Spawn Curve: N/A
+* Health: ?
+* Body Value: 
+* Damage: 
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+> * ?
+* Strategy/Summary: 
+
+</details>
+
 ## High-Threat Enemies
 
 <details>
@@ -1575,6 +1758,131 @@ Here are what the stats for each monster mean:
 > * Drops a body on death (via Seamine Gal)
 > * Can setoff Landmines / Boombas / Big Berthas should it ever find itself in the presence of one
 > * Solar Flare weather will cause Old Birds to randomly malfunction, waking up earlier or being turned off periodically
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Monarch</summary>
+
+* Name(s): ?
+* Mod: CodeRebirth
+* Appearance: 
+* Power Level: ?
+* Spawn Cap: 2
+* Spawn No.: 1
+* Time Spawn Curve: ?
+* Group Spawn Curve: N/A
+* Health: ?
+* Body Value: 
+* Damage: 
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+> * ?
+* Strategy/Summary: 
+
+</details>
+
+# Removed Enemies
+<details>
+
+<summary>SCP 173</summary>
+
+* Name(s): SCP 173, 173, Statue, Peanut
+* Mod: SCP173
+* Appearance: 
+* Power Level: 4
+* Spawn Cap: 1
+* Spawn No.: 1
+* Time Spawn Curve: x0.5 at the start of the day, increasing up to 1x by the end of the day
+* Group Spawn Curve: N/A
+* Health: Invincible
+* Body Value: 
+* Damage: Instakill
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+> * Can mimic player voices
+> * Drops a body on death (via Seamine Gal)
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Stalker</summary>
+
+* Name(s): Stalker, Men Stalker
+* Mod: men stalker
+* Appearance: 
+* Power Level: 3
+* Spawn Cap: 1
+* Spawn No.: 1
+* Time Spawn Curve: 2x at the start of the day, increasing to 3x by the end of the day
+* Group Spawn Curve: 1x at 0 alive, falling off to 0x by 10 being alive
+* Health: 5
+* Body Value: 
+* Damage: 
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Oni</summary>
+
+* Name(s): Oni, Masked, Buffed Mask, Red Mask, Samuari Masked, Seichi Masked
+* Mod: Seichi
+* Appearance: 
+* Power Level: 1
+* Spawn Cap: 8
+* Spawn No.: 1
+* Time Spawn Curve: Consistent across the day
+* Group Spawn Curve: 1x when 0 are alive, increasing up to 2.8x up to 8 being alive, and then decreasing down to 1x again between 8-10 being alive
+* Health: 5
+* Body Value: 
+* Damage: Instakill once grab animation is done
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+> * Copies player skins, including Model Replacements
+> * Can mimic player voices, will do so much more than other similar enemies, and will only mimic the voice of the player's skin it is using
+> * Can spawn holding items, which have a 20% chance to be dropped
+> * No longer has the arms-out zombie animation
+> * Can spawn outside of Seichi in rare situations, such as from SDM paintings and Gifts
+> * Can showup on the monitor as holding an item, and no longer spin on the monitor
+> * Paths better, particularly when hiding in the ship, or when using exits
+> * Can set off Landmines / Boombas / Big Berthas
+> * Is targeted and killed by Turrets
+* Strategy/Summary: 
+
+</details>
+
+<details>
+
+<summary>Mario</summary>
+
+* Name(s): Mario, Super Mario
+* Mod:ReindogAndFriends
+* Appearance: 
+* Power Level: 2
+* Spawn Cap: 1
+* Spawn No.: 1
+* Time Spawn Curve: 0.3x at the start of the day, increasing up to 0.7x by 7/10 of the day, decreasing to 0x by the end of the day
+* Group Spawn Curve: N/A
+* Health: 10
+* Body Value: 
+* Damage: 45
+* Behaviour: 
+* Most Common Moon(s):
+* Modpack Changes:
+> * Only drops 1 1-Up Mushroom instead of 1-3
+> * Can set off Landmines / Boombas / Big Berthas
 * Strategy/Summary: 
 
 </details>
