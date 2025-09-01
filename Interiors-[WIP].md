@@ -472,24 +472,6 @@ Same class as Gimmicky Interiors, just that they are all made by 1 mod author, W
 
 <details>
 
-<summary>Greenhouse</summary>
-
-* Name(s): Greenhouse, Garden, Corn Field, Corn Maze
-* Mod: WesleysInteriors
-* Generation Shape: 
-* Loot Distribution: 
-* Lighting: 
-* Appliances: 
-* Bonus Loot(?): 
-* Unique Gimmicks: 
-* Strategy/Summary: 
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=421892166&format=image" width="600">
-
-
-</details>
-
-<details>
-
 <summary>Grand Armoury</summary>
 
 * Name(s): Grand Armoury, Armoury, Giant Factory / Facility / Warehouse
@@ -711,5 +693,23 @@ Interiors no longer in the modpack.
 * Strategy/Summary: There isn't much special strategy for the interior outside of clearing every single corridor and room you can find. The loot seems to be slightly more common in Light Containment due to the abundance of side loot rooms, but Heavy Containment seems to have a fair amount of items spread out across its corridors as well. Since Apparatus is at Heavy Containment, its often advantageous to look for it from Fire Exits, and instead use main for looting all of Light Containment. Apparatus can be very easy to take if using a Dice to teleport back, as no enemies can spawn down inside the Apparatus room. Items can be dropped off at main easily by dropping them off the Balcony, saving some time. Enemies are not possible to trap in the interior as there are no Security Doors or Lockable doors. 
 
 ![4imageFacility](https://github.com/user-attachments/assets/28c8301b-9b0a-46cc-90bf-fbd040f34f38)
+
+</details>
+
+<details>
+
+<summary><del>Greenhouse</del> (Removed due to players not enjoying the generation gimmick. Corn Fields are unfair and unfun to play in, and the Apparatus always spawning in there hurts it more.)</summary>
+
+* Name(s): Greenhouse, Garden, Corn Field, Corn Maze
+* Mod: WesleysInteriors
+* Generation Shape: A giant set of open "hangar" like rooms, filled with Corn Fields and occasional buildings. Some buildings are isolated in the field, others are clustered together creating "indoor" areas. The Corn fields have clearings which can be walked through. The buildings are not too narrow, but feature some narrow sections where shelves are placed close together.
+* Loot Distribution: Very poor and rare across the Corn Field areas (usually in clearings), whilst being very common inside the Greenhouse buildings, especially on the shelves.
+* Lighting: Slightly foggy and dim but still visible in the Greenhouse areas, much darker and foggier inside the Corn Field
+* Appliances: Breaker Box, Corn Field Fire Sprinklers, Acid Sprinklers
+* Bonus Loot(?): +4 Scraps, Apparatus
+* Unique Gimmicks: Periodically, Acid Sprinklers will turn on, rapidly damaging all players caught in the Corn Field. When Apparatus is taken, the Fire Sprinklers will turn on, rapidly damaging nearby players but also clearing out the Corn Field.
+* Strategy/Summary: The main goal is to locate the Greenhouse buildings and mostly stay in there, due to all the issues with the Corn Field. Traps still spawn in the Corn Field, and enemies can chase you in it, yet barely any scraps spawn. Staying in the Greenhouse means you will stay near most of the loot, and enemies will be easier to deal with. Since Apparatus always spawns in the Corn Field, going for it is generally ill-advised.
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=421892166&format=image" width="600">
+
 
 </details>
