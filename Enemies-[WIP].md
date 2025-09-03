@@ -27,6 +27,13 @@ Here are what the stats for each monster mean:
 * Name(s): Snare Flea, Centipede
 * Mod: Vanilla
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/1f5e9845-5898-44ce-8d05-5ce0448d2e36" />
+
+<br>
+
+<img width="516" alt="image"  src="https://github.com/user-attachments/assets/5c2b54d2-6a5f-421f-95d9-fe9e25fc3077" />
+
 * Power Level: 1
 * Spawn Cap: 4
 * Spawn No.: 1
@@ -107,6 +114,13 @@ Here are what the stats for each monster mean:
 * Name(s): Spore Lizard, Puffer
 * Mod: Vanilla
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/be805064-952c-4bd7-aada-fdd6e693911b" />
+
+<br>
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/144f458f-ed3f-45f5-82d8-a3720122cd0f" />
+
 * Power Level: 1
 * Spawn Cap: 2
 * Spawn No.: 1
@@ -179,6 +193,9 @@ Here are what the stats for each monster mean:
 * Name(s): Aloe
 * Mod: Biodiversity
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/d978b6db-ca0e-42df-aa30-92ecd24859b5" />
+
 * Power Level: 1
 * Spawn Cap: 1
 * Spawn No.: 1
@@ -253,6 +270,13 @@ Here are what the stats for each monster mean:
 * Name(s): Bell Crab, Bell Mimic, Fake Bell
 * Mod: Surfaced
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/5216f73b-1b7c-4b4a-a51e-172c90e65898" />
+
+<br>
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/4b64f48b-f8f7-4943-acc1-807be09288bc" />
+
 * Power Level: 0.5
 * Spawn Cap: 5
 * Spawn No.: 1
@@ -275,6 +299,9 @@ Here are what the stats for each monster mean:
 * Name(s): Mantis Shrimp, Shrimp
 * Mod: Surfaced
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/8daa8dc8-abcf-4f44-a58a-68ce68db1d2a" />
+
 * Power Level: 0.5
 * Spawn Cap: 8
 * Spawn No.: 2
@@ -300,6 +327,13 @@ Here are what the stats for each monster mean:
 * Name(s): Locker
 * Mod: Locker
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/fc1b0bee-a573-4997-8286-e97fc5075057" />
+
+<br>
+
+<img width="516" height="825" alt="image" src="https://github.com/user-attachments/assets/af2cc743-9692-4cee-833e-c06860300f53" />
+
 * Power Level: 1
 * Spawn Cap: 4
 * Spawn No.: 1
@@ -325,6 +359,9 @@ Here are what the stats for each monster mean:
 * Name(s): SCP 999, 999, Slime, Friendly Slime, Yellow Slime
 * Mod: SCP999
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/48d325a6-de0b-4541-925f-260d027ea1b7" />
+
 * Power Level: 0
 * Spawn Cap: 1
 * Spawn No.: 1
@@ -349,6 +386,9 @@ Here are what the stats for each monster mean:
 * Name(s): Blue Lobster, Scary, Lobster, Meme Lobster, FEAR INCARNATE
 * Mod: Surfaced
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/1fe492e2-872e-4893-b90c-9c72d60d777f" />
+
 * Power Level: 2
 * Spawn Cap: 1
 * Spawn No.: 1
@@ -373,6 +413,9 @@ Here are what the stats for each monster mean:
 * Name(s): Bagpipe Ghost, Blue Ghost, Scottish Ghost, Phantom Piper
 * Mod: Haunted Harpist
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/b6be1def-bc52-4bfa-8bd3-bb638fa09d9e" />
+
 * Power Level: 1
 * Spawn Cap: 1
 * Spawn No.: 1
@@ -449,6 +492,9 @@ Here are what the stats for each monster mean:
 * Name(s): Bunker Spider, Spider, Sand Spider
 * Mod: Vanilla
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/4dc1a819-6400-416f-be54-0ef19fa8b1e4" />
+
 * Power Level: 2
 * Spawn Cap: 1
 * Spawn No.: 1
@@ -502,6 +548,18 @@ Here are what the stats for each monster mean:
 * Name(s): Coil-head, Coil
 * Mod: Vanilla
 * Appearance: 
+
+<img width="256" alt="image" src="https://github.com/user-attachments/assets/96d3b0bc-3d8c-4f50-96c0-28f9b0f1c0bb" />
+
+<br>
+<br>
+
+<img width="256" alt="image" src="https://github.com/user-attachments/assets/3a612da0-eb00-49f7-b7fd-5f48e5878232" />
+
+<br>
+
+(Gorgonzola Cheese Variant)
+
 * Power Level: 1
 * Spawn Cap: 5
 * Spawn No.: 1
@@ -529,6 +587,9 @@ Here are what the stats for each monster mean:
 * Name(s): Knight, Statue, Coil-head
 * Mod: Vanilla
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/ba6b3976-81de-416f-abd3-8bc9ffeb068f" />
+
 * Power Level: 1
 * Spawn Cap: 5
 * Spawn No.: 1
@@ -584,6 +645,9 @@ Here are what the stats for each monster mean:
 * Name(s): Butler
 * Mod: Vanilla
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/475be23d-a382-402f-b51b-de17b2676bf9" />
+
 * Power Level: 2
 * Spawn Cap: 7
 * Spawn No.: 1
@@ -610,6 +674,9 @@ Here are what the stats for each monster mean:
 * Name(s): Maid, Sakuya, Butler
 * Mod: Vanilla
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/b7671b90-ca1e-4d53-a56d-374e42c59039" />
+
 * Power Level: 2
 * Spawn Cap: 7
 * Spawn No.: 1
@@ -689,6 +756,13 @@ Here are what the stats for each monster mean:
 * Name(s): Shy Guy, SCP 096, 096
 * Mod: Scopophobia
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/374303d6-ac2f-4f96-8c11-3e4ccdbe41aa" />
+
+<br>
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/4bc2b316-134f-4cdc-86c8-99a8f0c54bba" />
+
 * Power Level: 1? 3?
 * Spawn Cap: 1
 * Spawn No.: 1
@@ -718,6 +792,9 @@ Here are what the stats for each monster mean:
 * Name(s): Harp Ghost, Harp, Ghost
 * Mod: Haunted Harpist
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/33cddeb8-175b-4c1d-92c4-dc20072ff5e1" />
+
 * Power Level: 1
 * Spawn Cap: 2
 * Spawn No.: 1
@@ -743,6 +820,9 @@ Here are what the stats for each monster mean:
 * Name(s): Manor Lord
 * Mod: CodeRebirth
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/4111c6a6-9033-4ef5-8e46-ea16c47c9648" />
+
 * Power Level: 3
 * Spawn Cap: 2
 * Spawn No.: 1
@@ -768,6 +848,9 @@ Here are what the stats for each monster mean:
 * Name(s): ?
 * Mod: CodeRebirth
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/49c900d8-2f27-4ca3-994a-438d28a94c2b" />
+
 * Power Level: ?
 * Spawn Cap: 2
 * Spawn No.: 1
@@ -793,6 +876,14 @@ Here are what the stats for each monster mean:
 * Name(s): ?
 * Mod: CodeRebirth
 * Appearance: 
+
+<img width="256" alt="image" src="https://github.com/user-attachments/assets/51b35a39-01c7-4ace-9853-e57bc4ccbdbb" />
+
+<br>
+<br>
+
+<img width="256" alt="image" src="https://github.com/user-attachments/assets/2e7ed189-4958-4964-81b4-37744b969d97" />
+
 * Power Level: ?
 * Spawn Cap: 2
 * Spawn No.: 1
@@ -818,6 +909,9 @@ Here are what the stats for each monster mean:
 * Name(s): Bracken, Flowerman
 * Mod: Vanilla
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/27f52c0a-d877-4152-b6a4-9ca3051a0d1d" />
+
 * Power Level: 3
 * Spawn Cap: 1
 * Spawn No.: 1
@@ -869,6 +963,13 @@ Here are what the stats for each monster mean:
 * Name(s): Maneater, Baby
 * Mod: Vanilla
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/46732765-7ec6-4c41-af79-bbe7c35b3ffd" />
+
+<br>
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/aa02994b-dff1-4e2a-bb3a-46b3e8cd44fc" />
+
 * Power Level: 2
 * Spawn Cap: 1
 * Spawn No.: 1
@@ -896,6 +997,9 @@ Here are what the stats for each monster mean:
 * Name(s): Nutcracker
 * Mod: Vanilla
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/94c2dd79-845a-4852-bab5-cecfef2a5779" />
+
 * Power Level: 1
 * Spawn Cap: 10
 * Spawn No.: 1
@@ -971,6 +1075,9 @@ Here are what the stats for each monster mean:
 * Name(s): Country Roads Creature, Skinny Man, Daddy Long Legs, The Creature
 * Mod: CountryRoadCreature
 * Appearance: 
+
+<img width="512" alt="image" src="https://github.com/user-attachments/assets/9e4fe349-e812-463c-a97b-34af69732f9d" />
+
 * Power Level: 3
 * Spawn Cap: 1
 * Spawn No.: 1
@@ -1021,6 +1128,9 @@ Here are what the stats for each monster mean:
 * Name(s): Ethereal Enforcer, Enforcer Ghost, Green Ghost, Shield Ghost, Shotgun Ghost, Bodyguard Ghost
 * Mod: Haunted Harpist
 * Appearance: 
+
+<img width="512" alt="image" src="https://github.com/user-attachments/assets/f8a56d7f-0293-4f49-b82f-21b5233b878e" />
+
 * Power Level: 2.5
 * Spawn Cap: 3
 * Spawn No.: 3
@@ -1218,6 +1328,9 @@ Here are what the stats for each monster mean:
 * Name(s): Tulip Snake
 * Mod: Vanilla
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/c812fc4c-70c6-4a9d-abee-b5f75f5067b0" />
+
 * Power Level: 0.5
 * Spawn Cap: 12
 * Spawn No.: 4
@@ -1244,6 +1357,9 @@ Here are what the stats for each monster mean:
 * Name(s): Horseshoot Crab, Horseshoot, Horseshoe Crab, Horse
 * Mod: Surfaced
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/1256a3a4-fa9b-4043-ac05-5a00b587e415" />
+
 * Power Level: 0.1
 * Spawn Cap: 3
 * Spawn No.: 5
@@ -1266,6 +1382,9 @@ Here are what the stats for each monster mean:
 * Name(s): Peepers, Starfish, Eyes
 * Mod: Peepers
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/ef9199b0-60d3-4c60-bda9-9814aef7375d" />
+
 * Power Level: 0
 * Spawn Cap: N/A
 * Spawn No.: 4
@@ -1292,6 +1411,9 @@ Here are what the stats for each monster mean:
 * Name(s): Boom Bird, Mic Birds
 * Mod: Biodiversity
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/a0f0b8c3-895b-4ecb-a34e-19aefb0fc69f" />
+
 * Power Level: 1
 * Spawn Cap: N/A
 * Spawn No.: 1
@@ -1369,6 +1491,9 @@ Here are what the stats for each monster mean:
 * Name(s): Redwood Titan, Redwood Giant, Red Giant, Redwood
 * Mod: CodeRebirth
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/996773cd-8783-41ab-a500-a5cfc17e6ce1" />
+
 * Power Level: 3
 * Spawn Cap: 2
 * Spawn No.: 1
@@ -1395,6 +1520,9 @@ Here are what the stats for each monster mean:
 * Name(s): ?
 * Mod: CodeRebirth
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/81c26a69-678f-4e4c-a27c-61508d238995" />
+
 * Power Level: ?
 * Spawn Cap: 2
 * Spawn No.: 1
@@ -1418,6 +1546,9 @@ Here are what the stats for each monster mean:
 * Name(s): ?
 * Mod: CodeRebirth
 * Appearance: 
+
+<img width="256" alt="image" src="https://github.com/user-attachments/assets/1b60c088-f82b-4721-944d-5e760e87da75" />
+
 * Power Level: ?
 * Spawn Cap: 2
 * Spawn No.: 1
@@ -1441,6 +1572,9 @@ Here are what the stats for each monster mean:
 * Name(s): ?
 * Mod: CodeRebirth
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/605c9bb5-4ffc-410b-9ad4-e84b2be1c6c8" />
+
 * Power Level: ?
 * Spawn Cap: 2
 * Spawn No.: 1
@@ -1489,6 +1623,9 @@ Here are what the stats for each monster mean:
 * Name(s): Baboon Hawk
 * Mod: Vanilla
 * Appearance: 
+
+<img width="512" alt="image" src="https://github.com/user-attachments/assets/c938ab9f-05ef-4daa-9e51-99c2632ba901" />
+
 * Power Level: 0.5
 * Spawn Cap: 15
 * Spawn No.: 2
@@ -1516,6 +1653,9 @@ Here are what the stats for each monster mean:
 * Name(s): Earth Leviathan, Worm
 * Mod: Vanilla
 * Appearance: 
+
+![LeviathanFrameSize2](https://github.com/user-attachments/assets/b4a8fc8a-d927-4184-8a40-d95ec5f37eb9)
+
 * Power Level: 2
 * Spawn Cap: 3
 * Spawn No.: 1
@@ -1589,6 +1729,9 @@ Here are what the stats for each monster mean:
 * Name(s): Bruce, Shark
 * Mod: Surfaced
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/af91ea81-f66a-4170-b642-abff51cbd103" />
+
 * Power Level: 3
 * Spawn Cap: 1
 * Spawn No.: 1
@@ -1662,6 +1805,9 @@ Here are what the stats for each monster mean:
 * Name(s): ?
 * Mod: CodeRebirth
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/f9a89a9f-0927-43e0-b081-e3e22304579f" />
+
 * Power Level: ?
 * Spawn Cap: 2
 * Spawn No.: 1
@@ -1687,6 +1833,9 @@ Here are what the stats for each monster mean:
 * Name(s): Eyeless Dog, Dog, Blind Dog, Mouth Dog
 * Mod: Vanilla
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/e440be53-83f5-4590-b1b7-9c7f15f7acd1" />
+
 * Power Level: 2
 * Spawn Cap: 8
 * Spawn No.: 1
@@ -1716,6 +1865,9 @@ Here are what the stats for each monster mean:
 * Name(s): Forest Giant, Forest Keeper, Giant
 * Mod: Vanilla
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/2a124863-acc8-47c0-aa7d-8fd7ab60ccc6" />
+
 * Power Level: 3
 * Spawn Cap: 3
 * Spawn No.: 1
@@ -1769,6 +1921,9 @@ Here are what the stats for each monster mean:
 * Name(s): ?
 * Mod: CodeRebirth
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/11561542-cf2f-4b14-9cc8-978915da9d8e" />
+
 * Power Level: ?
 * Spawn Cap: 2
 * Spawn No.: 1
