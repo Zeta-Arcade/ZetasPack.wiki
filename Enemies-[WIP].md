@@ -11,7 +11,7 @@ Here are what the stats for each monster mean:
 * Body Value: How much it's body sells for, if it drops one. Invincible enemies can still drop a body if killed via Seamine Gal, but not from being eaten by Earth Leviathans.
 * Damage: How much damage it deals to players, in terms of player HP
 * Behaviour: The general AI of the creature. For a more comprehensive breakdown of the AI, usually the vanilla wiki pages / mod pages cover it better.
-* Most Common Moon(s): The most common moons they spawn on. Note the percentages are approximations and based on the v1.0.4 of the main pack, and can change a lot between releases, but should roughly stay about the same.
+* Most Common Moon(s): The most common moons they spawn on. Note the percentages are approximations and based on the v1.3.8 of the main pack, and can change a lot between releases, but should roughly stay about the same.
 * Modpack Changes: A list of things that our modpack does that alter the behaviour or stats of a creature compared to its vanilla counterpart / default mod configs
 * Strategy/Summary: How you can play around / deal with the creature
 
@@ -33,8 +33,8 @@ Here are what the stats for each monster mean:
 * Time Spawn Curve: Consistent across the day
 * Group Spawn Curve: N/A
 * Health: 3, 1% chance to be instakilled by a LethalHands punch
-* Body Value: 
-* Damage: 
+* Body Value: 15-30
+* Damage: 10
 * Behaviour: 
 * Most Common Moon(s): Assurance (18% inside), Experimentation (13% inside), Arcadia (12% inside)
 * Modpack Changes:
