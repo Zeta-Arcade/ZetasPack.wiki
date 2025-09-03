@@ -1836,6 +1836,14 @@ Here are what the stats for each monster mean:
 
 <img width="516" alt="image" src="https://github.com/user-attachments/assets/e440be53-83f5-4590-b1b7-9c7f15f7acd1" />
 
+<br>
+<br>
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/cb0dc94a-3e3d-4ac9-9290-42319adcc957" />
+
+<br>
+
+(Gorgonzola Cheese Variant)
 * Power Level: 2
 * Spawn Cap: 8
 * Spawn No.: 1
