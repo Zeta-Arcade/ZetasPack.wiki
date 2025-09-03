@@ -26,29 +26,30 @@ Here are what the stats for each monster mean:
 
 * Name(s): Snare Flea, Centipede
 * Mod: Vanilla
-* Appearance: 
+* Appearance: A large red/beige centipede, either found running across the floor or attached to a ceiling.
 
 <img width="516" alt="image" src="https://github.com/user-attachments/assets/1f5e9845-5898-44ce-8d05-5ce0448d2e36" />
 
 <br>
 
-<img width="516" alt="image"  src="https://github.com/user-attachments/assets/5c2b54d2-6a5f-421f-95d9-fe9e25fc3077" />
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/5c2b54d2-6a5f-421f-95d9-fe9e25fc3077" />
 
 * Power Level: 1
 * Spawn Cap: 4
 * Spawn No.: 1
 * Time Spawn Curve: Consistent across the day
 * Group Spawn Curve: N/A
+* Can open doors: Yes
 * Health: 3, 1% chance to be instakilled by a LethalHands punch
 * Body Value: 15-30
 * Damage: 10
-* Behaviour: 
+* Behaviour: Upon spawning, it will roam around the facility looking for a suitable ceiling to latch onto. During this phase, it seems unable to actually attack or latch onto a player. Upon finding a ceiling, it will then stick itself to the ceiling and lay still. Upon a player going underneath it, it will drop down on them, either attaching itself to their head and impairing their vision, or hitting the floor and then chasing the nearest player to try to get on them. Once on a player, it will then begin to damage them overtime, either until the player is dead (critical in Solo), or until someone hits it with a shovel which will knock it off. In both cases, it will then run away and try to find another ceiling to latch onto. If the player it is attached to teleports out of the facility or uses an exit, the Snare Flea is instantly killed.
 * Most Common Moon(s): Assurance (18% inside), Experimentation (13% inside), Arcadia (12% inside)
 * Modpack Changes:
 > * Can mimic player voices
 > * Drops a body on death
 > * Has a 1% chance to die to LethalHands punches
-* Strategy/Summary: 
+* Strategy/Summary: Snare Fleas are always best killed on sight as soon as possible so long as you have a shovel, as they are relatively easy to kill, and can otherwise pose a threat later if not dealt with. A single Snare Flea can very easily kill an unprepared player, especially if they are unlucky enough to not have a shovel on them to pickup and what it off, an ally to help, or near an exit. Other strategies to fight Snare Fleas include purposefully setting it off and getting it to chase you all the way to an exit, letting it get on you, and then immediately exiting to kill it, or having an ally ready to teleport you.
 
 </details>
 
@@ -67,6 +68,7 @@ Here are what the stats for each monster mean:
 * Spawn No.: 1
 * Time Spawn Curve: Consistent across the day. Has a chance to spawn as an Infestation, replacing most of the initial enemies on the moon with Hoarding Bugs.
 * Group Spawn Curve: Slightly increases its chance from 1x --> 1.1x when between 0-3 are alive, then gradually goes down to 0.5x between 3-10 being alive
+* Can open doors: Yes
 * Health: 3
 * Body Value: 15-30
 * Damage: 30
@@ -88,22 +90,23 @@ Here are what the stats for each monster mean:
 
 * Name(s): Hygrodere, Slime, Blob
 * Mod: Vanilla
-* Appearance: 
+* Appearance: A large, flat, stretchy blue-ish mass of slime that is mostly circular but contorts its shape to fit the environment.
 * Power Level: 1
 * Spawn Cap: 2
 * Spawn No.: 1
 * Time Spawn Curve: Consistent across the day
 * Group Spawn Curve: N/A
+* Can open doors: No
 * Health: Invincible
-* Body Value: 
-* Damage: 
-* Behaviour: 
+* Body Value: N/A
+* Damage: 35, rapid
+* Behaviour: Will slowly move towards the nearest player, or if all players have left the facility, then the last area where a player was seen. They are omniscient (can sense players across the entire map), leading to them camping exits as thats often where players are last seen. They react slightly to being hit, speeding up slightly, and begin jiggling and moving much faster if a Boombox is turned on nearby, which also makes them passive whilst active.
 * Most Common Moon(s): Gorgonzola (18% inside, 13% outside), Atlantica (10% inside), Experimentation (8% inside)
 * Modpack Changes:
 > * Can mimic player voices
 > * Drops a body on death (via Seamine Gal)
 > * Boombox is patched to correctly make it passive
-* Strategy/Summary: 
+* Strategy/Summary: If possible, slimes should always just be shut behind a door somewhere to then prevent issues with them camping exits. However, their slow movement speed can make this annoying and time consuming. Checking for "Nearby activity detected" can help when entering to prevent dying to a slime, but in general just paying attention to how close one is to an exit, and how long its been since someone has entered can help players avoid stepping in to one. Besides exit camping and sometimes blocking paths in very narrow interiors, slimes are only deadly when combined with other enemies or traps, as the become much harder to avoid. Enemies can also push slimes if they get in the way, which can cause them to move much faster than expected.
 
 </details>
 
@@ -113,7 +116,7 @@ Here are what the stats for each monster mean:
 
 * Name(s): Spore Lizard, Puffer
 * Mod: Vanilla
-* Appearance: 
+* Appearance: A large green lizard with no eyes and a large mouth, that releases a pink cloud of mist when startled.
 
 <img width="516" alt="image" src="https://github.com/user-attachments/assets/be805064-952c-4bd7-aada-fdd6e693911b" />
 
@@ -127,15 +130,15 @@ Here are what the stats for each monster mean:
 * Time Spawn Curve: Consistent across the day
 * Group Spawn Curve: N/A
 * Health: Invincible
-* Body Value: 
-* Damage: 
-* Behaviour: 
+* Body Value: N/A
+* Damage: 20
+* Behaviour: Spore Lizards will roam around the facility randomly, regardless of where players are. If they encounter a player, they will hiss and try to run away, avoiding players as best as they can. They often however get stuck or cornered, resulting in them releasing a spore cloud which impairs vision, or even biting players that remain close to them. They also like to wander outside and back inside.
 * Most Common Moon(s): Solace (22% outside), Atlantica (7% inside)
 * Modpack Changes:
 > * Can spawn outside on some moons, such as Solace
 > * Can Enter/Leave the Facility at random intervals
 > * Drops a body on death (via Seamine Gal)
-* Strategy/Summary: 
+* Strategy/Summary: Spore Lizards are largely harmless and can usually be ignored, only being an issue in tight spaces with other enemies around. They're so harmless it is not worth the effort usually to try to contain them. Due to their habit of leaving/entering the facility periodically, they can actually be used by players to help locate exits when lost. The Spore cloud has no effect on enemies.
 
 </details>
 
