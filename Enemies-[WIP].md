@@ -129,6 +129,7 @@ Here are what the stats for each monster mean:
 * Spawn No.: 1
 * Time Spawn Curve: Consistent across the day
 * Group Spawn Curve: N/A
+* Can open doors: Yes
 * Health: Invincible
 * Body Value: N/A
 * Damage: 20
@@ -154,15 +155,16 @@ Here are what the stats for each monster mean:
 * Spawn No.: 1
 * Time Spawn Curve: Consistent across the day
 * Group Spawn Curve: N/A
+* Can open doors: No
 * Health: Invincible
-* Body Value: 
-* Damage: 
-* Behaviour: 
+* Body Value: N/A
+* Damage: 10
+* Behaviour: They spawn immediately whenever a Butler is killed. They slowly fly towards the nearest player in range, dealing a fair amount of damage to any player caught in them.
 * Most Common Moon(s): N/A, same as a Butler's moons
 * Modpack Changes:
 > * Cannot open doors anymore, meaning it can be trapped more easily
 > * Drops a body on death (via Seamine Gal)
-* Strategy/Summary: 
+* Strategy/Summary: Since they spawn from killing a Butler, care must be taken as to where/when a Butler is killed so the Bees can be handled more easily. As they cant open doors, killing a Butler inside an explored area that has a door to seal the bees in is ideal, though the bees can be easily baited over into a room. However, if it is an interior with no doors, such as the Flesh interior, all players can really do is avoid the bees as best as possible, sprinting away from them. Avoid running out of stamina near them, as they can rapidly deal damage and bring players to critical, preventing an escape.
 
 </details>
 
