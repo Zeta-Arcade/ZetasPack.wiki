@@ -237,7 +237,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Group Spawn Curve: 1x when none are alive, gradually decreases to 0x leading up to 10 being alive
 * Health: Invincible
 * Body Value: N/A
-* Damage: 
+* Damage: 20 (Spore Cloud)
 * Behaviour: They roam around randomly, and only react to being hit. When hit, they release a pink cloud of damaging spores.
 * Most Common Moon(s): Solace (27% outside)
 * Modpack Changes: N/A
@@ -291,7 +291,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Group Spawn Curve: 1x when none are alive, gradually decreasing by 10% for each one alive, down to 0x when 10 are alive
 * Health: 3
 * Body Value: 
-* Damage: 
+* Damage: 10
 * Behaviour: They spawn in and then go idle, giving off the appearance of a Bell scrap. When picked up, they begin rapidly pinching players until dropped, where they then quickly scuttle away, before stopping and appearing like a scrap again. Upon being struck, they yelp and scuttle away to a new spot, until the final time kills them.
 * Most Common Moon(s): Aquatis (6% inside), Gorgonzola (5% inside)
 * Modpack Changes: N/A
@@ -397,7 +397,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Group Spawn Curve: ?
 * Health: ?
 * Body Value: N/A
-* Damage: ?
+* Damage: 10 healing per "attack", or 20 damage per "attack" if the player moves during it
 * Behaviour: It roams around randomly, largely ignoring players. However, once a player is below max health nearby, it will begin chasing them. Upon reaching them, if the player stays still, it will quickly heal them. If the player attempts to move whilst being healed, it will damage them more.
 * Most Common Moon(s): 
 * Modpack Changes: ?
@@ -474,8 +474,8 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Group Spawn Curve: N/A
 * Health: ?
 * Body Value: 
-* Damage: 
-* Behaviour: It roams around sweeping the area, gradually expanding its search, looking for scrap. Upon doing so, it eats it and holds it inside itself. When killed, it drops all the scraps it is holding. When attacked, it will attempt to pickup and throw players away.
+* Damage: 15
+* Behaviour: It roams around sweeping the area, gradually expanding its search, looking for scrap. Upon doing so, it eats it and holds it inside itself. When killed, it drops all the scraps it is holding. When attacked, it will attempt to pickup and throw players away, dealing some damage to them.
 * Most Common Moon(s):
 * Modpack Changes:
 > * Restricted to only spawning outside on Oxyde
@@ -499,7 +499,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Group Spawn Curve: N/A
 * Health: ?
 * Body Value: 
-* Damage: 
+* Damage: 80 (Melee), around 10~ per bullet
 * Behaviour: Very slowly roams around and remains passive, until it witnesses a player enacting violence (it has a very far vision range). Upon seeing this, it turns hostile, alternating between driving towards them slightly faster and going for melee swings, and slowing to a crawl and spraying it's miniguns ahead, facing its target, repeating on loop. On death, has a chance to drop it's Minigun as a weapon.
 * Most Common Moon(s):
 * Modpack Changes:
