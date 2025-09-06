@@ -384,6 +384,28 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 
 <details>
 
+<summary>Nancy</summary>
+
+* Name(s): Nancy, Nurse, Nurse Robot, Healing Robot, Medic Robot, Medic
+* Mod: CodeRebirth
+* Appearance: A white/grey robot almost shaped like a Microscope, with a green cross on the front, with small surgical utensils and appendages, that slides around with wheels presumably underneath
+* Power Level: ?
+* Spawn Cap: ?
+* Spawn No.: 1
+* Time Spawn Curve: ?
+* Group Spawn Curve: ?
+* Health: ?
+* Body Value: N/A
+* Damage: ?
+* Behaviour: It roams around randomly, largely ignoring players. However, once a player is below max health nearby, it will begin chasing them. Upon reaching them, if the player stays still, it will quickly heal them. If the player attempts to move whilst being healed, it will damage them more.
+* Most Common Moon(s): 
+* Modpack Changes: ?
+* Strategy/Summary: Nancy is fairly simple, in that it can be ignored when on full health, and is generally safe to use when damaged with no threats nearby, but is dangerous to use when being actively chased. In such situations, it is best to try to run away from said threat and Nancy at the same time. Nancy can also hurt players it attempts to heal if they move due to other factors, such as other entities pushing them, or even multiple Nancies pushing each other, so care must be taken in these situations.
+
+</details>
+
+<details>
+
 <summary>Blue Lobster</summary>
 
 * Name(s): Blue Lobster, Scary, Lobster, Meme Lobster, FEAR INCARNATE
@@ -452,11 +474,11 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Health: ?
 * Body Value: 
 * Damage: 
-* Behaviour: 
+* Behaviour: It roams around sweeping the area, gradually expanding its search, looking for scrap. Upon doing so, it eats it and holds it inside itself. When killed, it drops all the scraps it is holding. When attacked, it will attempt to pickup and throw players away.
 * Most Common Moon(s):
 * Modpack Changes:
-> * ?
-* Strategy/Summary: 
+> * Restricted to only spawning outside on Oxyde
+* Strategy/Summary: There isn't much strategy for the creature outside of killing it immediately. If left alone, it will eventually locate and keep all scraps it finds hostage. If you are unlucky enough to not have weapon, nothing can be done to retrieve the items or prevent it from stealing more besides looting faster than it.
 
 </details>
 
@@ -477,11 +499,11 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Health: ?
 * Body Value: 
 * Damage: 
-* Behaviour: 
+* Behaviour: Very slowly roams around and remains passive, until it witnesses a player enacting violence (it has a very far vision range). Upon seeing this, it turns hostile, alternating between driving towards them slightly faster and going for melee swings, and slowing to a crawl and spraying it's miniguns ahead, facing its target, repeating on loop. On death, has a chance to drop it's Minigun as a weapon.
 * Most Common Moon(s):
 * Modpack Changes:
 > * ?
-* Strategy/Summary: 
+* Strategy/Summary: Peacekeepers are a powerful yet passive enemy. So long as you avoid hitting them or doing combat under their eye, they will be no problem to you, hence why they are "low-threat". However, should you choose to fight one to try to obtain its minigun, you are met with a decent challenge. The melee attacks of a Peacekeeper is fast, deals high damage and lots of knockback, often able to instakill players based on what they are launched into / off of. The minigun attack is also very deadly. The main way to fight one would be to spin around them, smacking them and darting away in a gradual hit & run process to avoid their melee, and strafe around their miniguns. A quicker way to deal with one would be the use of a well placed rocket launcher or landmine, but this is more situational. The bullet spray from the Peacekeeper also deals a high amount of damage to enemies, meaning enemies can be baited into its fire for an easy kill.
 
 </details>
 
