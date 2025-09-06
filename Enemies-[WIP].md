@@ -149,7 +149,7 @@ Here are what the stats for each monster mean:
 
 * Name(s): Butler Bees, Mask Hornets
 * Mod: Vanilla
-* Appearance: 
+* Appearance: A small, loud swarm of brown-reddish insects, almost packed into a ball
 * Power Level: 2 (No effect unless it spawns via a vent)
 * Spawn Cap: 1 (No effect unless it spawns via a vent)
 * Spawn No.: 1
@@ -174,7 +174,7 @@ Here are what the stats for each monster mean:
 
 * Name(s): Boomba, Roomba, Moving Landmine
 * Mod: LethalThings
-* Appearance: 
+* Appearance: A small round Roomba (disk-shaped floor cleaning robot) with a flashing red light and small searchlight in front, making periodic beeping noises
 * Power Level: 1
 * Spawn Cap: 4
 * Spawn No.: 1
@@ -197,7 +197,7 @@ Here are what the stats for each monster mean:
 
 * Name(s): Aloe
 * Mod: Biodiversity
-* Appearance: 
+* Appearance: A chunky green humanoid with white eyes and dark green spikes, that can be seen huddling around with a crouch, or going prone on the floor whilst stalking. When it is in it's kidnapping phase, it has glowing yellow marks on it.
 
 <img width="516" alt="image" src="https://github.com/user-attachments/assets/d978b6db-ca0e-42df-aa30-92ecd24859b5" />
 
@@ -225,7 +225,7 @@ Here are what the stats for each monster mean:
 
 * Name(s): Prototax, Penis thing, weird mushroom thing
 * Mod: Biodiversity
-* Appearance: 
+* Appearance: An almost phallic shaped simple alien creature with 4 legs, white body and a purple tip
 * Power Level: 0.5
 * Spawn Cap: 2
 * Spawn No.: 1
@@ -248,7 +248,7 @@ Here are what the stats for each monster mean:
 
 * Name(s): Jimothy, Forklift, Transporter
 * Mod: CodeRebirth
-* Appearance: 
+* Appearance: A yellow forklift with a matching colour robot with a hardhat sat in the driver seat, with rotating flashing orange hazard lights.
 * Power Level: 1
 * Spawn Cap: 4
 * Spawn No.: 1
@@ -274,7 +274,7 @@ Here are what the stats for each monster mean:
 
 * Name(s): Bell Crab, Bell Mimic, Fake Bell
 * Mod: Surfaced
-* Appearance: 
+* Appearance: A small blue crab with orange pincers that hides under a Bell that looks identical to the Bell scrap.
 
 <img width="516" alt="image" src="https://github.com/user-attachments/assets/5216f73b-1b7c-4b4a-a51e-172c90e65898" />
 
@@ -303,7 +303,7 @@ Here are what the stats for each monster mean:
 
 * Name(s): Mantis Shrimp, Shrimp
 * Mod: Surfaced
-* Appearance: 
+* Appearance: A bright blue/green Mantis Shrimp (Large shrimp with white eyes)
 
 <img width="516" alt="image" src="https://github.com/user-attachments/assets/8daa8dc8-abcf-4f44-a58a-68ce68db1d2a" />
 
@@ -331,7 +331,7 @@ Here are what the stats for each monster mean:
 
 * Name(s): Locker
 * Mod: Locker
-* Appearance: 
+* Appearance: A motionless, slightly tall, black, rectangular shaped robot with wheels, that emits a bright orange light and sparks when it opens and charges at a player.
 
 <img width="516" alt="image" src="https://github.com/user-attachments/assets/fc1b0bee-a573-4997-8286-e97fc5075057" />
 
@@ -363,7 +363,7 @@ Here are what the stats for each monster mean:
 
 * Name(s): SCP 999, 999, Slime, Friendly Slime, Yellow Slime
 * Mod: SCP999
-* Appearance: 
+* Appearance: A small bright orange slime creature with a happy face
 
 <img width="516" alt="image" src="https://github.com/user-attachments/assets/48d325a6-de0b-4541-925f-260d027ea1b7" />
 
@@ -390,7 +390,7 @@ Here are what the stats for each monster mean:
 
 * Name(s): Blue Lobster, Scary, Lobster, Meme Lobster, FEAR INCARNATE
 * Mod: Surfaced
-* Appearance: 
+* Appearance: A small Blue Lobster, that disappears in a cloud of cartoony smoke
 
 <img width="516" alt="image" src="https://github.com/user-attachments/assets/1fe492e2-872e-4893-b90c-9c72d60d777f" />
 
@@ -417,7 +417,7 @@ Here are what the stats for each monster mean:
 
 * Name(s): Bagpipe Ghost, Blue Ghost, Scottish Ghost, Phantom Piper
 * Mod: Haunted Harpist
-* Appearance: 
+* Appearance: A cartoony blue-tinted Ghost carrying a Bagpipe
 
 <img width="516" alt="image" src="https://github.com/user-attachments/assets/b6be1def-bc52-4bfa-8bd3-bb638fa09d9e" />
 
@@ -442,11 +442,11 @@ Here are what the stats for each monster mean:
 
 <details>
 
-<summary>Janitor</summary>
+<summary>Scrap-E</summary>
 
-* Name(s): ?
+* Name(s): Scrap-E, Janitor, Scrap Robot
 * Mod: CodeRebirth
-* Appearance: 
+* Appearance: A small Wall-E like robot with a pair of treads, 3 glowing yellow eyes, a hardhat and 2 small arms.
 * Power Level: ?
 * Spawn Cap: 2
 * Spawn No.: 1
@@ -469,9 +469,9 @@ Here are what the stats for each monster mean:
 
 <summary>Peacekeeper</summary>
 
-* Name(s): ?
+* Name(s): Peacekeeper, Minigun Robot, Army Robot, Tank Robot
 * Mod: CodeRebirth
-* Appearance: 
+* Appearance: A bulky, large-ish dark-green military robot with 3 red eyes, a military cap, 2 minigun arms and tank treads, with a "peace" symbol spray painted on it in white
 * Power Level: ?
 * Spawn Cap: 2
 * Spawn No.: 1
@@ -496,7 +496,7 @@ Here are what the stats for each monster mean:
 
 * Name(s): Bunker Spider, Spider, Sand Spider
 * Mod: Vanilla
-* Appearance: 
+* Appearance: A giant, beige/sandy coloured spider with black stripes / markings, often found perched on walls near webs
 
 <img width="516" alt="image" src="https://github.com/user-attachments/assets/4dc1a819-6400-416f-be54-0ef19fa8b1e4" />
 
@@ -528,7 +528,7 @@ Here are what the stats for each monster mean:
 
 * Name(s): Thumper, Crawler
 * Mod: Vanilla
-* Appearance: 
+* Appearance: A slightly humanoid skin-toned creature with its lower half missing, crawling around on its chest and 2 stumps for arms, with a large toothy mouth and beady eyes
 * Power Level: 3
 * Spawn Cap: 4
 * Spawn No.: 1
@@ -550,9 +550,9 @@ Here are what the stats for each monster mean:
 
 <summary>Coil-Head</summary>
 
-* Name(s): Coil-head, Coil
+* Name(s): Coil-head, Coil, Mannequin, Statue
 * Mod: Vanilla
-* Appearance: 
+* Appearance: A humanoid mannequin robotic creature with no arms and a "naked", bald body, with wires and pieces of metal connecting it together
 
 <img width="256" alt="image" src="https://github.com/user-attachments/assets/96d3b0bc-3d8c-4f50-96c0-28f9b0f1c0bb" />
 
@@ -591,7 +591,7 @@ Here are what the stats for each monster mean:
 
 * Name(s): Knight, Statue, Coil-head
 * Mod: Vanilla
-* Appearance: 
+* Appearance: A small, stubby classic grey knight statue wiedling a pike, that "hops" around quickly as it moves instead of moving it's limbs
 
 <img width="516" alt="image" src="https://github.com/user-attachments/assets/ba6b3976-81de-416f-abd3-8bc9ffeb068f" />
 
@@ -621,7 +621,7 @@ Here are what the stats for each monster mean:
 
 * Name(s): Rolling Giant, Moist Critical
 * Mod: RollingGiant
-* Appearance: 
+* Appearance: A creepy dark statue of a man with a long dark beard, sunken black eyes and pale face, with its arms stuck to its side outwards with flowers growing on them, with wheels for it's feet
 * Power Level: 1
 * Spawn Cap: 3
 * Spawn No.: 1
@@ -649,7 +649,7 @@ Here are what the stats for each monster mean:
 
 * Name(s): Butler
 * Mod: Vanilla
-* Appearance: 
+* Appearance: A large round humanoid creature, with small tuffs of hair and beady eyes, wearing a large black suit and welding a broom, brandishing a knife and grimace on it's face when angered. It plays a menacing hum noise when nearby, and changes to frantic horror music when angered.
 
 <img width="516" alt="image" src="https://github.com/user-attachments/assets/475be23d-a382-402f-b51b-de17b2676bf9" />
 
