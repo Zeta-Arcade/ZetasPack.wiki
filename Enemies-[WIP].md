@@ -19,6 +19,7 @@ Here are what the stats for each monster mean:
 # Inside Enemies
 
 ## Low-Threat Enemies
+Enemies that generally don't pose a big threat and can often be ignored. Do not underestimate them however; Low-Threat enemies are often very capable of causing serious harm or killing players that don't pay attention to them, its just that the conditions for them to be able to kill a player are often very specific and require direction action from the player, rather than the entity seeking out the player themselves.
 
 <details>
 
