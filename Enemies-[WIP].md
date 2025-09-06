@@ -181,7 +181,7 @@ Here are what the stats for each monster mean:
 * Time Spawn Curve: Consistent across the day
 * Group Spawn Curve: N/A
 * Health: Invincible, but blows up upon being stepped on
-* Body Value: 
+* Body Value: N/A
 * Damage: Same as a Landmine
 * Behaviour: 
 * Most Common Moon(s): Assurance (10% inside), Experimentation (8% inside)
@@ -207,14 +207,14 @@ Here are what the stats for each monster mean:
 * Time Spawn Curve: Low at the start of the day, peaks at 1x 1/3 through the day, gradually falls off to 0 at the end of the day
 * Group Spawn Curve: Normal between 0-1 alive, then gradually drops off at 2, and becomes very rare once 3 are alive. No effect since they are capped at 1.
 * Health: 6
-* Body Value: 
-* Damage: 
+* Body Value: 70-80
+* Damage: 25 (Instakill if enraged during kidnap phase)
 * Behaviour: They behave similarly to a bracken; roaming around out of sight of players, attempting to sneak up on them, albiet at a much higher speed. If all players inside are on full health, it will do it purely to observe them, will run away when looked at, and contact with them will do nothing. They will however slap back if attacked. However, once a player has taken any amount of damage, the Aloe will instead attempt to kidnap said player, sneaking up on them to try to drag them away to its "spot". Upon doing so, it will then heal the player up to full. During the dragging phase, the player is immune to damage and targetting from other enemies. Whilst captured, a player can escape by mashing space. Upon doing so, the Aloe will stop for a bit, before slowly chasing the player again. It's apperance changes, growing yellow glowing horns. It is much slower than during the initial kidnap phase, but it will relentlessy pursue the player and try to bring them back. Damaging the Aloe during this phase will cause it to be enraged, whereby it will instakill players it comes into contact with. If the player escapes, the Aloe will return to its original passive state, and will only true to kidnap if the player goes below full health again.
  
 * Most Common Moon(s): Vow (10% inside), Sorrow/March (6% inside)
 * Modpack Changes:
 > * Can mimic player voices
-> * Moves much faster than usual
+> * Moves much faster than usual whilst roaming and stalking, but moves slower during the kidnap phase
 > * Drops a body on death
 * Strategy/Summary: 
 Anytime an Aloe is seen, it is advised for players to avoid taking any damage, and if they do, then to always keep checking behind them, much more frequently than they would for a Bracken as the Aloe is more persistent. If grabbed, the player will need to keep trying to run away from the Aloe to find the nearest exit to escape. Since it can instakill when enraged, combat against it is not advised once it begins it's kidnapping phase. The benefit of the Aloe however is that it can heal a player to full, and players are immune to damage whilst being kidnapped, so anytime a player feels threatened whilst trying to escape, they can always let the Aloe grab them to bring them to safety and restore HP, at the cost of being back at the den again. Healing to full will not prevent the Aloe from chasing however, as it won't lose the target until they manage to escape on full health.
@@ -535,6 +535,9 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Name(s): Thumper, Crawler
 * Mod: Vanilla
 * Appearance: A slightly humanoid skin-toned creature with its lower half missing, crawling around on its chest and 2 stumps for arms, with a large toothy mouth and beady eyes
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/ddebd184-e55b-43bc-8bc7-bd680a5bc48d" />
+
 * Power Level: 3
 * Spawn Cap: 4
 * Spawn No.: 1
@@ -1197,6 +1200,9 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Name(s): Slenderman
 * Mod: FacelessStalker
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/5a8dc0b8-be21-4a2f-b33d-7f0a8742aaee" />
+
 * Power Level: 1
 * Spawn Cap: 1
 * Spawn No.: 1
@@ -1489,6 +1495,9 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Name(s): Urchin
 * Mod: Surfaced
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/ed939edf-8545-4048-a10c-5ddfcdf2ee12" />
+
 * Power Level: 0
 * Spawn Cap: 4, but often exceeds it
 * Spawn No.: 1
