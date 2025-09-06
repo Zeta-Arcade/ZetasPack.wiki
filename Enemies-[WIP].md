@@ -209,13 +209,16 @@ Here are what the stats for each monster mean:
 * Health: 6
 * Body Value: 
 * Damage: 
-* Behaviour: 
+* Behaviour: They behave similarly to a bracken; roaming around out of sight of players, attempting to sneak up on them, albiet at a much higher speed. If all players inside are on full health, it will do it purely to observe them, will run away when looked at, and contact with them will do nothing. They will however slap back if attacked. However, once a player has taken any amount of damage, the Aloe will instead attempt to kidnap said player, sneaking up on them to try to drag them away to its "spot". Upon doing so, it will then heal the player up to full. During the dragging phase, the player is immune to damage and targetting from other enemies. Whilst captured, a player can escape by mashing space. Upon doing so, the Aloe will stop for a bit, before slowly chasing the player again. It's apperance changes, growing yellow glowing horns. It is much slower than during the initial kidnap phase, but it will relentlessy pursue the player and try to bring them back. Damaging the Aloe during this phase will cause it to be enraged, whereby it will instakill players it comes into contact with. If the player escapes, the Aloe will return to its original passive state, and will only true to kidnap if the player goes below full health again.
+ 
 * Most Common Moon(s): Vow (10% inside), Sorrow/March (6% inside)
 * Modpack Changes:
 > * Can mimic player voices
 > * Moves much faster than usual
 > * Drops a body on death
 * Strategy/Summary: 
+Anytime an Aloe is seen, it is advised for players to avoid taking any damage, and if they do, then to always keep checking behind them, much more frequently than they would for a Bracken as the Aloe is more persistent. If grabbed, the player will need to keep trying to run away from the Aloe to find the nearest exit to escape. Since it can instakill when enraged, combat against it is not advised once it begins it's kidnapping phase. The benefit of the Aloe however is that it can heal a player to full, and players are immune to damage whilst being kidnapped, so anytime a player feels threatened whilst trying to escape, they can always let the Aloe grab them to bring them to safety and restore HP, at the cost of being back at the den again. Healing to full will not prevent the Aloe from chasing however, as it won't lose the target until they manage to escape on full health.
+
 
 </details>
 
@@ -237,11 +240,11 @@ Here are what the stats for each monster mean:
 * Health: Invincible
 * Body Value: 
 * Damage: 
-* Behaviour: 
+* Behaviour: They roam around randomly, and only react to being hit. When hit, they release a pink cloud of damaging spores.
 * Most Common Moon(s): Solace (27% outside)
 * Modpack Changes: 
 > * Drops a body on death (via Seamine Gal)
-* Strategy/Summary: 
+* Strategy/Summary: It can largely be ignored, only mattering if you attack it or an enemy runs into it. The Spore Clouds released actually damage players and enemies alike, which is different to the Spore Lizard cloud, which only impairs vision. The Prototax therefore could be used in tight spaces to create an area of denial for enemies.
 
 </details>
 
@@ -260,14 +263,14 @@ Here are what the stats for each monster mean:
 * Health: Invincible
 * Body Value: 
 * Damage: N/A
-* Behaviour: 
+* Behaviour: They seek out Traps and Crates/Safes at random, picking one anywhere in the map (inside or outside), drive to it, pick it up, and then move it to a random location, both inside and outside. If they drive into a player, they can push them through the map, killing them. If attacked, they stutter briefly and then increase their speed slightly.
 * Most Common Moon(s): Valunarion (12% inside + reduced power level, 26% daytime + reduced power level), Derelict (3% Inside, 7% daytime)
 * Modpack Changes:
 > * Spawns in pairs on some moons
 > * Can spawn outside on some moons
 > * Power Level is reduced
 > * Drops a body on death (via Seamine Gal)
-* Strategy/Summary: 
+* Strategy/Summary: Jimothy is an agent of chaos, not one that players can really take advantage of or get rid of. Rather, you must play around whatever Jimothy decides to do. By Jimothy being present, the main things to note is that no trap is "set" in its spot, it can move randomly at anytime, which can be beneficial or detrimental depending on where placed. However, many combinations can be extremely deadly, such as Beartraps indoors in tight corridors, or turrets placed outside in wide areas. Jimothy also has a habit of placing large traps like SAMs directly in front of corridors or doorways, completely blocking them off. The only strategy you can alter around Jimothy is to prioritise looting crates/safes as soon as possible, as the likelyhood of him taking it indoors and making it harder to locate and retrieve is high.
 
 </details>
 
@@ -293,10 +296,10 @@ Here are what the stats for each monster mean:
 * Health: 3
 * Body Value: 
 * Damage: 
-* Behaviour: 
+* Behaviour: They spawn in and then go idle, giving off the appearance of a Bell scrap. When picked up, they begin rapidly pinching players until dropped, where they then quickly scuttle away, before stopping and appearing like a scrap again. Upon being struck, they yelp and scuttle away to a new spot, until the final time kills them.
 * Most Common Moon(s): Aquatis (6% inside), Gorgonzola (5% inside)
 * Modpack Changes: N/A
-* Strategy/Summary: 
+* Strategy/Summary: In general, if you have a shovel, its always a good idea to smack a bell before picking it up, especially if it looks like its in a suspicous spot. When it runs away, pay attention to the direction it runs, so you can find it and strike it again. If you don't have a shovel, you dont have any way of killing / looting it effectively.
 
 </details>
 
