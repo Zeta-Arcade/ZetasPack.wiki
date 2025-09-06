@@ -104,7 +104,6 @@ Here are what the stats for each monster mean:
 * Most Common Moon(s): Gorgonzola (18% inside, 13% outside), Atlantica (10% inside), Experimentation (8% inside)
 * Modpack Changes:
 > * Can mimic player voices
-> * Drops a body on death (via Seamine Gal)
 > * Boombox is patched to correctly make it passive
 * Strategy/Summary: If possible, slimes should always just be shut behind a door somewhere to then prevent issues with them camping exits. However, their slow movement speed can make this annoying and time consuming. Checking for "Nearby activity detected" can help when entering to prevent dying to a slime, but in general just paying attention to how close one is to an exit, and how long its been since someone has entered can help players avoid stepping in to one. Besides exit camping and sometimes blocking paths in very narrow interiors, slimes are only deadly when combined with other enemies or traps, as the become much harder to avoid. Enemies can also push slimes if they get in the way, which can cause them to move much faster than expected.
 
@@ -138,7 +137,6 @@ Here are what the stats for each monster mean:
 * Modpack Changes:
 > * Can spawn outside on some moons, such as Solace
 > * Can Enter/Leave the Facility at random intervals
-> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: Spore Lizards are largely harmless and can usually be ignored, only being an issue in tight spaces with other enemies around. They're so harmless it is not worth the effort usually to try to contain them. Due to their habit of leaving/entering the facility periodically, they can actually be used by players to help locate exits when lost. The Spore cloud has no effect on enemies.
 
 </details>
@@ -163,7 +161,6 @@ Here are what the stats for each monster mean:
 * Most Common Moon(s): N/A, same as a Butler's moons
 * Modpack Changes:
 > * Cannot open doors anymore, meaning it can be trapped more easily
-> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: Since they spawn from killing a Butler, care must be taken as to where/when a Butler is killed so the Bees can be handled more easily. As they cant open doors, killing a Butler inside an explored area that has a door to seal the bees in is ideal, though the bees can be easily baited over into a room. However, if it is an interior with no doors, such as the Flesh interior, all players can really do is avoid the bees as best as possible, sprinting away from them. Avoid running out of stamina near them, as they can rapidly deal damage and bring players to critical, preventing an escape.
 
 </details>
@@ -238,12 +235,11 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Time Spawn Curve: Consistent across the day
 * Group Spawn Curve: 1x when none are alive, gradually decreases to 0x leading up to 10 being alive
 * Health: Invincible
-* Body Value: 
+* Body Value: N/A
 * Damage: 
 * Behaviour: They roam around randomly, and only react to being hit. When hit, they release a pink cloud of damaging spores.
 * Most Common Moon(s): Solace (27% outside)
-* Modpack Changes: 
-> * Drops a body on death (via Seamine Gal)
+* Modpack Changes: N/A
 * Strategy/Summary: It can largely be ignored, only mattering if you attack it or an enemy runs into it. The Spore Clouds released actually damage players and enemies alike, which is different to the Spore Lizard cloud, which only impairs vision. The Prototax therefore could be used in tight spaces to create an area of denial for enemies.
 
 </details>
@@ -261,7 +257,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Time Spawn Curve: 2.5x at first 1/4 of the day, rapidly falling off to 0x at 1/3 of the day and remaining there
 * Group Spawn Curve: Unknown, presumably N/A
 * Health: Invincible
-* Body Value: 
+* Body Value: N/A
 * Damage: N/A
 * Behaviour: They seek out Traps and Crates/Safes at random, picking one anywhere in the map (inside or outside), drive to it, pick it up, and then move it to a random location, both inside and outside. If they drive into a player, they can push them through the map, killing them. If attacked, they stutter briefly and then increase their speed slightly.
 * Most Common Moon(s): Valunarion (12% inside + reduced power level, 26% daytime + reduced power level), Derelict (3% Inside, 7% daytime)
@@ -269,7 +265,6 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 > * Spawns in pairs on some moons
 > * Can spawn outside on some moons
 > * Power Level is reduced
-> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: Jimothy is an agent of chaos, not one that players can really take advantage of or get rid of. Rather, you must play around whatever Jimothy decides to do. By Jimothy being present, the main things to note is that no trap is "set" in its spot, it can move randomly at anytime, which can be beneficial or detrimental depending on where placed. However, many combinations can be extremely deadly, such as Beartraps indoors in tight corridors, or turrets placed outside in wide areas. Jimothy also has a habit of placing large traps like SAMs directly in front of corridors or doorways, completely blocking them off. The only strategy you can alter around Jimothy is to prioritise looting crates/safes as soon as possible, as the likelyhood of him taking it indoors and making it harder to locate and retrieve is high.
 
 </details>
@@ -319,15 +314,14 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Time Spawn Curve: 0.5x at the start of the day, peaking at 1x at 1/5 through the day, gradually falling off to 0x by the end of the day
 * Group Spawn Curve: 1x when none are alive, gradually decreasing by 10% for each one alive, down to 0x when 10 are alive
 * Health: Invincible
-* Body Value: 
+* Body Value: N/A
 * Damage: Instakill
-* Behaviour: 
+* Behaviour: They spawn in pairs and roam around randomly, with a small cone of vision in front of them. Upon seeing a player, they freeze and remain still and give off a low growling noise. If touched or attacked at anytime, even when roaming or when watching another player, they will punch and instakill the player touching them. After spending a while watching a player, they slowly begin backing up.
 * Most Common Moon(s): Aquatis (11% inside, 12% daytime) Atlantica (10% inside, 30% outside)
 * Modpack Changes:
 > * Can spawn outside on some moons
 > * Spawns in slightly smaller groups
-> * Drops a body on death (via Seamine Gal)
-* Strategy/Summary: 
+* Strategy/Summary: Mantis shrimps are more like a mobile hazard rather than an enemy. They do not seek out players in any way, they just kill players that touch them. They should be treated as mobile landmines, with caution taken to go around or carefully jump over them at all times. Generally, they don't walk into players, as upon seeing one they freeze. However, sometimes their vision can be poor and they can accidentally walk into a player and kill them, so caution should always be taken around them. They are particularly deadly in tight spaces, or outside inside foliage where they might be harder to spot.
 
 </details>
 
@@ -353,13 +347,12 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Health: Invincible, though they die if 2 crash into each other
 * Body Value: 
 * Damage: Instakill
-* Behaviour: 
+* Behaviour: It remains completely still at the Vent it spawns at until triggered. It is triggered by lights, such as from a flashlight, being scanned, or the Apparatus being held. It will then open, turn to the source, and charge at it, instaklling any player or killable enemy caught in the way. Upon reaching the source, it has a 33% chance to lunge at the nearest player again, which can repeat infinitely. When it kills players or enemies, no body is left behind to collect. If 2 Lockers collide, they kill each other.
 * Most Common Moon(s): Experimentation (10% inside), Triskelion/Aquatis (6% inside)
 * Modpack Changes: 
 > * Can mimic player voices
 > * Can setoff Mines and Big Berthas
-> * Drops a body on death (via Seamine Gal)
-* Strategy/Summary: 
+* Strategy/Summary: Lockers are especially deadly when they surprise players, as players only have a small window to react to what's happening and dodge out of the way. They are naturally deadlier in dark spaces where you ideally would want to be using a flashlight, and in tight spaces where it would be harder to avoid them. Equally, lockers are also one of the easiest enemies to "trap", as they don't move on their own, so you can just scan them repeatedly to get them to move to a secluded area and forget about them. This is an especially good idea if you plan to take the Apparatus, as the light from it will cause nearby lockers to constantly lunge at the player holding it, making it very hard to escape with it.
 
 </details>
 
@@ -379,14 +372,13 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Time Spawn Curve: Consistent across the day
 * Group Spawn Curve: 1x when none are alive, gradually decreasing by 10% for each one alive, down to 0x when 10 are alive
 * Health: Invincible, though can be collected with a Jar
-* Body Value: 
-* Damage: 
-* Behaviour: 
+* Body Value: 100 (if placed into a Jar)
+* Damage: 2 healing per second
+* Behaviour: 999 will roam around looking for players and enemies alike. Upon encountering one, they will follow them and hug them closely, which is able to heal both players and enemies constantly. If a turret fires nearby, it will attempt to block the bullets. If a Maneater is crying, it will follow it and try to calm it. It can be collected using a Jar store item and brought to other moons.
 * Most Common Moon(s): Secret Labs (6% inside), Experimentation/Solace (5% inside)
 * Modpack Changes:
 > * Nerfed healing to be much slower
-> * Drops a body on death (via Seamine Gal)
-* Strategy/Summary: 
+* Strategy/Summary: Whilst 999 can be very beneficial, it can also be very dangerous. Noticeably, enemies get a much better deal as they are healed "1" a second in terms of enemy HP, which is equivalent to 1 shovel hit, whereas players are healed "2" in player HP, which is only 2/100 of a player's HP a second. Because of this, 999 effectively prevents killing of enemies nearby, which is bad when dealing with enemies that constantly damage the player that almost always out-heal the 999 healing (Lootbugs), and especially bad with enemies that can instakill (Nutcrackers). However, out of combat, 999 is nice to have for allowing players to slowly heal back up to full. Collecting 999 with a Jar is a good idea as well, as this means you can control when they are active to prevent issues with them healing enemies. Solo, 999 can be used as a way to get past turrets with no way to disable them.
 
 </details>
 
@@ -406,14 +398,13 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Time Spawn Curve: Consistent across the day
 * Group Spawn Curve: 1x when none are alive, gradually decreasing by 10% for each one alive, down to 0x when 10 are alive
 * Health: Invincible
-* Body Value: 
+* Body Value: N/A
 * Damage: N/A
-* Behaviour: 
+* Behaviour: Seeks out the nearest player in the facility, then stalks them from behind, playing random noises until looked at. Upon being looked at, it plays a silly noise and then poofs into smoke, reappearing at a random location and then repeating the process.
 * Most Common Moon(s): Dine (0.85% inside)
 * Modpack Changes:
 > * Can mimic player voices
-> * Drops a body on death (via Seamine Gal)
-* Strategy/Summary: 
+* Strategy/Summary: Besides sometimes startling or confusing players, the Blue Lobster doesn't do anything gameplay wise. All it does is add a little bit of extra confusion during tense moments.
 
 </details>
 
@@ -433,14 +424,14 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Time Spawn Curve: Starts at 0.5x at the start of the day, gradually decreasing down to 0x by the end of the day
 * Group Spawn Curve: 1x when none are alive, gradually decreasing down to 0.25x when 3 are alive, then going down to 0x leading up to 10 being alive.
 * Health: 6
-* Body Value: 
+* Body Value: 200-350 (Bagpipes)
 * Damage: N/A
-* Behaviour: 
+* Behaviour: Slowly roams around, playing it's Bagpipes. Upon being startled via noise or taking damage, it will begin quickly flying away in the facility, seeking out the nearest exit. If it manages to escape, it will laugh and teleport once outside, despawning and losing the Bagpipes in the process. When startled, it will trigger nearby Enforcer Ghosts to turn aggressive.
 * Most Common Moon(s): Auralis (5% inside), Solace/Rend/Dine (3% inside)
 * Modpack Changes:
 > * Reduced Bagpipe value down to 200-350 from 225-380
 > * Massively reduced Bagpipe volume
-* Strategy/Summary: 
+* Strategy/Summary: Due to the high value of the Bagpipes, killing it as quick as possible is important to ensure they can be collected before it escapes. However, since it will enrage all nearby Enforcer Ghosts once triggered (Who are armed with shotguns, turn fast and shoot with almost no delay, using with at least 2 spawning) this can be extremely tricky. Your best bet is to continue chasing and smacking the ghost, hoping it leads you into immediate cover away from the Enforcer ghosts, who are luckily very slow. This makes dealing with the enemy much easier in tight spaces with lots of cover, as opposed to open areas. Alternatively, if you can obtain a shotgun prior (possibly from killing an isolated Enforcer ghost quickly), you could blast the Bagpipe ghost to kill it instantly. Other methods such as Rocket Launcher or Landmine could work too.
 
 </details>
 
@@ -589,7 +580,6 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 > * Can set off Landmines, Boombas and Big Berthas
 > * Is replaced 75% of the time by a Knight on SDM interiors when a Coil-head tries to spawn
 > * Can be killed via a Butler Knife, causing it to explode and drop a scrap
-> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
@@ -619,7 +609,6 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 > * Can set off Landmines, Boombas and Big Berthas
 > * Spawns in by replacing Coil-heads 75% of the time on SDM interiors
 > * Can escape outside to chase players (Unintended bug from StarlancerEnemyEscape)
-> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
@@ -650,7 +639,6 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 > * Can mimic player voices
 > * Can set off Landmines, Boombas and Big Berthas
 > * Only uses the Coilhead, ReverseCoilhead and RandomlyMoveWhenLooking AI types
-> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
@@ -733,7 +721,6 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes: 
-> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
@@ -800,7 +787,6 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 > * It's spawn curve patched so it can spawn more easily
 > * It's power level reduced so it can spawn more easily and because it is not a very oppressive enemy
 > * Has the grace period for looking at it reduced from half a second to a third of a second
-> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
@@ -974,7 +960,6 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 > * Can set off Landmines, Boombas and Big Berthas
 > * Multiple Barbers now function properly
 > * Can now open doors properly, and their drumroll is no longer desynced from their movement
-> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
@@ -1061,7 +1046,6 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 > * Can mimic player voices
 > * The animation for the hand cranking speeds up as it gets closer to popping (No effect on winding speed)
 > * Can set off Landmines / Boombas / Big Berthas
-> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
@@ -1084,7 +1068,6 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
-> * Drops a body on death (via Seamine Gal)
 > * Can mimic player voices
 > * Once spawned on any moon that isn't classed as "Haunted", Hauntings will begin to happen, such as the ship doors malfunctioning, lights flickering, signal translator messages appearing etc.
 * Strategy/Summary: 
@@ -1115,7 +1098,6 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 > * Can mimic player voices
 > * Can set off Landmines / Boombas / Big Berthas
 > * Max speed multiplier increased from x2.4 --> 3x
-> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
@@ -1138,7 +1120,6 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
-> * Drops a body on death (via Seamine Gal)
 > * Decreased power level
 * Strategy/Summary: 
 
@@ -1215,7 +1196,6 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Most Common Moon(s):
 * Modpack Changes:
 > * Can mimic player voices
-> * Drops a body on death (via Seamine Gal)
 > * Only spawns from pages being taken
 > * It finds a place to stalk players from faster
 > * It stalks players for only half as long before it starts chasing
@@ -1643,7 +1623,6 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
-> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
@@ -1699,7 +1678,6 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
-> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
@@ -1722,7 +1700,6 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
-> * Drops a body on death (via Seamine Gal)
 > * It's lose range is extended slightly, meaning players need to get a bit further away for it to forget them
 > * Makes ambient noise inside the Mineshaft much more often
 > * Can spawn more than once on the same moon
@@ -1775,7 +1752,6 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
-> * Drops a body on death (via Seamine Gal)
 > * Can setoff Landmines / Boombas / Big Berthas should it ever find itself in the presence of one
 > * Range for chasing players at 80 HP or below is massively reduced, with the 50 HP and 20 HP range being reduced slightly as well
 * Strategy/Summary: 
@@ -1947,7 +1923,6 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
-> * Drops a body on death (via Seamine Gal)
 > * Can setoff Landmines / Boombas / Big Berthas should it ever find itself in the presence of one
 > * Solar Flare weather will cause Old Birds to randomly malfunction, waking up earlier or being turned off periodically
 * Strategy/Summary: 
@@ -2000,7 +1975,6 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Most Common Moon(s):
 * Modpack Changes:
 > * Can mimic player voices
-> * Drops a body on death (via Seamine Gal)
 * Strategy/Summary: 
 
 </details>
