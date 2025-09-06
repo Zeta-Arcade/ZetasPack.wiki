@@ -226,6 +226,9 @@ Here are what the stats for each monster mean:
 * Name(s): Prototax, Penis thing, weird mushroom thing
 * Mod: Biodiversity
 * Appearance: An almost phallic shaped simple alien creature with 4 legs, white body and a purple tip
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/9656ce13-a091-4fec-8641-b632a0ed12b6" />
+
 * Power Level: 0.5
 * Spawn Cap: 2
 * Spawn No.: 1
@@ -621,7 +624,10 @@ Here are what the stats for each monster mean:
 
 * Name(s): Rolling Giant, Moist Critical
 * Mod: RollingGiant
-* Appearance: A creepy dark statue of a man with a long dark beard, sunken black eyes and pale face, with its arms stuck to its side outwards with flowers growing on them, with wheels for it's feet
+* Appearance: A creepy dark statue of a man with a long dark beard, sunken black eyes and skin-tone face, with its arms stuck to its side outwards with flowers growing on them, with wheels for it's feet
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/4416c77b-28a9-4caf-af06-1517ad174308" />
+
 * Power Level: 1
 * Spawn Cap: 3
 * Spawn No.: 1
@@ -705,8 +711,11 @@ Here are what the stats for each monster mean:
 <summary>Ghost Knight</summary>
 
 * Name(s): Ghost Knight, Red Knight, Fake Knight
-* Mod: Vanilla
-* Appearance: 
+* Mod: ScarletDevilMansion
+* Appearance: A red semi-transparent variant of the Knight, which is a grey bulky cartoony knight statue.
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/cf66591f-f8e6-4664-91f2-377fcc6fe4bf" />
+
 * Power Level: 0
 * Spawn Cap: 5
 * Spawn No.: 1
@@ -942,6 +951,9 @@ Here are what the stats for each monster mean:
 * Name(s): Barber, Clay Surgeon, Invisible Man, Scissor Guy
 * Mod: Vanilla
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/513ed187-8355-4f24-917f-904980d5614f" />
+
 * Power Level: 1
 * Spawn Cap: 1
 * Spawn No.: 1
@@ -1210,9 +1222,12 @@ Here are what the stats for each monster mean:
 
 <summary>Mistress</summary>
 
-* Name(s): ?
+* Name(s): Mistress, Ghost Lady, Lady in Blue
 * Mod: CodeRebirth
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/4e4c65f7-05bc-4c92-917e-0b2611894c4b" />
+
 * Power Level: ?
 * Spawn Cap: 2
 * Spawn No.: 1
