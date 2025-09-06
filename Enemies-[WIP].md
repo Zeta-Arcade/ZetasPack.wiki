@@ -181,11 +181,11 @@ Enemies that generally don't pose a big threat and can often be ignored. Do not 
 * Health: Invincible, but blows up upon being stepped on
 * Body Value: N/A
 * Damage: Same as a Landmine
-* Behaviour: 
+* Behaviour: They roam around randomly with a small sight range, but once they see a player they slowly chase them. Upon being stepped on, they explode, with the same lethality of a Landmine. A few heavier enemies such as Thumpers and Coilheads can set them off as well.
 * Most Common Moon(s): Assurance (10% inside), Experimentation (8% inside)
 * Modpack Changes:
 > * Can be setoff by some enemies running over it
-* Strategy/Summary: 
+* Strategy/Summary: Boombas are best either killed immediately, or kept around to be used against another enemy. Generally if you pay attention and manage stamina, they will be unable to sneak up on you and kill you. They can be safely detonated by sprinting over them and then jumping after to ensure you are out of range (Be careful there is no obstructions above you that can catch you and cause you to remain in the blast radius). This same tactic can timed when a killable enemy is nearby to kill it. This is especially effective against enemies that have lots of HP, as close range explosions always instakill.
 
 </details>
 
@@ -256,7 +256,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Spawn Cap: 4
 * Spawn No.: 1
 * Time Spawn Curve: 2.5x at first 1/4 of the day, rapidly falling off to 0x at 1/3 of the day and remaining there
-* Group Spawn Curve: Unknown, presumably N/A
+* Group Spawn Curve: N/A
 * Health: Invincible
 * Body Value: N/A
 * Damage: N/A
@@ -290,7 +290,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Time Spawn Curve: 1x at the start of the day, rising to 1.7x by 2/3 of the day, and then falling off to 1x again by the end of the day
 * Group Spawn Curve: 1x when none are alive, gradually decreasing by 10% for each one alive, down to 0x when 10 are alive
 * Health: 3
-* Body Value: 
+* Body Value: 80-112
 * Damage: 10
 * Behaviour: They spawn in and then go idle, giving off the appearance of a Bell scrap. When picked up, they begin rapidly pinching players until dropped, where they then quickly scuttle away, before stopping and appearing like a scrap again. Upon being struck, they yelp and scuttle away to a new spot, until the final time kills them.
 * Most Common Moon(s): Aquatis (6% inside), Gorgonzola (5% inside)
@@ -346,7 +346,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Time Spawn Curve: 1x at the start of the day, gradually falling off to 0x by the end of the day
 * Group Spawn Curve: N/A
 * Health: Invincible, though they die if 2 crash into each other
-* Body Value: 
+* Body Value: N/A
 * Damage: Instakill
 * Behaviour: It remains completely still at the Vent it spawns at until triggered. It is triggered by lights, such as from a flashlight, being scanned, or the Apparatus being held. It will then open, turn to the source, and charge at it, instaklling any player or killable enemy caught in the way. Upon reaching the source, it has a 33% chance to lunge at the nearest player again, which can repeat infinitely. When it kills players or enemies, no body is left behind to collect. If 2 Lockers collide, they kill each other.
 * Most Common Moon(s): Experimentation (10% inside), Triskelion/Aquatis (6% inside)
@@ -370,7 +370,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Power Level: 0
 * Spawn Cap: 1
 * Spawn No.: 1
-* Time Spawn Curve: Consistent across the day
+* Time Spawn Curve: 0.3x at the start of the day, up to 1x by the end of the day
 * Group Spawn Curve: 1x when none are alive, gradually decreasing by 10% for each one alive, down to 0x when 10 are alive
 * Health: Invincible, though can be collected with a Jar
 * Body Value: 100 (if placed into a Jar)
@@ -390,17 +390,18 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Name(s): Nancy, Nurse, Nurse Robot, Healing Robot, Medic Robot, Medic
 * Mod: CodeRebirth
 * Appearance: A white/grey robot almost shaped like a Microscope, with a green cross on the front, with small surgical utensils and appendages, that slides around with wheels presumably underneath
-* Power Level: ?
-* Spawn Cap: ?
+* Power Level: 0.5
+* Spawn Cap: 1
 * Spawn No.: 1
-* Time Spawn Curve: ?
-* Group Spawn Curve: ?
-* Health: ?
+* Time Spawn Curve: 0.3x at the start of the day, up to 1x by the end of the day
+* Group Spawn Curve: N/A
+* Health: Invincible
 * Body Value: N/A
 * Damage: 10 healing per "attack", or 20 damage per "attack" if the player moves during it
 * Behaviour: It roams around randomly, largely ignoring players. However, once a player is below max health nearby, it will begin chasing them. Upon reaching them, if the player stays still, it will quickly heal them. If the player attempts to move whilst being healed, it will damage them more.
 * Most Common Moon(s): 
-* Modpack Changes: ?
+* Modpack Changes: 
+> Lowered power level from 1 --> 0.5
 * Strategy/Summary: Nancy is fairly simple, in that it can be ignored when on full health, and is generally safe to use when damaged with no threats nearby, but is dangerous to use when being actively chased. In such situations, it is best to try to run away from said threat and Nancy at the same time. Nancy can also hurt players it attempts to heal if they move due to other factors, such as other entities pushing them, or even multiple Nancies pushing each other, so care must be taken in these situations.
 
 </details>
@@ -467,16 +468,16 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Name(s): Scrap-E, Janitor, Scrap Robot
 * Mod: CodeRebirth
 * Appearance: A small Wall-E like robot with a pair of treads, 3 glowing yellow eyes, a hardhat and 2 small arms.
-* Power Level: ?
-* Spawn Cap: 2
+* Power Level: 1
+* Spawn Cap: 3
 * Spawn No.: 1
-* Time Spawn Curve: ?
+* Time Spawn Curve: 1.5x at the start of the day, down to 1x by 1/4 of the day, falling off to 0x by the end of the day
 * Group Spawn Curve: N/A
-* Health: ?
-* Body Value: 
+* Health: 6
+* Body Value: 15-20
 * Damage: 15
 * Behaviour: It roams around sweeping the area, gradually expanding its search, looking for scrap. Upon doing so, it eats it and holds it inside itself. When killed, it drops all the scraps it is holding. When attacked, it will attempt to pickup and throw players away, dealing some damage to them.
-* Most Common Moon(s):
+* Most Common Moon(s): Oxyde
 * Modpack Changes:
 > * Restricted to only spawning outside on Oxyde
 * Strategy/Summary: There isn't much strategy for the creature outside of killing it immediately. If left alone, it will eventually locate and keep all scraps it finds hostage. If you are unlucky enough to not have weapon, nothing can be done to retrieve the items or prevent it from stealing more besides looting faster than it.
@@ -492,18 +493,18 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Name(s): Peacekeeper, Minigun Robot, Army Robot, Tank Robot
 * Mod: CodeRebirth
 * Appearance: A bulky, large-ish dark-green military robot with 3 red eyes, a military cap, 2 minigun arms and tank treads, with a "peace" symbol spray painted on it in white
-* Power Level: ?
-* Spawn Cap: 2
+* Power Level: 2
+* Spawn Cap: 1
 * Spawn No.: 1
-* Time Spawn Curve: ?
+* Time Spawn Curve: Consistent across the day
 * Group Spawn Curve: N/A
-* Health: ?
-* Body Value: 
+* Health: 25
+* Body Value: 40-80 (Ceasefire weapon)
 * Damage: 80 (Melee), around 10~ per bullet
-* Behaviour: Very slowly roams around and remains passive, until it witnesses a player enacting violence (it has a very far vision range). Upon seeing this, it turns hostile, alternating between driving towards them slightly faster and going for melee swings, and slowing to a crawl and spraying it's miniguns ahead, facing its target, repeating on loop. On death, has a chance to drop it's Minigun as a weapon.
+* Behaviour: Very slowly roams around and remains passive, until it witnesses a player enacting violence (it has a very far vision range). Upon seeing this, it turns hostile, alternating between driving towards them slightly faster and going for melee swings, and slowing to a crawl and spraying it's miniguns ahead, facing its target, repeating on loop. On death, has a chance to drop it's Minigun (Ceasefire) as a weapon.
 * Most Common Moon(s):
 * Modpack Changes:
-> * ?
+> * Reduced Peacekeeper HP from 50 --> 25
 * Strategy/Summary: Peacekeepers are a powerful yet passive enemy. So long as you avoid hitting them or doing combat under their eye, they will be no problem to you, hence why they are "low-threat". However, should you choose to fight one to try to obtain its minigun, you are met with a decent challenge. The melee attacks of a Peacekeeper is fast, deals high damage and lots of knockback, often able to instakill players based on what they are launched into / off of. The minigun attack is also very deadly. The main way to fight one would be to spin around them, smacking them and darting away in a gradual hit & run process to avoid their melee, and strafe around their miniguns. A quicker way to deal with one would be the use of a well placed rocket launcher or landmine, but this is more situational. The bullet spray from the Peacekeeper also deals a high amount of damage to enemies, meaning enemies can be baited into its fire for an easy kill.
 
 </details>
