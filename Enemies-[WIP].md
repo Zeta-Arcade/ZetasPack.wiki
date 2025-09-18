@@ -92,6 +92,9 @@ Enemies that generally don't pose a big threat and can often be ignored. Do not 
 * Name(s): Hygrodere, Slime, Blob
 * Mod: Vanilla
 * Appearance: A large, flat, stretchy blue-ish mass of slime that is mostly circular but contorts its shape to fit the environment.
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/b8c4c98c-db6b-45fc-a8e2-a0c1dd37ff6e" />
+
 * Power Level: 1
 * Spawn Cap: 2
 * Spawn No.: 1
@@ -173,6 +176,9 @@ Enemies that generally don't pose a big threat and can often be ignored. Do not 
 * Name(s): Boomba, Roomba, Moving Landmine
 * Mod: LethalThings
 * Appearance: A small round Roomba (disk-shaped floor cleaning robot) with a flashing red light and small searchlight in front, making periodic beeping noises
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/ffe9f62c-1cb8-48ff-9cf7-9481d9bd7842" />
+
 * Power Level: 1
 * Spawn Cap: 4
 * Spawn No.: 1
@@ -252,6 +258,13 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Name(s): Jimothy, Forklift, Transporter
 * Mod: CodeRebirth
 * Appearance: A yellow forklift with a matching colour robot with a hardhat sat in the driver seat, with rotating flashing orange hazard lights.
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/96556d32-aaa6-449e-990e-6e293da60276" />
+
+<br>
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/53bb6b79-b13a-41f5-bdc5-b12ce5593f89" />
+
 * Power Level: 1
 * Spawn Cap: 4
 * Spawn No.: 1
@@ -390,6 +403,9 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Name(s): Nancy, Nurse, Nurse Robot, Healing Robot, Medic Robot, Medic
 * Mod: CodeRebirth
 * Appearance: A white/grey robot almost shaped like a Microscope, with a green cross on the front, with small surgical utensils and appendages, that slides around with wheels presumably underneath
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/ebe10800-ab45-4815-9b56-e938e3b376c6" />
+
 * Power Level: 0.5
 * Spawn Cap: 1
 * Spawn No.: 1
@@ -468,6 +484,9 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Name(s): Scrap-E, Janitor, Scrap Robot
 * Mod: CodeRebirth
 * Appearance: A small Wall-E like robot with a pair of treads, 3 glowing yellow eyes, a hardhat and 2 small arms.
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/126318c7-15eb-4da8-9b5b-63ba8694d989" />
+
 * Power Level: 1
 * Spawn Cap: 3
 * Spawn No.: 1
@@ -493,6 +512,9 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Name(s): Peacekeeper, Minigun Robot, Army Robot, Tank Robot
 * Mod: CodeRebirth
 * Appearance: A bulky, large-ish dark-green military robot with 3 red eyes, a military cap, 2 minigun arms and tank treads, with a "peace" symbol spray painted on it in white
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/7ba10cb0-9598-403b-ac80-1864cd61de52" />
+
 * Power Level: 2
 * Spawn Cap: 1
 * Spawn No.: 1
@@ -1056,6 +1078,9 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Name(s): Jester, Jack in a Box
 * Mod: Vanilla
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/d1ea16c3-c476-4d23-93c5-2c1afa7e8d97" />
+
 * Power Level: 3
 * Spawn Cap: 1
 * Spawn No.: 1
@@ -1183,6 +1208,9 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Name(s): Puppet, Doll, Mannequin
 * Mod: CodeRebirth
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/080f2677-e99f-487d-bbd1-39ac90df407e" />
+
 * Power Level: N/A
 * Spawn Cap: N/A
 * Spawn No.: 1
@@ -1471,6 +1499,9 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Name(s): Nemo, Fish, Clownhorn Fish
 * Mod: Surfaced
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/357ad66d-9752-47b3-af5a-6b56e554efc0" />
+
 * Power Level: 1
 * Spawn Cap: 2
 * Spawn No.: 1
@@ -1814,6 +1845,13 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Name(s): ?
 * Mod: CodeRebirth
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/770d5954-2803-439b-96a0-800cdc809239" />
+
+<br>
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/0efa4677-760a-42e5-a032-1afdc9ea9c5a" />
+
 * Power Level: ?
 * Spawn Cap: 2
 * Spawn No.: 1
@@ -1936,6 +1974,9 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Name(s): Old Bird, Robot, Giant Robot
 * Mod: Vanilla
 * Appearance: 
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/45a4744f-f0d0-441f-9b0b-3d31210d9535" />
+
 * Power Level: 3
 * Spawn Cap: 20
 * Spawn No.: 1
@@ -1949,6 +1990,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Modpack Changes:
 > * Can setoff Landmines / Boombas / Big Berthas should it ever find itself in the presence of one
 > * Solar Flare weather will cause Old Birds to randomly malfunction, waking up earlier or being turned off periodically
+> * Their rockets are seemingly more deadly than usual, able to instakill enemies or players on directs hits
 * Strategy/Summary: 
 
 </details>
