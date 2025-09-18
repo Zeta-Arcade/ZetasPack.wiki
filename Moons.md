@@ -500,7 +500,7 @@ Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most
 * Difficulty: B-
 * Item Count: 22-25
 * Atmosphere: Thin Air
-* Outside Hazards: 2 AC Units, 2 SAMs, 0 Beartrap Clusters, 50% chance for 1 Crane, False Floors
+* Outside Hazards: 2 AC Units, 2 SAMs, 0 Beartrap Clusters, 0 Cranes, False Floors
 * Outside Scrap: 1 Metal Crates, 3 Wooden Crates
 * Day Cycle Speed: 1x
 * Interior Size: x1.5
