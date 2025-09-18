@@ -15,6 +15,9 @@ Here are what the stats for each monster mean:
 * Modpack Changes: A list of things that our modpack does that alter the behaviour or stats of a creature compared to its vanilla counterpart / default mod configs
 * Strategy/Summary: How you can play around / deal with the creature
 
+# Key Notes
+Other miscellaneous information relating to how enemies work.
+* Patrol AI - A type of AI where the enemy gradually explores more "AI Nodes" around the map. Usually, they will go to the nearest node on one side, then the nearest node in the opposite direction, then go back and go 1 node _further_ than they did before in the first direction, repeating this until they eventually explore the entire map.
 
 # Inside Enemies
 
@@ -567,7 +570,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 > * Increased move speed and health
 > * Reduced contact damage
 > * Is better at climbing walls and not getting stuck on Geometry
-* Strategy/Summary: Spiders can either be left alone, or fought. When in their roaming phase, they are the easiest to deal with, as they just stand still and stare at the player until approached or attacked. They can also be easily baited by hitting/touching a web during any phase. Spiders webs can be broken with melee punches or using melee weapons. To fight spiders, players should sprint backwards and swing at them with a shovel, or use something like a berserk turret or landmine to kill them. When sprinting back from a spider, be careful to not run into a web. Generally, spiders can be outrun if the player has a moderate amount of stamina. When cornered, players can safely jump over spiders. Spiders however chase players for a long time and "know" where the player they are seeking is, not relying on sight like most other enemies, making them very relentless. Leaving the facility to give them time to go back to the nest is more advised.
+* Strategy/Summary: Spiders can either be left alone, or fought. When in their roaming phase, they are the easiest to deal with, as they just stand still and stare at the player until approached or attacked. They can also be easily baited by hitting/touching a web during any phase. Spiders webs can be broken with melee punches or using melee weapons. To fight spiders, players should sprint backwards and swing at them with a shovel, or use something like a berserk turret or landmine to kill them. When sprinting back from a spider, be careful to not run into a web. Generally, spiders can be outrun if the player has a moderate amount of stamina. When cornered, players can safely jump over spiders. Spiders however chase players for a long time and "know" where the player they are seeking is, not relying on sight like most other enemies, making them very relentless. Leaving the facility to give them time to go back to the nest is more advised. Spiders can also be shut behind doors, as they take some time to open them.
 
 </details>
 
@@ -588,13 +591,13 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Group Spawn Curve: N/A
 * Health: 4
 * Body Value: 40-60
-* Damage: 
-* Behaviour: 
+* Damage: 40
+* Behaviour: Roams around the facility using standard "Patrol" AI. It has a limited cone of vision in front of it, but can see quite far away in that narrow cone. It will stomp around at a moderate pace, occasionally stopping and turning around as it continues it's search. Unlike most enemies, it will not aggro upon receiving damage, meaning it can be snuck up on and smacked from behind. Upon seeing a player, it will roar, stop all movement briefly, then begin charging, where it's speed will rapidly increase until it hits something or reaches it's target, where it will then lose momentum and repeat charging again. It can turn relatively fast when still, but struggles to turn when charging. When clos enough to a player, it will rapidly try to bite them. After not seeing a player for a while, the Thumper will roar again and return back to normal patrolling speed and behaviour.
 * Most Common Moon(s):
 * Modpack Changes:
 > * Can setoff Big Berthas and Boombas
 > * Drops a body on death
-* Strategy/Summary: 
+* Strategy/Summary: Whilst Thumpers can be avoided, the speed at which they sweep areas makes it more and more likely they will eventually end up finding the player. Thumpers can also spot players far away down corridors and roar outside of audible range, causing them to seemingly charge in out of nowhere, which will often kill players. Getting attacked by a Thumper by surprise usually results in death, as the first 2 hits are enough to put players on critical, basically guaranteeing the 3rd hit will kill them as they are unable to escape easily. Thumpers can also open doors quickly, preventing this from being an effective strategy. Thumpers are tricky to run away from, as on paper they are faster than players, but their poor turning speed combined with losing speed when they hit a surface means they can be lost by making many turns and forcing them to bump into obstacles. Thumpers, like spiders, can also be jumped over, which can work out nicely if they continue to then sprint further past the player, putting more distance between the two. Hiding in the corners of doorways is a double edged-sword, as sometimes this could mean the Thumper goes straight past, whilst other times it might immediately spot the player beside it in the corner and bite them. Overall, killing thumpers is the preferred way of dealing with them. If possible, the best method is to get behind them and keep smacking their body from behind, which prevents the Thumper from ever seeing or aggro'ing onto the player. Careful players can go behind the thumper as it rotates whilst patrolling, avoiding entering it's line of sight. Should the Thumper spot a player, running in and immediately smacking it to prevent it building up speed is a good idea, so long as you then keep backing up and smacking it, never giving the thumper too much distance to get a chance to build-up speed. Once as a high speed, Thumpers become impossible to hit head-on without also getting hit, so waiting until they bump into something is a good idea. Sending a Turret into Berserk right as a thumper is coming through is also a good way of damaging it.
 
 </details>
 
@@ -604,7 +607,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 
 * Name(s): Coil-head, Coil, Mannequin, Statue
 * Mod: Vanilla
-* Appearance: A humanoid mannequin robotic creature with no arms and a "naked", bald body, with wires and pieces of metal connecting it together
+* Appearance: A humanoid mannequin robotic creature with no arms and a "naked" body and bald head, with wires and pieces of metal connecting it together
 
 <img width="256" alt="image" src="https://github.com/user-attachments/assets/96d3b0bc-3d8c-4f50-96c0-28f9b0f1c0bb" />
 
@@ -622,17 +625,19 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Spawn No.: 1
 * Time Spawn Curve: Consistent across the day
 * Group Spawn Curve: N/A
-* Health: Invincible, but dies to 3 Knife Hits
-* Body Value: 
-* Damage: 
-* Behaviour: 
+* Health: "Invincible", but dies to 3 Knife Hits or some instakill forms of damage (E.g. Spike Traps)
+* Body Value: 50-60 (Coil-head core), 30-70 (Coil-head Head)
+* Damage: 90 (Melee), 80 (Explosion)
+* Behaviour: Roams around randomly until it finds a player, where it will then sprint towards them and try to kill them on contact with high melee damage. Upon being seen by a player, it will freeze and not move until nobody is looking at it anymore. (Note that players looking at it that cannot path to it, such as players inside of the Ship, or just a very long distance away, will _not_ always stop it from moving). After chasing (or being watched) for 35s, they will "sleep" for around 15s. They can open doors, but take some time to do so. Upon being stabbed via a knife, they spark and then explode after a small delay. Their head can be taken during this brief period as a bonus scrap.
 * Most Common Moon(s):
 * Modpack Changes:
 > * Can mimic player voices
 > * Can set off Landmines, Boombas and Big Berthas
 > * Is replaced 75% of the time by a Knight on SDM interiors when a Coil-head tries to spawn
 > * Can be killed via a Butler Knife, causing it to explode and drop a scrap
-* Strategy/Summary: 
+> * It's head can be grabbed as an additional scrap once it begins it's death animation before exploding
+> * Can be killed via instakill sources of damage, such as Spike Traps
+* Strategy/Summary: Coilheads are very oppressive due to their speed and lethality. Trapping Coilheads is a high priority, as it is relatively easy + quick to do so, and completely negates them as a threat. Coilheads can be easily baited into a room to lock with a lockpicker or behind a security door, by watching them and looking away briefly to allow them to move closer. When trapping with a Lockpicker, it is important to keep looking at the Coilhead to keep it still, or else it will run up to the door to try to open it. Since this leaves the guarding player vulnerable to other enemies such as Brackens, it is advised to have a 2nd player around to help lookout for threats, and in general Coilheads are easier to deal with by having more people. If there are enough players on a team with nothing better to do and no easy way to trap it, a player can be put on duty to watch the Coilhead to prevent it attacking people. If caught by a Coilhead alone, it may be possible to backup whilst watching them to create some distance, particularly down long hallways, and then turning to sprint and shut doors behind it, to hopefully create some distance. Worst case scenario, you can sit and watch a Coilhead for a while until it falls asleep to buy some time to escape. Coilheads can also be baited onto Teleporter Traps easily to get rid of them temporarily. Be careful to not be trapped by Coilheads in a corner, as they can't be pushed, so a player fully cornered by one is effectively dead unless they can be teleported out. Coil-heads can either be baited under Spike Traps to be killed, or stabbed in the back with a Knife from a Butler. Doing so will cause them to explode on a random delay, but daring players can go in and try to grab their head as an extra scrap before they explode.
 
 </details>
 
@@ -652,16 +657,16 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Time Spawn Curve: N/A
 * Group Spawn Curve: N/A
 * Health: Invincible
-* Body Value: 
-* Damage: 
-* Behaviour: 75% Coilhead spawn steal
+* Body Value: N/A
+* Damage: 90
+* Behaviour: Behaves identical to a Coilhead. Has a 75% chance to replace a Coilhead whenever one spawns in one of the SDM interiors. When it spawns, it may replace one of the stationary decorate statues around the interior that match it's appearance. Seems to have a chance to follow players outside briefly.
 * Most Common Moon(s):
 * Modpack Changes:
 > * Can mimic player voices
 > * Can set off Landmines, Boombas and Big Berthas
 > * Spawns in by replacing Coil-heads 75% of the time on SDM interiors
 > * Can escape outside to chase players (Unintended bug from StarlancerEnemyEscape)
-* Strategy/Summary: 
+* Strategy/Summary: The strategy is identical to that of a Coilhead, besides the fact they can't be killed with a Knife or Spike Traps. Players in the SDM interior should always be weary of the statues nearby in case any of them randomly come alive as a Knight. The fact they can chase players outside means players should always turn to face the entrance once they have left to prevent any that do from chasing them further.
 
 </details>
 
@@ -683,15 +688,15 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 (Daytime) 1x at the start of the day, increasing to 1.5x 1/4 through the day, then gradually falling off to 1x again by the end of the day
 * Group Spawn Curve: N/A
 * Health: Invincible
-* Body Value: 
-* Damage: 
-* Behaviour: 
+* Body Value: N/A
+* Damage: 90
+* Behaviour: Has 3 AI types: "Coilhead", "Reverse-Coilhead" and "Fake-Coilhead". "Coilhead" behaves identical to a Coilhead, besides the fact Rolling Giants cannot be killed via Spike Traps or Knives, and Rolling Giants gradually build up and decrease speed rather than stopping/starting instantly, though their max speed is still slow enough for a player to outrun them generally. Rolling Giants are also much more sensitive as to whether they are being looked at or not compared to other player-sight based enemies, meaning they react when they are at the edges of the screen. "Reverse-Coilheads" move when looked at or when they don't have line-of-sight of a player, and stop when they have line-of-sight of a player but no players are looking at them. "Fake-Coilheads" seemingly stop when looked at, but then may chase for a random amount of time before stopping again for a random amount of time. Rolling Giants each will pick one of the AIs randomly when they spawn in. Whilst Coilheads and Reverse-Coilheads are easy to discern by testing with the camera, Fake-Coilheads are a bit trickier and require more time of observing the Rolling Giant.
 * Most Common Moon(s):
 * Modpack Changes:
 > * Can mimic player voices
 > * Can set off Landmines, Boombas and Big Berthas
 > * Only uses the Coilhead, ReverseCoilhead and RandomlyMoveWhenLooking AI types
-* Strategy/Summary: 
+* Strategy/Summary: The first step with a Rolling Giant is to identify it's AI type. They are relatively fast when roaming around and have excellent vision in all directions, so it is best to be prepared to sprint away. If the Rolling Giant chases whilst being looked at, it is either a Reverse-Coilhead or Fake-Coilhead. If it stops, it is either a Coilhead or Fake-Coilhead. From that point, the player should assume it is a Coilhead / Reverse-Coilhead respectively, but always be on guard in case it turns out to be a Fake-Coilhead, which can be figured out by the Rolling Giant randomly breaking from its expected behaviour. Coilhead Rolling Giants are relatively easy to trap much in the same way as Coilheads, whilst Reverse-ones are much harder as looking at them even a tiny bit in a tight space can result in instant death, though it is still possible. Fake-Coilhead ones are almost impossible to trap properly, as their unpredictable movement makes them tricky to bait into an area and contain. Normal Coilhead Rolling Giants are generally the safest ones, as they are easy to prevent from attacking and are slow at moving as they don't get a chance to buildup speed. Reverse-Coilhead Rolling Giants are much deadlier as they will follow closely behind players as they always want to be in line-of-sight of players they follow, making it very easy to look at them and cause them to charge. They can also be made to charge by _other_ players looking at them, making them even deadlier in uncoordinated teams. Fake-Coilhead Rolling Giants are mostly deadly in terms of their trickery. In terms of avoiding them, it is completely random if they decide to behave and stay still when looked at or charge, making it hard to determine how dangerous they are compared to the other two.
 
 </details>
 
