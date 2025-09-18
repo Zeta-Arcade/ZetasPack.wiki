@@ -715,9 +715,9 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Spawn No.: 1
 * Time Spawn Curve: Consistent across the day
 * Group Spawn Curve: N/A
-* Health: 8
-* Body Value: 
-* Damage: 
+* Health: 8 (2 in Singleplayer)
+* Body Value: 35 (Knife)
+* Damage: 10 (Rapidly)
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
