@@ -1342,6 +1342,9 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Name(s): Manticoil, Bird
 * Mod: Vanilla
 * Appearance: 
+
+![ManticoilFlee](https://github.com/user-attachments/assets/c5c75a8d-6820-4c38-a8f9-92b1dcad6f44)
+
 * Power Level: 1
 * Spawn Cap: 16
 * Spawn No.: 1
