@@ -2027,7 +2027,10 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
-> * ?
+> * Has a 10x spawn multiplier during Dust Clouds weather
+> * Has a 2x spawn multiplier during Heatwave weather
+> * Has a 1.5x spawn multiplier during Eclipsed weather
+> * Has a 1x spawn multiplier during Clear weather, and a 0x spawn multiplier for all other weathers
 * Strategy/Summary: 
 
 </details>
