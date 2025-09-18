@@ -706,7 +706,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 
 * Name(s): Butler
 * Mod: Vanilla
-* Appearance: A large round humanoid creature, with small tuffs of hair and beady eyes, wearing a large black suit and welding a broom, brandishing a knife and grimace on it's face when angered. It plays a menacing hum noise when nearby, and changes to frantic horror music when angered.
+* Appearance: A large round humanoid creature, with small tuffs of hair and beady eyes, wearing a large black suit and welding a broom, brandishing a knife and grimace on it's face when angered. It plays a menacing hum noise when nearby, which changes to frantic horror music when angered.
 
 <img width="516" alt="image" src="https://github.com/user-attachments/assets/475be23d-a382-402f-b51b-de17b2676bf9" />
 
@@ -746,7 +746,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Group Spawn Curve: N/A
 * Health: 6
 * Body Value: 
-* Damage: 
+* Damage: 50
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
@@ -773,12 +773,13 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Time Spawn Curve: Consistent across the day
 * Group Spawn Curve: N/A
 * Health: Invincible, disappears after 1 attack
-* Body Value: 
-* Damage: 
-* Behaviour: 
+* Body Value: N/A
+* Damage: 94
+* Behaviour: Only spawns from SDM paintings and when a Maid is killed. Mostly behaves like a Knight (Coilhead), except it still slowly moves towards players whilst being watched rather than stopping completely. Upon hitting a player, it damages them once an then dissapears fully.
 * Most Common Moon(s):
 * Modpack Changes: 
-* Strategy/Summary: 
+> * Can only spawn from Gifts, SDM Paintings or when a Maid is killed
+* Strategy/Summary: Due to their high damage, they can very easily finish off an already hurt player. Like Coilheads and other similar enemies, they should be watched to keep them from reaching people, but you must be careful as they will still slowly move towards you. If it is too much hassle, you could let them hit you just to get rid of it, though it will deal heavy damage and leave you vulnerable for the rest of the moon visit. As they only spawn from player actions like stealing paintings or killing Maids, they aren't a threat you need to actively look out for.
 
 </details>
 
@@ -880,7 +881,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 
 <summary>Manor Lord</summary>
 
-* Name(s): Manor Lord
+* Name(s): Manor Lord, Puppeteer
 * Mod: CodeRebirth
 * Appearance: 
 
@@ -892,14 +893,14 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Time Spawn Curve: Starting at 0.8x at the start of the day, increasing to 1x by 1/3 of the day up to halfway through the day, then falling off to 0x by the end of the day
 * Group Spawn Curve: N/A
 * Health: 10, with an i-frame mechanic and invincibility prior to being aggro'd
-* Body Value: 
-* Damage: 
+* Body Value: 70-80 "Enemy remains" dropped when in last phase, another 70-80 when killed fully, Any spawned puppets turn into a Scrap, Needle is 32-64
+* Damage: 25 (When hitting a Puppet)
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
 > * Can mimic player voices
-> * It's power level is increased
-> * It's spawn cap is reduced
+> * It's power level is increased (Specifics?)
+> * It's spawn cap is reduced (Specifics?)
 * Strategy/Summary: 
 
 </details>
@@ -952,7 +953,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Spawn No.: 1
 * Time Spawn Curve: ?
 * Group Spawn Curve: N/A
-* Health: ?
+* Health: 8
 * Body Value: 
 * Damage: 
 * Behaviour: 
@@ -1201,7 +1202,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Time Spawn Curve: 0x at the start of the day, gradually increasing up to 0.3x by 3/4 of the day, shooting up to 1x by the end of the day
 * Group Spawn Curve: N/A
 * Health: 3 + a shield with 1 hit that regenerates every 25s
-* Body Value: 
+* Body Value: 50 value Shotgun, no extra shells
 * Damage: 
 * Behaviour: 
 * Most Common Moon(s):
@@ -1228,8 +1229,8 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Time Spawn Curve: N/A
 * Group Spawn Curve: N/A
 * Health: N/A
-* Body Value: 
-* Damage: 
+* Body Value: 32-64 Puppet Scrap spawned when Manor Lord is killed
+* Damage: 25 to it's attached player upon touching any enemy (even harmless ones), instakill if it receives instakill damage (Such as a Landmine explosion)
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes: N/A
