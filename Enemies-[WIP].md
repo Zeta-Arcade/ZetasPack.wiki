@@ -58,7 +58,7 @@ Enemies that generally don't pose a big threat and can often be ignored. Do not 
 
 <summary>Hoarding Bug</summary>
 
-* Name(s): Hoarding Bug, Loot Bug
+* Name(s): Hoarding Bug, Loot Bug, Lootbug
 * Mod: Vanilla
 * Appearance: A small green bug, with 4 legs, little pincer hands and red eyes. It walks around whilst passive, and flies when aggro'd.
 
@@ -73,7 +73,7 @@ Enemies that generally don't pose a big threat and can often be ignored. Do not 
 * Health: 3
 * Body Value: 15-30
 * Damage: 30
-* Behaviour: Patrols around the interior, gradually exploring further, and taking any scraps it finds back to it's nest. When it sees or hears a player near its nest, it will run back to it and guard it. It becomes hostile upon being attacked, upon a player picking up a scrap it deems as "their" own, or when a player hangs around them or their nest too long. It can become passive again when given a scrap. When holding scraps or items, it may attempt to use them at random. It may enter/leave the facility at random. When aggro'd, they fly at the player and orbit around them, swopping in to attack.
+* Behaviour: Patrols around the interior, gradually exploring further, and taking any scraps it finds back to it's nest. When it sees or hears a player near its nest, it will run back to it and guard it. It becomes hostile upon being attacked, upon a player picking up a scrap it deems as "their" own, or when a player hangs around them or their nest too long. It can become passive again when given a scrap. When holding scraps or items, it may attempt to use them at random (Dice are blacklisted except for in the Challenge packs). It may enter/leave the facility at random. When aggro'd, they fly at the player and orbit around them, swopping in to attack.
 * Most Common Moon(s): Assurance (15% inside), Atlantica (12% inside, 32% outside), Derelict (12% inside, 14% daytime), Solace/Adamance/Valunarion (11% inside)
 * Modpack Changes:
 > * Drops a body on death
@@ -279,6 +279,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 > * Spawns in pairs on some moons
 > * Can spawn outside on some moons
 > * Power Level is reduced
+> * Will not spawn during a Solar Flare
 * Strategy/Summary: Jimothy is an agent of chaos, not one that players can really take advantage of or get rid of. Rather, you must play around whatever Jimothy decides to do. By Jimothy being present, the main things to note is that no trap is "set" in its spot, it can move randomly at anytime, which can be beneficial or detrimental depending on where placed. However, many combinations can be extremely deadly, such as Beartraps indoors in tight corridors, or turrets placed outside in wide areas. Jimothy also has a habit of placing large traps like SAMs directly in front of corridors or doorways, completely blocking them off. The only strategy you can alter around Jimothy is to prioritise looting crates/safes as soon as possible, as the likelyhood of him taking it indoors and making it harder to locate and retrieve is high.
 
 </details>
@@ -383,7 +384,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Power Level: 0
 * Spawn Cap: 1
 * Spawn No.: 1
-* Time Spawn Curve: 0.3x at the start of the day, up to 1x by the end of the day
+* Time Spawn Curve: 0.5x at the start of the day, up to 1x by the end of the day
 * Group Spawn Curve: 1x when none are alive, gradually decreasing by 10% for each one alive, down to 0x when 10 are alive
 * Health: Invincible, though can be collected with a Jar
 * Body Value: 100 (if placed into a Jar)
@@ -408,8 +409,8 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 
 * Power Level: 0.5
 * Spawn Cap: 1
-* Spawn No.: 1
-* Time Spawn Curve: 0.3x at the start of the day, up to 1x by the end of the day
+* Spawn No.: 2
+* Time Spawn Curve: 0.5x at the start of the day, up to 1x by the end of the day
 * Group Spawn Curve: N/A
 * Health: Invincible
 * Body Value: N/A
@@ -417,7 +418,10 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Behaviour: It roams around randomly, largely ignoring players. However, once a player is below max health nearby, it will begin chasing them. Upon reaching them, if the player stays still, it will quickly heal them. If the player attempts to move whilst being healed, it will damage them more.
 * Most Common Moon(s): 
 * Modpack Changes: 
-> Lowered power level from 1 --> 0.5
+> * Spawns more commonly than usual early in the day
+> * Lowered power level from 1 --> 0.5
+> * Will not spawn during a Solar Flare
+> * Now spawns in pairs
 * Strategy/Summary: Nancy is fairly simple, in that it can be ignored when on full health, and is generally safe to use when damaged with no threats nearby, but is dangerous to use when being actively chased. In such situations, it is best to try to run away from said threat and Nancy at the same time. Nancy can also hurt players it attempts to heal if they move due to other factors, such as other entities pushing them, or even multiple Nancies pushing each other, so care must be taken in these situations.
 
 </details>
@@ -499,6 +503,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Most Common Moon(s): Oxyde
 * Modpack Changes:
 > * Restricted to only spawning outside on Oxyde
+> * Will not spawn during a Solar Flare
 * Strategy/Summary: There isn't much strategy for the creature outside of killing it immediately. If left alone, it will eventually locate and keep all scraps it finds hostage. If you are unlucky enough to not have weapon, nothing can be done to retrieve the items or prevent it from stealing more besides looting faster than it.
 
 </details>
@@ -527,6 +532,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Most Common Moon(s):
 * Modpack Changes:
 > * Reduced Peacekeeper HP from 50 --> 25
+> * Will not spawn during a Solar Flare
 * Strategy/Summary: Peacekeepers are a powerful yet passive enemy. So long as you avoid hitting them or doing combat under their eye, they will be no problem to you, hence why they are "low-threat". However, should you choose to fight one to try to obtain its minigun, you are met with a decent challenge. The melee attacks of a Peacekeeper is fast, deals high damage and lots of knockback, often able to instakill players based on what they are launched into / off of. The minigun attack is also very deadly. The main way to fight one would be to spin around them, smacking them and darting away in a gradual hit & run process to avoid their melee, and strafe around their miniguns. A quicker way to deal with one would be the use of a well placed rocket launcher or landmine, but this is more situational. The bullet spray from the Peacekeeper also deals a high amount of damage to enemies, meaning enemies can be baited into its fire for an easy kill.
 
 </details>
@@ -1280,7 +1286,8 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
-> * ?
+> * Has a 2x spawn multiplier during Snowfall, Blizzard, Eclipsed, Blackout and Solar Flare
+> * Has a 3x spawn multiplier during Foggy
 * Strategy/Summary: 
 
 </details>
@@ -1579,6 +1586,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 > * Can setoff Landmines / Boombas / Big Berthas should it ever find itself in the presence of one
 > * Is targeted and killed by Turrets
 > * Spawn cap increased from 1 to 2
+> * Will not spawn during Tornado or Meteor Shower
 * Strategy/Summary: 
 
 </details>
@@ -1604,7 +1612,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
-> * ?
+> * Will not spawn during a Solar Flare
 * Strategy/Summary: 
 
 </details>
@@ -1656,7 +1664,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Behaviour: 
 * Most Common Moon(s):
 * Modpack Changes:
-> * ?
+> * Has a 2x spawn multiplier during Heatwave
 * Strategy/Summary: 
 
 </details>
