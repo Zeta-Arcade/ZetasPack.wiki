@@ -549,9 +549,9 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Time Spawn Curve: Consistent across the day
 * Group Spawn Curve: N/A
 * Health: 6
-* Body Value: 
+* Body Value: 40-60
 * Damage: 30
-* Behaviour: 
+* Behaviour: They have 3 phases, that being roaming, nesting, and waiting. When they spawn, they being roaming, looking for somewhere to nest and placing webs around randomly. If they encounter a player, they will freeze and stare at them. If the player approaches further, they will instead chase the player. If they locate a nesting area without being aggro'd, they will then setup webs around that area, then climb onto the ceiling and wait. If a player then comes near or touches a web anywhere on the map, they will aggro and run towards the player. Spiders are known to chase players for a while. Breaking a web will also aggro them.
 * Most Common Moon(s):
 * Modpack Changes:
 > * Can mimic player voices
@@ -561,7 +561,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 > * Increased move speed and health
 > * Reduced contact damage
 > * Is better at climbing walls and not getting stuck on Geometry
-* Strategy/Summary: 
+* Strategy/Summary: Spiders can either be left alone, or fought. When in their roaming phase, they are the easiest to deal with, as they just stand still and stare at the player until approached or attacked. They can also be easily baited by hitting/touching a web during any phase. Spiders webs can be broken with melee punches or using melee weapons. To fight spiders, players should sprint backwards and swing at them with a shovel, or use something like a berserk turret or landmine to kill them. When sprinting back from a spider, be careful to not run into a web. Generally, spiders can be outrun if the player has a moderate amount of stamina. When cornered, players can safely jump over spiders. Spiders however chase players for a long time and "know" where the player they are seeking is, not relying on sight like most other enemies, making them very relentless. Leaving the facility to give them time to go back to the nest is more advised.
 
 </details>
 
@@ -581,7 +581,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Time Spawn Curve: Consistent across the day
 * Group Spawn Curve: N/A
 * Health: 4
-* Body Value: 
+* Body Value: 40-60
 * Damage: 
 * Behaviour: 
 * Most Common Moon(s):
