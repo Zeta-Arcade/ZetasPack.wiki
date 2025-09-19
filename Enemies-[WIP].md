@@ -715,15 +715,15 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Spawn No.: 1
 * Time Spawn Curve: Consistent across the day
 * Group Spawn Curve: N/A
-* Health: 8 (2 in Singleplayer)
+* Health: 8 (2 in Singleplayer), dies instantly to Shotguns or Knives
 * Body Value: 35 (Knife)
 * Damage: 10 (Rapidly)
-* Behaviour: 
+* Behaviour: Roams around the interior, looking for players and sweeping it's broom. Upon finding one or more, it will then follow the nearest player loosely nearby, stalking them whilst sweeping. Brushing up against the Butler may result in it sneakily stabbing the player, whilst remaining passive. If the player it is stalking is alone for 12s, it will enter it's aggro state, where it will chase the player and attempt to rapidly stab them. If the player is able to escape for a while and then group up with other players again, the Butler will return to stalking. Upon killing a player whilst alone, the Butler will attempt to clean up the blood and cover up the scene. If the Butler is ever attacked by a player, or if the Butler is caught being aggressive by other players, it will remain aggro'd and just try to kill all nearby players. On death, it swells up and pops, pushing all nearby players back and spawning Butler Bees in it's place, whilst also dropping it's knife.
 * Most Common Moon(s):
 * Modpack Changes:
 > * Can mimic player voices
 > * Bees spawned by the Butler can be trapped behind doors, making it less annoying
-> * Butler knives can be used to kill Coil-heads or disable turrets, adding value to killing Butlers
+> * Butler knives can be used to kill Coil-heads or disable turrets, adding merit to killing Butlers
 > * Silly sound effect replacements (Clientside)
 * Strategy/Summary: 
 
