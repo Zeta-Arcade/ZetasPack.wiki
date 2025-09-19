@@ -725,7 +725,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 > * Bees spawned by the Butler can be trapped behind doors, making it less annoying
 > * Butler knives can be used to kill Coil-heads or disable turrets, adding merit to killing Butlers
 > * Silly sound effect replacements (Clientside)
-* Strategy/Summary: 
+* Strategy/Summary: If playing in a large enough group where you don't need to split up often, such as early-game, the Butler can often be safely ignored and played around by just not being alone near it for too long. However, as players often get killed or split up to loot interiors more efficiently, particularly later-game, the Butler becomes more of a problem, so it's often a good idea to just kill it to prevent issues. The Butler can be killed fairly easily with a shovel solo, by just backing up, sprinting and jumping around it in circles whilst smacking it, doing your best to not let him stab you. It is also wise to choose a more open room to fight the Butler in, so there is plenty of space to strafe around it, as well as choosing a room where the Butler Bees it will spawn on death are easy to trap in. Care must be taken when it pops so it doesn't launch players into more harm or to take fall damage. The bees spawned once it is killed then need to be avoided or shut behind a door to keep them sealed away. Butlers can also be instakilled via Knives or Shotgun blasts, which makes killing multiple Butlers easier. If a Butler is ever encountered when solo, a split second decision must be made as to whether kill it or run away before it aggros.
 
 </details>
 
@@ -735,7 +735,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 
 * Name(s): Maid, Sakuya, Butler
 * Mod: Vanilla
-* Appearance: 
+* Appearance: A quiet, faceless "doll" dressed up like a maid, seen cleaning surfaces with a cloth, with an appearance matching that of Sakuya Izayoi from the Touhou series, wearing a blue and white dress.
 
 <img width="516" alt="image" src="https://github.com/user-attachments/assets/b7671b90-ca1e-4d53-a56d-374e42c59039" />
 
@@ -747,13 +747,13 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Health: 6
 * Body Value: 
 * Damage: 50
-* Behaviour: 
+* Behaviour: Identical to a Butler, except she can also chase players outside sometimes, and instead spawns a Ghost Knight on death rather than Butler Bees.
 * Most Common Moon(s):
 * Modpack Changes:
 > * Can mimic player voices
 > * Knives can be used to kill Coil-heads or disable turrets, adding value to killing Maids
 > * Can escape outside to chase players (Unintended bug from StarlancerEnemyEscape)
-* Strategy/Summary: 
+* Strategy/Summary: The strategy for dealing with them is largely the same as the Butler, with the main difference being the Maid deals signifiacntly more damage, meaning players fighting it need to be confident at fighting Butlers and know how to strafe around it properly. On death, the Ghost Knight that is spawned deals much higher damage than the Butler Bees (almost insta-killing players on full), but then disappears for good, making it potentially less oppressive than Bees, meaning it might be worth sacrificing a player down to critical to then have no further issues. Because of this, less care needs to be taken as to _where_ the Maid is killed, as the resulting Ghost Knight doesn't need to be sealed away somewhere. Due to the Maid + Ghost Knight's lethality, fighting one when playing completely solo is ill-advised.
 
 </details>
 
@@ -796,21 +796,21 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Time Spawn Curve: Consistent across the day
 * Group Spawn Curve: Starting at 1x at 0 alive, gradually increasing up to 2.8x up to 7 being alive, then dropping to 1x between 7-10 being alive.
 * Health: 4
-* Body Value: 
+* Body Value: 80% Chance to spawn with an item, of which it is a 50-50 between it being a Store Item or Random Scrap from that moon. 25% chance to drop said item on death.
 * Damage: Instakill once grab attack is complete
-* Behaviour: 
+* Behaviour: Masked roam around randomly, sometimes going in/out of entrances or even going back to the ship, until they stumble across a player. Upon doing so, they usually stop and stare at them for a few seconds, before approaching them, randomly alternating between running towards them and just walking. Upon touching a player, they enter a grab animation where they roar and puke blood onto them. If the animation finishes without being interrupted by them taking damage, the grabbed player is killed and turned into a Masked. Masked that manage to sneak back to the ship can sometimes be seen hiding behind furniture. They mimic the appearance of a random player in the lobby, including their models / cosmetics. If they attempt to mimic player voices, they will only mimic the voice of the player they are visually mimicking.
 * Most Common Moon(s):
 * Modpack Changes:
 > * Copies player skins, including Model Replacements
 > * Can mimic player voices, will do so much more than other similar enemies, and will only mimic the voice of the player's skin it is using
-> * Can spawn holding items, which have a 20% chance to be dropped
+> * 80% Chance to spawn holding items, which have a 25% chance to be dropped
 > * No longer has the arms-out zombie animation
 > * Can spawn on all moons
 > * Can showup on the monitor as holding an item, and no longer spin on the monitor
 > * Paths better, particularly when hiding in the ship, or when using exits
 > * Can set off Landmines / Boombas / Big Berthas
 > * Is targeted and killed by Turrets
-* Strategy/Summary: 
+* Strategy/Summary: Mimics should always be killed as soon as possible, as they can spot players from far away and track them over incredibly long distances. Even if they never spot a player, they have a habit of finding their way to exits and back to the Ship. Mimics can be killed fairly easily with a shovel by smacking them and sprinting back to prevent the mimic from running up and grabbing them. Mimics can be broken out of the kill animation on another player by being struck with a shovel or even fists, making the enemy very trivial to deal with so long as 2 people are present and 1 has a lethal melee weapon, as the mimic will be unable to secure the kill. If nobody has a melee weapon, mimics can still be stunned with fists to prevent them grabbing a player, though they will still give chase. Turrets and Landmines will also kill mimics. However, if the mimics begin amassing in numbers and killing players, stunning them to prevent them grabbing players becomes much more difficult, and instead the best option would be to just run away.
 
 </details>
 
@@ -834,7 +834,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Time Spawn Curve: Consistent across the day?
 * Group Spawn Curve: N/A
 * Health: Invincible
-* Body Value: 
+* Body Value: N/A
 * Damage: Instakill
 * Behaviour: 
 * Most Common Moon(s):
