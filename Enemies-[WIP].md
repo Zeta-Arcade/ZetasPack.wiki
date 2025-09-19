@@ -646,7 +646,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 <summary>Knight</summary>
 
 * Name(s): Knight, Statue, Coil-head
-* Mod: Vanilla
+* Mod: ScarletDevilMansion
 * Appearance: A small, stubby classic grey knight statue wiedling a pike, that "hops" around quickly as it moves instead of moving it's limbs
 
 <img width="516" alt="image" src="https://github.com/user-attachments/assets/ba6b3976-81de-416f-abd3-8bc9ffeb068f" />
@@ -734,7 +734,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 <summary>Maid</summary>
 
 * Name(s): Maid, Sakuya, Butler
-* Mod: Vanilla
+* Mod: ScarletDevilMansion
 * Appearance: A quiet, faceless "doll" dressed up like a maid, seen cleaning surfaces with a cloth, with an appearance matching that of Sakuya Izayoi from the Touhou series, wearing a blue and white dress.
 
 <img width="516" alt="image" src="https://github.com/user-attachments/assets/b7671b90-ca1e-4d53-a56d-374e42c59039" />
