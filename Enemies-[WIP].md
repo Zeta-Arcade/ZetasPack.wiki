@@ -789,7 +789,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 
 * Name(s): Masked, Mimic, Zombie, Fake Player
 * Mod: Vanilla
-* Appearance: 
+* Appearance: Identical to that of a player, including whatever cosmetics they may have. Has a chance to be holding an item.
 * Power Level: 1
 * Spawn Cap: 10
 * Spawn No.: 1
