@@ -8,7 +8,8 @@ Here are what the stats for each monster mean:
 * Time Spawn Curve: How the spawn rate of the creature is affected by the time of day. If unspecified, then the enemy spawns in the Indoor pool. If it says "Daytime" or "Outside", that is the morning and night-time spawns respectively.
 * Group Spawn Curve: How the spawn rate of the creature is affected by how many of it's fellow same-monsters are alive currently. If its N/A, then how many are currently alive doesn't affect it.
 * Health: How much damage is needed to kill it, in terms of Shovel hits
-* Body Value: How much it's body sells for, if it drops one. Invincible enemies can still drop a body if killed via Seamine Gal, but not from being eaten by Earth Leviathans.
+* Body Value: How much it's body sells for (if it drops one), or any items it drops
+* Coin Drop Chance: Chance they drop a CodeRebirth coin on death
 * Damage: How much damage it deals to players, in terms of player HP
 * Behaviour: The general AI of the creature. For a more comprehensive breakdown of the AI, usually the vanilla wiki pages / mod pages cover it better.
 * Most Common Moon(s): The most common moons they spawn on. Note the percentages are approximations and based on the v1.3.8 of the main pack, and can change a lot between releases, but should roughly stay about the same.
@@ -365,12 +366,12 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Health: Invincible, though they die if 2 crash into each other
 * Body Value: N/A
 * Damage: Instakill
-* Behaviour: It remains completely still at the Vent it spawns at until triggered. It is triggered by lights, such as from a flashlight, being scanned, or the Apparatus being held. It will then open, turn to the source, and charge at it, instaklling any player or killable enemy caught in the way. Upon reaching the source, it has a 33% chance to lunge at the nearest player again, which can repeat infinitely. When it kills players or enemies, no body is left behind to collect. If 2 Lockers collide, they kill each other.
+* Behaviour: It remains completely still at the Vent it spawns at until triggered. It is triggered by lights, such as from a flashlight, being scanned, or the Apparatus being held. It will then open, turn to the source, and charge at it, instaklling any player or killable enemy caught in the way. Upon reaching the source, it has a 33% chance to lunge at the nearest player again, which can repeat infinitely. When it kills players or enemies, no body is left behind to collect. If 2 Lockers collide, they kill each other. Lockers also destroy doors when they charge into them, even locked ones.
 * Most Common Moon(s): Experimentation (10% inside), Triskelion/Aquatis (6% inside)
 * Modpack Changes: 
 > * Can mimic player voices
 > * Can setoff Mines and Big Berthas
-* Strategy/Summary: Lockers are especially deadly when they surprise players, as players only have a small window to react to what's happening and dodge out of the way. They are naturally deadlier in dark spaces where you ideally would want to be using a flashlight, and in tight spaces where it would be harder to avoid them. Equally, lockers are also one of the easiest enemies to "trap", as they don't move on their own, so you can just scan them repeatedly to get them to move to a secluded area and forget about them. This is an especially good idea if you plan to take the Apparatus, as the light from it will cause nearby lockers to constantly lunge at the player holding it, making it very hard to escape with it.
+* Strategy/Summary: Lockers are especially deadly when they surprise players, as players only have a small window to react to what's happening and dodge out of the way. They are naturally deadlier in dark spaces where you ideally would want to be using a flashlight, and in tight spaces where it would be harder to avoid them. Equally, lockers are also one of the easiest enemies to "trap", as they don't move on their own, so you can just scan them repeatedly to get them to move to a secluded area and forget about them. This is an especially good idea if you plan to take the Apparatus, as the light from it will cause nearby lockers to constantly lunge at the player holding it, making it very hard to escape with it. On the other hand, Lockers can be used tactically to destroy doors (both normal and locked) or to kill enemies.
 
 </details>
 
@@ -478,7 +479,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Modpack Changes:
 > * Reduced Bagpipe value down to 200-350 from 225-380
 > * Massively reduced Bagpipe volume
-* Strategy/Summary: Due to the high value of the Bagpipes, killing it as quick as possible is important to ensure they can be collected before it escapes. However, since it will enrage all nearby Enforcer Ghosts once triggered (Who are armed with shotguns, turn fast and shoot with almost no delay, using with at least 2 spawning) this can be extremely tricky. Your best bet is to continue chasing and smacking the ghost, hoping it leads you into immediate cover away from the Enforcer ghosts, who are luckily very slow. This makes dealing with the enemy much easier in tight spaces with lots of cover, as opposed to open areas. Alternatively, if you can obtain a shotgun prior (possibly from killing an isolated Enforcer ghost quickly), you could blast the Bagpipe ghost to kill it instantly. Other methods such as Rocket Launcher or Landmine could work too.
+* Strategy/Summary: Due to the high value of the Bagpipes, killing it as quick as possible is important to ensure they can be collected before it escapes. However, since it will enrage all nearby Enforcer Ghosts once triggered (Who are armed with shotguns, turn fast and shoot with almost no delay, using with at least 2 spawning) this can be extremely tricky. Your best bet is to continue chasing and smacking the ghost, hoping it leads you into immediate cover away from the Enforcer ghosts, who are luckily very slow. This makes dealing with the enemy much easier in tight spaces with lots of cover, as opposed to open areas. Alternatively, if you can obtain a shotgun prior (possibly from killing an isolated Enforcer ghost quickly), you could blast the Bagpipe ghost to kill it instantly. Other methods such as Rocket Launcher or Landmine could work too. Bagpipe Ghosts can be detected before even going indoors via scanning on the terminal and seeing that a "Bagpipe" is listed as a scrap indoors.
 
 </details>
 
@@ -725,7 +726,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 > * Bees spawned by the Butler can be trapped behind doors, making it less annoying
 > * Butler knives can be used to kill Coil-heads or disable turrets, adding merit to killing Butlers
 > * Silly sound effect replacements (Clientside)
-* Strategy/Summary: If playing in a large enough group where you don't need to split up often, such as early-game, the Butler can often be safely ignored and played around by just not being alone near it for too long. However, as players often get killed or split up to loot interiors more efficiently, particularly later-game, the Butler becomes more of a problem, so it's often a good idea to just kill it to prevent issues. The Butler can be killed fairly easily with a shovel solo, by just backing up, sprinting and jumping around it in circles whilst smacking it, doing your best to not let him stab you. It is also wise to choose a more open room to fight the Butler in, so there is plenty of space to strafe around it, as well as choosing a room where the Butler Bees it will spawn on death are easy to trap in. Care must be taken when it pops so it doesn't launch players into more harm or to take fall damage. The bees spawned once it is killed then need to be avoided or shut behind a door to keep them sealed away. Butlers can also be instakilled via Knives or Shotgun blasts, which makes killing multiple Butlers easier. If a Butler is ever encountered when solo, a split second decision must be made as to whether kill it or run away before it aggros.
+* Strategy/Summary: If playing in a large enough group where you don't need to split up often, such as early-game, the Butler can often be safely ignored and played around by just not being alone near it for too long. However, as players often get killed or split up to loot interiors more efficiently, particularly later-game, the Butler becomes more of a problem, so it's often a good idea to just kill it to prevent issues. The Butler can be killed fairly easily with a shovel solo, by just backing up, sprinting and jumping around it in circles whilst smacking it, doing your best to not let him stab you. It is also wise to choose a more open room to fight the Butler in, so there is plenty of space to strafe around it, as well as choosing a room where the Butler Bees it will spawn on death are easy to trap in. Care must be taken when it pops so it doesn't launch players into more harm or to take fall damage. The bees spawned once it is killed then need to be avoided or shut behind a door to keep them sealed away. Butlers can also be instakilled via Knives or Shotgun blasts, which makes killing multiple Butlers easier. If a Butler is ever encountered when solo, a split second decision must be made as to whether kill it or run away before it aggros. Butlers can be detected before even going indoors via scanning on the terminal and seeing that a "Knife" is listed as a scrap indoors.
 
 </details>
 
@@ -820,7 +821,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 
 * Name(s): Shy Guy, SCP 096, 096
 * Mod: Scopophobia
-* Appearance: 
+* Appearance: A tall, slender white humanoid with white eyes and long claws, hunched over and cries constantly, eventually sitting down and curling into a fetal position whilst still crying. After killing a player, they get blood around their mouth and claws.
 
 <img width="516" alt="image" src="https://github.com/user-attachments/assets/374303d6-ac2f-4f96-8c11-3e4ccdbe41aa" />
 
@@ -828,7 +829,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 
 <img width="516" alt="image" src="https://github.com/user-attachments/assets/4bc2b316-134f-4cdc-86c8-99a8f0c54bba" />
 
-* Power Level: 1? 3?
+* Power Level: 1
 * Spawn Cap: 1
 * Spawn No.: 1
 * Time Spawn Curve: Consistent across the day?
@@ -836,7 +837,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Health: Invincible
 * Body Value: N/A
 * Damage: Instakill
-* Behaviour: 
+* Behaviour: He briefly roams around upon spawning, slowly walking around, until he sits down, cries and remains there until disturbed. Upon being looked at by a player for around 0.25s, he will aggro and begin screaming for 15s. He stores a list of every player who has looked at him. After this, he will sprint towards the nearest player on the list and attack them, instakilling them if he reaches them. Upon doing so, he "forgets" everyone else who looked at him, and will sit down and resume crying again. Shy Guy is capable of using Entrances, and can even pathfind all the way back to the ship. If a player he wants is inside the ship, he can pry open the ship doors. Directly touching Shy Guy when he is not aggro'd seems to be safe, but making contact when he is charging at a victim will result in the colliding player being killed. Shy Guy can only calm down from killing a player. If he cannot pathfind to a victim, he will stand still and continue screaming until he can find a path. Shy Guy can spawn and instantly aggro onto a player that has picked up his Painting. Shy Guy can also be aggro'd during his spawn-in animation from a vent if a player is looking at the vent when he emerges.
 * Most Common Moon(s):
 * Modpack Changes:
 > * Can mimic player voices
@@ -845,7 +846,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 > * It's spawn curve patched so it can spawn more easily
 > * It's power level reduced so it can spawn more easily and because it is not a very oppressive enemy
 > * Has the grace period for looking at it reduced from half a second to a third of a second
-* Strategy/Summary: 
+* Strategy/Summary: Shy Guy, under normal circumstances, is easy to play around. So long as you listen out for his crying, you can know he is nearby and then be careful where you look. Shy Guy does not aggro if he is at the edges of the camera, nor if the player very quickly flicks the camera over him, meaning there is some leadway to allow you to see exactly where he is without aggro'ing him. Shy Guy is difficult to trap unless he happens to spawn in an area that is suitable, as he doesn't move much and can only easily be moved by aggro'ing him, which is extremely risky. Should a player aggro shy guy, they only have a few options. If they can get back to the ship safely and leave quickly, they can escape. If they have a jetpack or have some insane level geometry to play around (Like funky fire exit positions and an interior where you can cover lots of ground quickly, such as an Elevator interior) they could potentially loop around him for a while and avoid getting caught. Emergency Dice can help with this, as they allow the player to teleport back to the Ship to then leave quickly or dodge an attack. If these are not an option, the best bet with Shy Guy is to lead him into the most secluded space possible and sacrifice yourself, letting him kill you so then he hopefully won't be seen by any other players. Shy Guy is at his most deadly when there is poor communication, causing players to investigate places where players have died, only to aggro him themselves and then get killed. Shy Guy is also particularly deadly any time there is weird quirks with the interior, such as interior Fog, spawning directly on top of someone at a vent or because of a Teleporter trap, or being a long distance away in an interior, causing players to aggro him without even realising.
 
 </details>
 
@@ -853,9 +854,9 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 
 <summary>Harp Ghost</summary>
 
-* Name(s): Harp Ghost, Harp, Ghost
+* Name(s): Harp Ghost, Harp, Ghost, Harpist
 * Mod: Haunted Harpist
-* Appearance: 
+* Appearance: A cartoony white Ghost carrying a golden Harp
 
 <img width="516" alt="image" src="https://github.com/user-attachments/assets/33cddeb8-175b-4c1d-92c4-dc20072ff5e1" />
 
@@ -865,15 +866,15 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Time Spawn Curve: Starting at 1x at the start of the day, gradually decreasing down to 0.7x by 2/5 of the day, then dipping to 0.3x by 2/3 of the day, then decreasing to 0x by the end of the day.
 * Group Spawn Curve: 1x between 0-1 being alive, then gradually decreasing down to 0.7x as up to 3 are alive, then down to 0.5x
 * Health: 4
-* Body Value: 
+* Body Value: 70-150 (Harp)
 * Damage: 45
-* Behaviour: 
+* Behaviour: Very slowly roams around randomly, playing it's Harp. Upon taking damage or being disturbed by noise repeatedly (such as players talking, footsteps, explosions), it drops the Harp, it's eyes turn red, and it runs around attacking any players on sight, never calming down again until killed.
 * Most Common Moon(s):
 * Modpack Changes:
 > * It's rage mode speed is slightly reduced
 > * The Harp volume is reduced slightly
 > * The Harp value is massively reduced down to 70-150 from 150-300
-* Strategy/Summary: 
+* Strategy/Summary: Harp Ghosts are usually worth killing due to the high value of their Harp, and since once they aggro they can be very oppressive. As soon as one is heard, players should locate and kill it immediately to secure the Harp before having to worry about other threats in the interior. If a Harp Ghost becomes aggro'd, finding it and killing it is a priority, as it is hard to escape from and deals lots of damage. If a Harp Ghost becomes aggro'd and players have no means to kill it, all they can do is try to steal the dropped Harp and make away with it as soon as possible. Harp Ghosts can occasionally get aggro'd by other enemies or sound sources, which is another reason locating and killing them quickly is advised. Harp Ghosts can be killed fairly easily with a shovel, by just smacking them and sprinting back, occasionally slowing down to let it get close enough to hit it again. Harp Ghosts can also be "instantly" killed by multiple players striking it with a shovel at once, which can be easy to setup due the Harpist not being aggro'd until too much noise is made or the first hit lands, so one quiet coordinated attack can take it out easily. Harp Ghosts can be detected before even going indoors via scanning on the terminal and seeing that a "Harp" is listed as a scrap indoors.
 
 </details>
 
@@ -883,7 +884,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 
 * Name(s): Manor Lord, Puppeteer
 * Mod: CodeRebirth
-* Appearance: 
+* Appearance: A tall, slender wooden mannequin figure with multiple arms, dressed in a purple-ish robe and tall fancy hat with it's arms bundled inside, and a puppet on strings being held above it.
 
 <img width="516" alt="image" src="https://github.com/user-attachments/assets/4111c6a6-9033-4ef5-8e46-ea16c47c9648" />
 
@@ -895,13 +896,13 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Health: 10, with an i-frame mechanic and invincibility prior to being aggro'd
 * Body Value: 70-80 "Enemy remains" dropped when in last phase, another 70-80 when killed fully, Any spawned puppets turn into a Scrap, Needle is 32-64
 * Damage: 25 (When hitting a Puppet)
-* Behaviour: 
+* Behaviour: Roams around randomly until it sees a player without a puppet attached to it. Upon seeing a player missing a puppet, it will chase them continously until the player manages to escape outside. If they manage to get the player, they will grab them and hold them in place briefly, and then make a puppet for them before shrinking and teleporting to another random part of the interior. This behaviour repeats until it manages to find every player and make a puppet out of them, at which point it will then be completely passive if not attacked by players. Being attacked by a player without a puppet does not do anything to the player or Manor Lord, but attacking it once you have a puppet will cause it to become aggressive. When aggressive, the Manor Lord will ignore the player it is trying to kill, and instead go after their respective puppet, swiping at it with a needle to try to damage the associated player. When damaged down to 1 HP, the Manor Lord will become invincible, start a summoning animation, and spawn 2 random enemies, usually consisting of Masked, Nutcrackers or even a Jester. Upon killing all the enemies it spawns (if they are killable that is, non-killable enemies don't need to be killed) it will become damageable again, where the final hit will kill it and neutralise all puppets it has spawned into scraps. The Manor Lord reflects non-melee damage back onto the offender, making Shotguns and other ranged weapons ineffective.
 * Most Common Moon(s):
 * Modpack Changes:
 > * Can mimic player voices
 > * It's power level is increased (Specifics?)
 > * It's spawn cap is reduced (Specifics?)
-* Strategy/Summary: 
+* Strategy/Summary: The Manor Lord can be considered in 2 ways: Either as a nuisance/"support" enemy that doesn't directly kill players but makes their life harder, or as a profitable Boss Fight. As a nuisance, it is best to fear and immediately run away from a Manor Lord on sight to avoid getting grabbed, as having a puppet is a huge nuisance as it gives the player an additional hitbox to worry about, even outside as the puppet follows players back to the ship. Trapping a Manor Lord would be the best move, but doing so is extremely tricky and would likely require a coordinated effort between players using a Lockpicker and bringing it into an enclosed space. If it ever manages to grab a player, it will teleport out and escape, which is what makes it so tricky, likely requiring the use of the Teleporter to get them out. When it comes to fighting a Manor Lord, the best method is to alternate between smacking it, then quickly turning around to push your puppet away, then striking again, and repeating until it is low. This can be very tricky, especially if other enemies or hazards show up, or if the interior doesn't give much space to play around. When low, the 2 enemies the Manor Lord are an additional problem. Masked can be tricky but are usually trivial with at least 2 players there armed. Jesters, whilst unkillable, take some time to wind and be an issue, so ideally the Manor Lord can be finished off before they can do anything. Nutcrackers are the deadliest spawn, as their shotgun blasts can hit the puppet, which also results in death for the associated player. Once the summoned enemies are dealt with, the Manor Lord should be easy to finish off. The amount of profit from killing a Manor Lord can be increased by letting it grab more players, as then more puppet scraps will spawn once it is killed, though this makes the ordeal riskier.
 
 </details>
 
@@ -911,23 +912,22 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 
 * Name(s): ?
 * Mod: CodeRebirth
-* Appearance: 
+* Appearance: A small grey stuffed-rabbit doll, fitted with a magic wand, small hat and purple button eyes.
 
 <img width="516" alt="image" src="https://github.com/user-attachments/assets/49c900d8-2f27-4ca3-994a-438d28a94c2b" />
 
-* Power Level: ?
+* Power Level: 3
 * Spawn Cap: 2
 * Spawn No.: 1
-* Time Spawn Curve: ?
+* Time Spawn Curve: 0.5x at the start of the day, up to 1x by 1/3 of the day, remaining at 1x until the end of the day
 * Group Spawn Curve: N/A
-* Health: ?
-* Body Value: 
-* Damage: 
-* Behaviour: 
+* Health: Invincible
+* Body Value: N/A
+* Damage: Instakill (To the attached player upon being observed by another player)
+* Behaviour: Roams around the facility, playing dead when seen. It will then latch onto a player much like a Tulip Snake, and remain attached to them. Another player looking at it's back will cause it to instakill the player it is currently attached to, and then it will swap to attaching to the new player that looked at it.
 * Most Common Moon(s):
-* Modpack Changes:
-> * ?
-* Strategy/Summary: 
+* Modpack Changes: N/A
+* Strategy/Summary: Due to it's behaviour, the entity is completely harmless when Solo. It's danger arises from players not understanding the gimmick and trying to look at it when it is attached, causing it to kill the attached player and swap to the next, sowing chaos among a party. With the benefit of the hindsight, the entity is easy to play around, as players should just avoid looking at the player it is attached to with careful camera placement. This is easier if the attached player chooses to remain at the ship, so then any other players only have to be cautious when dropping off items and leaving.
 
 </details>
 
@@ -937,9 +937,9 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 
 <summary>Cabinet</summary>
 
-* Name(s): ?
+* Name(s): Cabinet, Box, Mimic Chest
 * Mod: CodeRebirth
-* Appearance: 
+* Appearance: A dark brown wooden cabinet with a dark void inside it. When following, it grows long slender white legs. When aggro'd, it also extends out with white arms.
 
 <img width="256" alt="image" src="https://github.com/user-attachments/assets/51b35a39-01c7-4ace-9853-e57bc4ccbdbb" />
 
@@ -948,19 +948,20 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 
 <img width="256" alt="image" src="https://github.com/user-attachments/assets/2e7ed189-4958-4964-81b4-37744b969d97" />
 
-* Power Level: ?
-* Spawn Cap: 2
+* Power Level: 3
+* Spawn Cap: 1
 * Spawn No.: 1
-* Time Spawn Curve: ?
-* Group Spawn Curve: N/A
+* Time Spawn Curve: Consistent across the whole day
+* Group Spawn Curve: 1x at 1 being alive, all the way down to 0x at 10 being alive.
 * Health: 8
-* Body Value: 
-* Damage: 
-* Behaviour: 
+* Body Value: 90-120
+* Damage: Instakill
+* Behaviour: Slowly roams around "sliding" on the floor once spawned until it encounters a player within line of sight, where it them immediately freezes and pretends to just be an item of furniture (The sliding is usually not observed for this reason). After this, it begins the stalking phase, where if all players in line of sight look away for long enough and move away, it will sprout it's legs and begin following the nearest player closely behind. If players then stop moving, so will the Cabinet eventually, where it will then sit back down and behave like a piece of furniture again. Items can be placed on top of it for it to carry around. Players looking at the Cabinet when it is still moving (legs visible) will cause it to shake and growl loudly. If this happens for too long, it will aggro, where the arms will come out and it will chase after the nearest player, trying to grab and instakill them, where it will then either remain aggro'd or return to a passive state, depending on if the other players are still nearby or are out of sight. Hitting the Cabinet or repeatedly "pestering" it's door when it is passive will send it into it's rage mode immediately.
 * Most Common Moon(s):
 * Modpack Changes:
-> * ?
-* Strategy/Summary: 
+> * - Power level increased from 1 --> 3
+> * - Particle effects on kills removed for performance
+* Strategy/Summary: The Cabinet can be handled in several ways. The main method is to just try and ignore it, being careful to not look at it for too long whilst it follows. So long as this is respected, it should never aggro and cause an issue. This does however synergise poorly for the player when paired with a Bracken, as the player needs to look behind them often to ward it off. Luckily, the camera can be quickly flicked to spook the Bracken without fully aggro'ing the Cabinet, still make this strategy somewhat viable. This strategy allows utilising the Cabinet as a way to transport more items, as some can be placed on top of it. Alternatively, the Cabinet can be killed or trapped. Killing the Cabinet is difficult due to it's speed and instakill attacks, making it only preferable with a powerful weapon, or using the environment in clever ways, such as baiting it under a Spike Trap. Doing so will cause it to a drop decent value scrap. Trapping one is also fairly easy due to it's predictable movement, making getting it behind a Security Door or a lockable door to seal it quite easy. It should be noted Cabinets have a high power level, meaning killing one opens up more room for other enemies to spawn. Depending on the moon and the goal of players (E.g. farming nutcrackers) this could be bad or good and should be taken into account when deciding what to do with it.
 
 </details>
 
@@ -972,7 +973,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 
 * Name(s): Bracken, Flowerman
 * Mod: Vanilla
-* Appearance: 
+* Appearance: A dark purple-ish brown humanoid , with green branches behind it's back creating the appearance of frills, with glowing white eyes.
 
 <img width="516" alt="image" src="https://github.com/user-attachments/assets/27f52c0a-d877-4152-b6a4-9ca3051a0d1d" />
 
@@ -982,15 +983,16 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Time Spawn Curve: Starting at 0.45x at the start of the day, gradually increasing to 1x by 2/5 of the day and remaining there
 * Group Spawn Curve: N/A
 * Health: 5
-* Body Value: 
-* Damage: 
-* Behaviour: 
+* Body Value: 80-100
+* Damage: Instakill
+* Behaviour: Knows where all players are in the interior, and will try and sneak up silently behind the nearest one to grab them and instakill them, dragging their body off to a randomly chosen "nest" spot in the interior. The Bracken is smart and avoids entering the line of sight of players, knowing which direction they are looking at all times and trying to avoid their vision, swiftly moving around corners and through the interior. When looked at by any player, the Bracken will flutter it's frills and make a hissing noise, and then quickly walk away as far from any players as it can. The Bracken will only kill players in this state if they happen to walk into it, it will not try to pursue them. However, the Bracken can become enraged, where it will sprint after players and try to grab+kill them before calming down again after a while. A Bracken's rage meter is maxed out anytime is it attacked, it is increased a chunk anytime it is looked at + scared away, and it will rapidly increase whilst being stared at when it is already escaping and standing still. The Bracken is therefore enraged faster by multiple players looking at it whilst it is trying to escape.
 * Most Common Moon(s):
 * Modpack Changes:
 > * Can mimic player voices
 > * Random damage such as stray bullets from Nutcrackers will no longer insta-aggro the Bracken
 > * Drops a body on death
-* Strategy/Summary: 
+> * Very low chance to spawn outside on some Forested moons
+* Strategy/Summary: Brackens are so stealthy and oppressive that players are advised to constantly flick the camera behind them to check for Brackens on any moon. Not doing so will allow a Bracken that spawns to  easily sneak up on and kill a player. Where possible, killing or trapping a Bracken is always recommended due to their strength (with killing them also rewarding a decent value scrap), but this can be hard due to their movement and behaviour. Whilst they die in a few shovel hits, the fact they enrage and charge after players going for an instakill grab makes it very risky, even as a group. The most effective way to kill one is to use a ranged weapon such as a Shotgun or Rocket Launcher to dispose of it instantly, use a Zap-Gun to stun it whilst someone else hits it, or find a way to trap it to hit it, such as with a Prison Mine. When it comes to avoiding a Bracken, players should frequently look behind them to spook it away, but when it is running away they should avoid looking at it, to prevent it enraging more.
 
 </details>
 
@@ -1000,7 +1002,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 
 * Name(s): Barber, Clay Surgeon, Invisible Man, Scissor Guy
 * Mod: Vanilla
-* Appearance: 
+* Appearance: A purple low-fidelity clay humanoid figure with no features, white gloves and a giant pair of red scissors, that is invisible unless up close.
 
 <img width="516" alt="image" src="https://github.com/user-attachments/assets/513ed187-8355-4f24-917f-904980d5614f" />
 
@@ -1010,15 +1012,15 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Time Spawn Curve: Starting at 1x at the start of the day, gradually decreasing to 0x by the end of the day
 * Group Spawn Curve: N/A
 * Health: Invincible
-* Body Value: 
-* Damage: 
-* Behaviour: 
+* Body Value: N/A
+* Damage: Instakill
+* Behaviour: Patrols around randomly, only moving each time it makes "honk" noise, jumping forward. The pace of these honks increases during the day, making the entity faster as the day goes on. Upon seeing a player, it will begin trying to jump towards them and follow them through areas, able to open doors. It instakill players that make contact with the giant pair of scissors it is holding. It is only visible to players when they are close to it, but the entity itself has good vision.
 * Most Common Moon(s):
 * Modpack Changes:
 > * Can set off Landmines, Boombas and Big Berthas
 > * Multiple Barbers now function properly
 > * Can now open doors properly, and their drumroll is no longer desynced from their movement
-* Strategy/Summary: 
+* Strategy/Summary: Barbers can be heard quite easily due to their loud honk as they move. The key to surviving Barbers, particularly in tight spaces, is to get close enough to them to see their body and orientation, and then jumping out of the way before they lunge with the next honk, being careful to avoid the scissors at all times. Whilst avoiding the Barber entirely is preferred, this sometimes isn't possible, so being close enough to see where the scissors are positioned is important to avoid it snipping you. Barbers can turn around quite abruptly as they jump, so be careful. Barbers are worth trying to trap, but this can be difficult as they can easily open doors when chasing players, making a Lockpicker less effective for this unless they are led into a deep enough room to buy time for the Lockpicker to work. Security doors are more effective with some coordination with another player.
 
 </details>
 
@@ -1028,7 +1030,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 
 * Name(s): Maneater, Baby
 * Mod: Vanilla
-* Appearance: 
+* Appearance: A white maggot/bug creature with mandibles and red eyes, sometimes wearing random small cosmetics. Upon transforming into it's Adult Form, it grows much taller with longer legs and a bulkier body.
 
 <img width="516" alt="image" src="https://github.com/user-attachments/assets/46732765-7ec6-4c41-af79-bbe7c35b3ffd" />
 
@@ -1041,18 +1043,18 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Spawn No.: 1
 * Time Spawn Curve: Consistent across the day
 * Group Spawn Curve: N/A
-* Health: 
-* Body Value: 
-* Damage: 
-* Behaviour: 
+* Health: 5
+* Body Value: 90-100
+* Damage: Instakill
+* Behaviour: Spawns in as Baby Form, and roams around looking for players. Upon encountering a player, it will mark this player as their "favourite" and follow them. Will sometimes randomly wander off for periods of time, and will follow other players if the favourite isn't nearby when it is in following mode. Can sometimes eat items it finds in Baby mode, destroying them. Upon being scared (such as from a nearby player being hurt, nearby/loud noises etc.) it will begin crying. If it cries too much, it transforms into it's Adult mode, which is hostile. It will almost instantly transform into Adult mode if it is ever attacked. Whilst in Baby Mode, it can be picked up and shaked. Being shaked causes it to eventually stop crying, with it throwing up if it is close to transforming to the Adult mode. Being shaked or held for a long time when it is not already crying will cause it to cry, with shaking it being inneffective at stopping the crying in this case. When in Adult mode, is roams around quickly, with a habit of naturally pathfinding to areas that have players in them, "sensing" them and often camping near them if they are hidden. Upon being in line of sight of a player, it will lunge and charge at them, with it instakilling them if it hits them. If the charge fails, it flops onto the floor, before getting up and repeating. Once in Adult mode, it will never transform back into Baby Mode, but it will still mimic the crying noises it makes as a Baby to trick players. When in Baby Mode, prior to encountering a player for the first time, it has a much higher threshold before it starts crying than normal, though it can still eventually cry and transform without encountering a player. The Maneater can be brought outside or teleported back to the ship, which will result in a guaranteed transformation, even if brought back indoors.
 * Most Common Moon(s):
 * Modpack Changes:
 > * Can mimic player voices
 > * Can set off Big Berthas
 > * Have their HP normalised to be 5 shovel hits or 1-2 shotguns blasts depending on range, instead of 12 hits regardless of damage source, making most damage sources more viable but the Knife less viable
-> * Spawn with random little cosmetics, and say "Yippee"
+> * Spawn with random little cosmetics, and says "Yippee"
 > * Drops a body on death
-* Strategy/Summary: 
+* Strategy/Summary: The Maneater is an entity that cannot be ignored by players. As soon as it is heard roaming around or crying, players should try and locate it and identify if it is still a Baby or not. If it is still a baby, care must be taken to stop it from crying, not let it wander too far, and keep an eye out for it puking after crying to indicate it is close to transforming. Damage from sources other than players such as Shotgun Traps in the Toy Store or stray turret bullets can cause an early transformation into an Adult. Players can decide whether to dedicate a babysitter for the Maneater to try and prevent it transforming, though in most cases it will eventually transform regardless. Killing a Maneater is always a good idea, though it will require the use of a strong ranged weapon or clever use of the environment, such as a Locker enemy or Spike Trap. One of the easiest environmntal kills on a Maneater is to bait it into a Prison Mine and then smack it rapidly before it can escape. Another is to enrage it next to a turret, then strike the turret and jump on top of it whilst it shoots in a circle, hopefully killing the Maneater. The last is to bring the Maneater to a rapid "automatic" Spike Trap, and try to time placing it under to hopefully crush it after it transforms. In all these cases, the Maneater can be led there fairly easily, so long as the player is careful not to hold them for too long (as this will otherwise force it to cry and make it difficult to calm down). The Maneater can also be avoided by dumping it outside (and praying it doesn't camp the exit or find it's way back to the ship, which are both real possibilities), or trying to trap it in a room with a Lockpicker (care must be taken with this as the Lockpicker noise itself will make it cry, and it way wander to the door and try to escape prematurely). If dumped outside, running it over with the Cruiser can be another way to dispose of it. Once transformed, if not trapped, players must be extremely cautious, as the Maneater will usually find its way to them and can be very difficult to escape from.
 
 </details>
 
@@ -1062,7 +1064,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 
 * Name(s): Nutcracker
 * Mod: Vanilla
-* Appearance: 
+* Appearance: A tall wooden figure of a Nutcracker statue, wearing the outfit with a black hat and boots, pale face, red coat and blue trousers, armed with a Shotgun. When scanning around, it's head opens to reveal a fleshy eye that squints and looks around the room.
 
 <img width="516" alt="image" src="https://github.com/user-attachments/assets/94c2dd79-845a-4852-bab5-cecfef2a5779" />
 
@@ -1072,14 +1074,14 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Time Spawn Curve: Consistent across the day
 * Group Spawn Curve: 1x at 0 being alive, decreasing slightly to 0.88x at 1 being alive, increasing up to 1.7x at up to between 5-8 being alive, then decreasing down to 1x at 8-10 being alive.
 * Health: 5, but invincible whilst the eye is covered
-* Body Value: 
-* Damage: 
-* Behaviour: 
+* Body Value: 50-70 (Body), 50 (Shotgun)
+* Damage: 5-100 (Shotgun, depending on proximity to the blast) / Instakill (Melee)
+* Behaviour: Patrols around randomly whilst being "blind", gradually exploring more of the interior. Occasionally it will stop, open it's eye, and scan around the environment. After completing a full 360-degrees scan, it will resume patrolling. It will scan more frequently if players are nearby. Upon spotting a player move whilst scanning (such as head movement, body movements, switching items, emoting etc.) the Nutcracker will become aggro'd. It can also become aggro'd by walking into a player (causing it to instakill them with the kick), or from being attacked. Whilst aggro'd, it will chase and shoot any players it sees, regardless of if the player is the one that moved originally. After a while of not seeing any more players to shoot at, it will return to patrolling like normal. When shooting, the Nutcracker will first stand still, fire a shot in the direction of the target after a small delay, then move closer and attempt to fire it's second shot at them upon seeing them again. For the 2nd shot onwards, it will also tip-toe forwards whilst preparing to fire instead of standing still. After firing the 2 shots, it will stop to reload, then resume. Upon being damaged down to 1 HP, the Nutcracker enters a frenzy mode, where the delay between shots becomes almost instant, making it much harder to fight. The Nutcracker can see a very long distance, able to spot and shoot players from outside of audible range at times. The Nutcracker is immune to damage whilst it's eye isn't visible (so whilst patrolling).
 * Most Common Moon(s):
 * Modpack Changes:
 > * Drops a body on death
 > * Can set off Boombas / Big Berthas
-* Strategy/Summary: 
+* Strategy/Summary: The Nutcracker is an enemy that should almost always be attempted to be killed whenever the player has a means to, as the Shotgun it drops is very useful, along with a decent value body. Killing one initially normally requires a Shovel. Doing so requires the attacking player to strike the Nutcracker with hit/run tactics, by coming out of cover to bait it to shoot, entering cover whilst the shot goes off, then coming out to smack it, and repeating. The best window to strike it is after it does 2 shots and is reloading. However, since you can only get 2 hits in safely before it finishes reloading, and it has 5 total HP, and it enrages on 1 HP, the best strategy is to smack it once, hide, then smack it twice after baiting out it's 2 shots, then hide and repeat a 2nd time to finish it off. This way, the Nutcracker is killed whilst still reloading on it's lowest HP, bypassing having to deal with it on rage mode. If the player is fortunate to have a Rocket Launcher, already obtained a Shotgun, or can use sometime like a Landmine or Turret nearby, the Nutcracker can be killed quickly without the use of a Shovel. After being stunned with a flashbang, it can also be killed quickly with Shovels or Knives before it can awaken again. Care must be taken to never walk directly into a Nutracker, even when patrolling, as it will instakill the player with a kick. Communication when it is scanning to avoid players triggering it is important, as once it is enraged it becomes dangerous to everyone. If there is no means to kill the Nutcracker, it can generally be safely avoided when not dealing with other threats, but it becomes extremely deadly when paired with anything else, as almost all other enemies force the player to move or react in some way which will trigger the Nutcracker. Nutcrackers can sometimes be killed by friendly fire from other Nutcrackers getting in the way. Nutcrackers can be detected before even going indoors via scanning on the terminal and seeing that a "Shotgun" is listed as a scrap indoors (though this also possible from an Enforcer Ghost too).
 
 </details>
 
@@ -1089,7 +1091,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 
 * Name(s): Jester, Jack in a Box
 * Mod: Vanilla
-* Appearance: 
+* Appearance: A purple/red Jack in the Box with legs and yellow decals on each face of it's body, with 1 human arm on the side of it's crank and 2 human legs, with no other harm or visible head. When popped, it reveals a giant skull with fleshy tendrils attaching it to the box.
 
 <img width="516" alt="image" src="https://github.com/user-attachments/assets/d1ea16c3-c476-4d23-93c5-2c1afa7e8d97" />
 
@@ -1099,15 +1101,15 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Time Spawn Curve: 0.8x at the start of the day, gradually increasing up to 1x by the end of the day
 * Group Spawn Curve: N/A
 * Health: Invincible
-* Body Value: 
+* Body Value: N/A
 * Damage: Instakill
-* Behaviour: 
+* Behaviour: Roams around silently, looking for players. Upon finding one, it will briefly follow them (13s-18s), before stopping and winding it's crank. After winding (42s), it will pop open. If any players are inside in the interior still, it will sprint over to them if it can reach them, gradually increasing in speed and stomping around as it moves and instaklling the player if it manages to reach them. It will not go back to it's passive state until it detects all players are outside the interior. After this, it will go back in it's box and resume roaming around randomly.
 * Most Common Moon(s):
 * Modpack Changes:
 > * Can mimic player voices
 > * The animation for the hand cranking speeds up as it gets closer to popping (No effect on winding speed)
 > * Can set off Landmines / Boombas / Big Berthas
-* Strategy/Summary: 
+* Strategy/Summary: The Jester is a very simple but deadly enemy, since it is unkillable by normal means, extremely fast once popped, and able to know where all players are inside the interior. The best counterplay is to avoid the Jester as much as possible if you happen to see it before it sees you, as this prevents it following anyone and subsequently transforming. Skillful players can bait the Jester over to an area to trap it via a Security Door / Lockpicker so they no longer have to deal with it, but this requires gradually moving it closer to the spot, as once it begins winding it isn't possible to move it. Once it pops, notices everyone is outside, and then goes back to passive, players trying to trap it must IMMEDIATELY head back to where it was before it has a chance to wander deeper into the interior, or else any progress made bringing it to the capture area is lost. Tools such as a Flaregun can be quite effective at baiting the Jester away to buy yourself time when trying to escape. The Jester is at it's most deadly when it arrives unexpectedly, due to poor communication, or when a player is lost deep in the interior and encounters one. Under such circumstances, very little can be done to survive besides hoping to find an exit quickly or teleporting out. Care must be taken when a Jester is following prior to winding, as it can block doorways and trap players if it starts winding on top of one.
 
 </details>
 
@@ -1117,21 +1119,23 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 
 * Name(s): Ghost Girl, Girl, Dress Girl
 * Mod: Vanilla
-* Appearance: 
+* Appearance: A small pale child with brown hair and a red dress, with a weird filter effect over her that makes her stand out compared to her surroundings
 * Power Level: 2
 * Spawn Cap: 1
 * Spawn No.: 1
 * Time Spawn Curve: Consistent across the day
 * Group Spawn Curve: N/A
 * Health: Invincible, even to Earth Leviathans
-* Body Value: 
-* Damage: 
-* Behaviour: 
+* Body Value: N/A
+* Damage: Instakill
+* Behaviour: Spawns within line-of-sight of a player it is assigned to haunting, and is invisible to all other players. This player is usually the one with either most scrap collected, or the highest insanity level (which is generally determined by how much they are alone, and how often their fear level is increased by things like bodies and enemies). A breathing sound can be heard whilst she is stalking them. Everytime the haunted player looks at Ghost Girl whilst she is stalking them, she has a chance to either stare back or run away briefly before appearing at a new location to watch the player from. After enough times of this repeating, she will aggro, chasing after the player and instakilling them if she manages to touch them. If the haunted player dies, she will swap targets to a new player. Typing "death note" into the terminal will allow players to coaz her into haunting someone else, which has a chance to either succeed or cause her to immediately start chasing the current victim. When a Ghost Girl has spawned, regardless of who she is haunting, various spooky things will occur such as doors opening/closing on their own, lights flickering, ship doors malfunctioning etc. These effects already occur on some Haunted moons, but occur consistently and more often when Ghost Girl is present, regardless of the moon. Ghost Girl is unable to directly harm players she is not haunting.
 * Most Common Moon(s):
 * Modpack Changes:
 > * Can mimic player voices
 > * Once spawned on any moon that isn't classed as "Haunted", Hauntings will begin to happen, such as the ship doors malfunctioning, lights flickering, signal translator messages appearing etc.
-* Strategy/Summary: 
+> * The shower will actually scare away Ghost Girl now
+> * "death note" can be typed into the terminal to try to get them to haunt a different player
+* Strategy/Summary: Since Ghost Girl advances through her phases of behaviour by being observed by the haunted player, she can be neutralised by simply not looking at her. This however becomes hard to avoid doing when accounting for sight-related enemies like the Coilhead and Bracken. For this reason, it is a good idea for the Haunted player to stay at the ship, as they can safely observe the terminals without aggro'ing her. Otherwise, all that can be done is to look out for her, and be prepared to run away from her if chased, using stuff like level geometry to regain stamina and hide for a bit. The shower furniture can also be used to scare her away for a bit. "Death note" can be typed into the terminal to bait her to go after someone else, which could be useful if another player would be more capable of handling her, but it runs the risk of causing her to instead immediately attack the currently haunted player instead.
 
 </details>
 
@@ -1141,7 +1145,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 
 * Name(s): Country Roads Creature, Skinny Man, Daddy Long Legs, The Creature
 * Mod: CountryRoadCreature
-* Appearance: 
+* Appearance: A tall, slender, pale-white humanoid with very long limbs that crawls around on all fours, with a big smile, bald head and glowing white eyes.
 
 <img width="512" alt="image" src="https://github.com/user-attachments/assets/9e4fe349-e812-463c-a97b-34af69732f9d" />
 
@@ -1151,15 +1155,15 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Time Spawn Curve: Consistent across the day
 * Group Spawn Curve: N/A
 * Health: Invincible
-* Body Value: 
+* Body Value: N/A
 * Damage: Instakill after the grab animation
-* Behaviour: 
+* Behaviour: Roams around randomly looking for players, only able to see in front of it. Upon seeing a player, it stops and stares at them, playing a spooky sound effect and making the lights flicker. It then roars and chases after them. If the player manages to break line of sight of it, it will search around that area for them before roaming off elsewhere. Whilst not initially fast, the CountryRoadsCreature gradually increases in speed from the moment it first spots a player, up to it's max speed. It's speed never decreases. If it manages to succesfully grab and kill a player, or it is struck by a player, it will immediately hit max speed and remain like that for the rest of the moon trip. Players can strike it with a shovel to save a teammate that is grabbed during the brief window before it kills them. It has no relation to the CreatureHand and CreatureHead scraps besides appearance.
 * Most Common Moon(s):
 * Modpack Changes:
 > * Can mimic player voices
 > * Can set off Landmines / Boombas / Big Berthas
 > * Max speed multiplier increased from x2.4 --> 3x
-* Strategy/Summary: 
+* Strategy/Summary: CountryRoadsCreatures are stealth-based enemies. Much like a Jester, communication between teammates and avoiding them is important. If a single person dies to one, everyone else will suffer as it will remain at max speed for the rest of the moon trip. For this reason, it is advised to try to die to anything else when cornered by one. Prior to being chased, players should do their best to avoid being seen, so that it can never begin increasing it's speed. Trapping one is very advantageous but difficult to do, with the only reliable way being to use a Security Door or sacrificing a player to bait it deep into an enclosed area to be sealed with a Lockpicker. Whilst grabbed players can be saved via stuns or another player striking it with a shovel, this doesn't help much as soon after it will pursue at max speed.
 
 </details>
 
@@ -1167,22 +1171,22 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 
 <summary>Duck</summary>
 
-* Name(s): Duck
+* Name(s): Duck, Duck Song
 * Mod: CodeRebirth
-* Appearance: 
+* Appearance: A yellow Duck with a very cartoony appearance, with an orange beak and large black and white eyes. After killing a player, it becomes blood stained.
 * Power Level: 2
-* Spawn Cap: 2
+* Spawn Cap: 1
 * Spawn No.: 1
 * Time Spawn Curve: Starting at 0.7x at the start of the day, increasing up to 1x by 2/5 of the day, gradually decreasing down to 0.84x by the end of the day
 * Group Spawn Curve: N/A
 * Health: Invincible
-* Body Value: 
+* Body Value: 0-100 (Grape), 50-200 (Lemonade)
 * Damage: Instakill if the task is failed
-* Behaviour: 
+* Behaviour: Roams around the facility looking for players. Upon spawning, plays the Duck Song audio globally, but is otherwise silent. Upon finding a player, it "haunts" them, where it walks up to them and begins singing the Duck Song whilst instructing the player to collect a Grape it spawns somewhere randomly in the interior, which is marked and visible to the "haunted" player. A timer for 2 minutes then begins. If the player finds and picks up the Grape in time, the Duck is happy and wanders away, becoming passive for a while and ignoring players. It has a chance to request a 2nd item instead though, making the player find a Lemonade as well. After wandering away passive, it will eventually begin searching for players again and repeating the process. If a player fails to find the item in time, it will instakill them and turn their body into a lemonade stand. The Duck can follow players outside, but it's instakill attack acts instantly regardless of the proximity of the player to the Duck. Striking the Duck with a weapon will just anger it, causing the timer before it kills the player to be shortened.
 * Most Common Moon(s):
 * Modpack Changes:
 > * Decreased power level
-* Strategy/Summary: 
+* Strategy/Summary: The Duck is both a profitable and dangerous entity. It is profitable because the Grape and Lemonade scrap tied to it is spawned in by the Duck each fetch-quest it creates, meaning it is (technically) able to generate an infinite amount of scrap for players to collect. The Grape and Lemonade are of a decent value as well. Once the fetch-quest is completed, the entity is harmless for a while. The problem with the entity is when the player is unable to locate the scrap, such as when it spawns in a very large interior, behind a locked door or other inaccessible place, or if the player is already busy with something else (last player left alive trying to get out). Failure to get the scrap in time results in instant-death, which is where the danger lies. Therefore, the strategy with the Duck is to either avoid it if it is troublesome, or seek it out if you can spare the time to locate the scrap it spawns. When the Duck wanders off after a quest is finished, it may be possible to trap it in an enclosed space. The Duck can be easy to spot due to it's bright colours that glow in dark areas. If a player is spotted who does not have the time or ability to locate the scrap, it might be advisable for them to rush back to the ship and leave asap if possible to hopefully avoid getting killed. The worst time a Duck can spawn in this way is during Meltdown, as the player would be attempting to escape with the Apparatus, and instead would need to either leave asap or waste time finding the scrap.
 
 </details>
 
@@ -1192,7 +1196,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 
 * Name(s): Ethereal Enforcer, Enforcer Ghost, Green Ghost, Shield Ghost, Shotgun Ghost, Bodyguard Ghost
 * Mod: Haunted Harpist
-* Appearance: 
+* Appearance: A cartoony green-tinted Ghost carrying a Shotgun, often with a blue forcefield around it
 
 <img width="512" alt="image" src="https://github.com/user-attachments/assets/f8a56d7f-0293-4f49-b82f-21b5233b878e" />
 
@@ -1203,13 +1207,13 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Group Spawn Curve: N/A
 * Health: 3 + a shield with 1 hit that regenerates every 25s
 * Body Value: 50 value Shotgun, no extra shells
-* Damage: 
-* Behaviour: 
+* Damage: 5-100 (Shotgun, depending on proximity to the blast)
+* Behaviour: Very slowly roams around the interior, often following each other in a chain behind a Bagpipe Ghost. Due to bugs, it may sometimes spawn without a Bagpipe Ghost or without other Enforcers. If the Bagpipe Ghost is attacked, or if the Enforcer is alone, it will aggro onto any players it sees. Upon doing so, it will rotate to face them and fire the Shotgun almost instantly whenever a player is it's line of fire, having to then reload after 2 shots. Drops the Shotgun on death. Seems immune to friendly fire from other Enforcer Ghosts. Once aggro'd, it never goes back to being passive.
 * Most Common Moon(s):
 * Modpack Changes:
 > * Increased turn speed as it was too slow
 > * Decreased health from 6 to 3
-* Strategy/Summary: 
+* Strategy/Summary: Enforcer Ghosts can be detected before even going indoors via scanning on the terminal and seeing that a "Shotgun" is listed as a scrap indoors, though this is possible from a Nutcracker as well, so looking out for the "Bagpipe" of the respective Bagpipe Ghost can help too. They are deadly enemies for the same reasons Nutcrackers are, in that the Shotgun they use can instakill with a decent range, and can still deal heavy damage at further ranges. Enforcers are also starkly different to Nutcrackers in how they must be handled. "Peaking" out of cover to bait out shots like with a Nutcracker is ill-advised, as the Ghost will fire almost immediately. Instead, players should wait until the Enforcer Ghost makes its way to a corner, then immediately sprint and jump around the corner over the ghost to get behind it. The Enforcer Ghost lacks a melee attack, and turns rather slowly compared to most enemies, making the best strategy to kill it being to smack it from behind and keep spinning around it to avoid it's shotgun. With some practise, this can make it much easier to kill than a Nutcracker. The true threat of Enforcers is that they can't be as easily cheesed with a Shotgun compared to Nutcrackers, as they come with a shield that negates the first attack that hits it and refreshes every 25s, meaning more Shotgun ammo has to be wasted on it. The fact they also tend to spawn in groups can make fighting them trickier. In any case, so long as you have a shovel, it is usally a good idea to try to kill them as soon as possible to obtain the Shotguns and not worry about them anymore.
 
 </details>
 
@@ -1219,7 +1223,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 
 * Name(s): Puppet, Doll, Mannequin
 * Mod: CodeRebirth
-* Appearance: 
+* Appearance: A small wooden doll with a red pin in it. Can sometimes rarely have other brightly coloured skins.
 
 <img width="516" alt="image" src="https://github.com/user-attachments/assets/080f2677-e99f-487d-bbd1-39ac90df407e" />
 
@@ -1229,12 +1233,12 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Time Spawn Curve: N/A
 * Group Spawn Curve: N/A
 * Health: N/A
-* Body Value: 32-64 Puppet Scrap spawned when Manor Lord is killed
+* Body Value: 32-64 (Puppet Scrap spawned when Manor Lord is killed)
 * Damage: 25 to it's attached player upon touching any enemy (even harmless ones), instakill if it receives instakill damage (Such as a Landmine explosion)
-* Behaviour: 
+* Behaviour: Doesn't spawn naturally, is created by a Manor Lord whenever it grabs a player. Once spawned, it will follow the associated player, including following them outside. If the player gets too far away, it will teleport to the player. Anytime a player touches it, it is kicked away and falls over, before getting up and following again. Anytime an enemy touches it, it will damage the associated player (even if the enemy that touches it doesn't deal contact damage, such as the Blue Lobster or Tulip Snakes.), and it will instakill the associated player if it receives instakill damage, such as from a Landmine. If the associated player dies, it despawns. If the Manor Lord that created it dies, it will also die and turn into a scrap.
 * Most Common Moon(s):
 * Modpack Changes: N/A
-* Strategy/Summary: 
+* Strategy/Summary: Puppets are annoying and dangerous as they effectively give the player a second hitbox to worry about, and cause some entities like the Blue Lobster to be much more deadly than usual since it will be able to damage the player via the doll easily. It also naturally makes combat much trickier, as both the enemy being fought and the player themselves can hit the doll, which will hurt the player. The best strategy to deal with dolls is to avoid being grabbed by the Manor Lord in the first place. If a doll is spawned, all a player can do it try to their best to keep the doll safe, by avoiding enemies/traps and kicking it away from harm. Since the doll teleports to far away players, running away to force a teleport can be a good way to keep it out of danger. Killing the Manor Lord will turn the doll into a profitable scrap, but fighting the Manor Lord is tricky and will require the player to repeatedly kick the doll away from the Manor Lord, as he will specifically target the doll instead of the player.
 
 </details>
 
@@ -1242,9 +1246,9 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 
 <summary>Slenderman</summary>
 
-* Name(s): Slenderman
+* Name(s): Slenderman, Faceless Stalker
 * Mod: FacelessStalker
-* Appearance: 
+* Appearance: A very tall, pale, white skinned humanoid with no features, wearing a black suit with a red tie. When enraged, it sprouts black tentacles that it uses to move.
 
 <img width="516" alt="image" src="https://github.com/user-attachments/assets/5a8dc0b8-be21-4a2f-b33d-7f0a8742aaee" />
 
@@ -1254,9 +1258,9 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Time Spawn Curve: N/A
 * Group Spawn Curve: N/A
 * Health: Invincible
-* Body Value: 
+* Body Value: None, though his associated pages have a base value between 50-120
 * Damage: Instakill
-* Behaviour: 
+* Behaviour: Normally only spawns once a page scrap is collected. Upon doing so, he will pick a player to haunt and begin making a global "booming" noise to signal that he has spawned. After 35s, he will stalk a player. Whilst stalking them, he will spawn within line of sight and stare at them. If he cannot find a spot, he will teleport every 10s or so until he does. He is invisible to all players except the one he is haunting. He will appear invisible to the haunted player at first, but will flash visible if directly spotted and play a noise. It behaves like a game of hide and seek, where he spawns within line of sight and must be looked at to "scare away", all the while playing a static noise as his anger rises that only the haunted player can hear. If the player fails to look at him, he will enrage, becoming visible to everyone and sprouting tentacles, as he charges at the haunted player for 10s, trying to instakill them on contact. If he doesn't get to them in time, he will dissapear, and then may start haunting a different player. When the associated player is killed, he will pick a new target to haunt, repeating until everyone is dead. If he chases a player and they seal him outside with the ship door, he may choose to attack another player nearby instead out of spite. 
 * Most Common Moon(s):
 * Modpack Changes:
 > * Can mimic player voices
@@ -1265,7 +1269,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 > * It stalks players for only half as long before it starts chasing
 > * It chases players for only half as long before disappearing
 > * The chance for it to play a noise when it finds a stalking spot as well as when it starts approaching a player is increased to 100%
-* Strategy/Summary: 
+* Strategy/Summary: Slenderman is extremely oppressive. This is paired with him only spawning once a page is taken. The best strategy with him is to avoid picking up a page until all other scraps are collected and it is near the end of the day, to leave before he is able to kill anyone. If he does spawn earlier, either due to a page or some other effect, then any future pages found during the moon trip can be taken without consequence. The haunted player should make sure notify allies that they are being haunted, avoid doing really important tasks whereby them dying would be especially bad, and try to find Slenderman whenever he is stalking by listening for the static noise and going to it. Failure to do this and observe the Slenderman causes his rage to increase, which inevitably leads to him enrgaging after the player. It is hard to escape Slenderman when chased due to his speed, with the best strategy often being to shut the ship door, or try and duke him around the door. Sealing him outside will cause him to target another player there though, which could still result in a death. As sealing him outside when he chases causes him to target someone else, this could be done tactically to make everyone "take turns" with Slenderman across the moon trip, by having him swap to someone else. Whilst a haunted player can be designated to ship duty, this is less effective than with Ghost Girl, since Slenderman requires being looked at to be handled, not be ignored like Ghost Girl, which takes away the ship guy's attention.
 
 </details>
 
@@ -1275,26 +1279,26 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 
 <summary>Mistress</summary>
 
-* Name(s): Mistress, Ghost Lady, Lady in Blue
+* Name(s): Mistress, Ghost Lady, Ghost Woman, Lady in Blue
 * Mod: CodeRebirth
-* Appearance: 
+* Appearance: A tall pale female figure, with a blue dress and large blue sunhat, with empty eye sockets
 
 <img width="516" alt="image" src="https://github.com/user-attachments/assets/4e4c65f7-05bc-4c92-917e-0b2611894c4b" />
 
-* Power Level: ?
-* Spawn Cap: 2
+* Power Level: 2
+* Spawn Cap: 1
 * Spawn No.: 1
-* Time Spawn Curve: ?
+* Time Spawn Curve: Consistent across the day
 * Group Spawn Curve: N/A
-* Health: ?
-* Body Value: 
-* Damage: 
-* Behaviour: 
+* Health: Invincible
+* Body Value: N/A
+* Damage: Instakill
+* Behaviour: Upon spawning, begins stalking and haunting a player. No other player can see it except the one being haunted. It will appear at random points within line of sight, staring at the player. When observed or approached, it will eventually dissapear and pick a new location immediately to stalk them from. Eventually, it will try to "attack" the player, by forcing them to look in her direction and pulling them in, like a siren in folklore. The player must resist by walking away and trying to break line of sight of her and turn the camera away more. If the play is succesful in escaping the gaze, she will stop and then begin haunting again not long after. If they fail, they are restrained and teleported to her, and then executed via a guillotine. If playing solo or if this is the last player alive, this results in a loss. If another player is alive, the player will be turned into a "severed head" scrap, and be unable to move, but they can still see and speak whilst in this state. This state is only removed once the ship leaves and the player goes into orbit.
 * Most Common Moon(s):
 * Modpack Changes:
 > * Has a 2x spawn multiplier during Snowfall, Blizzard, Eclipsed, Blackout and Solar Flare
 > * Has a 3x spawn multiplier during Foggy
-* Strategy/Summary: 
+* Strategy/Summary: Similar to Ghost Girl and other "haunting" entities, the affected player should pay attention to where she is, notify their teammates, and avoid being tasked with important jobs in case they end up dying to the entity. There isn't much counterplay outside of just breaking her gaze whenever they are affected to avoid death. This gaze is especially deadly when combined with other enemies, as it makes it impossible to avoid many other enemy attacks, or do things like turn around to look at a Bracken or Coilhead for example.
 
 </details>
 
@@ -1302,22 +1306,22 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 
 <summary>Dark Springman</summary>
 
-* Name(s): ?
-* Mod: CodeRebirth
-* Appearance: 
-* Power Level: ?
+* Name(s): Dark Springman, Void Head
+* Mod: WesleysInteriors
+* Appearance: A large, floating severed head of what appears to be a Coilhead, though pitch black with glowing white eyes
+* Power Level: 0
 * Spawn Cap: 2
 * Spawn No.: 1
-* Time Spawn Curve: ?
+* Time Spawn Curve: N/A
 * Group Spawn Curve: N/A
-* Health: ?
-* Body Value: 
-* Damage: 
-* Behaviour: 
+* Health: Invincible
+* Body Value: N/A
+* Damage: Instakill
+* Behaviour: Only spawns inside the Rubber Rooms interior inside a dark pocket dimension area. 
 * Most Common Moon(s):
 * Modpack Changes:
-> * ?
-* Strategy/Summary: 
+> * N/A
+* Strategy/Summary: Unknown
 
 </details>
 
@@ -1325,22 +1329,22 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 
 <summary>Red Pill</summary>
 
-* Name(s): ?
-* Mod: CodeRebirth
-* Appearance: 
-* Power Level: ?
-* Spawn Cap: 2
+* Name(s): Red Pill, Obunga, Nextbot
+* Mod: Vanilla (Unused)
+* Appearance: A flat 2D image of "Obunga", a distorted image of Obama thats always seems to face the player. It moves around chasing them, much like the Nextbots seen in games like Garry's Mod and Roblox. Emits an orange glow.
+* Power Level: 2
+* Spawn Cap: 0
 * Spawn No.: 1
-* Time Spawn Curve: ?
+* Time Spawn Curve: 1x at the start of the day, down to 0.67x by 1/10 of the day passing, all the way down to 0x by the end of the day
 * Group Spawn Curve: N/A
-* Health: ?
-* Body Value: 
-* Damage: 
-* Behaviour: 
-* Most Common Moon(s):
+* Health: Invincible
+* Body Value: N/A
+* Damage: Instakill
+* Behaviour: Knows where all players are and moves towards the nearest player, instakilling them on contact. Has no other behaviours.
+* Most Common Moon(s): IKEA
 * Modpack Changes:
-> * ?
-* Strategy/Summary: 
+> * Can spawn on IKEA, whereby it normally can't spawn at all in Vanilla
+* Strategy/Summary: Due to it's primitive AI as a testing entity, all that can be done is avoid it. It's position can be given away by it's orange glow. Since it knows where all players are, it is expected to find them eventually, so players should be very cautious. It is fairly easy to trap, as it cannot open doors.
 
 </details>
 
