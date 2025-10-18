@@ -131,6 +131,15 @@ Enemies that generally don't pose a big threat and can often be ignored. Do not 
 
 <img width="516" alt="image" src="https://github.com/user-attachments/assets/144f458f-ed3f-45f5-82d8-a3720122cd0f" />
 
+<br>
+<br>
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/0cf7e689-391b-4161-947c-a2f8580fec01" />
+
+<br>
+
+(Bozoros Clown Variant)
+
 * Power Level: 1
 * Spawn Cap: 2
 * Spawn No.: 1
@@ -156,6 +165,9 @@ Enemies that generally don't pose a big threat and can often be ignored. Do not 
 * Name(s): Butler Bees, Mask Hornets
 * Mod: Vanilla
 * Appearance: A small, loud swarm of brown-reddish insects, almost packed into a ball
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/99d9c4ef-d7ad-4065-99ae-006e4d95d0d4" />
+
 * Power Level: 2 (No effect unless it spawns via a vent)
 * Spawn Cap: 1 (No effect unless it spawns via a vent)
 * Spawn No.: 1
@@ -791,6 +803,16 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Name(s): Masked, Mimic, Zombie, Fake Player
 * Mod: Vanilla
 * Appearance: Identical to that of a player, including whatever cosmetics they may have. Has a chance to be holding an item.
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/092efa88-ae24-484a-8b78-91fb5d69c9e1" />
+
+<br>
+<br>
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/6f2bd752-31a7-4c41-8646-6afac864dba9" />
+
+(Mimicking a player suit/comsetics)
+
 * Power Level: 1
 * Spawn Cap: 10
 * Spawn No.: 1
@@ -924,7 +946,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Health: Invincible
 * Body Value: N/A
 * Damage: Instakill (To the attached player upon being observed by another player)
-* Behaviour: Roams around the facility, playing dead when seen. It will then latch onto a player much like a Tulip Snake, and remain attached to them. Another player looking at it's back will cause it to instakill the player it is currently attached to, and then it will swap to attaching to the new player that looked at it.
+* Behaviour: Roams around the facility, then playing dead once seen. It will then latch onto a player (much like a Tulip Snake) as soon as they look away, and remain attached to them. Another player looking at it's back will cause it to instakill the player it is currently attached to, and then it will swap to attaching to the new player that looked at it.
 * Most Common Moon(s):
 * Modpack Changes: N/A
 * Strategy/Summary: Due to it's behaviour, the entity is completely harmless when Solo. It's danger arises from players not understanding the gimmick and trying to look at it when it is attached, causing it to kill the attached player and swap to the next, sowing chaos among a party. With the benefit of the hindsight, the entity is easy to play around, as players should just avoid looking at the player it is attached to with careful camera placement. This is easier if the attached player chooses to remain at the ship, so then any other players only have to be cautious when dropping off items and leaving.
@@ -1119,7 +1141,19 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 
 * Name(s): Ghost Girl, Girl, Dress Girl
 * Mod: Vanilla
-* Appearance: A small pale child with brown hair and a red dress, with a weird filter effect over her that makes her stand out compared to her surroundings
+* Appearance: A small pale child with brown hair and a red dress, with a weird filter effect over her that makes her stand out compared to her surroundings. In our modpack, she has a reskin to look like Koishi; with a green/yellow dress, light green hair and a black hat.
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/f7ac1b9b-514b-49a5-a712-8b35ff74c85f" />
+
+<br>
+<br>
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/97ba063f-72dc-42e1-a030-2bf5394946d2" />
+
+<br>
+
+(Koishi Variant)
+
 * Power Level: 2
 * Spawn Cap: 1
 * Spawn No.: 1
@@ -1174,6 +1208,18 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Name(s): Duck, Duck Song
 * Mod: CodeRebirth
 * Appearance: A yellow Duck with a very cartoony appearance, with an orange beak and large black and white eyes. After killing a player, it becomes blood stained.
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/0fbcf062-2ed3-4464-9a00-d4af42810fe5" />
+
+<br>
+<br>
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/fa91a295-caa3-4eba-b1df-6a7cd8e21a22" />
+
+<br>
+
+(Blood stained skin after a kill)
+
 * Power Level: 2
 * Spawn Cap: 1
 * Spawn No.: 1
@@ -1182,11 +1228,11 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Health: Invincible
 * Body Value: 0-100 (Grape), 50-200 (Lemonade)
 * Damage: Instakill if the task is failed
-* Behaviour: Roams around the facility looking for players. Upon spawning, plays the Duck Song audio globally, but is otherwise silent. Upon finding a player, it "haunts" them, where it walks up to them and begins singing the Duck Song whilst instructing the player to collect a Grape it spawns somewhere randomly in the interior, which is marked and visible to the "haunted" player. A timer for 2 minutes then begins. If the player finds and picks up the Grape in time, the Duck is happy and wanders away, becoming passive for a while and ignoring players. It has a chance to request a 2nd item instead though, making the player find a Lemonade as well. After wandering away passive, it will eventually begin searching for players again and repeating the process. If a player fails to find the item in time, it will instakill them and turn their body into a lemonade stand. The Duck can follow players outside, but it's instakill attack acts instantly regardless of the proximity of the player to the Duck. Striking the Duck with a weapon will just anger it, causing the timer before it kills the player to be shortened.
+* Behaviour: Roams around the facility looking for players. Upon spawning, plays the Duck Song audio globally, but is otherwise silent. Upon finding a player, it chases after them to "haunt" them, where if it reaches them it begins singing the Duck Song whilst instructing the player to collect a Grape it spawns somewhere randomly in the interior, which is marked and visible to the "haunted" player. A timer for 2 minutes then begins. If the player finds and picks up the Grape in time, the Duck is happy and wanders away, becoming passive for a while and ignoring players. It has a chance to request a 2nd item instead though, making the player find a Lemonade as well. After wandering away passive, it will eventually begin searching for players again and repeating the process. If a player fails to find the item in time, it will instakill them and turn their body into a lemonade stand. The Duck can follow players outside, but it's instakill attack acts instantly regardless of the proximity of the player to the Duck. Striking the Duck with a weapon will just anger it, causing the timer before it kills the player to be shortened.
 * Most Common Moon(s):
 * Modpack Changes:
 > * Decreased power level
-* Strategy/Summary: The Duck is both a profitable and dangerous entity. It is profitable because the Grape and Lemonade scrap tied to it is spawned in by the Duck each fetch-quest it creates, meaning it is (technically) able to generate an infinite amount of scrap for players to collect. The Grape and Lemonade are of a decent value as well. Once the fetch-quest is completed, the entity is harmless for a while. The problem with the entity is when the player is unable to locate the scrap, such as when it spawns in a very large interior, behind a locked door or other inaccessible place, or if the player is already busy with something else (last player left alive trying to get out). Failure to get the scrap in time results in instant-death, which is where the danger lies. Therefore, the strategy with the Duck is to either avoid it if it is troublesome, or seek it out if you can spare the time to locate the scrap it spawns. When the Duck wanders off after a quest is finished, it may be possible to trap it in an enclosed space. The Duck can be easy to spot due to it's bright colours that glow in dark areas. If a player is spotted who does not have the time or ability to locate the scrap, it might be advisable for them to rush back to the ship and leave asap if possible to hopefully avoid getting killed. The worst time a Duck can spawn in this way is during Meltdown, as the player would be attempting to escape with the Apparatus, and instead would need to either leave asap or waste time finding the scrap.
+* Strategy/Summary: The Duck is both a profitable and dangerous entity. It is profitable because the Grape and Lemonade scrap tied to it is spawned in by the Duck each fetch-quest it creates, meaning it is (technically) able to generate an infinite amount of scrap for players to collect. The Grape and Lemonade are of a decent value as well. Once the fetch-quest is completed, the entity is harmless for a while. The problem with the entity is when the player is unable to locate the scrap, such as when it spawns in a very large interior, behind a locked door or other inaccessible place, or if the player is already busy with something else (last player left alive trying to get out). Failure to get the scrap in time results in instant-death, which is where the danger lies. Therefore, the strategy with the Duck is to either avoid it if it is troublesome, or seek it out if you can spare the time to locate the scrap it spawns. When the Duck wanders off after a quest is finished, it may be possible to trap it in an enclosed space. The Duck can be easy to spot due to it's bright colours that glow in dark areas. If a player is spotted who does not have the time or ability to locate the scrap, it might be advisable for them to rush back to the ship and leave asap if possible to hopefully avoid getting killed. The worst time a Duck can spawn in this way is during Meltdown, as the player would be attempting to escape with the Apparatus, and instead would need to either leave asap or waste time finding the scrap. Since the Duck's quest sequence only starts once it reaches a player, it's possible to just run away from it to prevent being locked into the quest.
 
 </details>
 
@@ -1304,11 +1350,26 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 
 <details>
 
-<summary>Dark Springman</summary>
+<summary>Void Head</summary>
 
-* Name(s): Dark Springman, Void Head
+* Name(s): Void Head, Dark Springman
 * Mod: WesleysInteriors
 * Appearance: A large, floating severed head of what appears to be a Coilhead, though pitch black with glowing white eyes
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/782454f7-fdc6-46b0-800b-59b35bacaacc" />
+
+<br>
+
+(Abduction Eyes)
+
+<br>
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/560c603e-993f-4c33-ac95-e1b9baacaa4d" />
+
+<br>
+
+(Void Head)
+
 * Power Level: 0
 * Spawn Cap: 2
 * Spawn No.: 1
@@ -1317,11 +1378,11 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Health: Invincible
 * Body Value: N/A
 * Damage: Instakill
-* Behaviour: Only spawns inside the Rubber Rooms interior inside a dark pocket dimension area. 
+* Behaviour: Only spawns inside the Rubber Rooms interior inside a dark pocket dimension area. Outside of the pocket dimension, small white eyes can occasionally be seen, that when touched teleport the player into the pocket dimension with the void head, abducting them. The Void Head inside the pocket dimension behaves similarly, to a coilhead, only moving when looked at and insta-killing them on contact. However, it does not roam on it's own. Instead, it be encountered by a player entering line of sight of it first. Also like a coilhead, it seems to deal no contact damage when touched if it is being watched.
 * Most Common Moon(s):
 * Modpack Changes:
 > * N/A
-* Strategy/Summary: Unknown
+* Strategy/Summary: There isn't much unique strategy to it besides the standard coilhead practise of looking at it prevent it attacking you, and keeping some distance. The pocket dimension area itself has some scraps, so it may be worth touching the abducting eyes to get sent there for loot. Otherwise, players should look out for the abducting eyes and avoid contact to avoid being sent there.
 
 </details>
 
@@ -1332,6 +1393,9 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Name(s): Red Pill, Obunga, Nextbot
 * Mod: Vanilla (Unused)
 * Appearance: A flat 2D image of "Obunga", a distorted image of Obama thats always seems to face the player. It moves around chasing them, much like the Nextbots seen in games like Garry's Mod and Roblox. Emits an orange glow.
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/c559e6eb-c816-4a9c-841c-43aee4767ad4" />
+
 * Power Level: 2
 * Spawn Cap: 0
 * Spawn No.: 1
@@ -1387,6 +1451,9 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Name(s): Roaming Locust, Bugs, Docile Locust Bees
 * Mod: Vanilla
 * Appearance: A swarm of flying tiny bugs that slowly move around together, and dissipate when approached by a player.
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/b7427bc1-025e-4188-b4c4-75333e6b6788" />
+
 * Power Level: 1
 * Spawn Cap: 5
 * Spawn No.: 1
@@ -1803,6 +1870,9 @@ It should also be noted Beehives generally have a higher value the further they 
 * Name(s): Vermin, Sea Leeches, Leeches, Worms
 * Mod: Biodiversity
 * Appearance: Very small, wriggly black / dark blue worm like creatures seen swimming in the water
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/641366f3-0a2d-4e57-a07c-ddcee8f197c3" />
+
 * Power Level: 0
 * Spawn Cap: 8
 * Spawn No.: 1, though several are spawned by Ogopogo following an attack
@@ -1911,6 +1981,15 @@ It should also be noted Beehives generally have a higher value the further they 
 
 <img width="516" alt="image" src="https://github.com/user-attachments/assets/f9a89a9f-0927-43e0-b081-e3e22304579f" />
 
+<br>
+<br>
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/9e531b3c-a9cb-4628-a050-d4b7e5d7ad15" />
+
+<br>
+
+(Vain Shroud)
+
 * Power Level: 1
 * Spawn Cap: 1
 * Spawn No.: 1
@@ -1985,6 +2064,15 @@ It should also be noted Beehives generally have a higher value the further they 
 * Appearance: A very tall, wide humanoid with bulky arms and legs, with brown tree-like textures and markings on it. It has some spikes over it's body, and is lacking a head, but has several large eyes and an open mouth as part of it's torso creating a head shape.
 
 <img width="516" alt="image" src="https://github.com/user-attachments/assets/2a124863-acc8-47c0-aa7d-8fd7ab60ccc6" />
+
+<br>
+<br>
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/9f1f7c30-f729-4691-8cfe-b39cc021e79a" />
+
+<br>
+
+(Bozoros Clown Variant)
 
 * Power Level: 3
 * Spawn Cap: 3
