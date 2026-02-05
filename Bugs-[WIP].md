@@ -20,13 +20,17 @@ These bugs/issues are somewhat universal across all modpacks in Lethal Company, 
 These bugs, when they do occur, have the potential to completely ruin sessions, requiring a reload or possibly even just crashing the game itself. If they aren't that volatile, then they may have severe affects on the game balance, such as duplication, causing issues for runs in competitions and such.
 - Reloading a save may cause issues regarding route prices to moons. Pay attention to the prices, and if anything is off, you can always route to the company (or often any other moon) to reset them.
 - Reloading a save where there is "0 days left to the Deadline" (So you need to sell at the company) is reported to break, where after selling, the game doesn't transition to the next quota. It is highly recommended to sell before ending your session if possible, or at least make sure it's not deadline day upon exiting.
+- Ducks spawned at the Company can ask for quests infinitely, resulting in infinite credits.
 
 ## Major
 These bugs, while often not requiring a full lobby reload, can still have a major effect on the gameplay and can make for an unpleasant surprise.
+- As of right now, the teleporter seems to desync with clients, resulting in the wrong players being teleported and other weird behaviour. This is currently being looked into.
+- Pathfinding is currently broken outside on Atlas Abyss. Enemies are unable to pathfind to the ship and across the Bridge, resulting in then camping certain spots.
+- Bozoros is known to cause performance issues, particularly in larger lobbies and with larger interiors when paired with weather effects.
 - The Aloe, upon taking damage from an external source (such as a Microwave), may enter a rage mode if it's already chasing a player (which it will be, so long as the player is not on full health and is inside at the time), opting to instead instakill players it reaches instead of kidnapping them, which is an unfair oversight with the mod failing to consider *what* damaged the entity. Caution is advised anytime an Aloe spawns if external damage sources are present.
 - The Jimothy enemy is known to kill players accidentally by pushing them into walls which puts them out of bounds. Caution is advised anytime one is moving around nearby. A similar behaviour has also been observed with the "Cruiser Gal" upgrade when it carries players.
 - The ship landing on Oxyde can clip into the Crane, resulting in players being pushed out of the ship and killed on landing. Pay attention and be careful. Similarly, the ship leaving on any moon can collide with a Redwood giant behind it, pushing players out the ship. Be sure to let the giant pass first before leaving.
-- Rarely, multiple Beartraps will spawn on top of each other, making them much more deadly since players will be unable to escape each one in time without the assistance of other players.
+- Rarely, multiple Beartraps will spawn on top of each other, making them much more deadly since players will be unable to escape each one in time without the assistance of other players. Worse is when they spawn on a cliff, or if the snared player is somehow moved away, as they can then no longer unlock the beartrap but are still "trapped" by them.
 - Moving incredibly fast into multiple beartraps (usually as a client) can result in multiple beartraps grabbing you at once, repeating the above issue.
 - Some interiors (SDM, Decrepit Store) have issues with the inverse teleporter (and subsequently teleporter traps) where teleported players (or even enemies) can end up out of bounds. Avoid using these devices when these interiors are present.
 - Being put on critical health by a ship Supercharger explosion can leave players in a bugged state, that can be fixed by damaging them below critical again (without killing them) and letting them regen like normal. Solo players may therefore have trouble fixing this.
@@ -50,4 +54,6 @@ These bugs are purely visual/cosmetic, with very little to no gameplay impact, a
 - The Quota + Day counter wrongfully says "Quota 1 Day 1" after reloading a save, but is fixed upon visiting a moon. The true Quota/Day counter can be seen still in the Discord Rich Presence and Stream Overlay.
 - Favourited emotes may still appear on a new save, even when said emote has not been unlocked on that file yet.
 - The camera tilts at an angle when the ship leaves on Oxyde. This is fixed once the ship is in orbit.
-
+- The Paintings and other decorations in the Museum interior have scan nodes even though they are not grabbable in our modpack
+- Sometimes sprinting whilst carrying items and scanning can result in the held item being scanned, causing a scan node to appear at the side of the screen.
+- The loading music sometimes doesn't change based on the new moon/weather, instead using the previous one.
