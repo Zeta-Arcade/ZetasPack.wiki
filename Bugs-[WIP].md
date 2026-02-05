@@ -7,6 +7,7 @@ These bugs/issues are somewhat universal across all modpacks in Lethal Company, 
 - Touching items in orbit can cause problems after a save is reloaded, since this isn't something you can do in vanilla to try to prevent desyncs. It is recommended to avoid touching items until the ship has landed.
 - Similarly, players joining later in a round rather than at the beginning may experience random issues with desyncs, as this is not something you can normally do in vanilla. It is recommended to try to have all players join a session from the start.
 - Editing the mod config files whilst the game is running is likely to cause issues if it isn't explicitly a client-side setting that can be tweaked (Such as keybinds and volume in most cases).
+- When importing a mod profile, it is recommended to use the "Gale" mod manager, and to tick "Advanced Options" and "Import all Files" to ensure everything is downloaded. Any missing files can result in mod-mismatches, often not letting users join the lobby.
 - Spamming keys or anything silly like that whilst the game is trying to load you into a lobby, load into a level, or just when it is freezing in general is likely to cause a crash
 - Avoid using the terminal whilst a level is in the middle of being loaded, as this may bug out some things. Similarly, be careful to not try and land the ship in the middle of another player connecting to the lobby.
 - An inventory bug can occur where you are unable to pickup/drop items, and cannot interact with anything. In our pack, this can be fixed by pressing the ` key (May be different on other keyboards). Pressing "J" to trigger LethalHands mode can also help by making you force-drop your items.
@@ -15,12 +16,21 @@ These bugs/issues are somewhat universal across all modpacks in Lethal Company, 
 
 ## Game Breaking
 These bugs, when they do occur, have the potential to completely ruin sessions, requiring a reload or possibly even just crashing the game itself. If they aren't that volatile, then they may have severe affects on the game balance, such as duplication, causing issues for runs in competitions and such.
-- Reloading a save may cause issues regarding route prices to come up with moons. Pay attention to the prices, and if anything is off, you can always route to the company (or often any other moon) to reset them.
+- Reloading a save may cause issues regarding route prices to moons. Pay attention to the prices, and if anything is off, you can always route to the company (or often any other moon) to reset them.
 - Reloading a save where there is "0 days left to the Deadline" (So you need to sell at the company) is reported to break, where after selling, the game doesn't transition to the next quota. It is highly recommended to sell before ending your session if possible, or at least make sure it's not deadline day upon exiting.
 
 ## Major
+These bugs, while often not requiring a full lobby reload, can still have a major effect on the gameplay and can make for an unpleasant surprise.
+- The Aloe, upon taking damage from an external source (such as a Microwave), may enter a rage mode if it's already chasing a player (which it will be, so long as the player is not on full health and is inside at the time), opting to instead instakill players it reaches instead of kidnapping them, which is an unfair oversight with the mod failing to consider *what* damaged the entity. Caution is advised anytime an Aloe spawns if external damage sources are present.
+- The Jimothy enemy is known to kill players accidentally by pushing them into walls which puts them out of bounds. Caution is advised anytime one is moving around nearby. A similar behaviour has also been observed with the "Cruiser Gal" upgrade when it carries players.
+- Some interiors (SDM, Decrepit Store) have issues with the inverse teleporter (and subsequently teleporter traps) where teleported players (or even enemies) can end up out of bounds. Avoid using these devices when these interiors are present.
 
 ## Minor
+These bugs can still effect the gameplay, but are often easy to workaround and avoid or don't do much.
+- Being in orbit too long (approx 20 mins+) can result in the lobby being closed, preventing people from joining. Landing on a moon and going back into orbit (even at the Company) can re-open the lobby to fix it.
+- When worn, the Doremy suit is reported to bug out and teleport all players into the ship, where they begin bouncing and clipping into the floor repeatedly. Switching the suit off and on again fixes the issue.
+- Lockpickers are deleted when used on a door in the Slaughterhouse interior. It is not recommended to use them there.
+- Storing furniture that has items on it can delete them!! Take the items off first!
 
 ## Negligible
 
