@@ -57,3 +57,6 @@ These bugs are purely visual/cosmetic, with very little to no gameplay impact, a
 - The Paintings and other decorations in the Museum interior have scan nodes even though they are not grabbable in our modpack
 - Sometimes sprinting whilst carrying items and scanning can result in the held item being scanned, causing a scan node to appear at the side of the screen.
 - The loading music sometimes doesn't change based on the new moon/weather, instead using the previous one.
+- Sometimes in spectator, players have their walkie-talkie "voice filter" applied, usually if you have a walkie on you when you died.
+- The water no longer seems to freeze over during Snowfall / Blizzard weathers.
+- The causes of death in spectator may not line up correctly with what actually happened.
