@@ -34,6 +34,7 @@ These bugs, while often not requiring a full lobby reload, can still have a majo
 - Moving incredibly fast into multiple beartraps (usually as a client) can result in multiple beartraps grabbing you at once, repeating the above issue.
 - Some interiors (SDM, Decrepit Store) have issues with the inverse teleporter (and subsequently teleporter traps) where teleported players (or even enemies) can end up out of bounds. Avoid using these devices when these interiors are present.
 - Being put on critical health by a ship Supercharger explosion can leave players in a bugged state, that can be fixed by damaging them below critical again (without killing them) and letting them regen like normal. Solo players may therefore have trouble fixing this.
+- Reloading a lobby causes all of the 999 Gal Upgrade's revive count to be set to 0, making it useless until the next quota.
 
 ## Minor
 These bugs can still effect the gameplay, but are often easy to workaround and avoid or don't do much.
