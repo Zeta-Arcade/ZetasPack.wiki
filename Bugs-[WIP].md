@@ -49,6 +49,7 @@ These bugs can still effect the gameplay, but are often easy to workaround and a
 - Sometimes speaking into a walkie at the same time you swap slots or drop the item may result in the player trying to "speak into" other items in their hand. This can be fixed by swapping back to the Walkie, letting the hand move the walkie to the player's face, dropping it and picking it up again.
 - Sometimes grabbing items too quickly from a dropship can result in the items bugging out. This can be avoided by opening the dropship from the corners and waiting a second.
 - Rarely, Beartraps will spawn in the ship. This is more common on smaller moons.
+- Dice effects that spawn Crates/Safes are known to cause them to be parented to the ship, where they can be seen still in orbit and persist onto other moons. They disappear on lobby reload.
 
 ## Negligible
 These bugs are purely visual/cosmetic, with very little to no gameplay impact, and can often be ignored.
