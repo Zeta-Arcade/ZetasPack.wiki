@@ -40,3 +40,13 @@ In general, please note our modpack is only optimised for 1-6 players. Going bey
 ***
 
 # Pack Customisations
+
+> ## I want to add a new interior/monster/scap/weather to the pack
+
+> ## I want to add a mod to the modpack / make my own variation
+
+Once you start dipping into customizing the modpack yourself, you dip into the realm of modding in general. At that point, the amount of tech support and help we can give is limited, you'll need to start problem-solving on your own and use trial and error.
+However, here is some key simple tips for any basic modifications you want to make:
+- Use the LC Modding Discord
+- Check the changelog for the mod and make sure you're using the right version
+- Avoid old or deprecated mods, especially ones that would require networking/syncing, due to breaking game updates that have released since then
