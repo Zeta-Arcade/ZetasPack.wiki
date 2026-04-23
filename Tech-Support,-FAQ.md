@@ -10,6 +10,8 @@ First, ensure all the following criteria are met:
 - **Have you modified the pack in any way?** (E.g. added or removed any mods) If so, see the section below about Pack Customisations. Prior to that, ensure you can get the pack working without any extra modifications to isolate the issue.
 - **Are you playing a pirated/cracked version of the game?** The modpack will not work on pirated versions of the game, and we do not offer further tech support for these cases.
 
+If after all of that, you are still having issues, seek us out for assistance in our [Discord](https://discord.gg/utnaqkzRcw).
+
 > ## Some players can't connect to my lobby.
 
 - **Make sure the above steps for a proper setup have been followed**
@@ -24,6 +26,10 @@ First, ensure all the following criteria are met:
 
 ***
 
+# Bugs and Issues
+
+***
+
 # Performance
 In general, please note our modpack is only optimised for 1-6 players. Going beyond 6 players will create more instability, where the host will need a more powerful machine and you may need to consider disabling some clientsided cosmetic mods.
 
@@ -33,15 +39,61 @@ In general, please note our modpack is only optimised for 1-6 players. Going bey
 - **Consider disabling some moons you don't intend to visit**, and disable some mods in the "clientside" and "extra" section of the modpack (Sort by "Ascending" and "Custom" in Gale Mod Manager, they're down at the bottom)
 - **When loading into a moon, ensure all players are "tabbed in" to the game.** Being tabbed out often results in them loading slower, which causes a delay for everyone. During the loading screen, you can see which players are still trying to load to help spot this.
 
+> ## The performance is noticeably bad in the Casual / Labyrinths pack
+
+- For different reasons, both of these packs alter the game in a way that hurts performance. The casual pack has more content thrown in, and Labyrinths is themed around having much larger interiors and longer days, resulting in more lag.
+- **Consider disabling some moons you don't intend to visit**, and disable some mods in the "clientside" and "extra" section of the modpack (Sort by "Ascending" and "Custom" in Gale Mod Manager, they're down at the bottom)
+- In the Labyrinths pack, try adjusting the "Distance culling" settings inside of the CullFactory config (This can be done in realtime in the game), as well as BetterSprayPaint's max spray decals
+
+> ## The performance is noticeably bad on lategame moons (Etern, Artifice, Kast, Maritopia)
+- This is likely due to the larger than average interiors and high number than enemies. Unfortunately, there isn't much else i can do to boost performance on these moons. In general, if you plan to visit these moons or are so far into a run you need to, really consider disabling some clientside stuff and keeping the lobby size reasonable.
+
+> ## The performance is noticeably bad on certain moons/interiors (Not neccesarily Endgame)
+- If this is the case, contact me in my [Discord server](https://discord.gg/utnaqkzRcw), where i'll investigate it and see what causes it.
+
 ***
 
 # Modpack Mechanics
+
+> ## The suit rack is gone, how do i change suits??
+- Type "suits" into the terminal, to bring up the SuitsTerminal UI.
+
+> ## How do i get Reserved Slots (extra inventory space)
+- Type "reserved" into the terminal, where it will bring up a menu, showing the different slot prices
+
+> ## How do i collect the various Coins, Dollars and Wallets?
+- These are from CodeRebirth. To collect them, you need to buy a Denomination Analyzer from the store. From there, you can just "use" them in your hand to collect them.
+
+> ## How do i use the Assembly Parts scraps?
+- Take them to the moon Oxyde, where inside the Director's Cabin, they can be used on a Workbench to unlock new ship ugprades.
+
+> ## How do i unlock Oxyde?
+- In some pack variations, Oxyde is unlocked by default. If not, you can unlock Oxyde via using an Oxyde Tablet. The Oxyde Tablet can be found rarely in interiors, and can also be found from Crashed Ships. Crashed ships have a 5% chance to appear on any moon, but have a 100% chance to spawn on Embrion if you haven't unlocked Oxyde yet.
+
+> ## How do i buy extra days for the quota?
+- Type "Extend deadline" into the terminal, which will bring up a menu.
+
+> ## How do i speak through enemies?
+- When spectating an enemy, hold Y to speak through them. There is text on the UI showing this, and when you do it, it will turn blue.
+
+> ## How do i bring up the Phone?
+- Press Y.
+
+> ## How do i toggle fists for punching?
+- Press J.
+
+> ## How do i open the LategameUpgrades GUI in the Roguelike pack?
+- Press P.
 
 ***
 
 # Pack Customisations
 
-> ## I want to add a new interior/monster/scap/weather to the pack
+> ## I don't like the suits included in the modpack and want to change them
+
+> ## I don't like the loading music when landing on a moon
+
+> ## I want to add a new interior/monster/scrap/weather to the pack
 
 > ## I want to add a mod to the modpack / make my own variation
 
@@ -49,4 +101,4 @@ Once you start dipping into customizing the modpack yourself, you dip into the r
 However, here is some key simple tips for any basic modifications you want to make:
 - Use the LC Modding Discord
 - Check the changelog for the mod and make sure you're using the right version
-- Avoid old or deprecated mods, especially ones that would require networking/syncing, due to breaking game updates that have released since then
+- Avoid old or deprecated mods, especially ones that would require networking/syncing
