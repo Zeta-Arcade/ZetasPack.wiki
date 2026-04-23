@@ -4,6 +4,7 @@ Unfortunately, despite our best efforts, there will pretty much always be bugs d
 
 ## Universal
 These bugs/issues are somewhat universal across all modpacks in Lethal Company, but should be noted and avoided where possible.
+- Loading the modpack on the wrong game version, or adding the wrong versions of mods intended for a different game version will reset in bugs or not being able to host a lobby properly.
 - Touching items in orbit can cause problems after a save is reloaded, since this isn't something you can do in vanilla to try to prevent desyncs. It is recommended to avoid touching items until the ship has landed.
 - Similarly, players joining later in a round rather than at the beginning may experience random issues with desyncs, as this is not something you can normally do in vanilla. It is recommended to try to have all players join a session from the start.
 - Editing the mod config files whilst the game is running is likely to cause issues if it isn't explicitly a client-side setting that can be tweaked (Such as keybinds and volume in most cases).
