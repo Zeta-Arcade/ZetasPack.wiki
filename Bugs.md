@@ -21,6 +21,8 @@ These bugs/issues are somewhat universal across all modpacks in Lethal Company, 
 These bugs, when they do occur, have the potential to completely ruin sessions, requiring a reload or possibly even just crashing the game itself. If they aren't that volatile, then they may have severe affects on the game balance, such as duplication, causing issues for runs in competitions and such.
 - Reloading a save may cause issues regarding route prices to moons. Pay attention to the prices, and if anything is off, you can always route to the company (or often any other moon) to reset them.
 - Reloading a save where there is "0 days left to the Deadline" (So you need to sell at the company) is reported to break, where after selling, the game doesn't transition to the next quota. It is highly recommended to sell before ending your session if possible, or at least make sure it's not deadline day upon exiting.
+- Clients rejoining a lobby in the Roguelike pack will have their upgrade credits reset to whatever the host has, leading to a simple exploit. For this reason, the Roguelike pack has no leaderboard in our server outside of solo records.
+- Punching the Denomination Analyzer increases the coin count, allowing the counter to be increased infinitely and leads to an easy exploit with the store. This practise is banned in Record runs.
 
 ## Major
 These bugs, while often not requiring a full lobby reload, can still have a major effect on the gameplay and can make for an unpleasant surprise.
@@ -37,8 +39,6 @@ These bugs, while often not requiring a full lobby reload, can still have a majo
 - Being put on critical health by a ship Supercharger explosion can leave players in a bugged state, that can be fixed by damaging them below critical again (without killing them) and letting them regen like normal. Solo players may therefore have trouble fixing this.
 - Lagging players near the ship door can become desynced if the door is shut on them on the host's end, whilst for the client they got through. The result is the game gets confused whether the client should die or not, leading to inventory bugs. Rejoining fixes it.
 - Reloading a lobby causes all of the 999 Gal Upgrade's revive count to be set to 0, making it useless until the next quota.
-- Clients rejoining a lobby in the Roguelike pack will have their upgrade credits reset to whatever the host has, leading to a simple exploit. For this reason, the Roguelike pack has no leaderboard in our server outside of solo records.
-- Punching the Denomination Analyzer increases the coin count, allowing the counter to be increased infinitely and leads to an easy exploit with the store. This practise is banned in Record runs.
 
 ## Minor
 These bugs can still effect the gameplay, but are often easy to workaround and avoid or don't do much.
