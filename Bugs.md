@@ -21,7 +21,6 @@ These bugs/issues are somewhat universal across all modpacks in Lethal Company, 
 These bugs, when they do occur, have the potential to completely ruin sessions, requiring a reload or possibly even just crashing the game itself. If they aren't that volatile, then they may have severe affects on the game balance, such as duplication, causing issues for runs in competitions and such.
 - Reloading a save may cause issues regarding route prices to moons. Pay attention to the prices, and if anything is off, you can always route to the company (or often any other moon) to reset them.
 - Reloading a save where there is "0 days left to the Deadline" (So you need to sell at the company) is reported to break, where after selling, the game doesn't transition to the next quota. It is highly recommended to sell before ending your session if possible, or at least make sure it's not deadline day upon exiting.
-- Ducks spawned at the Company can ask for quests infinitely, resulting in infinite credits.
 
 ## Major
 These bugs, while often not requiring a full lobby reload, can still have a major effect on the gameplay and can make for an unpleasant surprise.
