@@ -31,31 +31,35 @@ A much harder version than the normal modpack. Any unrecovered bodies increase t
 ### Casual
 [![Testudination - Casual](https://thunderstore.io/thumbnail-serve/repository/icons/ZetaArcade-TestudinationCasual-1.0.0.png/?width=128&height=128)](https://thunderstore.io/c/lethal-company/p/ZetaArcade/TestudinationCasual/)
 
-A more easy, laidback but slightly chaotic version of the modpack. Credits aren't lost on death, there is a Casino at the company to gamble with, and chaotic elements like gifts spawning enemies and players turning into masked on death happen much more. It's ideal for players that want to maximise silly and funny stuff happening over balance, ideal for short-term play.
+A more easy, laidback but slightly chaotic version of the modpack. Credits aren't lost on death, there is a Casino at the company to gamble with, and chaotic elements like gifts spawning enemies and players turning into masked on death happen much more. It's ideal for players that want to maximise silly and funny stuff happening over balance, ideal for short-term play. BrutalCompany is also present for this reason.
 
 ***
 
 ## Alternate Gamemode packs
 These packs fundamentally alter the focus of the gameplay away from a vanilla, to offer a unique experience.
 
+### Ironman
 [![Testudination - Ironman](https://gcdn.thunderstore.io/live/repository/icons/ZetaArcade-TestudinationIronman-1.0.0.png.128x128_q95.png)](https://thunderstore.io/c/lethal-company/p/ZetaArcade/TestudinationIronman/)
 
 In this pack, moons are paired together, and each quota you progress through 1 pair of moons at a time, starting with Experimentation + Vow. Unlike a normal Ironman in which you either visit a new moon each day or quota, in this one moons are paired so that you still have some amount of decision making to do, which plays nicely with different weather modifiers. To play the pack as intended, you must start on Experimenation/Vow, only visit those 2 moons for that quota, then sell at the end of the quota, then move to the next pair and repeat and see if you can make it to the final pair.
 
 ***
 
+### Roguelike
 [![Testudination - Roguelike](https://thunderstore.io/thumbnail-serve/repository/icons/ZetaArcade-TestudinationRoguelike-1.0.0.png/?width=128&height=128)](https://thunderstore.io/c/lethal-company/p/ZetaArcade/TestudinationRoguelike/)
 
 This pack adds LGU (LategameUpgrades) and limits the moon selection to just a few, with more moons being unlocked as you play. It has more randomness and a stronger sense of progression than the Normal pack, since you obtain permanent stat upgrades and unlock more moons.
 
 ***
 
+### Labyrinths
 [![Testudination - Labyrinths](https://thunderstore.io/thumbnail-serve/repository/icons/ZetaArcade-TestudinationLabyrinths-1.0.0.png/?width=128&height=128)](https://thunderstore.io/c/lethal-company/p/ZetaArcade/TestudinationLabyrinths/)
 
 This pack is one of the most experimental i have made. Namely, days are much longer and interiors are much much larger, making each trip to a moon about navigating a huge interior. This when paired with the fact you can only enter through main and only leave through fire exits, means there is a heavy focus on exploration and navigation. To compensate, the amount+value of the loot is boosted, several pieces of gear like Spray Paint slots are unlocked from the beginning, and quotas start off just being 1 day.
 
 ***
 
+### VersionNine
 [![Testudination - VersionNine](https://gcdn.thunderstore.io/live/repository/icons/ZetaArcade-Testudinationv9-1.0.0.png.128x128_q95.png)](https://thunderstore.io/c/lethal-company/p/ZetaArcade/Testudinationv9/)
 
 Using VersionNine (A mod that replicates how Lethal Company used to be in the v9 alpha release), this pack has a huge difference in feel to the main pack and most modpacks in general. In v9, many basegame mechanics are altered to give an emphasis on speed. Whereas in vanilla speed only matters in terms of looting as much as possible before enemies spawn, in v9 quotas are calculated on a per-hour basis rather than 3 flat days, meaning you can visit many more than 3 moons in one quota if you're fast enough. Moons then operate on different timezones simultaneously, creating a lot of strategy in the timing and order of moons you visit. Suddenly, keys are much more useful for letting you bypass locked doors instantly, and doors can be manually lockpicked by hand at the cost of taking a really long time. The buying rate at the company is also random and fluctuates every hour, encouraging leaving early to try and sell at the best time. Overselling past quota results in a punishment of the next quota being much higher, and the earlier in the quota you sell the more "overtime" bonus you get, making the name of the mechanic make much more sense.
@@ -65,11 +69,16 @@ Using VersionNine (A mod that replicates how Lethal Company used to be in the v9
 ## Curated/Special Packs
 These are special versions of the modpack created for other user's, often streamers with their own specific customisations and changes.
 
+### DemeOrin Edition
 [![Testudination - DemeEd](https://gcdn.thunderstore.io/live/repository/icons/ZetaArcade-TestudinationDemeEd-1.0.0.png.128x128_q95.png)](https://thunderstore.io/c/lethal-company/p/ZetaArcade/TestudinationDemeEd/)
+
+A special version made for the [Streamer DemeOrin!](https://www.twitch.tv/demeorin). Using the casual pack as a basis, the difficulty is lowered even further and unnecessary cosmetics are removed.
 
 ***
 
 [![Testudination - SilhyEd](https://gcdn.thunderstore.io/live/repository/icons/ZetaArcade-TestudinationSilhyEd-1.0.0.png.128x128_q95.png)](https://thunderstore.io/c/lethal-company/p/ZetaArcade/TestudinationSilhyEd/)
+
+A special version made for the [Streamer Silhy!](https://www.twitch.tv/silhygames). Using the main pack as a basis, all that's altered currently is the cosmetics.
 
 ***
 
@@ -78,16 +87,24 @@ These are older versions of the modpack no longer being maintained and updated.
 
 [![Testudination - Party](https://gcdn.thunderstore.io/live/repository/icons/ZetaArcade-TestudinationParty-1.0.0.png.128x128_q95.png)](https://thunderstore.io/c/lethal-company/p/ZetaArcade/TestudinationParty/)
 
+A pack that lowers the difficulty and adds more chaos. Most aspects of it were merged into the Casual pack alongside the BrutalCompany pack.
+
 ***
 
 [![Testudination - Brutal Company](https://gcdn.thunderstore.io/live/repository/icons/ZetaArcade-TestudinationBC-1.0.0.png.128x128_q95.png)](https://thunderstore.io/c/lethal-company/p/ZetaArcade/TestudinationBC/)
+
+A pack that just adds BrutalCompanyMinusExtraReborn into the mix. It was merged with the Party pack to create the Casual pack.
 
 ***
 
 [![Testudination - Vanilla+](https://gcdn.thunderstore.io/live/repository/icons/ZetaArcade-TestudinationVanillaPlus-1.0.0.png.128x128_q95.png)](https://thunderstore.io/c/lethal-company/p/ZetaArcade/TestudinationVanillaPlus/)
 
+A lazy attempt at a Vanilla+ pack, by taking the main pack and just removing some content without rebalancing the spawn weights to reduce the amount of variety a vanilla-only player could be overwhelmed with. Overall, i now feel the main pack shouldn't be too overwhelming, especially when abiding by the accurate difficulty level given to moons.
+
 ***
 
 [![Testudination - Journeys](https://gcdn.thunderstore.io/live/repository/icons/ZetaArcade-TestudinationJourneys-1.0.0.png.128x128_q95.png)](https://thunderstore.io/c/lethal-company/p/ZetaArcade/TestudinationJourneys/)
+
+An attempt at making WesleysJourney work with the modpack, by removing all other moons, removing some other enemies, and trying to balance spawn weights for his moons.
 
 ***
