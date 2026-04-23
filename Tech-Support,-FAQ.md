@@ -27,6 +27,16 @@ If after all of that, you are still having issues, seek us out for assistance in
 ***
 
 # Bugs and Issues
+For a comprehensive list of bugs, [see here](https://github.com/Zeta-Arcade/ZetasPack/wiki/Bugs).
+
+> ## I get the inventory bug where i can't interact with anything / pick up items.
+- To fix this bug, you can press "," which triggers a manual inventory fix and should popup a warning on screen. Incidentally, pressing this button when your inventory is not bugged_** WILL then bug it out**_, so be careful. If LethalHands is also present, you can press J to force drop items to the floor, which may help.
+
+> ## I get the black screen + green stink cloud bug when trying to join a lobby.
+- This common bug is often called the "void" bug, or "getting voided", and is a common way the game errors you out of a lobby. Common causes include: Playing on the wrong game version or using a mod for the wrong version of the game, having mismatched mods or configs to the host, trying to rejoin a lobby after being booted out from stability issues, or players doing stuff that affects you when you're trying to load in such as pushing your player around the ship or routing to a moon too early.
+
+> # The "merge" command in the ship doesn't merge all the scraps
+- This is due to the config requiring very specific item names and not being properly formatted yet. You can add item names yourself to let them work with the command.
 
 ***
 
@@ -90,15 +100,21 @@ In general, please note our modpack is only optimised for 1-6 players. Going bey
 # Pack Customisations
 
 > ## I don't like the suits included in the modpack and want to change them
+- Suits are entirely clientside, and can be freely disabled/swapped out for others at your own discretion.
 
 > ## I don't like the loading music when landing on a moon
+- The mod that causes this is either LalalatteLoadstone or ZetasLoadingMusic + LoadingMusic, depending on which pack version you are using. You can freely toggle these mods off to disable this, as they are purely clientside.
 
 > ## I want to add a new interior/monster/scrap/weather to the pack
+- Unfortunately, adding new content to the modpack is not as straightforward as normal, since the pack is highly configured and customised, meaning new content won't automatically be added to the spawn pools.
+- To add a new weather, make sure in WeatherRegistry you give it a default weight. If you want to add it to our weather system, you will have to manually add that weather to the weather-to-weather weights for every other weather
+- To add a new interior to a moon, you need to edit the interior list found inside the moon in **LunarConfigMoons.cfg**.
+- To add a new enemy to a moon, you need to edit the enemy list (either inside, outside or daytime) found insdie the moon in **LunarConfigMoons.cfg**.
 
 > ## I want to add a mod to the modpack / make my own variation
-
 Once you start dipping into customizing the modpack yourself, you dip into the realm of modding in general. At that point, the amount of tech support and help we can give is limited, you'll need to start problem-solving on your own and use trial and error.
 However, here is some key simple tips for any basic modifications you want to make:
-- Use the LC Modding Discord
+- Use the LC Modding Discord to check for mod compatibility. Search for the mod and experiment with different keywords like "compatible", "bug", or specific issues like "desync", "lag" to try and find common cases of incompatibility issues with the mods.
 - Check the changelog for the mod and make sure you're using the right version
-- Avoid old or deprecated mods, especially ones that would require networking/syncing
+- Avoid old or deprecated mods, especially ones that would require networking/syncing, as future game updates like v73 broke networking for any mods not updated for v73.
+- Only add a few mods at a time. If you add a bunch at once and then something breaks, you will struggle to isolate what is causing it specifically.
