@@ -1,1 +1,42 @@
-N/A
+# Getting the pack working
+> ## The modpack isn't working!!! What should i do?
+
+First, ensure all the following criteria are met:
+- **Are you playing on the correct game version?** Usually the version is included in the pack description (e.g. [v73]), and the game's version can be seen on the title screen in the bottom left corner. If the versions don't match, you will get issues. <br> To change the game version, right click the game on steam --> properties --> Game Versions & Betas --> Set to either previous or default
+- **Ensure you are using an Up-to-date version of [Gale Mod Manager](https://thunderstore.io/c/lethal-company/p/Kesomannen/GaleModManager/).** We do not offer tech support for the other mod managers, as Gale is the most stable and performant.
+- **Play via an import code rather than downloading it directly from the mod browser.** Players have reported issues downloading the pack directly from Thunderstore, but have found import codes to work just fine.
+- **When importing the profile, always do it to a NEW empty profile.** Don't replace the **"Default"** profile, give it a new name.
+- **When importing the profile, hit Advanced Options --> Import All Files**
+- **Have you modified the pack in any way?** (E.g. added or removed any mods) If so, see the section below about Pack Customisations. Prior to that, ensure you can get the pack working without any extra modifications to isolate the issue.
+- **Are you playing a pirated/cracked version of the game?** The modpack will not work on pirated versions of the game, and we do not offer further tech support for these cases.
+
+> ## Some players can't connect to my lobby.
+
+- **Make sure the above steps for a proper setup have been followed**
+- **Ensure steam server maintenance isn't in effect**, and the usual issues with firewalls/antivirus, internet connection etc. have been checked for
+- **If the Discord invite isn't working**, try getting them to join from steam
+- **If you have been waiting in a lobby for around 15-20 minutes or more, the lobby may close.** Typing "Lobby open" into the terminal may fix this. Alternatively, you can land the ship on a moon and then go back into orbit, whereby the lobby will re-open. By doing this at the Company, no "day" will be lost from the quota either.
+- **Our lobbies have a queue system** to prevent players getting "voided" (black screen, green gas cloud) when trying to all join at once. A notif should popup anytime someone tries to connect, and be patient and wait for each player to load in.
+
+> ## I keep getting an error on the title screen about a "mod hash" being mismatched
+
+- **This is a purely visual thing.** A modlist hash is basically a code that says what mods/configs you have. When someone has a different hash to you, they likely can't join your lobby due to the changes. Anytime i update the modpack, i update the included hash code, and the title screen will warn you if the code doesn't matchup for some reason. Regardless, this may be due to something like a clientside mod being disabled, which means you can still join a lobby just fine.
+
+***
+
+# Performance
+In general, please note our modpack is only optimised for 1-6 players. Going beyond 6 players will create more instability, where the host will need a more powerful machine and you may need to consider disabling some clientsided cosmetic mods.
+
+> ## Load times are really long :(
+
+- **Ensure you have at least 10GB free minimum** wherever you have lethal and the mods installed to, as well as the usual of making sure its on an SSD instead of HDD if possible. The 10GB free is needed for [this mod](https://thunderstore.io/c/lethal-company/p/DiFFoZ/BepInEx_Faster_Load_AssetBundles_Patcher/) to work properly.
+- **Consider disabling some moons you don't intend to visit**, and disable some mods in the "clientside" and "extra" section of the modpack (Sort by "Ascending" and "Custom" in Gale Mod Manager, they're down at the bottom)
+- **When loading into a moon, ensure all players are "tabbed in" to the game.** Being tabbed out often results in them loading slower, which causes a delay for everyone. During the loading screen, you can see which players are still trying to load to help spot this.
+
+***
+
+# Modpack Mechanics
+
+***
+
+# Pack Customisations
