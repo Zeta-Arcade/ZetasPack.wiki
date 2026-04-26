@@ -19,7 +19,7 @@ Here is the format for each weather table, and what each value means
 | Images:  | Associated images of the Weather |
 
 Here is a diagram showing the Weather Categories, and how Weather progresses between them: 
-<img width="966" height="787" alt="NewWeather drawio" src="https://github.com/user-attachments/assets/8008aa99-136a-4e41-b680-4cee7e3c3f85" />
+<img width="1016" height="787" alt="NewWeather drawio" src="https://github.com/user-attachments/assets/fae5aa44-405e-4003-8a46-eadd9944fddd" />
 
 Key Notes: 
 - Not all weathers are weighted equally in each category. Generally speaking, deadlier/extreme weathers are rarer in each category, whereas more mild ones are more common. 
@@ -29,7 +29,7 @@ Key Notes:
 ***
 
 # Clear Weathers
-The initial starting weathers for most moons. On average, very mild in effect, and can progress into any of the other types.
+The initial starting weathers for most moons. On average they are very mild in effect, and can progress into any of the other types.
 
 <details>
 <summary><img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="24" align="left">None</summary>
@@ -133,7 +133,19 @@ The initial starting weathers for most moons. On average, very mild in effect, a
 
 # Wet Weathers
 
+<details>
+<summary>(Special Weathers)</summary>
+</details>
+
+***
+
 # Hot Weathers
+
+<details>
+<summary>(Special Weathers)</summary>
+</details>
+
+***
 
 # Cold Weathers
 
@@ -144,24 +156,58 @@ The initial starting weathers for most moons. On average, very mild in effect, a
 
 | Weather Info  | Value | 
 | ------------- | ------------- |
-| Name:  | None <br> <img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="32" align="middle"> <br> |
-| Mod:  | Vanilla  |
-| Danger Level:  | None  |
-| Scrap Value:  | 1x  |
-| Category:  | Clear |
-| Primary weather of Category?  | Yes |
+| Name:  | Snowfall <br> <img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="32" align="middle"> <br> |
+| Mod:  | ??? |
+| Danger Level:  | ??? |
+| Scrap Value:  | ???  |
+| Category:  | ??? |
+| Primary weather of Category?  | ??? |
 | Special Weather Type:  | N/A |
-| Moon Filter:  | Cannot appear on Maritopia |
-| World Effects:  | N/A |
+| Moon Filter:  | N/A |
+| World Effects:  | ??? |
 | Enemy Spawn Effects:  | N/A  |
 | Scrap Spawn Effects:  | N/A |
-| Interior Spawn Effects:  | N/A|
-| Strategy:  | The default weather. No conditions are in effect, but is also the least profitable weather as a result. |
-| Images:  | N/A |
+| Interior Spawn Effects:  | N/A |
+| Strategy:  | ??? |
+| Images:  | ??? |
 
 </details>
 
+<details>
+<summary><img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="24" align="left">Blizzard</summary>
+
+<br/><br/>
+
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | Blizzard <br> <img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="32" align="middle"> <br> |
+| Mod:  | ??? |
+| Danger Level:  | ??? |
+| Scrap Value:  | ???  |
+| Category:  | ??? |
+| Primary weather of Category?  | ??? |
+| Special Weather Type:  | N/A |
+| Moon Filter:  | N/A |
+| World Effects:  | ??? |
+| Enemy Spawn Effects:  | N/A  |
+| Scrap Spawn Effects:  | N/A |
+| Interior Spawn Effects:  | N/A |
+| Strategy:  | ??? |
+| Images:  | ??? |
+
+</details>
+
+<details>
+<summary>(Special Weathers)</summary>
+</details>
+
+***
+
 # Random Event Weathers
+
+<details>
+<summary>(Special Weathers)</summary>
+</details>
 
 ***
 
