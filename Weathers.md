@@ -599,6 +599,54 @@ The initial starting weathers for most moons. On average they are very mild in e
 # Hot Weathers
 
 <details>
+<summary><img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="24" align="left">Dust Clouds</summary>
+
+<br/><br/>
+
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | Dust Clouds <br> <img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="32" align="middle"> <br> |
+| Mod:  | ??? |
+| Danger Level:  | ??? |
+| Scrap Value:  | ???  |
+| Category:  | ??? |
+| Primary weather of Category?  | ??? |
+| Special Weather Type:  | N/A |
+| Moon Filter:  | N/A |
+| World Effects:  | ??? |
+| Enemy Spawn Effects:  | N/A  |
+| Scrap Spawn Effects:  | N/A |
+| Interior Spawn Effects:  | N/A |
+| Strategy:  | ??? |
+| Images:  | ??? |
+
+</details>
+
+<details>
+<summary><img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="24" align="left">Heatwave</summary>
+
+<br/><br/>
+
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | Hewatwave <br> <img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="32" align="middle"> <br> |
+| Mod:  | ??? |
+| Danger Level:  | ??? |
+| Scrap Value:  | ???  |
+| Category:  | ??? |
+| Primary weather of Category?  | ??? |
+| Special Weather Type:  | N/A |
+| Moon Filter:  | N/A |
+| World Effects:  | ??? |
+| Enemy Spawn Effects:  | N/A  |
+| Scrap Spawn Effects:  | N/A |
+| Interior Spawn Effects:  | N/A |
+| Strategy:  | ??? |
+| Images:  | ??? |
+
+</details>
+
+<details>
 <summary>(Special Weathers)</summary>
 
 <details>
@@ -690,6 +738,126 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Weather Info  | Value | 
 | ------------- | ------------- |
 | Name:  | Blackout + Snowfall <br> <img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="32" align="middle"> <br> |
+| Mod:  | ??? |
+| Danger Level:  | ??? |
+| Scrap Value:  | ???  |
+| Category:  | ??? |
+| Primary weather of Category?  | ??? |
+| Special Weather Type:  | N/A |
+| Moon Filter:  | N/A |
+| World Effects:  | ??? |
+| Enemy Spawn Effects:  | N/A  |
+| Scrap Spawn Effects:  | N/A |
+| Interior Spawn Effects:  | N/A |
+| Strategy:  | ??? |
+| Images:  | ??? |
+
+</details>
+
+<details>
+<summary><img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="24" align="left">Eclipsed + Snowfall</summary>
+
+<br/><br/>
+
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | Eclipsed + Snowfall <br> <img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="32" align="middle"> <br> |
+| Mod:  | ??? |
+| Danger Level:  | ??? |
+| Scrap Value:  | ???  |
+| Category:  | ??? |
+| Primary weather of Category?  | ??? |
+| Special Weather Type:  | N/A |
+| Moon Filter:  | N/A |
+| World Effects:  | ??? |
+| Enemy Spawn Effects:  | N/A  |
+| Scrap Spawn Effects:  | N/A |
+| Interior Spawn Effects:  | N/A |
+| Strategy:  | ??? |
+| Images:  | ??? |
+
+</details>
+
+<details>
+<summary><img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="24" align="left">Aurora Borealis</summary>
+
+<br/><br/>
+
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | Aurora Borealis <br> <img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="32" align="middle"> <br> |
+| Mod:  | ??? |
+| Danger Level:  | ??? |
+| Scrap Value:  | ???  |
+| Category:  | ??? |
+| Primary weather of Category?  | ??? |
+| Special Weather Type:  | N/A |
+| Moon Filter:  | N/A |
+| World Effects:  | ??? |
+| Enemy Spawn Effects:  | N/A  |
+| Scrap Spawn Effects:  | N/A |
+| Interior Spawn Effects:  | N/A |
+| Strategy:  | ??? |
+| Images:  | ??? |
+
+</details>
+
+<details>
+<summary><img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="24" align="left">Foggy + Snowfall</summary>
+
+<br/><br/>
+
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | Foggy + Snowfall <br> <img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="32" align="middle"> <br> |
+| Mod:  | ??? |
+| Danger Level:  | ??? |
+| Scrap Value:  | ???  |
+| Category:  | ??? |
+| Primary weather of Category?  | ??? |
+| Special Weather Type:  | N/A |
+| Moon Filter:  | N/A |
+| World Effects:  | ??? |
+| Enemy Spawn Effects:  | N/A  |
+| Scrap Spawn Effects:  | N/A |
+| Interior Spawn Effects:  | N/A |
+| Strategy:  | ??? |
+| Images:  | ??? |
+
+</details>
+
+<details>
+<summary><img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="24" align="left">Blizzard > Snowfall</summary>
+
+<br/><br/>
+
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | Blizzard > Snowfall <br> <img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="32" align="middle"> <br> |
+| Mod:  | ??? |
+| Danger Level:  | ??? |
+| Scrap Value:  | ???  |
+| Category:  | ??? |
+| Primary weather of Category?  | ??? |
+| Special Weather Type:  | N/A |
+| Moon Filter:  | N/A |
+| World Effects:  | ??? |
+| Enemy Spawn Effects:  | N/A  |
+| Scrap Spawn Effects:  | N/A |
+| Interior Spawn Effects:  | N/A |
+| Strategy:  | ??? |
+| Images:  | ??? |
+
+</details>
+
+<details>
+<summary><img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="24" align="left">Snowfall > Blizzard</summary>
+
+<br/><br/>
+
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | Snowfall > Blizzard <br> <img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="32" align="middle"> <br> |
 | Mod:  | ??? |
 | Danger Level:  | ??? |
 | Scrap Value:  | ???  |
