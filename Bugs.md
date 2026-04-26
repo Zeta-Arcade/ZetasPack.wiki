@@ -23,6 +23,7 @@ These bugs, when they do occur, have the potential to completely ruin sessions, 
 - Reloading a save where there is "0 days left to the Deadline" (So you need to sell at the company) is reported to break, where after selling, the game doesn't transition to the next quota. It is highly recommended to sell before ending your session if possible, or at least make sure it's not deadline day upon exiting.
 - Clients rejoining a lobby in the Roguelike pack will have their upgrade credits reset to whatever the host has, leading to a simple exploit. For this reason, the Roguelike pack has no leaderboard in our server outside of solo records.
 - Punching the Denomination Analyzer increases the coin count, allowing the counter to be increased infinitely and leads to an easy exploit with the store. This practise is banned in Record runs.
+- Picking the "Doremy" suit in the terminal (From the TouhouPlayerModels mod) bugs out everyone in the lobby and teleports them constantly to the ship, it is recommended to not use the suit
 
 ## Major
 These bugs, while often not requiring a full lobby reload, can still have a major effect on the gameplay and can make for an unpleasant surprise.
