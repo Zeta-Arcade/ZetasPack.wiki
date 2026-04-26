@@ -1,3 +1,173 @@
+# Weather Basics
+
+Here is the format for each weather table, and what each value means
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | The name of the weather + Icon |
+| Mod:  | What mod it comes from, or if it is from vanilla  |
+| Danger Level:  | A very rough, quick assessment of how dangerous the weather is  |
+| Scrap Value:  | What the value of scraps are multiplied by when found on this weather, or if the amount of scraps is modified.  |
+| Category:  | What type of weather it is. Weathers can be either be "Clear", "Wet", "Hot", "Cold", or "Random Events". In most cases, after each moon trip, Weather has a 70% chance to change to another of the same category (E.g. Snowfall --> Blizzard, so a Cold Weather to another Cold Weather), and a 25% chance to change to a new Category (E.g. Snowfall --> Rainy, so a Cold Weather to a Wet Weather). Random Events are the exception, where it is a 5% chance at anytime to change to a Random Event Weather, and from there it is a 50-50 chance to either be another Random Event or go back to being Clear. Clear Category Weathers can change to any other Category (Hot, Cold or Wet), but Hot + Cold can only turn into Wet, and Wet can only turn back to Clear. |
+| Primary weather of Category?  | If true, that means whenever a Weather swaps to this Category, this Weather will always be the first one chosen. For example, if we have Heatwave (A Hot Weather) and roll the 25% chance to change to a Wet Weather, Rainy will be chosen as it is the Primary Weather of the Wet Weathers. After that, other Wet Weathers can roll, such as Stormy. Because of this, you can never roll Heatwave --> Stormy for example, it would have to go Heatwave --> Rainy --> Stormy|
+| Special Weather Type:  | If it is a Combined or Progressing Weather. If it is a combined weather, it means multiple other weather effects are present at the same time. If it is a progressing weather, it means the weather is a combo of weathers that changes over the course of the day. Otherwise, it is just a Normal weather. |
+| Moon Filter:  | What moons the weather can/can't appear on  |
+| World Effects:  | What the Weather actually does to the world |
+| Enemy Spawn Effects:  | How Enemy spawns are affected by the Weather  |
+| Scrap Spawn Effects:  | How Scrap spawns are affected by the Weather |
+| Interior Spawn Effects:  | How Interior spawns are affected by the Weather  |
+| Strategy:  | My own analysis of how best to play around and utilise the Weather to make as much profit as possible and avoid danger |
+| Images:  | Associated images of the Weather |
+
+Here is a diagram showing the Weather Categories, and how Weather progresses between them: 
+<img width="966" height="787" alt="NewWeather drawio" src="https://github.com/user-attachments/assets/8008aa99-136a-4e41-b680-4cee7e3c3f85" />
+
+Key Notes: 
+- Not all weathers are weighted equally in each category. Generally speaking, deadlier/extreme weathers are rarer in each category, whereas more mild ones are more common. 
+- Some weathers shift the odds in favour of others more in that category, such as Majora Moon having a higher chance of being followed up on by Meteor Shower than anything else in that category
+- Since some moons blacklist certain weathers, the odds are not adjusted automatically, which can lead to some inaccuracies. For example, Snowy Moons do not support "Hot" weathers, and so really the odds on "Clear" weather becoming either "Cold" or "Wet" is higher than average, as the "Hot" weathers are removed from the pool.  The percentages shown above are only accurate if the moon supports all the weathers shown.
+
+***
+
+# Clear Weathers
+The initial starting weathers for most moons. On average, very mild in effect, and can progress into any of the other types.
+
+<details>
+<summary><img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="24" align="left">None</summary>
+
+<br/><br/>
+
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | None <br> <img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="32" align="middle"> <br> |
+| Mod:  | Vanilla  |
+| Danger Level:  | None  |
+| Scrap Value:  | 1x  |
+| Category:  | Clear |
+| Primary weather of Category?  | Yes |
+| Special Weather Type:  | N/A |
+| Moon Filter:  | Cannot appear on Maritopia |
+| World Effects:  | N/A |
+| Enemy Spawn Effects:  | N/A  |
+| Scrap Spawn Effects:  | N/A |
+| Interior Spawn Effects:  | N/A|
+| Strategy:  | The default weather. No conditions are in effect, but is also the least profitable weather as a result. |
+| Images:  | N/A |
+
+</details>
+
+<details>
+<summary><img src="https://github.com/user-attachments/assets/e6583e3b-c9d4-41d9-bca5-978f94e6122e" width="24" align="left">Foggy</summary>
+
+<br/><br/>
+
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | None <br> <img src="https://github.com/user-attachments/assets/e6583e3b-c9d4-41d9-bca5-978f94e6122e" width="32" align="middle"> <br> |
+| Mod:  | Vanilla  |
+| Danger Level:  | None  |
+| Scrap Value:  | 1x  |
+| Category:  | Clear |
+| Primary weather of Category?  | Yes |
+| Special Weather Type:  | N/A |
+| Moon Filter:  | Cannot appear on Maritopia |
+| World Effects:  | N/A |
+| Enemy Spawn Effects:  | N/A  |
+| Scrap Spawn Effects:  | N/A |
+| Interior Spawn Effects:  | N/A|
+| Strategy:  | The default weather. No conditions are in effect, but is also the least profitable weather as a result. |
+| Images:  | N/A |
+
+</details>
+
+<details>
+<summary><img src="https://github.com/user-attachments/assets/9f2e0c6b-2fa5-454d-907b-e6effc9a53a5" width="24" align="left">Cloudy</summary>
+
+<br/><br/>
+
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | None <br> <img src="https://github.com/user-attachments/assets/9f2e0c6b-2fa5-454d-907b-e6effc9a53a5" width="32" align="middle"> <br> |
+| Mod:  | Vanilla  |
+| Danger Level:  | None  |
+| Scrap Value:  | 1x  |
+| Category:  | Clear |
+| Primary weather of Category?  | Yes |
+| Special Weather Type:  | N/A |
+| Moon Filter:  | Cannot appear on Maritopia |
+| World Effects:  | N/A |
+| Enemy Spawn Effects:  | N/A  |
+| Scrap Spawn Effects:  | N/A |
+| Interior Spawn Effects:  | N/A|
+| Strategy:  | The default weather. No conditions are in effect, but is also the least profitable weather as a result. |
+| Images:  | N/A |
+
+</details>
+<details>
+<summary>(Special Weathers)</summary>
+<details>
+<summary><img src="https://github.com/user-attachments/assets/e6583e3b-c9d4-41d9-bca5-978f94e6122e" width="24" align="left">Light Fog</summary>
+
+<br/><br/>
+
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | None <br> <img src="https://github.com/user-attachments/assets/e6583e3b-c9d4-41d9-bca5-978f94e6122e" width="32" align="middle"> <br> |
+| Mod:  | Vanilla  |
+| Danger Level:  | None  |
+| Scrap Value:  | 1x  |
+| Category:  | Clear |
+| Primary weather of Category?  | Yes |
+| Special Weather Type:  | N/A |
+| Moon Filter:  | Cannot appear on Maritopia |
+| World Effects:  | N/A |
+| Enemy Spawn Effects:  | N/A  |
+| Scrap Spawn Effects:  | N/A |
+| Interior Spawn Effects:  | N/A|
+| Strategy:  | The default weather. No conditions are in effect, but is also the least profitable weather as a result. |
+| Images:  | N/A |
+
+</details>
+</details>
+
+***
+
+# Wet Weathers
+
+# Hot Weathers
+
+# Cold Weathers
+
+<details>
+<summary><img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="24" align="left">Snowfall</summary>
+
+<br/><br/>
+
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | None <br> <img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="32" align="middle"> <br> |
+| Mod:  | Vanilla  |
+| Danger Level:  | None  |
+| Scrap Value:  | 1x  |
+| Category:  | Clear |
+| Primary weather of Category?  | Yes |
+| Special Weather Type:  | N/A |
+| Moon Filter:  | Cannot appear on Maritopia |
+| World Effects:  | N/A |
+| Enemy Spawn Effects:  | N/A  |
+| Scrap Spawn Effects:  | N/A |
+| Interior Spawn Effects:  | N/A|
+| Strategy:  | The default weather. No conditions are in effect, but is also the least profitable weather as a result. |
+| Images:  | N/A |
+
+</details>
+
+# Random Event Weathers
+
+***
+
+
+
+
 # Mild Weathers
 These weathers are pretty chill, good for new players or when trying to avoid a wipe, but not very profitable.
 <details>
