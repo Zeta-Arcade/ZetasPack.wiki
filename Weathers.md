@@ -134,7 +134,464 @@ The initial starting weathers for most moons. On average they are very mild in e
 # Wet Weathers
 
 <details>
+<summary><img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="24" align="left">Rainy</summary>
+
+<br/><br/>
+
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | Rainy <br> <img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="32" align="middle"> <br> |
+| Mod:  | ??? |
+| Danger Level:  | ??? |
+| Scrap Value:  | ???  |
+| Category:  | ??? |
+| Primary weather of Category?  | ??? |
+| Special Weather Type:  | N/A |
+| Moon Filter:  | N/A |
+| World Effects:  | ??? |
+| Enemy Spawn Effects:  | N/A  |
+| Scrap Spawn Effects:  | N/A |
+| Interior Spawn Effects:  | N/A |
+| Strategy:  | ??? |
+| Images:  | ??? |
+
+</details>
+
+<details>
+<summary><img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="24" align="left">Flooded</summary>
+
+<br/><br/>
+
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | Flooded <br> <img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="32" align="middle"> <br> |
+| Mod:  | ??? |
+| Danger Level:  | ??? |
+| Scrap Value:  | ???  |
+| Category:  | ??? |
+| Primary weather of Category?  | ??? |
+| Special Weather Type:  | N/A |
+| Moon Filter:  | N/A |
+| World Effects:  | ??? |
+| Enemy Spawn Effects:  | N/A  |
+| Scrap Spawn Effects:  | N/A |
+| Interior Spawn Effects:  | N/A |
+| Strategy:  | ??? |
+| Images:  | ??? |
+
+</details>
+
+<details>
+<summary><img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="24" align="left">Stormy</summary>
+
+<br/><br/>
+
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | Stormy <br> <img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="32" align="middle"> <br> |
+| Mod:  | ??? |
+| Danger Level:  | ??? |
+| Scrap Value:  | ???  |
+| Category:  | ??? |
+| Primary weather of Category?  | ??? |
+| Special Weather Type:  | N/A |
+| Moon Filter:  | N/A |
+| World Effects:  | ??? |
+| Enemy Spawn Effects:  | N/A  |
+| Scrap Spawn Effects:  | N/A |
+| Interior Spawn Effects:  | N/A |
+| Strategy:  | ??? |
+| Images:  | ??? |
+
+</details>
+
+<details>
+<summary><img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="24" align="left">Hurricane</summary>
+
+<br/><br/>
+
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | Hurricane <br> <img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="32" align="middle"> <br> |
+| Mod:  | ??? |
+| Danger Level:  | ??? |
+| Scrap Value:  | ???  |
+| Category:  | ??? |
+| Primary weather of Category?  | ??? |
+| Special Weather Type:  | N/A |
+| Moon Filter:  | N/A |
+| World Effects:  | ??? |
+| Enemy Spawn Effects:  | N/A  |
+| Scrap Spawn Effects:  | N/A |
+| Interior Spawn Effects:  | N/A |
+| Strategy:  | ??? |
+| Images:  | ??? |
+
+</details>
+
+<details>
+<summary><img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="24" align="left">Tornado</summary>
+
+<br/><br/>
+
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | Tornado <br> <img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="32" align="middle"> <br> |
+| Mod:  | ??? |
+| Danger Level:  | ??? |
+| Scrap Value:  | ???  |
+| Category:  | ??? |
+| Primary weather of Category?  | ??? |
+| Special Weather Type:  | N/A |
+| Moon Filter:  | N/A |
+| World Effects:  | ??? |
+| Enemy Spawn Effects:  | N/A  |
+| Scrap Spawn Effects:  | N/A |
+| Interior Spawn Effects:  | N/A |
+| Strategy:  | ??? |
+| Images:  | ??? |
+
+</details>
+
+<details>
 <summary>(Special Weathers)</summary>
+
+<details>
+<summary><img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="24" align="left">Eclipsed + Flooded</summary>
+
+<br/><br/>
+
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | Eclipsed + Flooded <br> <img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="32" align="middle"> <br> |
+| Mod:  | ??? |
+| Danger Level:  | ??? |
+| Scrap Value:  | ???  |
+| Category:  | ??? |
+| Primary weather of Category?  | ??? |
+| Special Weather Type:  | N/A |
+| Moon Filter:  | N/A |
+| World Effects:  | ??? |
+| Enemy Spawn Effects:  | N/A  |
+| Scrap Spawn Effects:  | N/A |
+| Interior Spawn Effects:  | N/A |
+| Strategy:  | ??? |
+| Images:  | ??? |
+
+</details>
+
+<details>
+<summary><img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="24" align="left">Eclipsed + Rainy</summary>
+
+<br/><br/>
+
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | Eclipsed + Rainy <br> <img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="32" align="middle"> <br> |
+| Mod:  | ??? |
+| Danger Level:  | ??? |
+| Scrap Value:  | ???  |
+| Category:  | ??? |
+| Primary weather of Category?  | ??? |
+| Special Weather Type:  | N/A |
+| Moon Filter:  | N/A |
+| World Effects:  | ??? |
+| Enemy Spawn Effects:  | N/A  |
+| Scrap Spawn Effects:  | N/A |
+| Interior Spawn Effects:  | N/A |
+| Strategy:  | ??? |
+| Images:  | ??? |
+
+</details>
+
+<details>
+<summary><img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="24" align="left">Foggy + Flooded</summary>
+
+<br/><br/>
+
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | Foggy + Flooded <br> <img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="32" align="middle"> <br> |
+| Mod:  | ??? |
+| Danger Level:  | ??? |
+| Scrap Value:  | ???  |
+| Category:  | ??? |
+| Primary weather of Category?  | ??? |
+| Special Weather Type:  | N/A |
+| Moon Filter:  | N/A |
+| World Effects:  | ??? |
+| Enemy Spawn Effects:  | N/A  |
+| Scrap Spawn Effects:  | N/A |
+| Interior Spawn Effects:  | N/A |
+| Strategy:  | ??? |
+| Images:  | ??? |
+
+</details>
+
+<details>
+<summary><img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="24" align="left">Foggy + Rainy</summary>
+
+<br/><br/>
+
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | Foggy + Rainy <br> <img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="32" align="middle"> <br> |
+| Mod:  | ??? |
+| Danger Level:  | ??? |
+| Scrap Value:  | ???  |
+| Category:  | ??? |
+| Primary weather of Category?  | ??? |
+| Special Weather Type:  | N/A |
+| Moon Filter:  | N/A |
+| World Effects:  | ??? |
+| Enemy Spawn Effects:  | N/A  |
+| Scrap Spawn Effects:  | N/A |
+| Interior Spawn Effects:  | N/A |
+| Strategy:  | ??? |
+| Images:  | ??? |
+
+</details>
+
+<details>
+<summary><img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="24" align="left">Stormy + Flooded</summary>
+
+<br/><br/>
+
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | Stormy + Flooded <br> <img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="32" align="middle"> <br> |
+| Mod:  | ??? |
+| Danger Level:  | ??? |
+| Scrap Value:  | ???  |
+| Category:  | ??? |
+| Primary weather of Category?  | ??? |
+| Special Weather Type:  | N/A |
+| Moon Filter:  | N/A |
+| World Effects:  | ??? |
+| Enemy Spawn Effects:  | N/A  |
+| Scrap Spawn Effects:  | N/A |
+| Interior Spawn Effects:  | N/A |
+| Strategy:  | ??? |
+| Images:  | ??? |
+
+</details>
+
+<details>
+<summary><img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="24" align="left">Stormy + Rainy</summary>
+
+<br/><br/>
+
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | Stormy + Rainy <br> <img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="32" align="middle"> <br> |
+| Mod:  | ??? |
+| Danger Level:  | ??? |
+| Scrap Value:  | ???  |
+| Category:  | ??? |
+| Primary weather of Category?  | ??? |
+| Special Weather Type:  | N/A |
+| Moon Filter:  | N/A |
+| World Effects:  | ??? |
+| Enemy Spawn Effects:  | N/A  |
+| Scrap Spawn Effects:  | N/A |
+| Interior Spawn Effects:  | N/A |
+| Strategy:  | ??? |
+| Images:  | ??? |
+
+</details>
+
+<details>
+<summary><img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="24" align="left">Stormy + Rainy + Eclipsed</summary>
+
+<br/><br/>
+
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | Stormy + Rainy + Eclipsed <br> <img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="32" align="middle"> <br> |
+| Mod:  | ??? |
+| Danger Level:  | ??? |
+| Scrap Value:  | ???  |
+| Category:  | ??? |
+| Primary weather of Category?  | ??? |
+| Special Weather Type:  | N/A |
+| Moon Filter:  | N/A |
+| World Effects:  | ??? |
+| Enemy Spawn Effects:  | N/A  |
+| Scrap Spawn Effects:  | N/A |
+| Interior Spawn Effects:  | N/A |
+| Strategy:  | ??? |
+| Images:  | ??? |
+
+</details>
+
+<details>
+<summary><img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="24" align="left">Stormy + Rainy + Flooded</summary>
+
+<br/><br/>
+
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | Stormy + Rainy + Flooded <br> <img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="32" align="middle"> <br> |
+| Mod:  | ??? |
+| Danger Level:  | ??? |
+| Scrap Value:  | ???  |
+| Category:  | ??? |
+| Primary weather of Category?  | ??? |
+| Special Weather Type:  | N/A |
+| Moon Filter:  | N/A |
+| World Effects:  | ??? |
+| Enemy Spawn Effects:  | N/A  |
+| Scrap Spawn Effects:  | N/A |
+| Interior Spawn Effects:  | N/A |
+| Strategy:  | ??? |
+| Images:  | ??? |
+
+</details>
+
+<details>
+<summary><img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="24" align="left">Stormy + Rainy + Flooded + Eclipsed</summary>
+
+<br/><br/>
+
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | Stormy + Rainy + Flooded + Eclipsed <br> <img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="32" align="middle"> <br> |
+| Mod:  | ??? |
+| Danger Level:  | ??? |
+| Scrap Value:  | ???  |
+| Category:  | ??? |
+| Primary weather of Category?  | ??? |
+| Special Weather Type:  | N/A |
+| Moon Filter:  | N/A |
+| World Effects:  | ??? |
+| Enemy Spawn Effects:  | N/A  |
+| Scrap Spawn Effects:  | N/A |
+| Interior Spawn Effects:  | N/A |
+| Strategy:  | ??? |
+| Images:  | ??? |
+
+</details>
+
+<details>
+<summary><img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="24" align="left">Rainy + Blackout</summary>
+
+<br/><br/>
+
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | Rainy + Blackout <br> <img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="32" align="middle"> <br> |
+| Mod:  | ??? |
+| Danger Level:  | ??? |
+| Scrap Value:  | ???  |
+| Category:  | ??? |
+| Primary weather of Category?  | ??? |
+| Special Weather Type:  | N/A |
+| Moon Filter:  | N/A |
+| World Effects:  | ??? |
+| Enemy Spawn Effects:  | N/A  |
+| Scrap Spawn Effects:  | N/A |
+| Interior Spawn Effects:  | N/A |
+| Strategy:  | ??? |
+| Images:  | ??? |
+
+</details>
+
+<details>
+<summary><img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="24" align="left">Stormy + Solar Flare</summary>
+
+<br/><br/>
+
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | Stormy + Solar Flare <br> <img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="32" align="middle"> <br> |
+| Mod:  | ??? |
+| Danger Level:  | ??? |
+| Scrap Value:  | ???  |
+| Category:  | ??? |
+| Primary weather of Category?  | ??? |
+| Special Weather Type:  | N/A |
+| Moon Filter:  | N/A |
+| World Effects:  | ??? |
+| Enemy Spawn Effects:  | N/A  |
+| Scrap Spawn Effects:  | N/A |
+| Interior Spawn Effects:  | N/A |
+| Strategy:  | ??? |
+| Images:  | ??? |
+
+</details>
+
+<details>
+<summary><img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="24" align="left">Risk of Rain</summary>
+
+<br/><br/>
+
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | Risk of Rain <br> <img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="32" align="middle"> <br> |
+| Mod:  | ??? |
+| Danger Level:  | ??? |
+| Scrap Value:  | ???  |
+| Category:  | ??? |
+| Primary weather of Category?  | ??? |
+| Special Weather Type:  | N/A |
+| Moon Filter:  | N/A |
+| World Effects:  | ??? |
+| Enemy Spawn Effects:  | N/A  |
+| Scrap Spawn Effects:  | N/A |
+| Interior Spawn Effects:  | N/A |
+| Strategy:  | ??? |
+| Images:  | ??? |
+
+</details>
+
+<details>
+<summary><img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="24" align="left">Risk of Rain 2</summary>
+
+<br/><br/>
+
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | Risk of Rain 2 <br> <img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="32" align="middle"> <br> |
+| Mod:  | ??? |
+| Danger Level:  | ??? |
+| Scrap Value:  | ???  |
+| Category:  | ??? |
+| Primary weather of Category?  | ??? |
+| Special Weather Type:  | N/A |
+| Moon Filter:  | N/A |
+| World Effects:  | ??? |
+| Enemy Spawn Effects:  | N/A  |
+| Scrap Spawn Effects:  | N/A |
+| Interior Spawn Effects:  | N/A |
+| Strategy:  | ??? |
+| Images:  | ??? |
+
+</details>
+
+<details>
+<summary><img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="24" align="left">Flash Flood</summary>
+
+<br/><br/>
+
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | Flash Flood <br> <img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="32" align="middle"> <br> |
+| Mod:  | ??? |
+| Danger Level:  | ??? |
+| Scrap Value:  | ???  |
+| Category:  | ??? |
+| Primary weather of Category?  | ??? |
+| Special Weather Type:  | N/A |
+| Moon Filter:  | N/A |
+| World Effects:  | ??? |
+| Enemy Spawn Effects:  | N/A  |
+| Scrap Spawn Effects:  | N/A |
+| Interior Spawn Effects:  | N/A |
+| Strategy:  | ??? |
+| Images:  | ??? |
+
+</details>
+
 </details>
 
 ***
@@ -143,6 +600,31 @@ The initial starting weathers for most moons. On average they are very mild in e
 
 <details>
 <summary>(Special Weathers)</summary>
+
+<details>
+<summary><img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="24" align="left">Heatwave + Majora</summary>
+
+<br/><br/>
+
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | Heatwave + Majora <br> <img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="32" align="middle"> <br> |
+| Mod:  | ??? |
+| Danger Level:  | ??? |
+| Scrap Value:  | ???  |
+| Category:  | ??? |
+| Primary weather of Category?  | ??? |
+| Special Weather Type:  | N/A |
+| Moon Filter:  | N/A |
+| World Effects:  | ??? |
+| Enemy Spawn Effects:  | N/A  |
+| Scrap Spawn Effects:  | N/A |
+| Interior Spawn Effects:  | N/A |
+| Strategy:  | ??? |
+| Images:  | ??? |
+
+</details>
+
 </details>
 
 ***
@@ -199,6 +681,31 @@ The initial starting weathers for most moons. On average they are very mild in e
 
 <details>
 <summary>(Special Weathers)</summary>
+
+<details>
+<summary><img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="24" align="left">Blackout + Snowfall</summary>
+
+<br/><br/>
+
+| Weather Info  | Value | 
+| ------------- | ------------- |
+| Name:  | Blackout + Snowfall <br> <img src="https://github.com/user-attachments/assets/3741c5d7-cb9b-4725-8872-07edb72770d1" width="32" align="middle"> <br> |
+| Mod:  | ??? |
+| Danger Level:  | ??? |
+| Scrap Value:  | ???  |
+| Category:  | ??? |
+| Primary weather of Category?  | ??? |
+| Special Weather Type:  | N/A |
+| Moon Filter:  | N/A |
+| World Effects:  | ??? |
+| Enemy Spawn Effects:  | N/A  |
+| Scrap Spawn Effects:  | N/A |
+| Interior Spawn Effects:  | N/A |
+| Strategy:  | ??? |
+| Images:  | ??? |
+
+</details>
+
 </details>
 
 ***
