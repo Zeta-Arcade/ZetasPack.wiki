@@ -274,11 +274,11 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Combined |
 | Moon Filter:  | Cannot appear on Asteroid-13, Gratar, Maritopia, Embrion, Arcadia, Atlas Abyss, Rend, Pinnacle, Secret Labs, Kast, Gloom or Sanguine |
-| World Effects:  | ??? |
+| World Effects:  | Water will rise up from a set starting height to a set ending height by the end of the day, varying between moons. On some moons, this will be inverted, and the water will start high and go DOWN to a set height (Inverse Flooded). Water slows down players and eventually drowns them if they are submerged for too long. Players cannot swim. Splashing around in the water generates noise. Enemies are completely unaffected. Every single enemy spawn cycle, 1 extra enemy is spawned (this amount increases on latergame moons). |
 | Enemy Spawn Effects:  | CountryRoadsCreatures are injected outside, and Dogs are injected indoors slightly. CountryRoadsCreatures have a 1.5x spawn multiplier. Shrimps, Nemos, Ducks, Bruce, and Blue Lobsters have a 2x spawn multiplier. No Baboon Hawks spawn at nighttime. |
 | Scrap Spawn Effects:  | Weapons (Toma Hop, Brrreaker, The Cirnonium Spear, Marrow Splitter, Chainsaw, Bid Red Button, Stop sign, Yield sign, Homemade flashbang, Stun baton, Chammer and Mole Digger) have a 2x spawn rate. |
 | Interior Spawn Effects:  | N/A |
-| Strategy:  | ??? |
+| Strategy:  | The weathers have a strong synergy, since it takes more time to get between the ship and interior due to the flood, which gives more time for enemies to spawn indoors, and vice versa with the enemies indoors wasting time to allow the flood to get worse. The synergy becomes even stronger late in the day for standard-flooded moons, where the water makes it very hard to avoid the extra enemies, such as Forest Giants who can see through water just fine, and Eyeless Dogs who can hear the splashing through the water. |
 | Images:  | ??? |
 
 </details>
@@ -298,11 +298,11 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Combined |
 | Moon Filter:  | Cannot appear on Asteroid-13, Arcadia, Atlas Abyss, Secret Labs or Gloom |
-| World Effects:  | ??? |
+| World Effects:  | Adds a random number of quicksand puddles outside, which slow and eventually suffocate players caught in them. Also effects some enemies, though at a much slower pace. Every single enemy spawn cycle, 1 extra enemy is spawned (this amount increases on latergame moons). |
 | Enemy Spawn Effects:  | CountryRoadsCreatures are injected outside, and Dogs are injected indoors slightly. CountryRoadsCreatures have a 1.5x spawn multiplier. |
 | Scrap Spawn Effects:  | Weapons (Toma Hop, Brrreaker, The Cirnonium Spear, Marrow Splitter, Chainsaw, Bid Red Button, Stop sign, Yield sign, Homemade flashbang, Stun baton, Chammer and Mole Digger) have a 2x spawn rate. |
 | Interior Spawn Effects:  | N/A |
-| Strategy:  | ??? |
+| Strategy:  | The weathers don't synergise too well, since although the Quicksand does restrict movement slightly which can make avoiding some enemies trickier, the quicksand can also be used to slow and even kill some of the enemies, making it a more neutral addition. |
 | Images:  | ??? |
 
 </details>
@@ -322,11 +322,11 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Combined |
 | Moon Filter:  | Cannot appear on Asteroid-13, Gratar, Maritopia, Embrion, Arcadia, Atlas Abyss, Rend, Pinnacle, Secret Labs, Kast, Gloom or Sanguine |
-| World Effects:  | ??? |
+| World Effects:  | Water will rise up from a set starting height to a set ending height by the end of the day, varying between moons. On some moons, this will be inverted, and the water will start high and go DOWN to a set height (Inverse Flooded). Water slows down players and eventually drowns them if they are submerged for too long. Players cannot swim. Splashing around in the water generates noise. Enemies are completely unaffected. Fog covers the landscape, impairing vision of players and slightly that of enemies. A minor fog appears indoors as well. |
 | Enemy Spawn Effects:  | No Bees or nighttime Baboon Hawks spawn, more Blue Lobsters are injected indoors, and the following enemies have a 2x spawn multiplier: Bruce, Mantis Shrimps, Nemos, Ducks, Blue Lobsters. The following enemies get a 1.1x spawn Multiplier: Ghost Girl, Mistress, Manor Lord, Cabinet, Rabbit Magician, Butler, Barber, CountryRoadsCreature, Shy Guy, Locker |
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
-| Strategy:  | ??? |
+| Strategy:  | The 2 weathers have a slight synergy, as when combined they can make navigation much more confusing, and can make getting away from enemies much trickier. The flood water and Fog barely affects enemies, so they strongly benefit from having both effects present at once. |
 | Images:  | ??? |
 
 </details>
@@ -346,11 +346,11 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Combined |
 | Moon Filter:  | Cannot appear on Asteroid-13, Arcadia, Atlas Abyss, Secret Labs or Gloom |
-| World Effects:  | ??? |
+| World Effects:  | Adds a random number of quicksand puddles outside, which slow and eventually suffocate players caught in them. Also effects some enemies, though at a much slower pace. Fog covers the landscape, impairing vision of players and slightly that of enemies. A minor fog appears indoors as well. |
 | Enemy Spawn Effects:  | The following enemies get a 1.1x spawn Multiplier: Ghost Girl, Mistress, Manor Lord, Cabinet, Rabbit Magician, Butler, Barber, CountryRoadsCreature, Shy Guy, Locker |
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
-| Strategy:  | ??? |
+| Strategy:  | The two weathers only synergise slightly, as the fog impairing vision makes it harder for players to see Quicksand ahead of time, and makes it harder to utilize the quicksand defensively against enemies. |
 | Images:  | ??? |
 
 </details>
@@ -370,11 +370,11 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Combined |
 | Moon Filter:  | Cannot appear on Asteroid-13, Gratar, Maritopia, Embrion, Arcadia, Atlas Abyss, Rend, Pinnacle, Secret Labs, Kast, Gloom or Sanguine |
-| World Effects:  | ??? |
+| World Effects:  | Lightning periodically strikes conductive scraps and equipment outside, killing players or enemies caught in the way. Lighting can also strike random locations outside, dealing reduced damage. Lightning striking the ship will toggle the lights and monitor screen off. Lighting becomes more frequent on latergame moons. Water will rise up from a set starting height to a set ending height by the end of the day, varying between moons. On some moons, this will be inverted, and the water will start high and go DOWN to a set height (Inverse Flooded). Water slows down players and eventually drowns them if they are submerged for too long. Players cannot swim. Splashing around in the water generates noise. Enemies are completely unaffected. |
 | Enemy Spawn Effects:  | No Bees or nighttime Baboon Hawks spawn, more Blue Lobsters are injected indoors, and the following enemies have a 2x spawn multiplier: Bruce, Mantis Shrimps, Nemos, Ducks, Blue Lobsters.  |
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
-| Strategy:  | ??? |
+| Strategy:  | These 2 weathers have a strong synergy, as having to drop conductive items during Stormy is very annoying and dangerous when Flooded, as the items will become submerged and be tricky to spot again. This becomes especially dangerous when players don't remember/notify each other of them being there, as the sparking item will be difficult to see and hear with all the Flooded effects going on. It is also much more difficult to bait dogs into conductive items, as any movements in the water will produce noise that alerts the dogs. |
 | Images:  | ??? |
 
 </details>
@@ -394,11 +394,11 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Combined |
 | Moon Filter:  | Cannot appear on Asteroid-13, Arcadia, Embrion, Secret Labs, Kast, Atlas Abyss, Gloom |
-| World Effects:  | ??? |
+| World Effects:  | Adds a random number of quicksand puddles outside, which slow and eventually suffocate players caught in them. Also effects some enemies, though at a much slower pace. Lightning periodically strikes conductive scraps and equipment outside, killing players or enemies caught in the way. Lighting can also strike random locations outside, dealing reduced damage. Lightning striking the ship will toggle the lights and monitor screen off. Lighting becomes more frequent on latergame moons. |
 | Enemy Spawn Effects:  | N/A  |
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
-| Strategy:  | ??? |
+| Strategy:  | The two weathers do not have notable synergy, other than it may be slightly easier to get enemies struck with lighting by using the quicksand to slow them down. |
 | Images:  | ??? |
 
 </details>
@@ -418,11 +418,11 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Combined |
 | Moon Filter:  | Cannot appear on Asteroid-13, Arcadia, Embrion, Secret Labs, Kast, Atlas Abyss, Gloom |
-| World Effects:  | ??? |
+| World Effects:  | Adds a random number of quicksand puddles outside, which slow and eventually suffocate players caught in them. Also effects some enemies, though at a much slower pace. Lightning periodically strikes conductive scraps and equipment outside, killing players or enemies caught in the way. Lighting can also strike random locations outside, dealing reduced damage. Lightning striking the ship will toggle the lights and monitor screen off. Lighting becomes more frequent on latergame moons. Every single enemy spawn cycle, 1 extra enemy is spawned (this amount increases on latergame moons). |
 | Enemy Spawn Effects:  | CountryRoadsCreatures are injected outside, and Dogs are injected indoors slightly. CountryRoadsCreatures have a 1.5x spawn multiplier. |
 | Scrap Spawn Effects:  | Weapons (Toma Hop, Brrreaker, The Cirnonium Spear, Marrow Splitter, Chainsaw, Bid Red Button, Stop sign, Yield sign, Homemade flashbang, Stun baton, Chammer and Mole Digger) have a 2x spawn rate. |
 | Interior Spawn Effects:  | N/A |
-| Strategy:  | ??? |
+| Strategy:  | The main effect of having all 3 weathers present, is that the extra enemie spawned via the Eclipse can be killed using the Quicksand + Conductive item combo rather easily which could be very profitable. Besides that, the dangers added by all 3 weathers at once could make the outdoors very oppressive in some situations. |
 | Images:  | ??? |
 
 </details>
@@ -442,11 +442,11 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Combined |
 | Moon Filter:  | Cannot appear on Asteroid-13, Gratar, Maritopia, Embrion, Arcadia, Atlas Abyss, Rend, Pinnacle, Secret Labs, Kast, Gloom or Sanguine |
-| World Effects:  | ??? |
+| World Effects:  | Water will rise up from a set starting height to a set ending height by the end of the day, varying between moons. On some moons, this will be inverted, and the water will start high and go DOWN to a set height (Inverse Flooded). Water slows down players and eventually drowns them if they are submerged for too long. Players cannot swim. Splashing around in the water generates noise. Enemies are completely unaffected. Adds a random number of quicksand puddles outside, which slow and eventually suffocate players caught in them. Also effects some enemies, though at a much slower pace. Lightning periodically strikes conductive scraps and equipment outside, killing players or enemies caught in the way. Lighting can also strike random locations outside, dealing reduced damage. Lightning striking the ship will toggle the lights and monitor screen off. Lighting becomes more frequent on latergame moons. |
 | Enemy Spawn Effects:  | N/A  |
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
-| Strategy:  | ??? |
+| Strategy:  | Stormy and Flooded have a strong synergy, as having to drop conductive items during Stormy is very annoying and dangerous when Flooded, as the items will become submerged and be tricky to spot again. This becomes especially dangerous when players don't remember/notify each other of them being there, as the sparking item will be difficult to see and hear with all the Flooded effects going on. It is also much more difficult to bait dogs into conductive items, as any movements in the water will produce noise that alerts the dogs. All of this is worsened by the presence of Quicksand from Rainy, further restricting movement and being difficult to spot with the Flood water everywhere. |
 | Images:  | ??? |
 
 </details>
@@ -466,11 +466,11 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Combined |
 | Moon Filter:  | Cannot appear on Asteroid-13, Gratar, Maritopia, Embrion, Arcadia, Atlas Abyss, Rend, Pinnacle, Secret Labs, Kast, Gloom or Sanguine |
-| World Effects:  | ??? |
+| World Effects:  | Water will rise up from a set starting height to a set ending height by the end of the day, varying between moons. On some moons, this will be inverted, and the water will start high and go DOWN to a set height (Inverse Flooded). Water slows down players and eventually drowns them if they are submerged for too long. Players cannot swim. Splashing around in the water generates noise. Enemies are completely unaffected. Adds a random number of quicksand puddles outside, which slow and eventually suffocate players caught in them. Also effects some enemies, though at a much slower pace. Lightning periodically strikes conductive scraps and equipment outside, killing players or enemies caught in the way. Lighting can also strike random locations outside, dealing reduced damage. Lightning striking the ship will toggle the lights and monitor screen off. Lighting becomes more frequent on latergame moons. Every single enemy spawn cycle, 1 extra enemy is spawned (this amount increases on latergame moons). |
 | Enemy Spawn Effects:  | CountryRoadsCreatures are injected outside, and Dogs are injected indoors slightly. CountryRoadsCreatures have a 1.5x spawn multiplier. No Bees or nighttime Baboon Hawks spawn, more Blue Lobsters are injected indoors, and the following enemies have a 2x spawn multiplier: Bruce, Mantis Shrimps, Nemos, Ducks, Blue Lobsters |
 | Scrap Spawn Effects:  | Weapons (Toma Hop, Brrreaker, The Cirnonium Spear, Marrow Splitter, Chainsaw, Bid Red Button, Stop sign, Yield sign, Homemade flashbang, Stun baton, Chammer and Mole Digger) have a 2x spawn rate. |
 | Interior Spawn Effects:  | N/A |
-| Strategy:  | ??? |
+| Strategy:  | Stormy and Flooded have a strong synergy, as having to drop conductive items during Stormy is very annoying and dangerous when Flooded, as the items will become submerged and be tricky to spot again. This becomes especially dangerous when players don't remember/notify each other of them being there, as the sparking item will be difficult to see and hear with all the Flooded effects going on. It is also much more difficult to bait dogs into conductive items, as any movements in the water will produce noise that alerts the dogs. All of this is worsened by the presence of Quicksand from Rainy, further restricting movement and being difficult to spot with the Flood water everywhere, as well as there just being more enemies outside from Eclipsed. Whilst killing enemies during this weather using a Quicksand + Conductive item combo would be very profitable, it would be tricky to pull off with the Flood water getting in the way. |
 | Images:  | ??? |
 
 </details>
@@ -490,11 +490,11 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Combined |
 | Moon Filter:  | Cannot appear on Desolation, Asteroid-13, Arcadia, Atlas Abyss, Secret Labs or Gloom |
-| World Effects:  | ??? |
+| World Effects:  | Adds a random number of quicksand puddles outside, which slow and eventually suffocate players caught in them. Also effects some enemies, though at a much slower pace. Almost all lights are off outside the ship including inside, and the environment is naturally much darker than normal, to the point of being impossible to navigate without a flashlight (assuming you aren't using cheaty brightness settings). |
 | Enemy Spawn Effects:  | CountryRoadsCreatures are injected outside. The following enemies have a 1.5x spawn multiplier: CountryRoadsCreature, Shy guy, Locker, Barber, Coilhead, Rolling Giant, Aloe, Bracken |
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
-| Strategy:  | ??? |
+| Strategy:  | Rainy and blackout have a slight synergy, as the darkness outside makes it a bit harder to see thw Quicksand, though this can be mitigated with a flashlight which most players will use when outside, so the synergy is minor. |
 | Images:  | ??? |
 
 </details>
@@ -514,11 +514,11 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Combined |
 | Moon Filter:  | Cannot appear on Asteroid-13, Embrion, Secret Labs, Kast, Atlas Abyss, Gloom |
-| World Effects:  | ??? |
+| World Effects:  | Lightning periodically strikes conductive scraps and equipment outside, killing players or enemies caught in the way. Lighting can also strike random locations outside, dealing reduced damage. Lightning striking the ship will toggle the lights and monitor screen off. Lighting becomes more frequent on latergame moons. Electronics malfunction. Batteries drain faster outside, security doors toggle open/shut randomly, turrets randomly go berserk, lights flicker in the facility, the ship monitor screen is distorted, and walkie audio is garbled. Teleporters may also malfunction, and Old Birds may awake or shut off at random. An Aurora effect can be seen in the sky. The severity of the solar flare is random and announced at the start of the day. |
 | Enemy Spawn Effects:  | No robot enemies (Besides Old Birds) can spawn (So no Jimothys, Janitors, Nancys, Peacekeepers or Lockers) |
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
-| Strategy:  | ??? |
+| Strategy:  | The only slightly synergy between the two weathers is that having to drop conductive items outdoors can prolong how long players are outdoors, which naturally leads to extra battery drain on equipment. |
 | Images:  | ??? |
 
 </details>
@@ -538,7 +538,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Progressing |
 | Moon Filter:  | Cannot appear on Asteroid-13, Arcadia, Embrion, Secret Labs, Kast, Atlas Abyss, Gloom |
-| World Effects:  | ??? |
+| World Effects:  | Adds a random number of quicksand puddles outside, which slow and eventually suffocate players caught in them. Also effects some enemies, though at a much slower pace. Lightning periodically strikes conductive scraps and equipment outside, killing players or enemies caught in the way. Lighting can also strike random locations outside, dealing reduced damage. Lightning striking the ship will toggle the lights and monitor screen off. Lighting becomes more frequent on latergame moons. |
 | Enemy Spawn Effects:  | No bees can spawn later in the day |
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
@@ -562,7 +562,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Progressing |
 | Moon Filter:  | Cannot appear on Asteroid-13, Arcadia, Altas Abyss, Gloom, Secret Labs, Kast |
-| World Effects:  | ??? |
+| World Effects:  | Adds a random number of quicksand puddles outside, which slow and eventually suffocate players caught in them. Also effects some enemies, though at a much slower pace. |
 | Enemy Spawn Effects:  | No bees can spawn later in the day |
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
@@ -586,7 +586,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Progressing |
 | Moon Filter:  | Cannot appear on Asteroid-13, Gratar, Maritopia, Embrion, Arcadia, Atlas Abyss, Rend, Pinnacle, Secret Labs, Kast, Gloom or Sanguine |
-| World Effects:  | ??? |
+| World Effects:  | Water will rise up from a set starting height to a set ending height by the end of the day, varying between moons. On some moons, this will be inverted, and the water will start high and go DOWN to a set height (Inverse Flooded). Water slows down players and eventually drowns them if they are submerged for too long. Players cannot swim. Splashing around in the water generates noise. Enemies are completely unaffected. |
 | Enemy Spawn Effects:  | No Bees or nighttime Baboon Hawks spawn, more Blue Lobsters are injected indoors, and the following enemies have a 2x spawn multiplier: Bruce, Mantis Shrimps, Nemos, Ducks, Blue Lobsters |
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
@@ -667,7 +667,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Combined |
 | Moon Filter:  | Can only appear on Experimentation, Assurance, Offense, Embrion, Arcadia, Maritopia, Secret Labs, Artifice, Aquatis, Gorgonzola, Halation, Vow, Adamance, March, Sanguine, Atlantica, Desolation, Etern, Gratar, Hydro, Kast, Collateral and Mazon. |
-| World Effects:  | ??? |
+| World Effects:  | Players outside slowly build up a heatstroke effect, which slows movement, increases stamina loss and decreases stamina gain, and distorts vision slightly (most visible by looking at the edge of the screen). Enemies are unaffected. The effect wears off when in shade, or when inside the ship / interior. A giant Majora Moon is in the sky, which draws closer, eventually crashing into the moon, ending the trip and killing all players not inside the ship and Causing the ship to leave. |
 | Enemy Spawn Effects:  | Bees and Ducks have a 2x spawn multiplier. Bruce, Mantis Shrimps, Nemos and Blue Lobsters have a 1.5x spawn multiplier. |
 | Scrap Spawn Effects:  | A Majora Mask scrap is guaranteed to spawn indoors somewhere. Moon Tears periodically fall from the sky outside.  |
 | Interior Spawn Effects:  | The Raven Manor, SCP and ACF interiors are injected with fair weights. |
@@ -748,7 +748,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Combined |
 | Moon Filter:  | Cannot appear on Desolation, Experimentation, Assurance, Offense, Embrion, Asteroid-13, Arcadia, Halation, Maritopia, Gloom, Atlas Abyss, Secret Labs, Atlantica, Gratar |
-| World Effects:  | ??? |
+| World Effects:  | Snow falls onto the landscape, gradually building up. Snow slows players and reduces visibility but does not effect enemies at all. Water is also frozen on most moons, meaning players can walk over it. Snow can be cleared somewhat by repeatedly walking through, using a shovel or using a cruiser. Almost all lights are off outside the ship including inside, and the environment is naturally much darker than normal, to the point of being impossible to navigate without a flashlight (assuming you aren't using cheaty brightness settings). |
 | Enemy Spawn Effects:  | Bees, Ogopogos, Tulip Snakes, Roaming Locusts, Cutieflys, Cactus Giants and Baboon Hawks won't spawn. CountryRoadsCreatures are injected outside. The following enemies have a 1.5x spawn multiplier: CountryRoadsCreature, Shy guy, Locker, Barber, Coilhead, Rolling Giant, Aloe, Bracken |
 | Scrap Spawn Effects:  | Gifts have a 2x spawn multiplier. |
 | Interior Spawn Effects:  | N/A |
@@ -772,7 +772,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Combined |
 | Moon Filter:  | Cannot appear on Experimentation, Assurance, Offense, Embrion, Asteroid-13, Arcadia, Halation, Maritopia, Gloom, Atlas Abyss, Secret Labs, Atlantica, Gratar |
-| World Effects:  | ??? |
+| World Effects:  | Snow falls onto the landscape, gradually building up. Snow slows players and reduces visibility but does not effect enemies at all. Water is also frozen on most moons, meaning players can walk over it. Snow can be cleared somewhat by repeatedly walking through, using a shovel or using a cruiser. Every single enemy spawn cycle, 1 extra enemy is spawned (this amount increases on latergame moons). |
 | Enemy Spawn Effects:  | Bees, Ogopogos, Tulip Snakes, Roaming Locusts, Cutieflys, Cactus Giants and Baboon Hawks won't spawn. CountryRoadsCreatures are injected outside, and Dogs are injected indoors slightly. CountryRoadsCreatures have a 1.5x spawn multiplier. |
 | Scrap Spawn Effects:  | Gifts have a 2x spawn multiplier. Weapons (Toma Hop, Brrreaker, The Cirnonium Spear, Marrow Splitter, Chainsaw, Bid Red Button, Stop sign, Yield sign, Homemade flashbang, Stun baton, Chammer and Mole Digger) have a 2x spawn rate. |
 | Interior Spawn Effects:  | N/A |
@@ -796,7 +796,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Combined |
 | Moon Filter:  | Cannot appear on Experimentation, Assurance, Offense, Embrion, Asteroid-13, Arcadia, Halation, Maritopia, Gloom, Atlas Abyss, Secret Labs, Atlantica, Gratar |
-| World Effects:  | ??? |
+| World Effects:  | Snow falls onto the landscape, gradually building up. Snow slows players and reduces visibility but does not effect enemies at all. Water is also frozen on most moons, meaning players can walk over it. Snow can be cleared somewhat by repeatedly walking through, using a shovel or using a cruiser. Electronics malfunction. Batteries drain faster outside, security doors toggle open/shut randomly, turrets randomly go berserk, lights flicker in the facility, the ship monitor screen is distorted, and walkie audio is garbled. Teleporters may also malfunction, and Old Birds may awake or shut off at random. An Aurora effect can be seen in the sky. The severity of the solar flare is random and announced at the start of the day. |
 | Enemy Spawn Effects:  | Bees, Ogopogos, Tulip Snakes, Roaming Locusts, Cutieflys, Cactus Giants and Baboon Hawks won't spawn. No robot enemies (Besides Old Birds) can spawn (So no Jimothys, Janitors, Nancys, Peacekeepers or Lockers). |
 | Scrap Spawn Effects:  | Gifts have a 2x spawn multiplier. |
 | Interior Spawn Effects:  | N/A |
@@ -820,7 +820,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Combined |
 | Moon Filter:  | Cannot appear on Experimentation, Assurance, Offense, Embrion, Asteroid-13, Arcadia, Halation, Maritopia, Gloom, Atlas Abyss, Secret Labs, Atlantica, Gratar |
-| World Effects:  | ??? |
+| World Effects:  | Snow falls onto the landscape, gradually building up. Snow slows players and reduces visibility but does not effect enemies at all. Water is also frozen on most moons, meaning players can walk over it. Snow can be cleared somewhat by repeatedly walking through, using a shovel or using a cruiser. Fog covers the landscape, impairing vision of players and slightly that of enemies. A minor fog appears indoors as well. |
 | Enemy Spawn Effects:  | Bees, Ogopogos, Tulip Snakes, Roaming Locusts, Cutieflys, Cactus Giants and Baboon Hawks won't spawn. The following enemies get a 1.1x spawn Multiplier: Ghost Girl, Mistress, Manor Lord, Cabinet, Rabbit Magician, Butler, Barber, CountryRoadsCreature, Shy Guy, Locker |
 | Scrap Spawn Effects:  | Gifts have a 2x spawn multiplier. |
 | Interior Spawn Effects:  | N/A |
@@ -844,7 +844,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Progressing |
 | Moon Filter:  | Cannot appear on Experimentation, Assurance, Offense, Embrion, Asteroid-13, Arcadia, Halation, Maritopia, Gloom, Atlas Abyss, Secret Labs, Atlantica, Gratar |
-| World Effects:  | ??? |
+| World Effects:  | Similar to Snowfall, except the snow already starts built up, players are pushed around outside, visibility is reduced, and players can periodically take damage outside if caught during a strong gust. Also, prolonged exposure outdoors to the snow builds up a frostbite effect, which damages players periodically. Snow falls onto the landscape, gradually building up. Snow slows players and reduces visibility but does not effect enemies at all. Water is also frozen on most moons, meaning players can walk over it. Snow can be cleared somewhat by repeatedly walking through, using a shovel or using a cruiser. |
 | Enemy Spawn Effects:  | Bees, Ogopogos, Tulip Snakes, Roaming Locusts, Cutieflys, Cactus Giants and Baboon Hawks won't spawn. |
 | Scrap Spawn Effects:  | Gifts have a 2x spawn multiplier. |
 | Interior Spawn Effects:  | N/A |
@@ -868,7 +868,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Progressing |
 | Moon Filter:  | Cannot appear on Experimentation, Assurance, Offense, Embrion, Asteroid-13, Arcadia, Halation, Maritopia, Gloom, Atlas Abyss, Secret Labs, Atlantica, Gratar |
-| World Effects:  | ??? |
+| World Effects:  | Similar to Snowfall, except the snow already starts built up, players are pushed around outside, visibility is reduced, and players can periodically take damage outside if caught during a strong gust. Also, prolonged exposure outdoors to the snow builds up a frostbite effect, which damages players periodically. Snow falls onto the landscape, gradually building up. Snow slows players and reduces visibility but does not effect enemies at all. Water is also frozen on most moons, meaning players can walk over it. Snow can be cleared somewhat by repeatedly walking through, using a shovel or using a cruiser. |
 | Enemy Spawn Effects:  | Bees, Ogopogos, Tulip Snakes, Roaming Locusts, Cutieflys, Cactus Giants and Baboon Hawks won't spawn. |
 | Scrap Spawn Effects:  | Gifts have a 2x spawn multiplier. |
 | Interior Spawn Effects:  | N/A |
@@ -1114,7 +1114,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | N/A |
 | Moon Filter:  | N/A |
-| World Effects:  | A giant Majora Moon is in the sky, which draws closer, eventually crashing into the moon, ending the trip and killing all players not inside the ship and causing it to leave. |
+| World Effects:  | A giant Majora Moon is in the sky, which draws closer, eventually crashing into the moon, ending the trip and killing all players not inside the ship and Causing the ship to leave. |
 | Enemy Spawn Effects:  | N/A |
 | Scrap Spawn Effects:  | A Majora Mask scrap is guaranteed to spawn indoors somewhere. Moon Tears periodically fall from the sky outside. |
 | Interior Spawn Effects:  | The Raven Manor, SCP and ACF interiors are injected with fair weights. |
@@ -1141,7 +1141,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Combined |
 | Moon Filter:  | N/A |
-| World Effects:  | ??? |
+| World Effects:  | Fog covers the landscape, impairing vision of players and slightly that of enemies. A minor fog appears indoors as well. Every single enemy spawn cycle, 1 extra enemy is spawned (this amount increases on latergame moons) |
 | Enemy Spawn Effects:  | CountryRoadsCreatures are injected outside, and Dogs are injected indoors slightly. CountryRoadsCreatures have a 1.5x spawn multiplier. The following enemies get a 1.1x spawn Multiplier: Ghost Girl, Mistress, Manor Lord, Cabinet, Rabbit Magician, Butler, Barber, CountryRoadsCreature, Shy Guy, Locker |
 | Scrap Spawn Effects:  | Weapons (Toma Hop, Brrreaker, The Cirnonium Spear, Marrow Splitter, Chainsaw, Bid Red Button, Stop sign, Yield sign, Homemade flashbang, Stun baton, Chammer and Mole Digger) have a 2x spawn rate. |
 | Interior Spawn Effects:  | N/A |
@@ -1165,7 +1165,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Combined |
 | Moon Filter: | Cannot appear on Desolation |
-| World Effects:  | ??? |
+| World Effects:  | Almost all lights are off outside the ship including inside, and the environment is naturally much darker than normal, to the point of being impossible to navigate without a flashlight (assuming you aren't using cheaty brightness settings). Electronics malfunction. Batteries drain faster outside, security doors toggle open/shut randomly, turrets randomly go berserk, lights flicker in the facility, the ship monitor screen is distorted, and walkie audio is garbled. Teleporters may also malfunction, and Old Birds may awake or shut off at random. An Aurora effect can be seen in the sky. The severity of the solar flare is random and announced at the start of the day. |
 | Enemy Spawn Effects:  | CountryRoadsCreatures are injected outside. The following enemies have a 1.5x spawn multiplier: CountryRoadsCreature, Shy guy, Barber, Coilhead, Rolling Giant, Aloe, Bracken. No robot enemies (Besides Old Birds) can spawn (So no Jimothys, Janitors, Nancys, Peacekeepers or Lockers). |
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
@@ -1189,7 +1189,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type: | Combined |
 | Moon Filter:  | N/A |
-| World Effects:  | ??? |
+| World Effects:  | Every single enemy spawn cycle, 1 extra enemy is spawned (this amount increases on latergame moons). Almost all lights are off outside the ship including inside, and the environment is naturally much darker than normal, to the point of being impossible to navigate without a flashlight (assuming you aren't using cheaty brightness settings). |
 | Enemy Spawn Effects:  | CountryRoadsCreatures are injected outside and Dogs are injected inside slightly. The following enemies have a 1.5x spawn multiplier: CountryRoadsCreature, Shy guy, Barber, Locker, Coilhead, Rolling Giant, Aloe, Bracken. |
 | Scrap Spawn Effects:  | Weapons (Toma Hop, Brrreaker, The Cirnonium Spear, Marrow Splitter, Chainsaw, Bid Red Button, Stop sign, Yield sign, Homemade flashbang, Stun baton, Chammer and Mole Digger) have a 2x spawn rate. |
 | Interior Spawn Effects:  | N/A |
@@ -1213,7 +1213,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Combined |
 | Moon Filter:  | Cannot appear on Desolation |
-| World Effects:  | ??? |
+| World Effects:  | Fog covers the landscape, impairing vision of players and slightly that of enemies. A minor fog appears indoors as well. Almost all lights are off outside the ship including inside, and the environment is naturally much darker than normal, to the point of being impossible to navigate without a flashlight (assuming you aren't using cheaty brightness settings). |
 | Enemy Spawn Effects:  | CountryRoadsCreatures are injected outside. The following enemies have a 1.5x spawn multiplier: CountryRoadsCreature, Shy guy, Barber, Coilhead, Rolling Giant, Aloe, Bracken. The following enemies get a 1.1x spawn Multiplier: Ghost Girl, Mistress, Manor Lord, Cabinet, Rabbit Magician, Butler, Barber, CountryRoadsCreature, Shy Guy, Locker. |
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
@@ -1237,7 +1237,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Combined |
 | Moon Filter:  | N/A |
-| World Effects:  | ??? |
+| World Effects:  | Fog covers the landscape, impairing vision of players and slightly that of enemies. A minor fog appears indoors as well. Electronics malfunction. Batteries drain faster outside, security doors toggle open/shut randomly, turrets randomly go berserk, lights flicker in the facility, the ship monitor screen is distorted, and walkie audio is garbled. Teleporters may also malfunction, and Old Birds may awake or shut off at random. An Aurora effect can be seen in the sky. The severity of the solar flare is random and announced at the start of the day. |
 | Enemy Spawn Effects:  | No robot enemies (Besides Old Birds) can spawn (So no Jimothys, Janitors, Nancys, Peacekeepers or Lockers). The following enemies get a 1.1x spawn Multiplier: Ghost Girl, Mistress, Manor Lord, Cabinet, Rabbit Magician, Butler, Barber, CountryRoadsCreature, Shy Guy.|
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
@@ -1261,7 +1261,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type: | Combined |
 | Moon Filter:  | N/A |
-| World Effects:  | ??? |
+| World Effects:  | Every single enemy spawn cycle, 1 extra enemy is spawned (this amount increases on latergame moons). Electronics malfunction. Batteries drain faster outside, security doors toggle open/shut randomly, turrets randomly go berserk, lights flicker in the facility, the ship monitor screen is distorted, and walkie audio is garbled. Teleporters may also malfunction, and Old Birds may awake or shut off at random. An Aurora effect can be seen in the sky. The severity of the solar flare is random and announced at the start of the day. |
 | Enemy Spawn Effects:  | CountryRoadsCreatures are injected outside and Dogs are injected inside slightly. The following enemies have a 1.5x spawn multiplier: CountryRoadsCreature, Shy guy, Barber, Coilhead, Rolling Giant, Aloe, Bracken. No robot enemies (Besides Old Birds) can spawn (So no Jimothys, Janitors, Nancys, Peacekeepers or Lockers). |
 | Scrap Spawn Effects:  | Weapons (Toma Hop, Brrreaker, The Cirnonium Spear, Marrow Splitter, Chainsaw, Bid Red Button, Stop sign, Yield sign, Homemade flashbang, Stun baton, Chammer and Mole Digger) have a 2x spawn rate. |
 | Interior Spawn Effects:  | N/A |
@@ -1285,7 +1285,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Combined |
 | Moon Filter:  | Cannot appear on Desolation |
-| World Effects:  | ??? |
+| World Effects:  | Almost all lights are off outside the ship including inside, and the environment is naturally much darker than normal, to the point of being impossible to navigate without a flashlight (assuming you aren't using cheaty brightness settings). A giant Majora Moon is in the sky, which draws closer, eventually crashing into the moon, ending the trip and killing all players not inside the ship and Causing the ship to leave. |
 | Enemy Spawn Effects:  | CountryRoadsCreatures are injected outside. The following enemies have a 1.5x spawn multiplier: CountryRoadsCreature, Shy guy, Locker, Barber, Coilhead, Rolling Giant, Aloe, Bracken |
 | Scrap Spawn Effects:  | A Majora Mask scrap is guaranteed to spawn indoors somewhere. Moon Tears periodically fall from the sky outside.  |
 | Interior Spawn Effects:  | The Raven Manor, SCP and ACF interiors are injected with fair weights. |
@@ -1309,7 +1309,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Combined |
 | Moon Filter:  | N/A |
-| World Effects:  | ??? |
+| World Effects:  | Every single enemy spawn cycle, 1 extra enemy is spawned (this amount increases on latergame moons). A giant Majora Moon is in the sky, which draws closer, eventually crashing into the moon, ending the trip and killing all players not inside the ship and Causing the ship to leave. |
 | Enemy Spawn Effects:  | CountryRoadsCreatures are injected outside and Dogs are injected inside slightly. The following enemies have a 1.5x spawn multiplier: CountryRoadsCreature, Shy guy, Barber, Lockers, Coilhead, Rolling Giant, Aloe, Bracken. |
 | Scrap Spawn Effects:  | Weapons (Toma Hop, Brrreaker, The Cirnonium Spear, Marrow Splitter, Chainsaw, Bid Red Button, Stop sign, Yield sign, Homemade flashbang, Stun baton, Chammer and Mole Digger) have a 2x spawn rate. A Majora Mask scrap is guaranteed to spawn indoors somewhere. Moon Tears periodically fall from the sky outside.  |
 | Interior Spawn Effects:  | The Raven Manor, SCP and ACF interiors are injected with fair weights. |
@@ -1333,7 +1333,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Combined |
 | Moon Filter:  | Cannot appear on Desolation |
-| World Effects:  | ??? |
+| World Effects:  | Almost all lights are off outside the ship including inside, and the environment is naturally much darker than normal, to the point of being impossible to navigate without a flashlight (assuming you aren't using cheaty brightness settings). New spooky enemies are forced into the spawns for the moon. A minor red fog, rain effect and unique music is present outside, along with puddles of blood (purely visual). |
 | Enemy Spawn Effects:  | Dogs are injected indoors, and CountryRoadsCreatures are injected outdoors at night. The following enemies receive a 1.1x spawn multiplier: Ghost Girl, Mistress, Manor Lord, Cabinet, Rabbit Magician, Butler, Barber, CountryRoadsCreature, Shy Guy and Locker. New enemy reskins are injected inside: Floating Head (Bracken) and Emma (Ghost Girl). The following enemies have a 1.5x spawn multiplier: CountryRoadsCreature, Shy guy, Locker, Barber, Coilhead, Rolling Giant, Aloe, Bracken |
 | Scrap Spawn Effects:  | Shy Guy Paintings and Slenderman Pages have a 1.5x spawn multiplier |
 | Interior Spawn Effects:  | N/A |
@@ -1357,7 +1357,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Combined |
 | Moon Filter:  | Cannot appear on Desolation |
-| World Effects:  | ??? |
+| World Effects:  | Almost all lights are off outside the ship including inside, and the environment is naturally much darker than normal, to the point of being impossible to navigate without a flashlight (assuming you aren't using cheaty brightness settings). Skull-traps spawn outside in random spots. A minor fog and dark lighting are adding outside, along with some floating candles. |
 | Enemy Spawn Effects:  | Dogs, Arachnoheads, Creakers and Corpsecrawlers are injected indoors, and CountryRoadsCreatures are injected outdoors at night. The following enemies receive a 1.1x spawn multiplier: Ghost Girl, Mistress, Manor Lord, Cabinet, Rabbit Magician, Butler, Barber, CountryRoadsCreature, Shy Guy and Locker. The following enemies have a 1.5x spawn multiplier: CountryRoadsCreature, Shy guy, Locker, Barber, Coilhead, Rolling Giant, Aloe, Bracken |
 | Scrap Spawn Effects:  | Shy Guy Paintings and Slenderman Pages have a 1.5x spawn multiplier  |
 | Interior Spawn Effects:  | The Mansion, Gothic Monasterym, SDM Foyer, SDM Basement, Flesh, Raven Manor, and Cabin are injected into moons with high weights. |
@@ -1381,7 +1381,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | N/A |
 | Moon Filter:  | N/A |
-| World Effects:  | ??? |
+| World Effects:  | Periodically rocks fall down at set spots indoors, dealing heavy damage to players caught underneath. It is signalled by a screen shake, rumbling sound and dust particles. A giant Majora Moon is in the sky, which draws closer, eventually crashing into the moon, ending the trip and killing all players not inside the ship and Causing the ship to leave. |
 | Enemy Spawn Effects:  | Worms are injected indoors, and have a 3x spawn multiplier. |
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | The Raven Manor, SCP and ACF interiors are injected with fair weights. |
@@ -1405,7 +1405,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Combined |
 | Moon Filter:  | N/A |
-| World Effects:  | ??? |
+| World Effects:  | Periodically rocks fall down at set spots indoors, dealing heavy damage to players caught underneath. It is signalled by a screen shake, rumbling sound and dust particles. Meteors rain down over the course of the day, insta-killing players hit by them directly as well as doing AoE damage, and leaving behind fire which damages players overtime in it. The explosions affect enemies, but not the fire. Meteors can strike entrances or directly into the ship. After around 5:30pm, the meteors stop raining down. |
 | Enemy Spawn Effects:  | Worms are injected indoors, and have a 3x spawn multiplier. Bees, Boom Birds, Manticoils, Roaming Locusts, Cutieflys, Nemos, Redwood Giants and Baboon Hawks won't spawn. -3 Outdoor and Daytime power, +6 indoor power. |
 | Scrap Spawn Effects:  | Gems will spawn outside from destroyed meteors. |
 | Interior Spawn Effects:  | N/A |
@@ -1429,7 +1429,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Progressing |
 | Moon Filter:  | N/A |
-| World Effects:  | ??? |
+| World Effects:  | Very similar to Foggy, except it is green and there is pockets of a thicker, darker gas that damages players overtime and visually gives them the TZP effect. These gas pockets spawn indoors as well as outdoors. Enemies are unaffected. Meteors rain down over the course of the day, insta-killing players hit by them directly as well as doing AoE damage, and leaving behind fire which damages players overtime in it. The explosions affect enemies, but not the fire. Meteors can strike entrances or directly into the ship. After around 5:30pm, the meteors stop raining down. |
 | Enemy Spawn Effects:  | Bees, Boom Birds, Manticoils, Roaming Locusts, Cutieflys, Nemos, Redwood Giants and Baboon Hawks won't spawn. -3 Outdoor and Daytime power, +6 indoor power. |
 | Scrap Spawn Effects:  | Gems will spawn outside from destroyed meteors. |
 | Interior Spawn Effects:  | N/A |
@@ -1453,7 +1453,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Progressing |
 | Moon Filter:  | N/A |
-| World Effects:  | ??? |
+| World Effects:  | Meteors rain down over the course of the day, insta-killing players hit by them directly as well as doing AoE damage, and leaving behind fire which damages players overtime in it. The explosions affect enemies, but not the fire. Meteors can strike entrances or directly into the ship. After around 5:30pm, the meteors stop raining down. |
 | Enemy Spawn Effects:  | -3 Outdoor and Daytime power, +6 indoor power. |
 | Scrap Spawn Effects:  | Gems will spawn outside from destroyed meteors. |
 | Interior Spawn Effects:  | N/A |
