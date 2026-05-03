@@ -54,7 +54,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A|
 | Strategy:  | The default weather. No conditions are in effect, but is also the least profitable weather as a result. |
-| Images:  | N/A |
+| Images:  | Clear Weather. <br> <img src="WeatherScreenshots/ClearWeather.jpg" width="720"> <br> |
 
 </details>
 
@@ -78,7 +78,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | Fog should be avoided as much as possible on moons that players are unfamiliar with the layout of unless they have a map open or else it is very easy to get lost, wasting time and increasing the chance of falling into danger or into enemies. Fog multiplies the danger from outside enemies, bees, quicksand etc. as you have less time to react to them. Fog does not fully impair the vision of enemies like Giants, making it more in the enemies' favour. Fog is less impactful on smaller moons due to less distance needed to travel in the fog. a Foghorn item can be bought from the store on Oxyde, which clears all the fog as well. |
-| Images:  | N/A |
+| Images:  | Foggy Weather, with a thick fog covering the landscape <br> <img src="WeatherScreenshots/FoggyWeather.jpg" width="720"> <br> |
 
 </details>
 
@@ -102,7 +102,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | Only half the scrap as normal spawns in, but it has close to double the value. |
 | Interior Spawn Effects:  | N/A|
 | Strategy:  | Cloudy acts as an alternative Clear, where less scrap spawns but the scrap has boosted value. A key piece of information with this is that some things receive the value boost but don't have their "spawn rate" affected, such as the Apparatus, Enemy Bodies, and items from Crates/Safes. Due to this, the focus on Cloudy is to take advantage of as many of these additional mechanics as possible to make a lot of profit. The downside of Cloudy is the odds on finding unique scraps (Such as Weapons, Dice etc.) is lower, and even if you do find one you're more likely to just sell it due to the high value anyways. Losing access to sections of the interior, such as from locked doors, is especially bad in this weather as there is a fair chance most of the loot will spawn past these barriers. |
-| Images:  | N/A |
+| Images:  | Cloudy Weather. The skybox is slightly darker. <br> <img src="WeatherScreenshots/CloudyWeather.jpg" width="720"> <br> |
 
 </details>
 <details>
@@ -127,7 +127,6 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A|
 | Strategy:  | Largely the same as Foggy, the only difference is the fog only exists periodically, making it easier to navigate and reveal threats. However, the enemy spawns are not affected at all. |
-| Images:  | N/A |
 
 </details>
 </details>
@@ -156,7 +155,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | Check the floor and make a mental note of quicksand spots for later. Avoid going off cliffs blindly or taking risky jumps, Horseshoot crabs etc. Whilst some enemies (typically small and medium sized killable-enemies) are slowed and eventually killed by Quicksand, it takes half a minute to kill them, making baiting them into the killzone for long enough rather tricky and situational. Instead, Quicksand can be better utilized to just slow enemies for making an escape. Whilst normally a minor effect, some moons that feature key chokepoints to get into Main/Fire Exits (such as requiring specific ladders or passes) can be much harder if the Quicksand spawns in an unlucky spot. |
-| Images:  | ??? |
+| Images:  | Rainy Weather <br> <img src="WeatherScreenshots/RainyWeather.jpg" width="720"> <br> A puddle of brown Quicksand, spawned by the rain. <br> <img src="WeatherScreenshots/RainyWeather1.jpg" width="720"> <br> |
 
 </details>
 
@@ -180,7 +179,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
 | Strategy: Flooded is generally a very impactful weather since it slows down players and makes them much more vulnerable to enemies outside, incentivising looting as quickly as possible. Some fire exits or routes may even begin already submerged depending on the moon. In the case of reverse flooding, this changes so that waiting until the water goes down makes life easier, at the cost of giving more time for enemies to spawn and less time to loot indoors. Obviously routes on high ground should be kept clear and utilized as much as possible. Bees and other loot outside should be collected before they get submerged. Thanks to the Oxygen system, players can push through underwater sections for a period of time, so long as they keep an eye on the Oxygen. OxyBoost canisters bought from the store can be used to prolong the Oxygen meter to stay underwater for longer. |
-| Images:  | ??? |
+| Images:  | Flooded Weather. Here on Vow, the water gradually rises up over the day. <br> <img src="WeatherScreenshots/FloodedWeather.jpg" width="720"> <br> |
 
 </details>
 
@@ -204,7 +203,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | Players must listen and watch carefully for items that begin sparking in the inventory or on the ground. When this happens, they should be dropped and backed away from until the lightning strikes. The lighting can sometimes immediately charge and strike the same thing again, so pay close attention. Avoid dumping metal items in dumb spots like directly in front of entrances or the ship to avoid unexpected deaths. When using a cruiser, be careful as lighting will strike the roof where the item was a split second ago. Since the lightning literally comes down to try to hit its target, it can be blocked via ceiling, or sometimes if the player hugs a tree or other tall object, causing it to hit the top of that instead. Lightning randomly strikes around the map, dealing half the damage it does normally. Not much can be done about this. Lightning can also be used to kill enemies. Bait them over conductive things about to be struck to kill them. This is especially useful against Sapsuckers, as they move very predictably and once killed, all their eggs are free to steal. Lighting also seems to target Crates/Safes, making them harder to loot as you must do it quickly before they get struck and destroyed. Stormy is less impactful on smaller moons due to less distance needed to travel with conductive items, and is more impactful on latergame moons where the lighting strikes more frequently. |
-| Images:  | ??? |
+| Images:  | Stormy Weather. Random lighting can be seen in the background. <br> <img src="WeatherScreenshots/StormyWeather.jpg" width="720"> <br> A Safe destroyed by lighting not long after the ship landed. <br> <img src="WeatherScreenshots/StormyWeather1.jpg" width="720"> <br> |
 
 </details>
 
@@ -228,7 +227,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | Some scraps spawn outside. |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | Due to the tracking of the flying trees, players need to constantly move when outside, and either stay close or go separate paths, as following each other on a delay can be dangerous, since a tree aiming for a player ahead may then hit a player following behind. The extra scraps that can be found outside are a nice bonus, but may be difficult to locate due to the lack of visibility. Trees also seem to be able to strike the ship, so be careful. Hurricane is less impactful on smaller moons, as less distance must be traveled in the dangerous conditions and it is easier to locate the bonus scraps outside. |
-| Images:  | ??? |
+| Images:  | Hurricane Weather. There is branches blowing around in the air, and it is much more foggy. <br> <img src="WeatherScreenshots/HurricaneWeather.jpg" width="720"> <br> A random piece of scrap spawned outside by the Hurricane. <br> <img src="WeatherScreenshots/HurricaneWeather1.jpg" width="720"> <br> A tree flying towards the player from the sky <br> <img src="WeatherScreenshots/HurricaneWeather2.jpg" width="720"> <br> A flying tree after impact with the ground <br> <img src="WeatherScreenshots/HurricaneWeather3.jpg" width="720"> <br> |
 
 </details>
 
@@ -252,7 +251,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | Players should keep as much distance from the Tornado as possible, and avoid using exits that are near it and wait for it to move. Players caught can be teleported out to be saved. Players being dragged in should drop all items immediately to A) reduce their weight to give them a better chance of escaping and B) ensure the items are safe, as if the player is thrown out of bounds with them then they cannot be retrieved. Tornado also increases the amount of inside spawns and lowers the daytime and outside spawns, naturally making any moon more challenging even if the Tornado can be avoided as well as decreasing the chance for beehives, but with the slight benefit of there being less outside enemies later to deal with. Since Tornados are technically an enemy, they will chase after Flaregun rounds, which can be used to manipulate the location of the Tornado. |
-| Images:  | ??? |
+| Images:  | Tornado Weather <br> <img src="WeatherScreenshots/TornadoWeather.jpg" width="720"> <br> |
 
 </details>
 
@@ -279,7 +278,6 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | Weapons (Toma Hop, Brrreaker, The Cirnonium Spear, Marrow Splitter, Chainsaw, Bid Red Button, Stop sign, Yield sign, Homemade flashbang, Stun baton, Chammer and Mole Digger) have a 2x spawn rate. |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | The weathers have a strong synergy, since it takes more time to get between the ship and interior due to the flood, which gives more time for enemies to spawn indoors, and vice versa with the enemies indoors wasting time to allow the flood to get worse. The synergy becomes even stronger late in the day for standard-flooded moons, where the water makes it very hard to avoid the extra enemies, such as Forest Giants who can see through water just fine, and Eyeless Dogs who can hear the splashing through the water. |
-| Images:  | ??? |
 
 </details>
 
@@ -303,7 +301,6 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | Weapons (Toma Hop, Brrreaker, The Cirnonium Spear, Marrow Splitter, Chainsaw, Bid Red Button, Stop sign, Yield sign, Homemade flashbang, Stun baton, Chammer and Mole Digger) have a 2x spawn rate. |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | The weathers don't synergise too well, since although the Quicksand does restrict movement slightly which can make avoiding some enemies trickier, the quicksand can also be used to slow and even kill some of the enemies, making it a more neutral addition. |
-| Images:  | ??? |
 
 </details>
 
@@ -327,7 +324,6 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | The 2 weathers have a slight synergy, as when combined they can make navigation much more confusing, and can make getting away from enemies much trickier. The flood water and Fog barely affects enemies, so they strongly benefit from having both effects present at once. |
-| Images:  | ??? |
 
 </details>
 
@@ -351,7 +347,6 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | The two weathers only synergise slightly, as the fog impairing vision makes it harder for players to see Quicksand ahead of time, and makes it harder to utilize the quicksand defensively against enemies. |
-| Images:  | ??? |
 
 </details>
 
@@ -375,7 +370,6 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | These 2 weathers have a strong synergy, as having to drop conductive items during Stormy is very annoying and dangerous when Flooded, as the items will become submerged and be tricky to spot again. This becomes especially dangerous when players don't remember/notify each other of them being there, as the sparking item will be difficult to see and hear with all the Flooded effects going on. It is also much more difficult to bait dogs into conductive items, as any movements in the water will produce noise that alerts the dogs. |
-| Images:  | ??? |
 
 </details>
 
@@ -399,7 +393,6 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | The two weathers do not have notable synergy, other than it may be slightly easier to get enemies struck with lighting by using the quicksand to slow them down. |
-| Images:  | ??? |
 
 </details>
 
@@ -423,7 +416,6 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | Weapons (Toma Hop, Brrreaker, The Cirnonium Spear, Marrow Splitter, Chainsaw, Bid Red Button, Stop sign, Yield sign, Homemade flashbang, Stun baton, Chammer and Mole Digger) have a 2x spawn rate. |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | The main effect of having all 3 weathers present, is that the extra enemie spawned via the Eclipse can be killed using the Quicksand + Conductive item combo rather easily which could be very profitable. Besides that, the dangers added by all 3 weathers at once could make the outdoors very oppressive in some situations. |
-| Images:  | ??? |
 
 </details>
 
@@ -447,7 +439,6 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | Stormy and Flooded have a strong synergy, as having to drop conductive items during Stormy is very annoying and dangerous when Flooded, as the items will become submerged and be tricky to spot again. This becomes especially dangerous when players don't remember/notify each other of them being there, as the sparking item will be difficult to see and hear with all the Flooded effects going on. It is also much more difficult to bait dogs into conductive items, as any movements in the water will produce noise that alerts the dogs. All of this is worsened by the presence of Quicksand from Rainy, further restricting movement and being difficult to spot with the Flood water everywhere. |
-| Images:  | ??? |
 
 </details>
 
@@ -471,7 +462,6 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | Weapons (Toma Hop, Brrreaker, The Cirnonium Spear, Marrow Splitter, Chainsaw, Bid Red Button, Stop sign, Yield sign, Homemade flashbang, Stun baton, Chammer and Mole Digger) have a 2x spawn rate. |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | Stormy and Flooded have a strong synergy, as having to drop conductive items during Stormy is very annoying and dangerous when Flooded, as the items will become submerged and be tricky to spot again. This becomes especially dangerous when players don't remember/notify each other of them being there, as the sparking item will be difficult to see and hear with all the Flooded effects going on. It is also much more difficult to bait dogs into conductive items, as any movements in the water will produce noise that alerts the dogs. All of this is worsened by the presence of Quicksand from Rainy, further restricting movement and being difficult to spot with the Flood water everywhere, as well as there just being more enemies outside from Eclipsed. Whilst killing enemies during this weather using a Quicksand + Conductive item combo would be very profitable, it would be tricky to pull off with the Flood water getting in the way. |
-| Images:  | ??? |
 
 </details>
 
@@ -495,7 +485,6 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | Rainy and blackout have a slight synergy, as the darkness outside makes it a bit harder to see thw Quicksand, though this can be mitigated with a flashlight which most players will use when outside, so the synergy is minor. |
-| Images:  | ??? |
 
 </details>
 
@@ -519,7 +508,6 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | The only slightly synergy between the two weathers is that having to drop conductive items outdoors can prolong how long players are outdoors, which naturally leads to extra battery drain on equipment. |
-| Images:  | ??? |
 
 </details>
 
@@ -543,7 +531,6 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | ??? |
-| Images:  | ??? |
 
 </details>
 
@@ -567,7 +554,6 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | ??? |
-| Images:  | ??? |
 
 </details>
 
@@ -591,7 +577,6 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | ??? |
-| Images:  | ??? |
 
 </details>
 
@@ -621,7 +606,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | Scraps have lower value than normal, but 2x the amount spawns in |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | The weather in it's base, is a less impactful version of Foggy. The fog "rolls" in and out overtime, meaning you can see things further away if you wait slightly. The real effect of Dust Clouds, similar to Cloudy, is it's effect on scrap. The global lowering of scrap value but increase to the number of scraps shifts the priorities when looting. Normal bonus sources of profit, such as Bees, Sapsucker Eggs, enemy bodies, Apparatus, and items from Safes/Crates are less valuable compared to normal, making them less worth interacting with (Especially Sapsucker Eggs and Safes, as these often cost a resource to obtain, so it makes more sense to save those resources for a future moon with a better scrap value multiplier.) Instead, the focus on Dust Clouds is to bring back as many items as possible. For this reason, Dust Clouds pairs nicely with the Cruiser and with larger lobby sizes, as well as maps with small interiors. It also makes the chance of finding special scraps (Like Dice, Weapons etc.) much higher, which can be found from a scan on the ship. Dust Clouds has less impact on smaller moons as you have less distance to carry all the items back. |
-| Images:  | ??? |
+| Images:  | Dust Clouds Weather. A beige fog washes over the landscape. <br> <img src="WeatherScreenshots/DustCloudsWeather.jpg" width="720"> <br> |
 
 </details>
 
@@ -645,7 +630,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | Heatwave makes travelling outside a bit slower and a bit more dangerous, due to the slowing effects and distorted vision. Moving between areas of shade to hold off the effects is key, as well as taking small breaks in the ship and interior to reset the heatstroke effect. Heatwave still takes effect at night when enemies spawn, so trying to get heavier items/2-handed items back to the ship earlier in the day is helpful to avoid issues. Heatwave is less impactful on smaller moons as less distance needs to be covered to bring the items back during the heat effect. |
-| Images:  | ??? |
+| Images:  | Heatwave Weather. The screen is distorted slightly with a heatwave effect, making things blurry. <br> <img src="WeatherScreenshots/HeatwaveWeather.jpg" width="720"> <br> |
 
 </details>
 
@@ -667,12 +652,11 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Combined |
 | Moon Filter:  | Can only appear on Experimentation, Assurance, Offense, Embrion, Arcadia, Maritopia, Secret Labs, Artifice, Aquatis, Gorgonzola, Halation, Vow, Adamance, March, Sanguine, Atlantica, Desolation, Etern, Gratar, Hydro, Kast, Collateral and Mazon. |
-| World Effects:  | Players outside slowly build up a heatstroke effect, which slows movement, increases stamina loss and decreases stamina gain, and distorts vision slightly (most visible by looking at the edge of the screen). Enemies are unaffected. The effect wears off when in shade, or when inside the ship / interior. A giant Majora Moon is in the sky, which draws closer, eventually crashing into the moon, ending the trip and killing all players not inside the ship and Causing the ship to leave. |
+| World Effects:  | Players outside slowly build up a heatstroke effect, which slows movement, increases stamina loss and decreases stamina gain, and distorts vision slightly (most visible by looking at the edge of the screen). Enemies are unaffected. The effect wears off when in shade, or when inside the ship / interior. A giant Majora Moon is in the sky, which draws closer, eventually crashing into the moon, ending the trip and killing all players not inside the ship and Causing the ship to leave. The world's fog is also cleared up by the Majora moon as soon as the ship lands, increasing visibility. |
 | Enemy Spawn Effects:  | Bees and Ducks have a 2x spawn multiplier. Bruce, Mantis Shrimps, Nemos and Blue Lobsters have a 1.5x spawn multiplier. |
 | Scrap Spawn Effects:  | A Majora Mask scrap is guaranteed to spawn indoors somewhere. Moon Tears periodically fall from the sky outside.  |
 | Interior Spawn Effects:  | The Raven Manor, SCP and ACF interiors are injected with fair weights. |
 | Strategy:  | ??? |
-| Images:  | ??? |
 
 </details>
 
@@ -702,7 +686,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | Gifts have a 2x spawn multiplier. |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | Functionally the weather is effectively less severe flooded. The same principles apply: You want to loot quickly before it builds up, and its more impactful on larger moons. Unlike flooded however, entire entrances don't begin submerged on some moons, and the frozen water can sometimes be useful for avoiding otherwise fatal slips. Shovelling or Cruising a route from ship to entrance(s) can make traversal much easier outside. A mental note should be made of any hazards or loot on the floor before the snow covers them up, and in general Beartraps are hard to avoid in this weather. The weather becomes much more deadly late in the day, when enemies begin to roam around and aren't affected by the snow. Snowfall is less impactful on smaller moons as you don't need to travel as far in the snow. |
-| Images:  | ??? |
+| Images:  | Snowfall Weather. Snow has begun building up around the landscape. <br> <img src="WeatherScreenshots/SnowfallWeather.jpg" width="720"> <br> The River on Vow leading up to the Dam has been frozen over. <br> <img src="WeatherScreenshots/SnowfallWeather1.jpg" width="720"> <br> |
 
 </details>
 
@@ -726,7 +710,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | Gifts have a 2x spawn multiplier. |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | The same strategy applies as in Snowfall, except players should now also minimise how much they are outside to avoid the random damage applied by the weather. The pushing effect should also be carefully observed when near cliffs or parkour to avoid deaths. Staying indoors or in the ship for a while will help remove the debuff, and making sure to only take short trips outdoors minimises the chances of taking damage from the Blizzard. |
-| Images:  | ??? |
+| Images:  | Blizzard Weather. Compared to Snowfall, the fog is thicker, and the snow is building up faster. <br> <img src="WeatherScreenshots/BlizzardWeather.jpg" width="720"> <br> |
 
 </details>
 
@@ -753,7 +737,6 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | Gifts have a 2x spawn multiplier. |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | ??? |
-| Images:  | ??? |
 
 </details>
 
@@ -777,7 +760,6 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | Gifts have a 2x spawn multiplier. Weapons (Toma Hop, Brrreaker, The Cirnonium Spear, Marrow Splitter, Chainsaw, Bid Red Button, Stop sign, Yield sign, Homemade flashbang, Stun baton, Chammer and Mole Digger) have a 2x spawn rate. |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | ??? |
-| Images:  | ??? |
 
 </details>
 
@@ -801,7 +783,6 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | Gifts have a 2x spawn multiplier. |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | ??? |
-| Images:  | ??? |
 
 </details>
 
@@ -825,7 +806,6 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | Gifts have a 2x spawn multiplier. |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | ??? |
-| Images:  | ??? |
 
 </details>
 
@@ -849,7 +829,6 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | Gifts have a 2x spawn multiplier. |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | ??? |
-| Images:  | ??? |
 
 </details>
 
@@ -873,7 +852,6 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | Gifts have a 2x spawn multiplier. |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | ??? |
-| Images:  | ??? |
 
 </details>
 
@@ -903,7 +881,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | Weapons (Toma Hop, Brrreaker, The Cirnonium Spear, Marrow Splitter, Chainsaw, Bid Red Button, Stop sign, Yield sign, Homemade flashbang, Stun baton, Chammer and Mole Digger) have a 2x spawn rate. |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | Players should treat being outside at the start of the day like how they would when outside at night on normal weather (lookout for enemies, be careful making noise etc.). Players should also expect to find enemies immediately upon entering. Other than that, the strategy doesn't change much, but it does make trips much harder. Collecting Beehives and other outside loot (or even items from the dropship) is much riskier than usual, though hunting enemies may be more profitable due to the increased body values, as well as weapons spawning in more frequently. Eclipsed is less impactful on moons lacking dangerous outside enemies / enemies players are comfortable handling, as thats the main effect from the weather mitigated. |
-| Images:  | ??? |
+| Images:  | Eclipsed Weather. The skybox and landscape is much more red and darker than usual. <br> <img src="WeatherScreenshots/EclipsedWeather.jpg" width="720"> <br> |
 
 </details>
 
@@ -927,7 +905,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects: | N/A |
 | Interior Spawn Effects: | N/A |
 | Strategy:  | Whilst they sound scary, Earthquakes end up being a very minor effect. The rocks will always fall at the same spots in an interior during that day, meaning once you see it happen once, you can make a mental note of where the rocks fall to avoid it next time. This makes the first encounter random and has a chance for some people to randomly die or take heavy damage, but most of the time this will not happen. In our pack, Earthquakes also cause Worms to spawn indoors, which synergise dangerous with the interior as they also cause a rumbling effect, which may confuse and disorient players. |
-| Images:  | ??? |
+| Images:  | Earthquakes Weather. Dust appears on the ground outside periodically when an Earthquake occurs indoors. <br> <img src="WeatherScreenshots/EarthquakesWeather.jpg" width="720"> <br> Some rocks collapse down indoors. <br> <img src="WeatherScreenshots/EarthquakesWeather1.jpg" width="720"> <br> The boulders leftover now block the way temporarily. <br> <img src="WeatherScreenshots/EarthquakesWeather2.jpg" width="720"> <br> |
 
 </details>
 
@@ -951,7 +929,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | The weather effectively means no speaking through walkies or seeing people on the monitor screen. Walkies however can still be typed through. Battery items should avoid being turned on outside to conserve power. Rarely, security doors may shut with unfortunate timing and trap/kill players, so a Hacking Tool might be worth bringing in. Similarly, care should be taken when behind turrets, as if the turret randomly goes beserk it can be a dangrous position to stand in compared to normal where it is safe usually. Other than that, Solar Flare has little to no effect on players not using any gear at all. Solar Flare is less impactful on smaller moons due to less distance needed to travel outside with the effect active. |
-| Images:  | ??? |
+| Images:  | Solar Flare Weather. The sun has flares coming off of it. <br> <img src="WeatherScreenshots/SolarFlareWeather.jpg" width="720"> <br> A better view of the Sun. <br> <img src="WeatherScreenshots/SolarFlareWeather1.jpg" width="720"> <br> An Aurora Borealis effect, visible at night. <br> <img src="WeatherScreenshots/SolarFlareWeather2.jpg" width="720"> <br> Monitor distortion caused by the Weather. The effect varies depending on the strength of the Solar Flare. <br> <img src="WeatherScreenshots/SolarFlareWeather3.jpg" width="720"> <br> |
 
 </details>
 
@@ -975,7 +953,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | Like Foggy, knowledge of the outside layout of the moon is extremely important to minimise getting lost, but even then a flashlight is strongly recommended. The reliance on them makes this weather almost a 100% avoidance unless you have flashlights. Since its dark inside too, battery should be conserved as much as possible, as running out can often always cause a player to get lost. Radar boosters are a endless source of light around you, making them surprisingly useful. |
-| Images:  | ??? |
+| Images:  | Blackout Weather. There is no light outside aside from the ship's rotating spotlights. <br> <img src="WeatherScreenshots/BlackoutWeather.jpg" width="720"> <br> |
 
 </details>
 
@@ -999,7 +977,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | The outside strategy remains the same as Foggy, except you should now avoid the gas pockets too. Inside however is worse, as the gas pockets make staying near them dangerous, which can cause problems on small claustrophobic interiors, when dealing with enemies, or when avoiding other traps. On larger interiors and moons, the weather is less impactful due to the gas being spread out, yet the fog is easier to deal with on smaller moons due to less distance needing to be covered. The lack of Bees and other entities outside both makes the daytime safer as well as makes it less profitable to explore, so players should focus on just getting inside. |
-| Images:  | ??? |
+| Images:  | Toxic Smog Weather. The fog is thick and hard to see through, and darker pockets of damaging gas can be seen. <br> <img src="WeatherScreenshots/ToxicSmogWeather.jpg" width="720"> <br> A closer view of one of the damaging pockets of Gas. <br> <img src="WeatherScreenshots/ToxicSmogWeather1.jpg" width="720"> <br> One of the gas pockets that has spawned indoors. <br> <img src="WeatherScreenshots/ToxicSmogWeather2.jpg" width="720"> <br> |
 
 </details>
 
@@ -1022,8 +1000,8 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Enemy Spawn Effects:  | Bees, Boom Birds, Manticoils, Roaming Locusts, Cutieflys, Nemos, Redwood Giants and Baboon Hawks won't spawn. -3 Outdoor and Daytime power, +6 indoor power. |
 | Scrap Spawn Effects:  | Gems will spawn outside from destroyed meteors. |
 | Interior Spawn Effects:  | N/A |
-| Strategy:  | Meteor showers encourage players to dash towards entrances or inverse in as soon as possible to minimize the chance of being struck. Since meteors stop after 6pm, the general strategy is to wait inside until the meteors stop, and then come outside late to bring items back safely and collect gems. As its unsafe to stay in the ship during a meteor shower, this makes having a ship guy or recharging equipment more challenging. This also means players stay indoors more, where the power level is also increased, increasing the chance of encounters with dangerous enemies. Outside, Meteors can be dodged if you look directly up at them and watch their trajectory to predict where they will land. Searching for Beehives or other outside loot is strongly advised against until later in the day, and even then the chance for bees is decreased due to the power level changes. Meteor Showers are more impactful on smaller moons due to a smaller area where the same amount of meteors will strike, compared to large moons where they spread out. However this also means its easier to gems spawned from the Meteors. |
-| Images:  | ??? |
+| Strategy:  | Meteor showers encourage players to dash towards entrances or inverse in as soon as possible to minimize the chance of being struck. Since meteors stop after 6pm, the general strategy is to wait inside until the meteors stop, and then come outside late to bring items back safely and collect gems. As its unsafe to stay in the ship during a meteor shower, this makes having a ship guy or recharging equipment more challenging. This also means players stay indoors more, where the power level is also increased, increasing the chance of encounters with dangerous enemies. Outside, Meteors can be dodged if you look directly up at them and watch their trajectory to predict where they will land. Searching for Beehives or other outside loot is strongly advised against until later in the day, and even then the chance for bees is decreased due to the power level changes. The Meteors also destroy Crates/Safes, as well as trees, rendering the landscape outside bare. Meteor Showers are more impactful on smaller moons due to a smaller area where the same amount of meteors will strike, compared to large moons where they spread out. However this also means its easier to gems spawned from the Meteors. |
+| Images:  | Meteor Shower Weather. The skybox is red and darker, but the meteors haven't started falling yet. <br> <img src="WeatherScreenshots/MeteorShowerWeather.jpg" width="720"> <br> Meteors have begun raining down. A Safe has been burned and destroyed by it. <br> <img src="WeatherScreenshots/MeteorShowerWeather1.jpg" width="720"> <br> A gem that has spawned from one of the crashed meteors. <br> <img src="WeatherScreenshots/MeteorShowerWeather2.jpg" width="720"> <br> By the end of the day when the meteors have stopped, the landscape has been ruined by the meteors, with all the trees being destroyed, leaving no cover for enemies like Forest Giants. <br> <img src="WeatherScreenshots/MeteorShowerWeather3.jpg" width="720"> <br> |
 
 </details>
 
@@ -1042,12 +1020,12 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Progressing |
 | Moon Filter:  | N/A |
-| World Effects:  | Towards the end of the day, the sky turns red and enemies gain the ability to respawn after death, after a small cooldown. |
+| World Effects:  | Towards the end of the day, the sky turns red with a giant Blood Moon in the sky, and enemies gain the ability to respawn after death after a small cooldown. |
 | Enemy Spawn Effects:  | Dogs are injected indoors, Masked are injected into outside daytime spawns, and CountryRoadsCreatures are injected outdoors at night. |
 | Scrap Spawn Effects:  | Weapons (Toma Hop, Brrreaker, The Cirnonium Spear, Marrow Splitter, Chainsaw, Bid Red Button, Stop sign, Yield sign, Homemade flashbang, Stun baton, Chammer and Mole Digger) have a 2x spawn rate. |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | Similar to Meteor Shower, Bloody Night is a dangerous but very profitable weather if taken advantage of properly. Since it requires staying until the end of the day to utilize fully, it's important to loot as much as possible prior to that point. Once the respawn effect begins, enemies can be farmed continously for scraps. This is most effective with a shotguns against enemies like Nutcrackers indoors, where they can easily be 1-shot back to back. Using the ship door to kill Eyeless dogs is also an easy to repeat farmable method for killing them. For players really looking to maximise profits, it might be worth sparing enemies earlier in the day so the respawn mechanic can be taken advantage of later in the day, or else the killed enemy will not be able to respawn. |
-| Images:  | ??? |
+| Images:  | Bloody Night Weather. This effect is only seen late in the day when the event triggers. <br> <img src="WeatherScreenshots/BloodyNightWeather.jpg" width="720"> <br> An enemy killed during the event. <br> <img src="WeatherScreenshots/BloodyNightWeather1.jpg" width="720"> <br> After sometime, particles have appeared where it died. <br> <img src="WeatherScreenshots/BloodyNightWeather2.jpg" width="720"> <br> The enemy has now reincarnated. <br> <img src="WeatherScreenshots/BloodyNightWeather3.jpg" width="720"> <br> |
 
 </details>
 
@@ -1071,7 +1049,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | Shy Guy Paintings and Slenderman Pages have a 1.5x spawn multiplier  |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | There is very little extra strategy to the weather. More deadly entities have been added to the spawn pools, and in general the spooky/deadly enemies have higher spawn rates, though this is paired with the higher scrap value. However, unlike Eclipse, the extra spawns do not scale higher on latergame moons, making Forsaken deadlier compared to Eclipsed on early game moons, but less deadly on latergame moons. |
-| Images:  | ??? |
+| Images:  | Forsaken Weather. The sky is dark and red, and there is a blood rain effect present. <br> <img src="WeatherScreenshots/ForsakenWeather.jpg" width="720"> <br> A patch of purely-visual blood outside. <br> <img src="WeatherScreenshots/ForsakenWeather1.jpg" width="720"> <br> A Floating Head enemy spotted at the end of a dark corridor, exclusive to this weather (Bracken Reskin). <br> <img src="WeatherScreenshots/ForsakenWeather2.jpg" width="720"> <br> The Floating Head attacking after being stayed at for too long. <br> <img src="WeatherScreenshots/ForsakenWeather3.jpg" width="720"> <br> |
 
 </details>
 
@@ -1095,7 +1073,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | Shy Guy Paintings and Slenderman Pages have a 1.5x spawn multiplier. |
 | Interior Spawn Effects:  | The Mansion, Gothic Monastery, SDM Foyer, SDM Basement, Flesh, Raven Manor, and Cabin are injected into moons with high weights. |
 | Strategy:  | Hallowed's main noticeable effect are the Skull-traps outside. They are extremely oppressive, only giving 1 warning to players that come near, before lunging at them with an instakill bite the next time a player comes near, regardless of who it is. It is strongly advised to stay far away from them and make a note of where they are so you don't stumble into them on accident. They can be briefly sprinted past, but this shouldn't be done too often as the cooldown on their instakill bite may not have reset yet, resulting in them instantly biting a player that tries it too soon. The second effect of Hallowed is the addition of spooky enemies and more spooky interiors indoors. In general, these enemies are deadlier, but the interiors are also decently profitable, effectively shifting any moon into feeling more like a "Mansion" moon in terms of difficulty and enemy variety paired with the interiors. Like Rainy, Hallowed is hardest to deal with on moons with very restrictive outdoors areas (Like Espira), as the chances a skulltrap will spawn blocking a key chokepoint is more likely. Hallowed is less impactful on latergame moons and moons that already have spooky interiors, effectively acting as a free scrap value bonus. |
-| Images:  | ??? |
+| Images:  | Hallowed Weather. The sky is a much darker purple, more pumpkins spawn, patches of straw can be found on the floor, and there is random candles and skulltraps placed outside. <br> <img src="WeatherScreenshots/HallowedWeather.jpg" width="720"> <br> A skulltrap lying dormant. <br> <img src="WeatherScreenshots/HallowedWeather1.jpg" width="720"> <br> A skulltrap detecting a player nearby. <br> <img src="WeatherScreenshots/HallowedWeather2.jpg" width="720"> <br> The skulltrap lunging at the player. <br> <img src="WeatherScreenshots/HallowedWeather3.jpg" width="720"> <br> An Arachnohead (Spider Reskin) found indoors, one of the enemies exclusive to this Weather. <br> <img src="WeatherScreenshots/HallowedWeather4.jpg" width="720"> <br> |
 
 </details>
 
@@ -1114,12 +1092,12 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | N/A |
 | Moon Filter:  | N/A |
-| World Effects:  | A giant Majora Moon is in the sky, which draws closer, eventually crashing into the moon, ending the trip and killing all players not inside the ship and Causing the ship to leave. |
+| World Effects:  | A giant Majora Moon is in the sky, which draws closer, eventually crashing into the moon, ending the trip and killing all players not inside the ship and Causing the ship to leave. The world's fog is also cleared up by the Majora moon as soon as the ship lands, increasing visibility. |
 | Enemy Spawn Effects:  | N/A |
 | Scrap Spawn Effects:  | A Majora Mask scrap is guaranteed to spawn indoors somewhere. Moon Tears periodically fall from the sky outside. |
 | Interior Spawn Effects:  | The Raven Manor, SCP and ACF interiors are injected with fair weights. |
 | Strategy:  | When a Majora Moon is active, the moon is effectively on a time limit. Players need to focus on looting as quickly and efficiently as possible. As it approaches the final 3 minutes before impact, a timer will appear. This timer is innaccurate, as the ship will leave around 10s prior to hitting 0, making it shorter than expected. Moon Tears occasionally spawn outside, signalled by a whoosing noise and impact sound, and being met with a bright blue/green light. To maximise profit, these should also be collected alongside all the loot indoors, although this may be difficult. The very high scrap value on this weather also makes the Apparatus, Enemy Bodies, Crates/Safes and Beehives/Sapsucker Eggs more profitable, though again collecting these on top of everything else quickly is very difficult. A Majora Mask can also be found indoors, which has a very high value (Higher than Apparatus), but picking it up immediately speeds up the Majora Moon outside, so it's recommended to take last (After Apparatus), and preferably with a method to get back to the ship quickly (Like with a Dice). Taking the mask too late however will effectively cause the moon to instantly crash. Avoid holding the mask in front of you, as this can cause it to accidentally be placed on your face like a Tragedy/Comedy mask, which will spawn a very powerful Mimic and make you lose the scrap. |
-| Images:  | ??? |
+| Images:  | Majora Moon Weather. The world's fog has largely been cleared, being very noticeable on naturally Foggy moons such as Rend. <br> <img src="WeatherScreenshots/MajoraWeather.jpg" width="720"> <br> The Majora Moon itself at the start of the day, far away in the sky but gradually drawing near. <br> <img src="WeatherScreenshots/MajoraWeather1.jpg" width="720"> <br> The Majora's Masks scrap found indoors. <br> <img src="WeatherScreenshots/MajoraWeather2.jpg" width="720"> <br> Majora Moon Weather. Some Moon Tears found outside. <br> <img src="WeatherScreenshots/MajoraWeather3.jpg" width="720"> <br> The moon is now much closer, and a timer has appeared due to how close it is. <br> <img src="WeatherScreenshots/MajoraWeather4.jpg" width="720"> <br> The Moon right before impact. The ship has already begun to leave. <br> <img src="WeatherScreenshots/MajoraWeather5.jpg" width="720"> <br> |
 
 </details>
 
@@ -1146,7 +1124,6 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | Weapons (Toma Hop, Brrreaker, The Cirnonium Spear, Marrow Splitter, Chainsaw, Bid Red Button, Stop sign, Yield sign, Homemade flashbang, Stun baton, Chammer and Mole Digger) have a 2x spawn rate. |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | ??? |
-| Images:  | ??? |
 
 </details>
 
@@ -1170,7 +1147,6 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | ??? |
-| Images:  | ??? |
 
 </details>
 
@@ -1194,7 +1170,6 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | Weapons (Toma Hop, Brrreaker, The Cirnonium Spear, Marrow Splitter, Chainsaw, Bid Red Button, Stop sign, Yield sign, Homemade flashbang, Stun baton, Chammer and Mole Digger) have a 2x spawn rate. |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | ??? |
-| Images:  | ??? |
 
 </details>
 
@@ -1218,7 +1193,6 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | ??? |
-| Images:  | ??? |
 
 </details>
 
@@ -1242,7 +1216,6 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | ??? |
-| Images:  | ??? |
 
 </details>
 
@@ -1266,7 +1239,6 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | Weapons (Toma Hop, Brrreaker, The Cirnonium Spear, Marrow Splitter, Chainsaw, Bid Red Button, Stop sign, Yield sign, Homemade flashbang, Stun baton, Chammer and Mole Digger) have a 2x spawn rate. |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | ??? |
-| Images:  | ??? |
 
 </details>
 
@@ -1285,12 +1257,11 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Combined |
 | Moon Filter:  | Cannot appear on Desolation |
-| World Effects:  | Almost all lights are off outside the ship including inside, and the environment is naturally much darker than normal, to the point of being impossible to navigate without a flashlight (assuming you aren't using cheaty brightness settings). A giant Majora Moon is in the sky, which draws closer, eventually crashing into the moon, ending the trip and killing all players not inside the ship and Causing the ship to leave. |
+| World Effects:  | Almost all lights are off outside the ship including inside, and the environment is naturally much darker than normal, to the point of being impossible to navigate without a flashlight (assuming you aren't using cheaty brightness settings). A giant Majora Moon is in the sky, which draws closer, eventually crashing into the moon, ending the trip and killing all players not inside the ship and Causing the ship to leave. The world's fog is also cleared up by the Majora moon as soon as the ship lands, increasing visibility. |
 | Enemy Spawn Effects:  | CountryRoadsCreatures are injected outside. The following enemies have a 1.5x spawn multiplier: CountryRoadsCreature, Shy guy, Locker, Barber, Coilhead, Rolling Giant, Aloe, Bracken |
 | Scrap Spawn Effects:  | A Majora Mask scrap is guaranteed to spawn indoors somewhere. Moon Tears periodically fall from the sky outside.  |
 | Interior Spawn Effects:  | The Raven Manor, SCP and ACF interiors are injected with fair weights. |
 | Strategy:  | ??? |
-| Images:  | ??? |
 
 </details>
 
@@ -1309,12 +1280,11 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | Combined |
 | Moon Filter:  | N/A |
-| World Effects:  | Every single enemy spawn cycle, 1 extra enemy is spawned (this amount increases on latergame moons). A giant Majora Moon is in the sky, which draws closer, eventually crashing into the moon, ending the trip and killing all players not inside the ship and Causing the ship to leave. |
+| World Effects:  | Every single enemy spawn cycle, 1 extra enemy is spawned (this amount increases on latergame moons). A giant Majora Moon is in the sky, which draws closer, eventually crashing into the moon, ending the trip and killing all players not inside the ship and Causing the ship to leave. The world's fog is also cleared up by the Majora moon as soon as the ship lands, increasing visibility. |
 | Enemy Spawn Effects:  | CountryRoadsCreatures are injected outside and Dogs are injected inside slightly. The following enemies have a 1.5x spawn multiplier: CountryRoadsCreature, Shy guy, Barber, Lockers, Coilhead, Rolling Giant, Aloe, Bracken. |
 | Scrap Spawn Effects:  | Weapons (Toma Hop, Brrreaker, The Cirnonium Spear, Marrow Splitter, Chainsaw, Bid Red Button, Stop sign, Yield sign, Homemade flashbang, Stun baton, Chammer and Mole Digger) have a 2x spawn rate. A Majora Mask scrap is guaranteed to spawn indoors somewhere. Moon Tears periodically fall from the sky outside.  |
 | Interior Spawn Effects:  | The Raven Manor, SCP and ACF interiors are injected with fair weights. |
 | Strategy:  | ??? |
-| Images:  | ??? |
 
 </details>
 
@@ -1338,7 +1308,6 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | Shy Guy Paintings and Slenderman Pages have a 1.5x spawn multiplier |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | ??? |
-| Images:  | ??? |
 
 </details>
 
@@ -1362,7 +1331,6 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | Shy Guy Paintings and Slenderman Pages have a 1.5x spawn multiplier  |
 | Interior Spawn Effects:  | The Mansion, Gothic Monasterym, SDM Foyer, SDM Basement, Flesh, Raven Manor, and Cabin are injected into moons with high weights. |
 | Strategy:  | ??? |
-| Images:  | ??? |
 
 </details>
 
@@ -1381,12 +1349,11 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Primary weather of Category?  | No |
 | Special Weather Type:  | N/A |
 | Moon Filter:  | N/A |
-| World Effects:  | Periodically rocks fall down at set spots indoors, dealing heavy damage to players caught underneath. It is signalled by a screen shake, rumbling sound and dust particles. A giant Majora Moon is in the sky, which draws closer, eventually crashing into the moon, ending the trip and killing all players not inside the ship and Causing the ship to leave. |
+| World Effects:  | Periodically rocks fall down at set spots indoors, dealing heavy damage to players caught underneath. It is signalled by a screen shake, rumbling sound and dust particles. A giant Majora Moon is in the sky, which draws closer, eventually crashing into the moon, ending the trip and killing all players not inside the ship and Causing the ship to leave. The world's fog is also cleared up by the Majora moon as soon as the ship lands, increasing visibility. |
 | Enemy Spawn Effects:  | Worms are injected indoors, and have a 3x spawn multiplier. |
 | Scrap Spawn Effects:  | N/A |
 | Interior Spawn Effects:  | The Raven Manor, SCP and ACF interiors are injected with fair weights. |
 | Strategy:  | ??? |
-| Images:  | ??? |
 
 </details>
 
@@ -1410,7 +1377,6 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | Gems will spawn outside from destroyed meteors. |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | ??? |
-| Images:  | ??? |
 
 </details>
 
@@ -1434,7 +1400,6 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | Gems will spawn outside from destroyed meteors. |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | ??? |
-| Images:  | ??? |
 
 </details>
 
@@ -1458,7 +1423,6 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Scrap Spawn Effects:  | Gems will spawn outside from destroyed meteors. |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | ??? |
-| Images:  | ??? |
 
 </details>
 
