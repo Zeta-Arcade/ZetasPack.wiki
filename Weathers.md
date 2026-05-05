@@ -1,22 +1,23 @@
-# Weather Basics
+either# Weather Basics
 
 Here is the format for each weather table, and what each value means
 | Weather Info  | Value | 
 | ------------- | ------------- |
-| Name:  | The name of the weather + Icon |
-| Mod:  | What mod it comes from, or if it is from vanilla  |
+| Name:  | The name of the weather + Icon. |
+| Mod:  | What mod it comes from, or if it is from vanilla. |
 | Danger Level:  | A very rough, quick assessment of how dangerous the weather is  |
+| Danger Level Modifier: | How much this weather adds to the current difficulty rating (letter) seen in the terminal. The letter is determined by a numerical value, and any weather present can increase the letter or symbol placed after it. A whole number denotes a the letter (E.g. 0 = F, 1 = E etc.) , and the decimal determines the appendix (5.0 = A-, 5.5 = A, 5.7 = A+, 5.9 = A*). |
 | Scrap Value:  | What the value of scraps are multiplied by when found on this weather, or if the amount of scraps is modified.  |
 | Category:  | What type of weather it is. Weathers can be either be "Clear", "Wet", "Hot", "Cold", or "Random Events". In most cases, after each moon trip, Weather has a 70% chance to change to another of the same category (E.g. Snowfall --> Blizzard, so a Cold Weather to another Cold Weather), and a 25% chance to change to a new Category (E.g. Snowfall --> Rainy, so a Cold Weather to a Wet Weather). Random Events are the exception, where it is a 5% chance at anytime to change to a Random Event Weather, and from there it is a 50-50 chance to either be another Random Event or go back to being Clear. Clear Category Weathers can change to any other Category (Hot, Cold or Wet), but Hot + Cold can only turn into Wet, and Wet can only turn back to Clear. |
 | Primary weather of Category?  | If true, that means whenever a Weather swaps to this Category, this Weather will always be the first one chosen. For example, if we have Heatwave (A Hot Weather) and roll the 25% chance to change to a Wet Weather, Rainy will be chosen as it is the Primary Weather of the Wet Weathers. After that, other Wet Weathers can roll, such as Stormy. Because of this, you can never roll Heatwave --> Stormy for example, it would have to go Heatwave --> Rainy --> Stormy|
 | Special Weather Type:  | If it is a Combined or Progressing Weather. If it is a combined weather, it means multiple other weather effects are present at the same time. If it is a progressing weather, it means the weather is a combo of weathers that changes over the course of the day. Otherwise, it is just a Normal weather. |
-| Moon Filter:  | What moons the weather can/can't appear on  |
-| World Effects:  | What the Weather actually does to the world |
-| Enemy Spawn Effects:  | How Enemy spawns are affected by the Weather  |
-| Scrap Spawn Effects:  | How Scrap spawns are affected by the Weather |
-| Interior Spawn Effects:  | How Interior spawns are affected by the Weather  |
-| Strategy:  | My own analysis of how best to play around and utilise the Weather to make as much profit as possible and avoid danger |
-| Images:  | Associated images of the Weather |
+| Moon Filter:  | What moons the weather can/can't appear on.  |
+| World Effects:  | What the Weather actually does to the world. |
+| Enemy Spawn Effects:  | How Enemy spawns are affected by the Weather.  |
+| Scrap Spawn Effects:  | How Scrap spawns are affected by the Weather. |
+| Interior Spawn Effects:  | How Interior spawns are affected by the Weather.  |
+| Strategy:  | My own analysis of how best to play around and utilize the Weather to make as much profit as possible and avoid danger. |
+| Images:  | Associated images of the Weather. |
 
 Here is a diagram showing the Weather Categories, and how Weather progresses between them: 
 <img width="1016" height="787" alt="NewWeather drawio" src="https://github.com/user-attachments/assets/fae5aa44-405e-4003-8a46-eadd9944fddd" />
@@ -28,6 +29,7 @@ Key Notes:
 - Similarly, it should be noted that if the "Primary" weather of a Category is blacklisted from a moon, then in effect every other weather in that Category will also not spawn, since they require the Primary to spawn there first. For example, if Snowfall is blacklisted on a moon, then as a result Blizzard can never spawn there, regardless of if it is blacklisted or not.
 - Since some weathers can inject certain interiors, and those interiors themselves can come with their own scrap/enemy multipliers, the true multipliers for some weathers may be understated. For example, Hallowed increases the chances of spooky enemies, but also adds more spooky interiors to moons, which in of themselves add a multiplier for spooky enemies, so their spawn rate will be even higher.
 - When it comes to combined/progressing weathers, the "Strategy" section will focus more on the (if there is any at all) synergies that exist between the weathers, rather than breaking down the full strategy of each weather that is included. Refer the individual weather sections for more details on how to tackle specific weathers, and then combine that knowledge for the combined/progressing weathers.
+- Most weathers only add a decimal value to the moon's difficulty rating, but combined/progressing weathers work a little different. They use the following formula: `DifficultyLevel = A + B + (0.15 x C)`, where `A` is the current moon's base difficulty rating converted into a number, `B` is the highest risk level found out of all the present combined/progressing weathers on that moon, and C is the amount of unique weathers present in the combined (Excluding Clear, Cloudy and NightShift) For example, on Experimentation where the difficulty level is E (1), and the current weather is Stormy + Rainy (Where Stormy = 0.6, Rainy = 0.1), that means the formula would read as: `DifficultyLevel = 1 + 0.6 + (0.15 x 2)`, meaning the new difficulty level would be `1.9` = E* .Furthermore, since this value doesn't take into consideration many factors such as how well the weathers synergise together, the moon's terrain etc., the difficulty level is appended with an `?` to indicate it's potential inaccuracy.
 
 ***
 
@@ -44,6 +46,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | None <br> <img src="ClearIcon.png" width="32" align="middle"> <br> |
 | Mod:  | Vanilla  |
 | Danger Level:  | None  |
+| Danger Level Modifier: | 0 |
 | Scrap Value:  | 1x  |
 | Category:  | Clear |
 | Primary weather of Category?  | Yes |
@@ -68,6 +71,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Foggy <br> <img src="FoggyIcon.png" width="32" align="middle"> <br> |
 | Mod:  | Vanilla  |
 | Danger Level:  | Low  |
+| Danger Level Modifier: | 0.2 |
 | Scrap Value:  | 1.3x  |
 | Category:  | Clear |
 | Primary weather of Category?  | No |
@@ -92,6 +96,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Cloudy <br> <img src="CloudyIcon.png" width="32" align="middle"> <br> |
 | Mod:  | MrovWeathers  |
 | Danger Level:  | None  |
+| Danger Level Modifier: | 0 |
 | Scrap Value:  | 1.75x, but scrap has a x0.5 Spawn multiplier  |
 | Category:  | Clear |
 | Primary weather of Category?  | No |
@@ -117,6 +122,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | None <br> <img src="FoggyIcon.png" width="32" align="middle"> <br> |
 | Mod:  | Vanilla  |
 | Danger Level:  | Very Low |
+| Danger Level Modifier: | 0.35 |
 | Scrap Value:  | 1.1x  |
 | Category:  | Clear |
 | Primary weather of Category?  | No |
@@ -145,6 +151,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Rainy <br> <img src="RainyIcon.png" width="32" align="middle"> <br> |
 | Mod:  | Vanilla |
 | Danger Level:  | Very Low |
+| Danger Level Modifier: | 0.1 |
 | Scrap Value:  | 1.1x  |
 | Category:  | Wet |
 | Primary weather of Category?  | Yes |
@@ -169,6 +176,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Flooded <br> <img src="FloodedIcon.png" width="32" align="middle"> <br> |
 | Mod:  | Vanilla |
 | Danger Level:  | Medium |
+| Danger Level Modifier: | 0.7 |
 | Scrap Value:  | 1.35x  |
 | Category:  | Wet |
 | Primary weather of Category?  | No |
@@ -193,6 +201,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Stormy <br> <img src="StormyIcon.png" width="32" align="middle"> <br> |
 | Mod:  | Vanilla |
 | Danger Level:  | Medium |
+| Danger Level Modifier: | 0.6 |
 | Scrap Value:  | 1.4x  |
 | Category:  | Wet |
 | Primary weather of Category?  | No |
@@ -217,6 +226,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Hurricane <br> <img src="HurricaneIcon.png" width="32" align="middle"> <br> |
 | Mod:  | Wesleys Weathers |
 | Danger Level:  | Medium |
+| Danger Level Modifier: | 0.6 |
 | Scrap Value:  | 1.15x  |
 | Category:  | Wet |
 | Primary weather of Category?  | No |
@@ -241,6 +251,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Tornado <br> <img src="TornadoIcon.png" width="32" align="middle"> <br> |
 | Mod:  | CodeRebirth |
 | Danger Level:  | High |
+| Danger Level Modifier: | 1.5 |
 | Scrap Value:  | 1.4x  |
 | Category:  | Wet |
 | Primary weather of Category?  | No |
@@ -268,6 +279,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Eclipsed + Flooded <br> <img src="EclipsedIcon.png" width="32" align="middle"> <img src="FloodedIcon.png" width="32" align="middle"> <br> |
 | Mod:  | WeatherTweaks |
 | Danger Level:  | Very High |
+| Danger Level Modifier: | 1.3 |
 | Scrap Value:  | x1.65  |
 | Category:  | Wet |
 | Primary weather of Category?  | No |
@@ -291,6 +303,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Eclipsed + Rainy <br> <img src="EclipsedIcon.png" width="32" align="middle"> <img src="RainyIcon.png" width="24" align="middle"> <br> |
 | Mod:  | WeatherTweaks |
 | Danger Level:  | High |
+| Danger Level Modifier: | 1.3 |
 | Scrap Value:  | 1.425x  |
 | Category:  | Wet |
 | Primary weather of Category?  | No |
@@ -314,6 +327,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Foggy + Flooded <br> <img src="FoggyIcon.png" width="32" align="middle"> <img src="FloodedIcon.png" width="32" align="middle"> <br> |
 | Mod:  | WeatherTweaks |
 | Danger Level:  | High |
+| Danger Level Modifier: | 1 |
 | Scrap Value:  | 1.55x  |
 | Category:  | Wet |
 | Primary weather of Category?  | No |
@@ -337,6 +351,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Foggy + Rainy <br> <img src="FoggyIcon.png" width="32" align="middle"> <img src="RainyIcon.png" width="24" align="middle"> <br> |
 | Mod:  | WeatherTweaks |
 | Danger Level:  | Medium |
+| Danger Level Modifier: | 0.5 |
 | Scrap Value:  | 1.35x  |
 | Category:  | Wet |
 | Primary weather of Category?  | No |
@@ -360,6 +375,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Stormy + Flooded <br> <img src="StormyIcon.png" width="24" align="middle"> <img src="FloodedIcon.png" width="32" align="middle"> <br> |
 | Mod:  | WeatherTweaks |
 | Danger Level:  | Very High |
+| Danger Level Modifier: | 1 |
 | Scrap Value:  | 1.6x  |
 | Category:  | Wet |
 | Primary weather of Category?  | No |
@@ -383,6 +399,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Stormy + Rainy <br> <img src="StormyIcon.png" width="24" align="middle"> <img src="RainyIcon.png" width="24" align="middle"> <br> |
 | Mod:  | WeatherTweaks |
 | Danger Level:  | High |
+| Danger Level Modifier: | 0.9 |
 | Scrap Value:  | 1.45x  |
 | Category:  | Wet |
 | Primary weather of Category?  | No |
@@ -406,6 +423,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Stormy + Rainy + Eclipsed <br> <img src="StormyIcon" width="32" align="middle"> <img src="RainyIcon.png" width="24" align="middle"> <img src="EclipsedIcon.png" width="32" align="middle"> <br> |
 | Mod:  | WeatherTweaks |
 | Danger Level:  | Very High |
+| Danger Level Modifier: | 1.45 |
 | Scrap Value:  | 1.6x  |
 | Category:  | Wet |
 | Primary weather of Category?  | No |
@@ -429,6 +447,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Stormy + Rainy + Flooded <br> <img src="StormyIcon.png" width="24" align="middle"> <img src="RainyIcon.png" width="24" align="middle"> <img src="FloodedIcon.png" width="32" align="middle"> <br> |
 | Mod:  | WeatherTweaks |
 | Danger Level:  | Extreme |
+| Danger Level Modifier: | 1.15 |
 | Scrap Value:  | 1.75x  |
 | Category:  | Wet |
 | Primary weather of Category?  | No |
@@ -452,6 +471,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Stormy + Rainy + Flooded + Eclipsed <br> <img src="StormyIcon.png" width="24" align="middle"> <img src="RainyIcon.png" width="24" align="middle"> <img src="FloodedIcon.png" width="32" align="middle"> <img src="EclipsedIcon.png" width="32" align="middle"> <br> |
 | Mod:  | WeatherTweaks |
 | Danger Level:  | Extreme |
+| Danger Level Modifier: | 1.6 |
 | Scrap Value:  | 2.5x  |
 | Category:  | Wet |
 | Primary weather of Category?  | No |
@@ -475,6 +495,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Rainy + Blackout <br> <img src="RainyIcon.png" width="24" align="middle"> <img src="BlackoutIcon.png" width="32" align="middle"> <br> |
 | Mod:  | WeatherTweaks |
 | Danger Level:  | High |
+| Danger Level Modifier: | 1 |
 | Scrap Value:  | 1.4x  |
 | Category:  | Wet |
 | Primary weather of Category?  | No |
@@ -498,6 +519,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Stormy + Solar Flare <br> <img src="StormyIcon.png" width="24" align="middle"><img src="SolarFlareIcon.png" width="24" align="middle"> <br> |
 | Mod:  | WeatherTweaks |
 | Danger Level:  | High |
+| Danger Level Modifier: | 0.9 |
 | Scrap Value:  | 1.4x  |
 | Category:  | Wet |
 | Primary weather of Category?  | No |
@@ -521,6 +543,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Risk of Rain <br> <img src="StormyIcon.png" width="24" align="middle"> <br> |
 | Mod:  | ZetasPackCustomisations |
 | Danger Level:  | Medium |
+| Danger Level Modifier: | 0.9 |
 | Scrap Value:  | 1.2x  |
 | Category:  | Wet |
 | Primary weather of Category?  | No |
@@ -544,6 +567,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Risk of Rain 2 <br> <img src="HurricaneIcon.png" width="32" align="middle"> <br> |
 | Mod:  | ZetasPackCustomisations |
 | Danger Level:  | Medium |
+| Danger Level Modifier: | 0.9 |
 | Scrap Value:  | 1.2x |
 | Category:  | Wet |
 | Primary weather of Category?  | No |
@@ -567,6 +591,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Flash Flood <br> <img src="FloodedIcon.png" width="32" align="middle"> <br> |
 | Mod:  | ZetasPackCustomisations |
 | Danger Level:  | Medium |
+| Danger Level Modifier: | 0.85 |
 | Scrap Value:  | 1.25x |
 | Category:  | Wet |
 | Primary weather of Category?  | No |
@@ -596,6 +621,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Dust Clouds <br> <img src="DustCloudsIcon.png" width="32" align="middle"> <br> |
 | Mod:  | Vanilla / WeatherInjector |
 | Danger Level:  | Low |
+| Danger Level Modifier: | 0.15 |
 | Scrap Value:  | 0.75x, but scrap has a 2x amount spawn multiplier  |
 | Category:  | Hot |
 | Primary weather of Category?  | Yes |
@@ -620,6 +646,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Heatwave <br> <img src="HeatwaveIcon.png" width="32" align="middle"> <br> |
 | Mod:  | LethalElementsTheta |
 | Danger Level:  | Low |
+| Danger Level Modifier: | 0.2 |
 | Scrap Value:  | 1.2x  |
 | Category:  | Hot |
 | Primary weather of Category?  | No |
@@ -647,6 +674,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Heatwave + Majora <br> <img src="HeatwaveIcon.png" width="32" align="middle"> <img src="MajoraMoonIcon.png" width="32" align="middle"> <br> |
 | Mod:  | ZetasPackCustomisations |
 | Danger Level:  | Very High |
+| Danger Level Modifier: | 0.8 |
 | Scrap Value:  | 1.8x  |
 | Category:  | Hot |
 | Primary weather of Category?  | No |
@@ -676,6 +704,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Snowfall <br> <img src="SnowfallIcon.png" width="32" align="middle"> <br> |
 | Mod:  | LethalElementsTheta |
 | Danger Level:  | Medium |
+| Danger Level Modifier: | 0.3 |
 | Scrap Value:  | 1.3x  |
 | Category:  | Cold |
 | Primary weather of Category?  | Yes |
@@ -700,6 +729,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Blizzard <br> <img src="BlizzardIcon.png" width="32" align="middle"> <br> |
 | Mod:  | LethalElementsTheta |
 | Danger Level:  | High |
+| Danger Level Modifier: | 0.6 |
 | Scrap Value:  | 1.45x  |
 | Category:  | Cold |
 | Primary weather of Category?  | No |
@@ -727,6 +757,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Blackout + Snowfall <br> <img src="BlackoutIcon.png" width="32" align="middle"> <img src="SnowfallIcon.png" width="32" align="middle"> <br> |
 | Mod:  | WeatherTweaks |
 | Danger Level:  | High |
+| Danger Level Modifier: | 1 |
 | Scrap Value:  | 1.5x  |
 | Category:  | Cold |
 | Primary weather of Category?  | No |
@@ -750,6 +781,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Eclipsed + Snowfall <br> <img src="EclipsedIcon.png" width="32" align="middle"> <img src="SnowfallIcon.png" width="32" align="middle"> <br> |
 | Mod:  | WeatherTweaks |
 | Danger Level:  | High |
+| Danger Level Modifier: | 1.3 |
 | Scrap Value:  | 1.55x  |
 | Category:  | Cold |
 | Primary weather of Category?  | No |
@@ -773,6 +805,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Aurora Borealis <br> <img src="SnowfallIcon.png" width="32" align="middle"> <img src="SolarFlareIcon.png" width="24" align="middle"> <br> |
 | Mod:  | ZetasPackCustomisations |
 | Danger Level:  | High |
+| Danger Level Modifier: | 0.9 |
 | Scrap Value:  | 1.5x  |
 | Category:  | Cold |
 | Primary weather of Category?  | No |
@@ -796,6 +829,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Foggy + Snowfall <br> <img src="FoggyIcon.png" width="32" align="middle"><img src="SnowfallIcon.png" width="32" align="middle"> <br> |
 | Mod:  | WeatherTweaks |
 | Danger Level:  | High |
+| Danger Level Modifier: | 0.6 |
 | Scrap Value:  | 1.45x  |
 | Category:  | Cold |
 | Primary weather of Category?  | No |
@@ -819,6 +853,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Blizzard > Snowfall <br> <img src="BlizzardIcon.png" width="32" align="middle"> <img src="SnowfallIcon.png" width="32" align="middle"> <br> |
 | Mod:  | ZetasPackCustomisations |
 | Danger Level:  | Medium |
+| Danger Level Modifier: | 0.9 |
 | Scrap Value:  | 1.35x  |
 | Category:  | Cold |
 | Primary weather of Category?  | No |
@@ -842,6 +877,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Snowfall > Blizzard <br> <img src="SnowfallIcon" width="32" align="middle"> <img src="BlizzardIcon.png" width="32" align="middle"> <br> |
 | Mod:  | ZetasPackCustomisations |
 | Danger Level:  | Medium |
+| Danger Level Modifier: | 0.9 |
 | Scrap Value:  | 1.35x  |
 | Category:  | Cold |
 | Primary weather of Category?  | No |
@@ -871,6 +907,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Eclipsed <br> <img src="EclipsedIcon.png" width="32" align="middle"> <br> |
 | Mod:  | Vanilla |
 | Danger Level:  | High |
+| Danger Level Modifier: | 1 |
 | Scrap Value:  | 1.4x  |
 | Category:  | Random Event |
 | Primary weather of Category?  | No |
@@ -895,6 +932,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Earthquakes <br> <img src="EarthquakesIcon.png" width="32" align="middle"> <br> |
 | Mod:  | Wesleys Weathers |
 | Danger Level:  | Low |
+| Danger Level Modifier: | 0.1 |
 | Scrap Value:  | 1.1x  |
 | Category: | Random Event |
 | Primary weather of Category?  | No |
@@ -919,6 +957,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Solar Flare <br> <img src="SolarFlareIcon.png" width="24" align="middle"> <br> |
 | Mod:  | LethalElementsTheta |
 | Danger Level:  | Medium |
+| Danger Level Modifier: | 0.6 |
 | Scrap Value:  | 1.25x |
 | Category: | Random Event |
 | Primary weather of Category?  | No |
@@ -943,6 +982,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Blackout <br> <img src="BlackoutIcon.png" width="32" align="middle"> <br> |
 | Mod:  | MrovWeathers |
 | Danger Level:  | Medium |
+| Danger Level Modifier: | 0.7 |
 | Scrap Value:  | 1.35x  |
 | Category: | Random Event |
 | Primary weather of Category? | No |
@@ -967,6 +1007,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Toxic Smog <br> <img src="ToxicSmogIcon.png" width="32" align="middle"> <br> |
 | Mod:  | LethalElementsTheta |
 | Danger Level:  | Medium |
+| Danger Level Modifier: | 0.7 |
 | Scrap Value:  | 1.35x  |
 | Category: | Random Event |
 | Primary weather of Category?  | No |
@@ -991,6 +1032,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Meteor Shower <br> <img src="MeteorShowerIcon.png" width="32" align="middle"> <br> |
 | Mod:  | CodeRebith |
 | Danger Level:  | Very High |
+| Danger Level Modifier: | 1.5 |
 | Scrap Value:  | 1.5x  |
 | Category: | Random Event |
 | Primary weather of Category?  | No |
@@ -1015,6 +1057,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Bloody Night <br> <img src="BloodyNightIcon.png" width="32" align="middle"> <br> |
 | Mod:  | Legend Weathers / ZetasPackCustomisations |
 | Danger Level:  | High |
+| Danger Level Modifier: | 0.6 |
 | Scrap Value:  | 1.3x  |
 | Category: | Random Event |
 | Primary weather of Category?  | No |
@@ -1039,6 +1082,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Forsaken <br> <img src="ForsakenIcon.png" width="32" align="middle"> <br> |
 | Mod:  | Wesleys Weathers |
 | Danger Level:  | High |
+| Danger Level Modifier: | 1 |
 | Scrap Value:  | 1.45x  |
 | Category: | Random Event |
 | Primary weather of Category?  | No |
@@ -1063,6 +1107,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Hallowed <br> <img src="HallowedIcon.png" width="32" align="middle"> <br> |
 | Mod:  | Wesleys Weathers |
 | Danger Level:  | High |
+| Danger Level Modifier: | 1 |
 | Scrap Value:  | 1.45x  |
 | Category: | Random Event |
 | Primary weather of Category?  | No |
@@ -1087,6 +1132,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Majora Moon <br> <img src="MajoraMoonIcon.png" width="32" align="middle"> <br> |
 | Mod:  | Legend Weathers |
 | Danger Level:  | Very high |
+| Danger Level Modifier: | 0.5 |
 | Scrap Value:  | 1.7x |
 | Category: | Random Event |
 | Primary weather of Category?  | No |
@@ -1114,6 +1160,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Foggy + Eclipsed <br> <img src="FoggyIcon.png" width="32" align="middle"> <img src="EclipsedIcon.png" width="32" align="middle"> <br> |
 | Mod:  | WeatherTweaks |
 | Danger Level:  | Very High |
+| Danger Level Modifier: | 1.3 |
 | Scrap Value:  | 1.6x |
 | Category: | Random Event |
 | Primary weather of Category?  | No |
@@ -1137,6 +1184,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Blackout + Solar Flare <br> <img src="BlackoutIcon.png" width="32" align="middle"> <img src="SolarFlareIcon.png" width="24" align="middle"> <br> |
 | Mod:  | WeatherTweaks |
 | Danger Level:  | Extreme |
+| Danger Level Modifier: | 1 |
 | Scrap Value:  | 1.7x  |
 | Category: | Random Event |
 | Primary weather of Category?  | No |
@@ -1160,6 +1208,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Eclipsed + Blackout <br> <img src="EclipsedIcon.png" width="32" align="middle"> <img src="BlackoutIcon.png" width="32" align="middle"> <br> |
 | Mod:  | WeatherTweaks |
 | Danger Level:  | Extreme |
+| Danger Level Modifier: | 1.3 |
 | Scrap Value:  | 1.7x  |
 | Category: | Random Event |
 | Primary weather of Category?  | No |
@@ -1183,6 +1232,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Foggy + Blackout <br> <img src="FoggyIcon.png" width="32" align="middle"> <img src="BlackoutIcon.png" width="32" align="middle"> <br> |
 | Mod:  | WeatherTweaks |
 | Danger Level:  | Very High |
+| Danger Level Modifier: | 1 |
 | Scrap Value:  | 1.7x  |
 | Category: | Random Event |
 | Primary weather of Category?  | No |
@@ -1206,6 +1256,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Foggy + Solar Flare <br> <img src="FoggyIcon.png" width="32" align="middle"> <img src="SolarFlareIcon.png" width="23" align="middle"> <br> |
 | Mod:  | WeatherTweaks |
 | Danger Level:  | Medium |
+| Danger Level Modifier: | 0.9 |
 | Scrap Value:  | 1.4x  |
 | Category: | Random Event |
 | Primary weather of Category?  | No |
@@ -1229,6 +1280,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Eclipsed Flare <br> <img src="EclipsedIcon.png" width="32" align="middle"> <img src="SolarFlareIcon.png" width="24" align="middle"> <br> |
 | Mod:  | ZetasPackCustomisations |
 | Danger Level:  | Extreme |
+| Danger Level Modifier: | 1.3 |
 | Scrap Value:  | 1.8x |
 | Category: | Random Event |
 | Primary weather of Category?  | No |
@@ -1252,6 +1304,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Blackout + Majora <br> <img src="BlackoutIcon.png" width="32" align="middle"> <img src="MajoraMoonIcon.png" width="32" align="middle"> <br> |
 | Mod:  | WeatherTweaks |
 | Danger Level:  | Extreme |
+| Danger Level Modifier: | 1 |
 | Scrap Value:  | 1x  |
 | Category: | Random Event |
 | Primary weather of Category?  | No |
@@ -1275,6 +1328,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Eclipsed + Majora <br> <img src="EclipsedIcon.png" width="32" align="middle"> <img src="MajoraMoonIcon.png" width="32" align="middle"> <br> |
 | Mod:  | ZetasPackCustomisations |
 | Danger Level:  | Extreme |
+| Danger Level Modifier: | 1.3 |
 | Scrap Value:  | 1x  |
 | Category: | Random Event |
 | Primary weather of Category?  | No |
@@ -1298,6 +1352,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Blackout + Forsaken <br> <img src="BlackoutIcon.png" width="32" align="middle"> <img src="ForsakenIcon.png" width="32" align="middle"> <br> |
 | Mod:  | ZetasPackCustomisations |
 | Danger Level:  | Very High |
+| Danger Level Modifier: | 1.3 |
 | Scrap Value:  | 1.6x  |
 | Category: | Random Event |
 | Primary weather of Category?  | No |
@@ -1321,6 +1376,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Blackout + Hallowed <br> <img src="BlackoutIcon.png width="32" align="middle"> <img src="HallowedIcon.png width="32" align="middle"> <br> |
 | Mod:  | ZetasPackCustomisations |
 | Danger Level:  | Very High |
+| Danger Level Modifier: | 1.3 |
 | Scrap Value:  | 1.65x  |
 | Category: | Random Event |
 | Primary weather of Category?  | No |
@@ -1344,6 +1400,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Majora + Earthquakes <br> <img src="MajoraMoonIcon.png" width="32" align="middle"> <img src="EarthquakesIcon.png" width="32" align="middle"> <br> |
 | Mod:  | ZetasPackCustomisations |
 | Danger Level:  | Very High |
+| Danger Level Modifier: | 0.8 |
 | Scrap Value:  | 1.85x  |
 | Category: | Random Event |
 | Primary weather of Category?  | No |
@@ -1367,6 +1424,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Meteor Shower + Earthquakes <br> <img src="MeteorShowerIcon.png" width="32" align="middle"> <img src="EarthquakesIcon.png" width="32" align="middle"> <br> |
 | Mod:  | ZetasPackCustomisations |
 | Danger Level:  | Extreme |
+| Danger Level Modifier: | 1.8 |
 | Scrap Value:  | 1.6x  |
 | Category: | Random Event |
 | Primary weather of Category?  | No |
@@ -1390,6 +1448,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Toxic Meteors <br> <img src="MeteorShowerIcon.png" width="32" align="middle"> <img src="ToxicSmogIcon.png" width="32" align="middle"> <br> |
 | Mod:  | ZetasPackCustomisations |
 | Danger Level:  | Very High |
+| Danger Level Modifier: | 1.8 |
 | Scrap Value:  | 1.6x  |
 | Category: | Random Event |
 | Primary weather of Category?  | No |
@@ -1413,6 +1472,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Name:  | Mini Meteor Shower <br> <img src="MeteorShowerIcon.png" width="32" align="middle"> <br> |
 | Mod:  | ZetasPackCustomisations |
 | Danger Level:  | Medium |
+| Danger Level Modifier: | 1.65 |
 | Scrap Value:  | 1.2x |
 | Category: | Random Event |
 | Primary weather of Category?  | No |
