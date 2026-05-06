@@ -15,29 +15,36 @@ These are how moon difficulties are ranked within our modpack. Note this deviate
 * D - Chill moons, there will normally be some enemies/hazards but still very easy. Ideal for first Quotas or when trying to play it safe.
 * E - Very chill moons, decent chance to not encounter any significant enemies/hazards the entire duration. Okay for first Quota.
 * F - No threats at all outside of player actions, reserved for the Company and Company-like moons.
+Each of these difficulties has a numerical value associated with it (E.g. F = 0, E = 1, A = 5). "X" has a large jump compared to the others though, where it is "10".
 
 # Difficulty Modifiers
-Appendments to the difficulty rankings to be more precise and specific. Naturally more subjective than the main ranking given to a moon. "X" is being used as a placeholder for any difficulty level.
+Appendixes to the difficulty rankings to be more precise and specific. Naturally more subjective than the main ranking given to a moon. "X" is being used as a placeholder for any difficulty level.
 * "X-" - Barely qualifies for this tier
 * "X" - Standard, meets the expectations of this tier perfectly
 * "X+", "X++" etc. - Almost the next tier
 * "X*" - Almost the next tier, and has something very stand-out and unique about it that requires playing around. Failure to do so or not knowing about said unique difference means this moon should realistically be ranked above, but with foresight sits at this tier still.
+Much like the letters, these also have a numerical value associated with them, except this time they are represented as decimals (E.g. - is around 0.2, no appendix is around 0.5, and * is around 0.9). For example, 5.1 = A-, 5.5 = A, and 5.9 = A*. This matters, because Weathers add to the current difficulty of a moon by affecting this value. You can read more about this on the [Weathers](Weathers.md) page.
+
+# Weather + Difficulty
+
 
 # Interior Key
 These are the colours used for the interiors on the charts for each moon below. For more specific information about certain interiors, see that section of the wiki.
 
-<img width="218" height="466" alt="image" src="https://github.com/user-attachments/assets/4ed11908-3340-43f2-84ca-27d8d6c96513" />
+<img src="InteriorList.PNG">
+
+<br/>
 
 # Quick Summary
 This is a quick list of all the moons, showing their basic stats, cost and interior distribution. The rest of the wiki below goes into much more detail about each moon.
 ## Tier 1
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=2081608420&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=125044950&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=277322252&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1579879831&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=881196974&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=2104430446&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=2147177544&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1680035831&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1248444411&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=2093267787&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1498710782&format=image" width="240">
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=2081608420&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=125044950&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=277322252&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=262075985&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1907599225&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=881196974&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=2147177544&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=2104430446&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1680035831&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1248444411&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1498710782&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1579879831&format=image" width="240">
 ## Tier 2
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=959671915&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=210749682&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=2087754605&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1678662321&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1596551878&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1054527270&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=2136640302&amp;format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=368627397&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1708601191&format=image" width="240">
 ## Tier 3
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1567800717&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=526856531&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=503328316&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1493367404&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1609715516&format=image" width="240">
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1567800717&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=526856531&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=503328316&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=956709302&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1493367404&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1609715516&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1462206268&format=image" width="240">
 ## Tier 4
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=177221622&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1667644262&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1088415208&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=238250479&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1232964531&format=image" width="240">
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1667644262&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1088415208&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=238250479&format=image" width="240"> <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1232964531&format=image" width="240">
 
 # Tier 0 [Company Moons]
 These Moons exist for players to sell Scraps at to meet the Quota. Visiting these moons does not count as a day (unless it is the last day of a Quota). They lack charts here, as they dont have any interiors or item spawns to detail. 
@@ -111,11 +118,6 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 <summary>Experimentation</summary>
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=2081608420&format=image" width="480">
 
-<details>
-<summary>(v9 Interiors)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1593226132&format=image" width="480">
-</details>
-
 * Name: Experimentation
 * Price: Free
 * Difficulty: E
@@ -136,11 +138,6 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 <details>
 <summary>Assurance</summary>
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=125044950&format=image" width="480">
-
-<details>
-<summary>(v9 Interiors)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=2011675906&format=image" width="480">
-</details>
 
 * Name: Assurance
 * Price: Free
@@ -163,11 +160,6 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 <summary>Vow</summary>
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=277322252&format=image" width="480">
 
-<details>
-<summary>(v9 Interiors)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1315089249&format=image" width="480">
-</details>
-
 * Name: Vow
 * Price: Free
 * Difficulty: D+
@@ -186,24 +178,40 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 </details>
 
 <details>
-<summary>Solace (Modded)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1579879831&format=image" width="480">
+<summary>Espira (Modded)</summary>
+<img src="" width="480">
 
-* Name: Solace (Modded)
-* Price: Free
-* Difficulty: D
-* Item Count: 14-17
+* Name: ???
+* Price: ???
+* Difficulty: ???
+* Item Count: ???
 * Atmosphere: Breathable
-* Outside Hazards: 10% chance for 1 AC Unit, 0 SAMs, 10% chance for 1 Beartrap Cluster, 10% chance for 1 Crane
-* Outside Scrap: Occasional Beehives & Sapsucker Eggs, 10% chance for 1 Metal Crate
-* Day Cycle Speed: 1x
-* Interior Size: 1.65x
-* Outside Description: Coastal forest with a mansion on the hill. Main is straight ahead from the ship at the mansion front door. 1 fire exit is around the back of the mansion, whilst another is above main on the balcony requiring an extension ladder. The remaining 2 fire exits are at a lighthouse to the back left of the ship, and the bottom of a shack at the top of the hill behind the ship. The water surrounding the map and in the pool by main can drown players.
-* General Summary: A chill early game mansion moon, a counterpart to Vow/Assurance. Less items and low chance for Ap. compared to the others, with a large interior spreading the loot out more, but makes up for it with occasional bees and Harp Ghosts. Other enemies are a mix, and the outside is mostly just Spore Lizards with Dogs or Driftwoods later in the day.
-![image](https://github.com/user-attachments/assets/564192de-6879-44ba-bb9a-565e3aba4273)
-![image](https://github.com/user-attachments/assets/8faf5977-a63e-458f-bcea-fcfca2b8eb17)
+* Outside Hazards: ???
+* Outside Scrap: ???
+* Day Cycle Speed: ???
+* Interior Size: ???
+* Outside Description: ???
+* General Summary: ???
 
-</details>
+</details> 
+
+<details>
+<summary>Collateral (Modded)</summary>
+<img src="" width="480">
+
+* Name: ???
+* Price: ???
+* Difficulty: ???
+* Item Count: ???
+* Atmosphere: Breathable
+* Outside Hazards: ???
+* Outside Scrap: ???
+* Day Cycle Speed: ???
+* Interior Size: ???
+* Outside Description: ???
+* General Summary: ???
+
+</details> 
 
 ## Medium Moons
 A bit more tricky, not recommended for players who have barely played the game before when first coming in, but otherwise still pretty easy. They have additional gimmicks you need to play around.
@@ -211,11 +219,6 @@ A bit more tricky, not recommended for players who have barely played the game b
 <details>
 <summary>March</summary>
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=881196974&format=image" width="480">
-
-<details>
-<summary>(v9 Interiors)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=531983319&format=image" width="480">
-</details>
 
 * Name: March
 * Price: Free
@@ -231,6 +234,26 @@ A bit more tricky, not recommended for players who have barely played the game b
 ![image](https://github.com/user-attachments/assets/357fecdd-5f28-4fbe-b88a-2c6abd91d7b3)
 ![image](https://github.com/user-attachments/assets/57ec7576-75cf-4496-affa-11fbad7e3b76)
 
+
+</details>
+
+<details>
+<summary>Gorgonzola (Modded)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=2147177544&format=image" width="480">
+
+* Name: Gorgonzola (Modded)
+* Price: Free
+* Difficulty: B-
+* Item Count: 8-16
+* Atmosphere: Thin Air
+* Outside Hazards: 1 AC Unit, 0 SAMs, 1 Beartrap Cluster, 1 Crane, Cheese Cacti, Cheese River
+* Outside Scrap: Uncommon Beehives, 1 Metal & Wooden Crate
+* Day Cycle Speed: 1x
+* Interior Size: x1.4
+* Outside Description: An open cheese themed desert. Main can be found in front of the ship at the front of the large building. 1 Fire exit is on the roof of the building, requiring a ladder to get up there. Another is found to the far right at a shack past the lake. The 3rd fire exit is inside a warehouse to the back left of the ship. The warehouse door requires opening from the outside, or else players cant leave from the fire exit. The cheese river and lake is lethal to players and easy to slip into. The cheese cacti outside can also be eaten, which seems to have a high chance to instakill the player after a short delay. A stationary Radio can be found playing music in the corner of the map near the far fire exit.
+* General Summary: An early game slight challenge moon. Each fire exit has a drawback (Far from main, needs to be opened outside, 1-way from the roof), and worms and dogs can be plentiful outside, as well as slimes which will camp the ship or entrances. The Worms and Dogs spawn incredibly early in the day. All enemies are purely vanilla enemies with cheese themed skins (Besides SCP-999), and most scrap is cheese themed. The interiors however are profitable, and the selection of enemies is rather tame. Skillful players can also bait dogs to the ship to kill. Players should be careful to not setoff worms on top of the entrances/bridge, as the Quicksand spawned in after could make traversal difficult or impossible.
+![image](https://github.com/user-attachments/assets/91411bc2-83eb-4902-96bb-b1b6298e7537)
+![image](https://github.com/user-attachments/assets/506de802-9f88-4de6-8734-ab6236b96091)
 
 </details>
 
@@ -254,42 +277,12 @@ A bit more tricky, not recommended for players who have barely played the game b
 
 </details>
 
-<details>
-<summary>Gorgonzola (Modded)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=2147177544&format=image" width="480">
-
-<details>
-<summary>(v9 Interiors)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1328286731&format=image" width="480">
-</details>
-
-* Name: Gorgonzola (Modded)
-* Price: Free
-* Difficulty: B-
-* Item Count: 8-16
-* Atmosphere: Thin Air
-* Outside Hazards: 1 AC Unit, 0 SAMs, 1 Beartrap Cluster, 1 Crane, Cheese Cacti, Cheese River
-* Outside Scrap: Uncommon Beehives, 1 Metal & Wooden Crate
-* Day Cycle Speed: 1x
-* Interior Size: x1.4
-* Outside Description: An open cheese themed desert. Main can be found in front of the ship at the front of the large building. 1 Fire exit is on the roof of the building, requiring a ladder to get up there. Another is found to the far right at a shack past the lake. The 3rd fire exit is inside a warehouse to the back left of the ship. The warehouse door requires opening from the outside, or else players cant leave from the fire exit. The cheese river and lake is lethal to players and easy to slip into. The cheese cacti outside can also be eaten, which seems to have a high chance to instakill the player after a short delay. A stationary Radio can be found playing music in the corner of the map near the far fire exit.
-* General Summary: An early game slight challenge moon. Each fire exit has a drawback (Far from main, needs to be opened outside, 1-way from the roof), and worms and dogs can be plentiful outside, as well as slimes which will camp the ship or entrances. The Worms and Dogs spawn incredibly early in the day. All enemies are purely vanilla enemies with cheese themed skins (Besides SCP-999), and most scrap is cheese themed. The interiors however are profitable, and the selection of enemies is rather tame. Skillful players can also bait dogs to the ship to kill. Players should be careful to not setoff worms on top of the entrances/bridge, as the Quicksand spawned in after could make traversal difficult or impossible.
-![image](https://github.com/user-attachments/assets/91411bc2-83eb-4902-96bb-b1b6298e7537)
-![image](https://github.com/user-attachments/assets/506de802-9f88-4de6-8734-ab6236b96091)
-
-</details>
-
 ## Challenge Moons
 More dangerous than other free moons, but with generally higher loot payouts. Recommended for more skilled players or larger lobbies, not recommended for new players, very small parties, or final day trips unless confident. Outside of early game gambles, these moons should probably be avoided completely when moving to higher quota runs, as more expensive moons with similar danger levels can net more loot, or there are safer alternatives when trying to avoid a wipe.
 
 <details>
 <summary>Offense</summary>
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1680035831&format=image" width="480">
-
-<details>
-<summary>(v9 Interiors)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1741475780&format=image" width="480">
-</details>
 
 * Name: Offense
 * Price: Free
@@ -312,11 +305,6 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 <summary>Adamance</summary>
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1248444411&format=image" width="480">
 
-<details>
-<summary>(v9 Interiors)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1791520782&format=image" width="480">
-</details>
-
 * Name: Adamance
 * Price: Free
 * Difficulty: A
@@ -331,27 +319,6 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 ![image](https://github.com/user-attachments/assets/4ee328bc-c90b-4464-971d-7bdee9dee946)
 ![image](https://github.com/user-attachments/assets/ddc63492-6732-4350-a67a-f7c9bc30b9c1)
 
-
-</details>
-
-<details>
-<summary>Thallasic (Modded)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=2093267787&format=image" width="480">
-
-* Name: Thallasic
-* Price: Free
-* Difficulty: A+
-* Item Count: 15-22
-* Atmosphere: Breathable
-* Outside Hazards: 0 AC Units and SAMs, 8 Beartrap Clusters, 50% Chance for 2 Cranes
-* Outside Scrap: Very Common Sapsucker Eggs, Occasional Beehives, 3 Metal Crates
-* Day Cycle Speed: 1x
-* Interior Size: x1.4
-* Outside Description: A set of several small beach islands, connected via bridges. The main island is where the ship lands, facing away from the others. From the back of the ship, to the left is the island with Main Entrance at a building, that requires parkour or swimming to reach. Enemies struggle to pathfind from here to the main island. The other islands are to the right, connected via bridges that lead to the 1 Fire Exit.
-* General Summary: Early game risky moon, combining elements from Offense, Adamance and Aquatis. It has a high inside spawn rate like Offense, high outside spawn rate like Adamance, and is coastal with lots of Safes outside like Aquatis. It boasts a higher loot count than the other moons to compensate for this. It is also the moon with the highest Sapsucker spawn rate, and the Cruiser is usable on it, making it the best moon for getting consistent Sapsucker kills. Shovels are mandatory here due to the amount of enemies and Safes.
-
-![image](https://github.com/user-attachments/assets/3ed488e9-8223-47cc-8e44-804066bc1a14)
-![image](https://github.com/user-attachments/assets/cfc495b5-c207-4207-95ab-e01fdf01fbf1)
 
 </details>
 
@@ -372,6 +339,22 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 * General Summary: The darkness that covers the outside also exists inside creating a special kind of fog, making the moon very impractical to visit unless you have flashlights. The abundance of Coilheads inside and outside naturally makes the moon more fit for larger groups (where manpower can be dedicated to watching them), and makes the moon especially brutal in smaller or inexperienced lobbies. The coilhead spawn limit is also increased compared to normal, but other creatures can rarely spawn inside too. It does boast higher item counts than most other free moons, doesn't need a cruiser, but Flashlights are essential for navigation, and shovels for handling the mimics. Also, lockpickers can be extremely useful for trapping coilheads with relative ease, so long as you scout the confined area first to make sure it has been looted. The blackout weather is also effectively free scrap value, since the moon is already under its own unique blackout effect.
 ![image](https://github.com/user-attachments/assets/f1567494-59ef-4b23-a0a8-7dea64ee522c)
 ![image](https://github.com/user-attachments/assets/a95981e1-5342-4a26-a925-6f57662c8a3a)
+
+</details>
+
+<details>
+<summary>Halation (Modded)</summary>
+
+* Name: Halation (Modded)
+* Price: 100
+* Difficulty: C-
+* Item Count: 15-18
+* Outside Scrap: 0-1 Metal & Wooden Crates
+* Interior Size: x1
+* Outside Description: A small night-time brightly lit city street surrounded by buildings with a sewer system cutting through. Main is to the right of the ship, fire exit is to the left in the tunnel. Lethal water is found behind the ship.
+* General Summary: A fairly chill early game moon that can work with the cruiser. Baboon Hawks, Lootbugs and Urchins tend to swarm as it gets later in the day, causing issues for trying to bring loot back and navigating near the entrances. The moon isn't very dangerous so long as the pest populations are kept under control, so shovels are highly recommended. Most inside enemies are just more insects, with stronger creatures being very rare.
+![image](https://github.com/user-attachments/assets/6e312d47-3a4f-4714-9a8c-cc75eb78a28f)
+![image](https://github.com/user-attachments/assets/97f8a458-8ee8-4a0f-bc15-e95f59c67ebc)
 
 </details>
 
@@ -405,11 +388,6 @@ Are worse than the intermediate moons, either because they are less profitable o
 <details>
 <summary>Embrion</summary>
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=210749682&format=image" width="480">
-
-<details>
-<summary>(v9 Interiors)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1445479197&format=image" width="480">
-</details>
 
 * Name: Embrion
 * Price: 150
@@ -452,6 +430,24 @@ Are worse than the intermediate moons, either because they are less profitable o
 Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most runs to have a good start to then earn enough for Premium moons. Compared to premium moons, they either lack the amount of items / item value, or have especially brutal enemy spawns in comparison to premium moons. Still, these moons might even be a better pick than premium moons for smaller parties or newer players intimidated by the danger of the higher level moons.
 
 <details>
+<summary>Hydro (Modded)</summary>
+<img src="" width="480">
+
+* Name: ???
+* Price: ???
+* Difficulty: ???
+* Item Count: ???
+* Atmosphere: Breathable
+* Outside Hazards: ???
+* Outside Scrap: ???
+* Day Cycle Speed: ???
+* Interior Size: ???
+* Outside Description: ???
+* General Summary: ???
+
+</details> 
+
+<details>
 <summary>Atlas Abyss (Modded)</summary>
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1678662321&format=image" width="480">
 
@@ -472,44 +468,22 @@ Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most
 </details>
 
 <details>
-<summary>Bozoros (Modded)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1596551878&format=image" width="480">
+<summary>Mazon (Modded)</summary>
+<img src="" width="480">
 
-* Name: Bozoros (Modded)
-* Price: 300
-* Difficulty: B-
-* Item Count: 18-22
+* Name: ???
+* Price: ???
+* Difficulty: ???
+* Item Count: ???
 * Atmosphere: Breathable
-* Outside Hazards: 1 AC Unit, 0 SAMs, 1 Beartrap Cluster, 0 Cranes, Banana Peels, Rollercoaster, Ferris Wheel
-* Outside Scrap: Common Beehives, Occasional Sapsucker Eggs, 1 Metal & Wooden Crate
-* Day Cycle Speed: 1x
-* Interior Size: x1.8
-* Outside Description: A wide open circus park with a large lake in the middle (water invisible in the map picture). Main can be found in front of the path from the ship at the green/white tent. 1 Fire exit is at the pink polka dot house to the left of main near the Ferris wheel, another at the red/white tent by the cannon to the left of the Ferris wheel, and then another behind the ship around the corner of the big red/white tent to the right of the ship. The last 4th fire exit can be found locked inside one of the Ferris wheel carriages. Multiple Balloon carts can be found around, which can be paid into to provide a Balloon bundle which can be grabbed to fly a fair distance across the map wherever the player steers. A weird glowy anomaly of unknown function can be found at the base of the Cannon. The Cannon can also be climbed into via a ladder and launched out of towards main entrance, but it will usually kill the player. A few Bees and clown-skinned Spore Lizards are guaranteed to spawn outside.
-* General Summary: A counterpart to Atlas-Abyss, Bozoros occupies a similar niche in its role as a gateway to getting more scrap to move on to premium moons. Uniquely, all the scrap found here has a "function", from weapons, to dice, to noisemaker scraps like clown horns. The odds on finding 1-Ups, Dice and other utility scraps is much higher here than any other moon, at the cost of less valuable items compared to Atlas Abyss. The enemies are a mix of easier and some challenging enemies, but generally not as deadly as Atlas Abyss. However there is more traps here, and the Giants can be quite oppressive due to lack of good cover. The Cruiser is optional but works nicely here, as well as using the Balloons to quickly reposition to avoid threats or get in quickly. Bees are common, but are generally not worth going for compared to the loot indoors, unless you are in a large party and can dedicate someone to collecting them.
-![image](https://github.com/user-attachments/assets/82f5e37d-fb58-476e-bdbe-7233d185d686)
-![image](https://github.com/user-attachments/assets/35e081bc-a675-433e-b6f3-023455e2a2c0)
+* Outside Hazards: ???
+* Outside Scrap: ???
+* Day Cycle Speed: ???
+* Interior Size: ???
+* Outside Description: ???
+* General Summary: ???
 
-</details>
-
-<details>
-<summary>Triskelion (Modded)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1054527270&format=image" width="480">
-
-* Name: Triskelion (Modded)
-* Price: 400
-* Difficulty: B-
-* Item Count: 22-25
-* Atmosphere: Thin Air
-* Outside Hazards: 2 AC Units, 2 SAMs, 0 Beartrap Clusters, 0 Cranes, False Floors
-* Outside Scrap: 1 Metal Crates, 3 Wooden Crates
-* Day Cycle Speed: 1x
-* Interior Size: x1.5
-* Outside Description: A small set of catwalks suspended above an acidic ocean. Main can be found directly in front of the ship, with the fire exits around to the right set of catwalks. One is pushed to the far end of the catwalk, whilst the other two are on the rightmost wall on top of each other, with the top one requiring a tricky jump or Extension ladder to reach. The catwalk tiles can sometimes creak and randomly break, suddenly giving way and dropping you into the lethal acid under the map. This can be slightly avoided by walking in-between them so that *hopefully* you don't fall in.
-* General Summary: Commonly compared to Atlas Abyss thanks to similar tiers and similar prices, Triskelion boasts more items, Fire exits, a much smaller exterior to navigate, as well as more crates and less dangerous outside enemies, at the cost of literally costing more and slightly lower value items. Using this as a baseline, Triskelion can be seen as quite a solid midgame moon prepping for Premium moons in terms of the amount of loot, simplicity of the outdoors, nice variety of interiors, but at the cost of some weathers being really oppressive due to the small size (Windy, Meteor Shower etc.). Inside enemies are a standard mix of enemies with some slightly higher chances of stronger ones, outside enemies is Baboon Hawk centric meaning players need to be careful not to get cornered by them on the thin catwalks, and some amount of turrets and other traps are common inside. Besides those however, the moon has very little disadvantages, and whilst not as profitable as some contemporaries, it can make up for it if the weather selected is both profitable and has it's impact mitigated by the smaller outdoors, such as Stormy. The Baboon hawks can also be killed for scrap, furthering this.
-![image](https://github.com/user-attachments/assets/419fd5f2-cc42-49ec-84e0-3d3518130e4b)
-![image](https://github.com/user-attachments/assets/87ff1893-cfc2-4441-a0dd-4ef2bb9ff002)
-
-</details>
+</details> 
 
 ## Almost Premium Moons
 Not much to say, they are in-between intermediate and premium. They generally offer more items or benefits than the intermediate ones, but still generally aren't quite as good as the premium moons. They are very good candidates to downgrade to from a high tier moon when trying to dodge bad weather or play it safe, as the amount of loot is still pretty close to premium moons, and they don't generally have as much risk as intermediate moons.
@@ -586,11 +560,6 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 <summary>Rend</summary>
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1567800717&format=image" width="480">
 
-<details>
-<summary>(v9 Interiors)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=909711481&format=image" width="480">
-</details>
-
 * Name: Rend
 * Price: 750
 * Difficulty: A
@@ -611,11 +580,6 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 <details>
 <summary>Dine</summary>
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=526856531&format=image" width="480">
-
-<details>
-<summary>(v9 Interiors)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=484356215&format=image" width="480">
-</details>
 
 * Name: Dine
 * Price: 800
@@ -657,11 +621,6 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 <details>
 <summary>Titan</summary>
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1609715516&format=image" width="480">
-
-<details>
-<summary>(v9 Interiors)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1316509072&format=image" width="480">
-</details>
 
 * Name: Titan
 * Price: 900
@@ -708,6 +667,24 @@ Same as the above, these ones just aren't a snowy climate but serve the same pur
 </details>
 
 <details>
+<summary>Secret Labs (Modded)</summary>
+
+* Name: Secret Labs (Modded)
+* Price: 800
+* Difficulty: A+
+* Item Count: 20-35
+* Atmosphere: Thin Air
+* Outside Hazards: 0 AC Units, 0-8 Beartrap Clusters
+* Outside Scrap: 0-2 Wooden Crates
+* Interior Size: x2
+* Outside Description: An enclosed facility with a road cutting through. Main can be found by going along the path next to the ship into the tunnel on the right, with 1 Fire exit found behind the ship after following a path off to the side, and another Fire exit found by going past the tunnel in front of the ship, heading up some stairs and then continuing to the right over to a door.
+* General Summary: Secret Labs is most known for its very high chance for the SCP Foundation interior to spawn, which is very rare outside this moon, but it also has a 13% chance to give you any other interior in the game, sort of like Titan. The loot here is quite good in amount and quality, but the interior can also be fairly large, and the enemy spawns are likely slightly deadlier than other moons in this tier, with an noticeably higher spawn chance of Shy Guy, 173 and 999. The main benefit this moon has over others is the outside is chill throughout most of the day, with just a few dogs and occasional old birds later in the day. However, there is also a chance for the Shy Guy to spawn outdoors, so be careful when angling your camera outside to avoid aggro'ing him. This makes bringing items back and forth fairly hassle free.
+![image](https://github.com/user-attachments/assets/3cb56a3c-217f-41b0-8e56-cb170ec4f9c2)
+![image](https://github.com/user-attachments/assets/9da5a5f5-141d-4f8c-95f8-fe5b55886e35)
+
+</details>
+
+<details>
 <summary>Etern (Modded)</summary>
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1462206268&format=image" width="480">
 
@@ -735,25 +712,6 @@ Same as the above, these ones just aren't a snowy climate but serve the same pur
 The ideal final stage of moons to visit, essential for hitting much higher quotas and with lots of items, but also lots of risk. The danger is so high that these should probably be completely avoided by new players unless they are looking for chaos, and are not ideal for consistently making profit by very small lobbies due to how volatile they are and how likely random deaths will occur, but are excellent for very large lobbies or skilled coordinated teams.
 
 <details>
-<summary>Auralis (Modded)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=177221622&format=image" width="480">
-
-* Name: Auralis (Modded)
-* Price: 1200
-* Difficulty: S
-* Item Count: 35-45
-* Atmosphere: Thin Air
-* Outside Hazards: 1 AC Unit, 1 SAM, 2 Beartrap Clusters, 50-50 chance of 0 Cranes and 2 Cranes
-* Outside Scrap: 2 Metal & Wooden Crates
-* Day Cycle Speed: 0.75x
-* Interior Size: x1.8
-* Outside Description: A large snowy moon, main can be found by following the lights straight ahead of the ship and going up a staircase. 1 Fire exit can be found to the immediate right of the ship at the top of a hill with a lit-up hatch, and the other can be found at the back-right of the ship by following some parkour on ice over the water around to another door. The water damages players overtime in it. The hills surrounding each of these routes have lots of trees, providing cover for enemies and players alike, whereas the middle paths themselves are very out in the open.
-* General Summary: Auralis sits on the line between being a cruiser and non-cruiser moon. The distance outside is just barely small enough that its possible to loot the moon effectively without a cruiser, particularly in a larger group, but you are at the whims of the RNG in terms of enemy spawns outside, as Giants are very common and oppressive on this moon due to the lack of cover. The cruiser however makes it much more bearable and allows you to also kill the Giants with relative ease. The Fire exits behind the ship take slightly longer to get to than main, but are much less likely to have enemies nearby, and are also not as practical for the cruiser. Inside, the spawns are very intense, with a high chance for some of the deadliest enemies in the modpack, along with Harp Ghosts and a large number of high-value items, making it high risk but high reward. Traps are also fairly common, but the high chance for an SDM interior also means extra loot.
-![image](https://github.com/user-attachments/assets/0f78c3fd-45b6-4fe1-b2a2-f2f490c82f39)
-![image](https://github.com/user-attachments/assets/ce302367-b8cd-46e6-b402-700bfa5256ce)
-</details>
-
-<details>
 <summary>Gloom (Modded)</summary>
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1667644262&format=image" width="480">
 
@@ -776,11 +734,6 @@ The ideal final stage of moons to visit, essential for hitting much higher quota
 <summary>Artifice</summary>
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1088415208&format=image" width="480">
 
-<details>
-<summary>(v9 Interiors)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1282346716&format=image" width="480">
-</details>
-
 * Name: Artifice
 * Price: 1750
 * Difficulty: S+
@@ -798,11 +751,112 @@ The ideal final stage of moons to visit, essential for hitting much higher quota
 
 </details>
 
+<details>
+<summary>Kast (Modded)</summary>
+<img src="" width="480">
+
+* Name: ???
+* Price: ???
+* Difficulty: ???
+* Item Count: ???
+* Atmosphere: Breathable
+* Outside Hazards: ???
+* Outside Scrap: ???
+* Day Cycle Speed: ???
+* Interior Size: ???
+* Outside Description: ???
+* General Summary: ???
+
+</details> 
+
 ## Joke/Challenge Endgame Moons
 Whilst technically being more profitable than the Endgame moons, these moons are stupidly annoying or difficult by design, and act more as a place to suffer on or have "fun" than to actually be a meta place to perform well on.
 
 <details>
-<summary>StarlancerZero (Modded)</summary>
+<summary>Maritopia (Modded)</summary>
+
+* Name: Maritopia (Modded)
+* Price: 6000
+* Difficulty: X
+* Item Count: 2-3
+* Atmosphere: Breathable
+* Outside Hazards:
+* Outside Scrap: No Crates / Safes
+* Day Cycle Speed: 1x
+* Interior Size: x1
+* Outside Description: A set of destroyed skyscrapers above lethal water. Two easy to fall through bridges extend from the ship to the first building. The lower level has a thin girder that links to the building by main, which has a litup door up top. 1 fire exit can instead be found to the right instead of continue to main, by following another thin girder, whilst the other is found underneath main in the floor below, requiring using the broken staircase far behind main. Its very easy to get lost, slip off and die outside, and lots of weathers are problematic.
+* General Summary: ???
+![image](https://github.com/user-attachments/assets/4264175c-2237-4cdd-a6d6-e60140d8a126)
+![image](https://github.com/user-attachments/assets/3ec4427a-5259-4a94-a65a-763a7aee0e0c)
+
+</details>
+
+***
+
+# Removed Moons
+These moons are removed from the pack. The information here may be outdated or innaccurate, it is just for archival purposes and to give an idea of what they used to be like.
+
+<details>
+<summary><del>Solace (Modded)</del> (Removed due to filesize of StarlancerMoons)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1579879831&format=image" width="480">
+
+* Name: Solace (Modded)
+* Price: Free
+* Difficulty: D
+* Item Count: 14-17
+* Atmosphere: Breathable
+* Outside Hazards: 10% chance for 1 AC Unit, 0 SAMs, 10% chance for 1 Beartrap Cluster, 10% chance for 1 Crane
+* Outside Scrap: Occasional Beehives & Sapsucker Eggs, 10% chance for 1 Metal Crate
+* Day Cycle Speed: 1x
+* Interior Size: 1.65x
+* Outside Description: Coastal forest with a mansion on the hill. Main is straight ahead from the ship at the mansion front door. 1 fire exit is around the back of the mansion, whilst another is above main on the balcony requiring an extension ladder. The remaining 2 fire exits are at a lighthouse to the back left of the ship, and the bottom of a shack at the top of the hill behind the ship. The water surrounding the map and in the pool by main can drown players.
+* General Summary: A chill early game mansion moon, a counterpart to Vow/Assurance. Less items and low chance for Ap. compared to the others, with a large interior spreading the loot out more, but makes up for it with occasional bees and Harp Ghosts. Other enemies are a mix, and the outside is mostly just Spore Lizards with Dogs or Driftwoods later in the day.
+![image](https://github.com/user-attachments/assets/564192de-6879-44ba-bb9a-565e3aba4273)
+![image](https://github.com/user-attachments/assets/8faf5977-a63e-458f-bcea-fcfca2b8eb17)
+
+</details>
+
+<details>
+<summary><del>Triskelion (Modded)</del> (Removed due to filesize of StarlancerMoons, as well as the outside catwalk collapse gimmick being unfair, rng and annoying)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1054527270&format=image" width="480">
+
+* Name: Triskelion (Modded)
+* Price: 400
+* Difficulty: B-
+* Item Count: 22-25
+* Atmosphere: Thin Air
+* Outside Hazards: 2 AC Units, 2 SAMs, 0 Beartrap Clusters, 0 Cranes, False Floors
+* Outside Scrap: 1 Metal Crates, 3 Wooden Crates
+* Day Cycle Speed: 1x
+* Interior Size: x1.5
+* Outside Description: A small set of catwalks suspended above an acidic ocean. Main can be found directly in front of the ship, with the fire exits around to the right set of catwalks. One is pushed to the far end of the catwalk, whilst the other two are on the rightmost wall on top of each other, with the top one requiring a tricky jump or Extension ladder to reach. The catwalk tiles can sometimes creak and randomly break, suddenly giving way and dropping you into the lethal acid under the map. This can be slightly avoided by walking in-between them so that *hopefully* you don't fall in.
+* General Summary: Commonly compared to Atlas Abyss thanks to similar tiers and similar prices, Triskelion boasts more items, Fire exits, a much smaller exterior to navigate, as well as more crates and less dangerous outside enemies, at the cost of literally costing more and slightly lower value items. Using this as a baseline, Triskelion can be seen as quite a solid midgame moon prepping for Premium moons in terms of the amount of loot, simplicity of the outdoors, nice variety of interiors, but at the cost of some weathers being really oppressive due to the small size (Windy, Meteor Shower etc.). Inside enemies are a standard mix of enemies with some slightly higher chances of stronger ones, outside enemies is Baboon Hawk centric meaning players need to be careful not to get cornered by them on the thin catwalks, and some amount of turrets and other traps are common inside. Besides those however, the moon has very little disadvantages, and whilst not as profitable as some contemporaries, it can make up for it if the weather selected is both profitable and has it's impact mitigated by the smaller outdoors, such as Stormy. The Baboon hawks can also be killed for scrap, furthering this.
+![image](https://github.com/user-attachments/assets/419fd5f2-cc42-49ec-84e0-3d3518130e4b)
+![image](https://github.com/user-attachments/assets/87ff1893-cfc2-4441-a0dd-4ef2bb9ff002)
+
+</details>
+
+<details>
+<summary><del>Auralis (Modded)</del> (Removed due to filesize of StarlancerMoons, and the huge size of the moon and presence of giants making it annoying to play around)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=177221622&format=image" width="480">
+
+* Name: Auralis (Modded)
+* Price: 1200
+* Difficulty: S
+* Item Count: 35-45
+* Atmosphere: Thin Air
+* Outside Hazards: 1 AC Unit, 1 SAM, 2 Beartrap Clusters, 50-50 chance of 0 Cranes and 2 Cranes
+* Outside Scrap: 2 Metal & Wooden Crates
+* Day Cycle Speed: 0.75x
+* Interior Size: x1.8
+* Outside Description: A large snowy moon, main can be found by following the lights straight ahead of the ship and going up a staircase. 1 Fire exit can be found to the immediate right of the ship at the top of a hill with a lit-up hatch, and the other can be found at the back-right of the ship by following some parkour on ice over the water around to another door. The water damages players overtime in it. The hills surrounding each of these routes have lots of trees, providing cover for enemies and players alike, whereas the middle paths themselves are very out in the open.
+* General Summary: Auralis sits on the line between being a cruiser and non-cruiser moon. The distance outside is just barely small enough that its possible to loot the moon effectively without a cruiser, particularly in a larger group, but you are at the whims of the RNG in terms of enemy spawns outside, as Giants are very common and oppressive on this moon due to the lack of cover. The cruiser however makes it much more bearable and allows you to also kill the Giants with relative ease. The Fire exits behind the ship take slightly longer to get to than main, but are much less likely to have enemies nearby, and are also not as practical for the cruiser. Inside, the spawns are very intense, with a high chance for some of the deadliest enemies in the modpack, along with Harp Ghosts and a large number of high-value items, making it high risk but high reward. Traps are also fairly common, but the high chance for an SDM interior also means extra loot.
+![image](https://github.com/user-attachments/assets/0f78c3fd-45b6-4fe1-b2a2-f2f490c82f39)
+![image](https://github.com/user-attachments/assets/ce302367-b8cd-46e6-b402-700bfa5256ce)
+</details>
+
+<details>
+<summary><del>StarlancerZero (Modded)</del> (Removed due to filesize of StarlancerMoons, as well as being too laggy and chaotic lategame resulting in players rarely visiting it)</summary>
 <img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=238250479&format=image" width="480">
 
 * Name: StarlancerZero (Modded) (Routed via "anomaly" in the terminal)
@@ -822,40 +876,43 @@ Whilst technically being more profitable than the Endgame moons, these moons are
 </details>
 
 <details>
-<summary>IKEA (Modded)</summary>
-<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1232964531&format=image" width="480">
+<summary><del>Thallasic (Modded)</del> (Removed due to abundance of free-challenging moons causing too much overlap, as well as being too similar to Aquatis in aesthetic)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=2093267787&format=image" width="480">
 
-* Name: IKEA (Modded)
-* Price: 6000
-* Difficulty: X
-* Item Count: 3-4
+* Name: Thallasic
+* Price: Free
+* Difficulty: A+
+* Item Count: 15-22
 * Atmosphere: Breathable
-* Outside Hazards: 1-20 AC Units, 50% chance of 5-10 SAMs, 0 Beartrap Clusters, 1-8 Cranes
-* Outside Scrap: None
+* Outside Hazards: 0 AC Units and SAMs, 8 Beartrap Clusters, 50% Chance for 2 Cranes
+* Outside Scrap: Very Common Sapsucker Eggs, Occasional Beehives, 3 Metal Crates
 * Day Cycle Speed: 1x
-* Interior Size: x2
-* Outside Description: A very small moon, with the ship landing in an empty IKEA car park, with Main at the front entrance of the IKEA, and 1 Fire exit on each side of the IKEA. The Fire Exit on the left is up some stairs, whereas the one on the right is further around the building against the wall.
-* General Summary: The most chaotic and unfair moon in the pack, IKEA is notable for only having 3-4 high value items (several thousands in value), which is paired with a large interior size, making looting it very chaotic and random. The items can also frequently be problematic items such as Easter Eggs or Pages. This is paired with very high trap spawn rates, and very high enemy spawn rates inside and outside. The spawn rates are so high that its common to see multiple Giants spawn in outside before the ship has even fully landed. The spawns are also displaced so that outside enemies like Giants and Dogs can spawn inside, and inside enemies can spawn outside like Jesters and Coilheads. The spawn caps for each creature are also raised very high. In a larger group, the outside enemies can be manipulated by baiting them away from the entrance with the Cruiser along with running over the Giants, but otherwise its easy to get overwhelmed with all the enemies. The very low item count also makes looting very volatile, as you could be unfortunate with the items spawning out of bounds or being eaten by Maneaters, or otherwise just randomly spawning very deep in the facility.
-![image](https://github.com/user-attachments/assets/c97aa2d9-336b-485d-ae3e-6bd0ad1781c6)
-![image](https://github.com/user-attachments/assets/f4399731-64ff-4569-b391-d2726434c1ee)
+* Interior Size: x1.4
+* Outside Description: A set of several small beach islands, connected via bridges. The main island is where the ship lands, facing away from the others. From the back of the ship, to the left is the island with Main Entrance at a building, that requires parkour or swimming to reach. Enemies struggle to pathfind from here to the main island. The other islands are to the right, connected via bridges that lead to the 1 Fire Exit.
+* General Summary: Early game risky moon, combining elements from Offense, Adamance and Aquatis. It has a high inside spawn rate like Offense, high outside spawn rate like Adamance, and is coastal with lots of Safes outside like Aquatis. It boasts a higher loot count than the other moons to compensate for this. It is also the moon with the highest Sapsucker spawn rate, and the Cruiser is usable on it, making it the best moon for getting consistent Sapsucker kills. Shovels are mandatory here due to the amount of enemies and Safes.
+
+![image](https://github.com/user-attachments/assets/3ed488e9-8223-47cc-8e44-804066bc1a14)
+![image](https://github.com/user-attachments/assets/cfc495b5-c207-4207-95ab-e01fdf01fbf1)
+
 </details>
 
-# Removed Moons
-These moons are removed from the pack. The information here may be outdated or innaccurate, it is just for archival purposes and to give an idea of what they used to be like.
-
 <details>
-<summary><del>Maritopia</del> (Removed due to the largely disliked parkour at the start, resulting in early deaths, and lack of enemies outside making it uninteresting)</summary>
+<summary><del>Bozoros (Modded)</del> (Removed due to performance issues)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1596551878&format=image" width="480">
 
-* Name: Maritopia (Modded)
-* Price: Free
-* Difficulty: B*
-* Item Count: 8-22
-* Outside Scrap: 0-1 Metal & Wooden Crates
-* Interior Size: x1
-* Outside Description: A set of destroyed skyscrapers above lethal water. Two easy to fall through bridges extend from the ship to the first building. The lower level has a thin girder that links to the building by main, which has a litup door up top. 1 fire exit can instead be found to the right instead of continue to main, by following another thin girder, whilst the other is found underneath main in the floor below, requiring using the broken staircase far behind main. Its very easy to get lost, slip off and die outside, and lots of weathers are problematic.
-* General Summary: A very risky early game moon. The outside lacks enemies but is easy to falloff on, and the rare occurence of a driftwood giant at main can end the trip. The inside is equally volatile, with sometimes lots of enemies and sometimes none. The amount of items also varies widely too.
-![image](https://github.com/user-attachments/assets/4264175c-2237-4cdd-a6d6-e60140d8a126)
-![image](https://github.com/user-attachments/assets/3ec4427a-5259-4a94-a65a-763a7aee0e0c)
+* Name: Bozoros (Modded)
+* Price: 300
+* Difficulty: B-
+* Item Count: 18-22
+* Atmosphere: Breathable
+* Outside Hazards: 1 AC Unit, 0 SAMs, 1 Beartrap Cluster, 0 Cranes, Banana Peels, Rollercoaster, Ferris Wheel
+* Outside Scrap: Common Beehives, Occasional Sapsucker Eggs, 1 Metal & Wooden Crate
+* Day Cycle Speed: 1x
+* Interior Size: x1.8
+* Outside Description: A wide open circus park with a large lake in the middle (water invisible in the map picture). Main can be found in front of the path from the ship at the green/white tent. 1 Fire exit is at the pink polka dot house to the left of main near the Ferris wheel, another at the red/white tent by the cannon to the left of the Ferris wheel, and then another behind the ship around the corner of the big red/white tent to the right of the ship. The last 4th fire exit can be found locked inside one of the Ferris wheel carriages. Multiple Balloon carts can be found around, which can be paid into to provide a Balloon bundle which can be grabbed to fly a fair distance across the map wherever the player steers. A weird glowy anomaly of unknown function can be found at the base of the Cannon. The Cannon can also be climbed into via a ladder and launched out of towards main entrance, but it will usually kill the player. A few Bees and clown-skinned Spore Lizards are guaranteed to spawn outside.
+* General Summary: A counterpart to Atlas-Abyss, Bozoros occupies a similar niche in its role as a gateway to getting more scrap to move on to premium moons. Uniquely, all the scrap found here has a "function", from weapons, to dice, to noisemaker scraps like clown horns. The odds on finding 1-Ups, Dice and other utility scraps is much higher here than any other moon, at the cost of less valuable items compared to Atlas Abyss. The enemies are a mix of easier and some challenging enemies, but generally not as deadly as Atlas Abyss. However there is more traps here, and the Giants can be quite oppressive due to lack of good cover. The Cruiser is optional but works nicely here, as well as using the Balloons to quickly reposition to avoid threats or get in quickly. Bees are common, but are generally not worth going for compared to the loot indoors, unless you are in a large party and can dedicate someone to collecting them.
+![image](https://github.com/user-attachments/assets/82f5e37d-fb58-476e-bdbe-7233d185d686)
+![image](https://github.com/user-attachments/assets/35e081bc-a675-433e-b6f3-023455e2a2c0)
 
 </details>
 
@@ -870,22 +927,6 @@ These moons are removed from the pack. The information here may be outdated or i
 * Interior Size: ?
 * Outside Description: ?
 * General Summary: ?
-
-</details>
-
-<details>
-<summary><del>Halation</del> (Removed due to overlapping similarities with lots of moons in a similar tier)</summary>
-
-* Name: Halation (Modded)
-* Price: 100
-* Difficulty: C-
-* Item Count: 15-18
-* Outside Scrap: 0-1 Metal & Wooden Crates
-* Interior Size: x1
-* Outside Description: A small night-time brightly lit city street surrounded by buildings with a sewer system cutting through. Main is to the right of the ship, fire exit is to the left in the tunnel. Lethal water is found behind the ship.
-* General Summary: A fairly chill early game moon that can work with the cruiser. Baboon Hawks, Lootbugs and Urchins tend to swarm as it gets later in the day, causing issues for trying to bring loot back and navigating near the entrances. The moon isn't very dangerous so long as the pest populations are kept under control, so shovels are highly recommended. Most inside enemies are just more insects, with stronger creatures being very rare.
-![image](https://github.com/user-attachments/assets/6e312d47-3a4f-4714-9a8c-cc75eb78a28f)
-![image](https://github.com/user-attachments/assets/97f8a458-8ee8-4a0f-bc15-e95f59c67ebc)
 
 </details>
 
@@ -1025,19 +1066,20 @@ These moons are removed from the pack. The information here may be outdated or i
 </details>
 
 <details>
-<summary><del>Secret Labs (Modded)</del> (Removed due to Filesize, lack of suitable interiors outside of SCP, and with that interior getting repetitive)</summary>
+<summary><del>IKEA (Modded)</del> (Removed due to incompabitility with new updates)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1232964531&format=image" width="480">
 
-* Name: Secret Labs (Modded)
-* Price: 800
-* Difficulty: A+
-* Item Count: 20-35
-* Atmosphere: Thin Air
-* Outside Hazards: 0 AC Units, 0-8 Beartrap Clusters
-* Outside Scrap: 0-2 Wooden Crates
+* Name: IKEA (Modded)
+* Price: 6000
+* Difficulty: X
+* Item Count: 3-4
+* Atmosphere: Breathable
+* Outside Hazards: 1-20 AC Units, 50% chance of 5-10 SAMs, 0 Beartrap Clusters, 1-8 Cranes
+* Outside Scrap: None
+* Day Cycle Speed: 1x
 * Interior Size: x2
-* Outside Description: An enclosed facility with a road cutting through. Main can be found by going along the path next to the ship into the tunnel on the right, with 1 Fire exit found behind the ship after following a path off to the side, and another Fire exit found by going past the tunnel in front of the ship, heading up some stairs and then continuing to the right over to a door.
-* General Summary: Secret Labs is most known for its very high chance for the SCP Foundation interior to spawn, which is very rare outside this moon, but it also has a 13% chance to give you any other interior in the game, sort of like Titan. The loot here is quite good in amount and quality, but the interior can also be fairly large, and the enemy spawns are likely slightly deadlier than other moons in this tier, with an noticeably higher spawn chance of Shy Guy, 173 and 999. The main benefit this moon has over others is the outside is chill throughout most of the day, with just a few dogs and occasional old birds later in the day. However, there is also a chance for the Shy Guy to spawn outdoors, so be careful when angling your camera outside to avoid aggro'ing him. This makes bringing items back and forth fairly hassle free.
-![image](https://github.com/user-attachments/assets/3cb56a3c-217f-41b0-8e56-cb170ec4f9c2)
-![image](https://github.com/user-attachments/assets/9da5a5f5-141d-4f8c-95f8-fe5b55886e35)
-
+* Outside Description: A very small moon, with the ship landing in an empty IKEA car park, with Main at the front entrance of the IKEA, and 1 Fire exit on each side of the IKEA. The Fire Exit on the left is up some stairs, whereas the one on the right is further around the building against the wall.
+* General Summary: The most chaotic and unfair moon in the pack, IKEA is notable for only having 3-4 high value items (several thousands in value), which is paired with a large interior size, making looting it very chaotic and random. The items can also frequently be problematic items such as Easter Eggs or Pages. This is paired with very high trap spawn rates, and very high enemy spawn rates inside and outside. The spawn rates are so high that its common to see multiple Giants spawn in outside before the ship has even fully landed. The spawns are also displaced so that outside enemies like Giants and Dogs can spawn inside, and inside enemies can spawn outside like Jesters and Coilheads. The spawn caps for each creature are also raised very high. In a larger group, the outside enemies can be manipulated by baiting them away from the entrance with the Cruiser along with running over the Giants, but otherwise its easy to get overwhelmed with all the enemies. The very low item count also makes looting very volatile, as you could be unfortunate with the items spawning out of bounds or being eaten by Maneaters, or otherwise just randomly spawning very deep in the facility.
+![image](https://github.com/user-attachments/assets/c97aa2d9-336b-485d-ae3e-6bd0ad1781c6)
+![image](https://github.com/user-attachments/assets/f4399731-64ff-4569-b391-d2726434c1ee)
 </details>
