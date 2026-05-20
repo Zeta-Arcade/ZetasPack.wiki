@@ -75,7 +75,7 @@ These Moons exist for players to sell Scraps at to meet the Quota. Visiting thes
 * Price: 100, and Locked
 * Difficulty: B
 * Atmosphere: Breathable
-* Outside Hazards: Multiple AC Units, SAMs, Quicksand, 2 Cranes, Shredder, Mimic Crates
+* Outside Hazards: Multiple SAMs, Quicksand, 1 Crane, Shredder, Mimic Crates
 * Outside Scrap: Random lore documents spread out, Jimothy Core, Bird Eggs.
 * Outside Description: A large desert Quarry with giant concrete walls surrounding it. The ship is caught by a Crane on landing, and can then be dropped down to the ledge of the Quarry. The item dropship spawns to the right of the ship, and is replaced by a drill vehicle that comes out of the Quicksand in the ground. Further to the right corner is a Giant cannon on top of a ledge, which is where compacted scraps are placed to be sold at. Scraps are compacted at the Compactor, found in the middle of the Quarry, guarded by a Crane. Scraps can only be compacted once they are shredded, with the Shredder being found at the ledge opposite from the Ship, and shredded scraps being launched by it near the middle of the Quarry. Under the Shredder is a shop with a Guardsman defending it, with unique scraps and items that can only be exchanged via coins collected with a Wayfarer's Wallet. Above the Shop is the Director's Cabin, which has a tutorial video for how to sell on Oxyde, a Workbench for getting Gal Ship Upgrades, and a Red Button to finish the selling process. Pipes can be found around the edges of the moon, which is where enemies spawn from.
 * General Summary: Oxyde has a complicated routine for selling, in exchange for a 3x selling rate. To sell, players must first drop the ship to the floor, via climbing the ladder on top of the ship and hitting the lever inside the Crane. They must then take scraps to the Shredder, Shred them, then collect the shreds below and take them to the Compactor, compact them, and then take the compacted cube up to the cannon to load, to then hit the fire button inside the Director's Cabin. With coordination, this process can be sped up and simplified. The main challenge comes from the enemies that spawn overtime, who will attack players trying to sell, though they can also be killed for extra profit. The presence of SAMs makes jetpacks non-viable, though the Cruiser may be of use to get shredded scraps from the centre to the compactor, or to kill enemies with. The Jimothy Core will also spawn in a few random locations, which can then be picked up and placed into an empty forklift near the ship, to help with transporting items to be sold. Oxyde can also be visited outside of the final day just to use the Gal Upgrade Workbench, or to the visit the shop. The Gal Workbench works by placing "Assembly Parts" or a "Jar of 999" onto it and using it, which then unlocks the respective Ship Upgrade. The shop sells special powerful equipment that can only be obtained here, as well as other random things. Stealing from the shopkeeper is a bad idea, as from that point onwards, the next time you leave the Moon, it will destroy the ship, rendering all your efforts pointless.
@@ -123,7 +123,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Difficulty: E
 * Item Count: 8-12
 * Atmosphere: Breathable
-* Outside Hazards: 0 AC Units or SAMs, 0 Beartrap Clusters, 10% chance for 1 Crane, Cacti
+* Outside Hazards: 10% chance for 1 Crane, Cacti
 * Outside Scrap: Rare Beehives & Sapsucker Eggs, 3 Wooden Crates
 * Day Cycle Speed: 1x
 * Interior Size: 1x
@@ -144,7 +144,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Difficulty: D
 * Item Count: 13-16
 * Atmosphere: Breathable
-* Outside Hazards: 0 AC Units or SAMs, 0 Beartrap Clusters, 10% chance for 1 Crane, Cacti
+* Outside Hazards: 10% chance for 1 Crane, Cacti
 * Outside Scrap: Rare Beehives & Very Rare Sapsucker Eggs, 1 Metal & Wooden Crate
 * Day Cycle Speed: 1x
 * Interior Size: 1x
@@ -165,7 +165,7 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Difficulty: D+
 * Item Count: 12-15
 * Atmosphere: Breathable
-* Outside Hazards: 2 AC Units, 0 SAMs, 0 Beartrap Clusters, 50% chance for 1 Crane
+* Outside Hazards: 0 SAMs, 50% chance for 1 Crane
 * Outside Scrap: Common Beehives & Sapsucker Eggs, 1 Metal & Wooden Crate
 * Day Cycle Speed: 1x
 * Interior Size: 1.15x
@@ -225,7 +225,7 @@ A bit more tricky, not recommended for players who have barely played the game b
 * Difficulty: C
 * Item Count: 14-17
 * Atmosphere: Breathable
-* Outside Hazards: 2 AC Units, 2 SAMs, 2 Beartrap Clusters, 50-50 chance for no Cranes or 2 Cranes
+* Outside Hazards: 2 SAMs, 50-50 chance for no Cranes or 2 Cranes
 * Outside Scrap: High chance of Beehives, Occasional Sapsucker Eggs, 2 Metal Crates, 1 Wooden Crate
 * Day Cycle Speed: 1x
 * Interior Size: x1.4
@@ -246,7 +246,7 @@ A bit more tricky, not recommended for players who have barely played the game b
 * Difficulty: B-
 * Item Count: 8-16
 * Atmosphere: Thin Air
-* Outside Hazards: 1 AC Unit, 0 SAMs, 1 Beartrap Cluster, 1 Crane, Cheese Cacti, Cheese River
+* Outside Hazards: 0 SAMs, 1 Crane, Cheese Cacti, Cheese River
 * Outside Scrap: Uncommon Beehives, 1 Metal & Wooden Crate
 * Day Cycle Speed: 1x
 * Interior Size: x1.4
@@ -266,7 +266,7 @@ A bit more tricky, not recommended for players who have barely played the game b
 * Difficulty: C*
 * Item Count: 12-14
 * Atmosphere: Breathable
-* Outside Hazards: 2 AC Units, 2 SAMs, 2 Beartrap Clusters, 10% chance for 1 Crane
+* Outside Hazards: 2 SAMs, 10% chance for 1 Crane
 * Outside Scrap: Occasional Beehives & Sapsucker Eggs, 2 Metal Crates
 * Day Cycle Speed: 1x
 * Interior Size: x1
@@ -289,7 +289,7 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 * Difficulty: A-
 * Item Count: 16-20
 * Atmosphere: Breathable
-* Outside Hazards: 0 AC Units, 1 SAM, 1 Beartrap Clusters, 50% chance for 1 Crane, Cacti
+* Outside Hazards: 1 SAM, 50% chance for 1 Crane, Cacti
 * Outside Scrap: Very Rare Sapsucker Eggs, 1 Metal & Wooden Crate
 * Day Cycle Speed: 1x
 * Interior Size: x1.25
@@ -310,7 +310,7 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 * Difficulty: A
 * Item Count: 16-20
 * Atmosphere: Breathable
-* Outside Hazards: 0 AC Units, 0 SAMs, 1 Beartrap Cluster, 10% chance for 1 Crane
+* Outside Hazards: 10% chance for 1 Crane
 * Outside Scrap: Common Beehives, Uncommon Sapsucker Eggs, 1 Metal & Wooden Crate
 * Day Cycle Speed: 1x
 * Interior Size: x1.18
@@ -331,7 +331,7 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 * Difficulty: B*
 * Item Count: 25-28
 * Atmosphere: Unbreathable
-* Outside Hazards: 4 AC Units, 4 SAMs, 2 Beartrap Clusters, 10% chance for 1 Crane
+* Outside Hazards: 4 SAMs, 10% chance for 1 Crane
 * Outside Scrap: 2 Metal Crates
 * Day Cycle Speed: 1x
 * Interior Size: x1.3
@@ -373,7 +373,7 @@ Are worse than the intermediate moons, either because they are less profitable o
 * Difficulty: B*
 * Item Count: 18-20
 * Atmosphere: Breathable
-* Outside Hazards: 1 AC Unit, 0 SAMs, 1 Beartrap Cluster, 0 Cranes
+* Outside Hazards: None
 * Outside Scrap: Occasional Sapsucker Eggs, 1 Metal & Wooden Crate
 * Day Cycle Speed: 0.9x
 * Interior Size: x1.23
@@ -394,7 +394,7 @@ Are worse than the intermediate moons, either because they are less profitable o
 * Difficulty: A
 * Item Count: 20-22
 * Atmosphere: Thin Air
-* Outside Hazards: 10 AC Units, 10% chance for 1 SAM, 2 Beartrap Clusters, 1-2 Cranes
+* Outside Hazards: 10% chance for 1 SAM, 1-2 Cranes
 * Outside Scrap: 2 Metal Crates, 4 Wooden Crates, Guaranteed Oxyde Ship
 * Day Cycle Speed: 1x
 * Interior Size: x1.1
@@ -415,7 +415,7 @@ Are worse than the intermediate moons, either because they are less profitable o
 * Difficulty: B
 * Item Count: 24-26
 * Atmosphere: Breathable
-* Outside Hazards: 2 AC Units, 2 SAMs, 6 Beartrap Clusters, 1-2 Cranes, Cacti
+* Outside Hazards: 2 SAMs, 1-2 Cranes, Cacti
 * Outside Scrap: Common Beehives, Occasional Sapsucker Eggs, 3 Metal Crates, 2 Wooden Crates
 * Day Cycle Speed: 1x
 * Interior Size: x1.35
@@ -456,7 +456,7 @@ Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most
 * Difficulty: A
 * Item Count: 20-24
 * Atmosphere: Thin Air
-* Outside Hazards: 0 AC Units, 0 SAMs, 0 Beartrap Clusters, 0 Cranes
+* Outside Hazards: None
 * Outside Scrap: 1 Metal Crate
 * Day Cycle Speed: 1x
 * Interior Size: x2
@@ -497,7 +497,7 @@ Not much to say, they are in-between intermediate and premium. They generally of
 * Difficulty: A+
 * Item Count: 22-26
 * Atmosphere: Thin Air
-* Outside Hazards: 1 AC Unit, 1 SAM, 2 Beartrap Clusters, 0 Cranes, Red Searchlights, Crate Mimics
+* Outside Hazards: 1 SAM, 0 Cranes, Red Searchlights, 5 Wooden Crate Mimics, 5 Metal Safe Mimics
 * Outside Scrap: Occasional bees, 2 Metal & Wooden Crates
 * Day Cycle Speed: 1x
 * Interior Size: x1.29
@@ -518,7 +518,7 @@ Not much to say, they are in-between intermediate and premium. They generally of
 * Difficulty: A+
 * Item Count: 14-19
 * Atmosphere: Breathable
-* Outside Hazards: 1 AC Unit, 0 SAMs, 1 Beartrap Cluster, 0 Cranes
+* Outside Hazards: None
 * Outside Scrap: Common Beehives & Occasional Sapsucker Eggs, 2 Metal & Wooden Crates
 * Day Cycle Speed: 1x
 * Interior Size: x1.5
@@ -538,7 +538,7 @@ Not much to say, they are in-between intermediate and premium. They generally of
 * Difficulty: A+
 * Item Count: 24-26
 * Atmosphere: Breathable
-* Outside Hazards: 1 Beartrap Cluster
+* Outside Hazards: Cacti
 * Outside Scrap: Occasional Beehives and Sapsucker Eggs, 1 Metal Crate & 2 Wooden Crates
 * Day Cycle Speed: 1x
 * Interior Size: x1.3
@@ -565,7 +565,7 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 * Difficulty: A
 * Item Count: 23-28
 * Atmosphere: Thin Air
-* Outside Hazards: 0 AC Units, 0 SAMs, 2 Beartrap Clusters, 0 Cranes
+* Outside Hazards: None
 * Outside Scrap: 2 Metal Crates
 * Day Cycle Speed: 1x
 * Interior Size: x1.2
@@ -586,7 +586,7 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 * Difficulty: A+
 * Item Count: 34-38
 * Atmosphere: Thin Air
-* Outside Hazards: 0 AC Units, 0 SAMs, 2 Beartrap Clusters, 0 Cranes
+* Outside Hazards: None
 * Outside Scrap: 2 Metal & Wooden Crates
 * Day Cycle Speed: 0.9x
 * Interior Size: x1.3
@@ -607,7 +607,7 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 * Difficulty: A*
 * Item Count: 40-44
 * Atmosphere: Thin Air
-* Outside Hazards: 1 AC Unit, 1 SAM, 2 Beartrap Clusters, 1-2 Cranes
+* Outside Hazards: 1 SAM, 1-2 Cranes
 * Outside Scrap: 2 Metal Crates, 1 Wooden Crate
 * Day Cycle Speed: 0.75x
 * Interior Size: x2.6
@@ -627,7 +627,7 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 * Difficulty: A
 * Item Count: 28-40
 * Atmosphere: Thin Air
-* Outside Hazards: 0 AC Units, 0 SAMs, 0 Beartrap Clusters, 0 Cranes
+* Outside Hazards: None
 * Outside Scrap: None
 * Day Cycle Speed: 0.9x
 * Interior Size: x2.35
@@ -655,7 +655,7 @@ Same as the above, these ones just aren't a snowy climate but serve the same pur
 * Difficulty: S-
 * Item Count: 35-40
 * Atmosphere: Thin Air
-* Outside Hazards: 2 AC Units, 3 SAMs, 3 Beartrap Clusters, 1-2 Cranes
+* Outside Hazards: 3 SAMs, 1-2 Cranes
 * Outside Scrap: Common Bees and Sapsucker Eggs, 3 Metal & Wooden Crates
 * Day Cycle Speed: 0.9x
 * Interior Size: x1.75
@@ -674,7 +674,7 @@ Same as the above, these ones just aren't a snowy climate but serve the same pur
 * Difficulty: A+
 * Item Count: 20-35
 * Atmosphere: Thin Air
-* Outside Hazards: 0 AC Units, 0-8 Beartrap Clusters
+* Outside Hazards: None
 * Outside Scrap: 0-2 Wooden Crates
 * Interior Size: x2
 * Outside Description: An enclosed facility with a road cutting through. Main can be found by going along the path next to the ship into the tunnel on the right, with 1 Fire exit found behind the ship after following a path off to the side, and another Fire exit found by going past the tunnel in front of the ship, heading up some stairs and then continuing to the right over to a door.
@@ -693,7 +693,7 @@ Same as the above, these ones just aren't a snowy climate but serve the same pur
 * Difficulty: S+
 * Item Count: 26-29
 * Atmosphere: Breathable
-* Outside Hazards: 8 AC Units, 8 SAMs, 3 Beartrap Clusters, 50% chance for 2 Cranes, Cacti
+* Outside Hazards: 8 SAMs, 50% chance for 2 Cranes, Cacti
 * Outside Scrap: Common Beees & Occasional Sapsucker Eggs, 3 Metal Crates & 2 Wooden Crates
 * Day Cycle Speed: 1x
 * Interior Size: x1.6
@@ -720,12 +720,12 @@ The ideal final stage of moons to visit, essential for hitting much higher quota
 * Difficulty: S++
 * Item Count: 40-45
 * Atmosphere: Breathable
-* Outside Hazards: 0 AC Units, 0 SAMs, 3 Beartrap Clusters, 0 Cranes
+* Outside Hazards: None
 * Outside Scrap: Occasional Sapsucker Eggs, 3 Metal Crates
 * Day Cycle Speed: 0.75x
 * Interior Size: x1.16
 * Outside Description: A very dark gloomy forest, with giant trees and a large amount of foliage obscuring vision. With the ship on top of a hill, main can be found by going downhill and following the lit up path through the forest until you reach a large open cave, with the entrance further inside the cave. 1 Fire exit is at a cave to the right of the ship past a lake where Ogopogo can spawn, another is found by holding left when leaving the ship, another to the left side of main, and the last fire exit in the main area being at a shack near the detonator to the left of the ship. When the detonator is activated, the cave to main will collapse and will be blocked, and all the closed fire exits will open. A further fire exit can be found behind the detonator in an enclosed forest area, that's designed to be confusing on purpose and mislead people to thinking they are inside the MAIN forest area.
-* General Summary: This moon is extremely deadly due to the abundance of "inside" enemies that can spawn outside, sometimes immediately upon landing, which can range from anything from Dogs to Coilheads, Jesters, Rolling Giants, Spiders etc. which synergise well with the heavy foliage obscuring vision. The Fire exits are also often useless until the detonator is used to open them, which then also blocks off main entrance. The moon also has 2 unique phenomenons. One is that there is a dense fog that temporarily appears indoors at set intervals, making navigation and dealing with enemies indoors very hard. The second is that the amount of Fire exits indoors is much higher than the amount outdoors, leading to multiple indoor exits linking to the same outdoor fire exit, creating strange one-way exit situations. The heavy foliage and giant trees make the cruiser very impractical. However, this moon is a repurposed early-game moon now made into an endgame one. With this, the item quality and amount is raised much higher to compensate for the difficulty, but the interior size remains very small, meaning that all the loot (as well as enemies) spawn much closer together than other moons, making Gloom potentially the most profitable non-cruiser moon in the pack. This moon also does not have AC units, making the Jetpack extremely useful if you can dodge the giant trees as you are much less likely to get lost and you can completely bypass all the enemies on the ground.
+* General Summary: This moon is extremely deadly due to the abundance of "inside" enemies that can spawn outside, sometimes immediately upon landing, which can range from anything from Dogs to Coilheads, Jesters, Rolling Giants, Spiders etc. which synergise well with the heavy foliage obscuring vision. The Fire exits are also often useless until the detonator is used to open them, which then also blocks off main entrance. The moon also has 2 unique phenomenons. One is that there is a dense fog that temporarily appears indoors at set intervals, making navigation and dealing with enemies indoors very hard. The second is that the amount of Fire exits indoors is much higher than the amount outdoors, leading to multiple indoor exits linking to the same outdoor fire exit, creating strange one-way exit situations. The heavy foliage and giant trees make the cruiser very impractical. However, this moon is a repurposed early-game moon now made into an endgame one. With this, the item quality and amount is raised much higher to compensate for the difficulty, but the interior size remains very small, meaning that all the loot (as well as enemies) spawn much closer together than other moons, making Gloom potentially the most profitable non-cruiser moon in the pack. This moon also does not have SAMs, making the Jetpack extremely useful if you can dodge the giant trees as you are much less likely to get lost and you can completely bypass all the enemies on the ground.
 ![image](https://github.com/user-attachments/assets/d21b73d6-118e-4a13-b9ac-a076fd0c3c57)
 ![image](https://github.com/user-attachments/assets/5f90bd2d-441e-4691-a080-d1235b236f50)
 </details>
@@ -739,7 +739,7 @@ The ideal final stage of moons to visit, essential for hitting much higher quota
 * Difficulty: S+
 * Item Count: 40-50
 * Atmosphere: Breathable
-* Outside Hazards: 2 AC Units, 2 SAMs, 1 Beartrap Cluster, 50% chance for 1 Crane, Cacti
+* Outside Hazards: 2 SAMs, 50% chance for 1 Crane, Cacti
 * Outside Scrap: Occasional Bees & Sapsucker Eggs, 1 Metal & Wooden Crate
 * Day Cycle Speed: 0.75x
 * Interior Size: x2
@@ -805,7 +805,7 @@ These moons are removed from the pack. The information here may be outdated or i
 * Difficulty: D
 * Item Count: 14-17
 * Atmosphere: Breathable
-* Outside Hazards: 10% chance for 1 AC Unit, 0 SAMs, 10% chance for 1 Beartrap Cluster, 10% chance for 1 Crane
+* Outside Hazards: 0 SAMs, 10% chance for 1 Crane
 * Outside Scrap: Occasional Beehives & Sapsucker Eggs, 10% chance for 1 Metal Crate
 * Day Cycle Speed: 1x
 * Interior Size: 1.65x
@@ -825,7 +825,7 @@ These moons are removed from the pack. The information here may be outdated or i
 * Difficulty: B-
 * Item Count: 22-25
 * Atmosphere: Thin Air
-* Outside Hazards: 2 AC Units, 2 SAMs, 0 Beartrap Clusters, 0 Cranes, False Floors
+* Outside Hazards: 2 SAMs, 0 Cranes, False Floors
 * Outside Scrap: 1 Metal Crates, 3 Wooden Crates
 * Day Cycle Speed: 1x
 * Interior Size: x1.5
@@ -845,7 +845,7 @@ These moons are removed from the pack. The information here may be outdated or i
 * Difficulty: S
 * Item Count: 35-45
 * Atmosphere: Thin Air
-* Outside Hazards: 1 AC Unit, 1 SAM, 2 Beartrap Clusters, 50-50 chance of 0 Cranes and 2 Cranes
+* Outside Hazards: 1 SAM, 50-50 chance of 0 Cranes and 2 Cranes
 * Outside Scrap: 2 Metal & Wooden Crates
 * Day Cycle Speed: 0.75x
 * Interior Size: x1.8
@@ -864,7 +864,7 @@ These moons are removed from the pack. The information here may be outdated or i
 * Difficulty: X
 * Item Count: 50-60
 * Atmosphere: Thin Air
-* Outside Hazards: 4 AC Units, 4 SAMs, 2 Beartrap Clusters, 1-8 Cranes
+* Outside Hazards: 4 SAMs, 1-8 Cranes
 * Outside Scrap: Occasional Bees, 2 Metal Crates & 4 Wooden Crates
 * Day Cycle Speed: 0.75x
 * Interior Size: x2
@@ -884,7 +884,7 @@ These moons are removed from the pack. The information here may be outdated or i
 * Difficulty: A+
 * Item Count: 15-22
 * Atmosphere: Breathable
-* Outside Hazards: 0 AC Units and SAMs, 8 Beartrap Clusters, 50% Chance for 2 Cranes
+* Outside Hazards: 50% Chance for 2 Cranes
 * Outside Scrap: Very Common Sapsucker Eggs, Occasional Beehives, 3 Metal Crates
 * Day Cycle Speed: 1x
 * Interior Size: x1.4
@@ -905,7 +905,7 @@ These moons are removed from the pack. The information here may be outdated or i
 * Difficulty: B-
 * Item Count: 18-22
 * Atmosphere: Breathable
-* Outside Hazards: 1 AC Unit, 0 SAMs, 1 Beartrap Cluster, 0 Cranes, Banana Peels, Rollercoaster, Ferris Wheel
+* Outside Hazards: Banana Peels, Rollercoaster, Ferris Wheel
 * Outside Scrap: Common Beehives, Occasional Sapsucker Eggs, 1 Metal & Wooden Crate
 * Day Cycle Speed: 1x
 * Interior Size: x1.8
@@ -985,10 +985,10 @@ These moons are removed from the pack. The information here may be outdated or i
 * Difficulty: C-
 * Item Count: 10-16
 * Atmosphere: Thin Air
-* Outside Hazards: 0-3 AC Units, 0-4 Beartrap Clusters
+* Outside Hazards: ???
 * Outside Scrap: 0-2 Metal & Wooden Crates
 * Interior Size: x1.4
-* Outside Description: Medium sized scrapyard. Main can be found by following the "path" upwards in front of the ship around to the right leading to a big facility door at the top. 1 Fire exit can be found directly behind the ship past an acid lake against a wall. The 2nd fire exit is up to the left in front of the ship, requiring going around the side slightly to get up there or using a thin bridge of scrap. A giant contraption in the sky periodically moves around and dumps junk altering the terrain. AC units are common, and there are clouds of poisonous gas inside and outside.
+* Outside Description: Medium sized scrapyard. Main can be found by following the "path" upwards in front of the ship around to the right leading to a big facility door at the top. 1 Fire exit can be found directly behind the ship past an acid lake against a wall. The 2nd fire exit is up to the left in front of the ship, requiring going around the side slightly to get up there or using a thin bridge of scrap. A giant contraption in the sky periodically moves around and dumps junk altering the terrain. There are clouds of poisonous gas inside and outside.
 * General Summary: A more chaotic but still easy early game moon. The terrain outside can be tricky, but there isnt much outside enemies besides Bruce, which can be deadly especially if you have already taken damage from the gas clouds around randomly. The scrap pool inside notably has several shitpost scraps, which are decent value but if they are roaming ones then they're troublesome to handle. Enemies are a mix of lootbugs and other common enemies, but there is a chance for Marios to spawn, which basically only spawn here. Ducks also spawn more here than usual.
 ![image](https://github.com/user-attachments/assets/d781f0cd-7ec0-4087-8f14-9fdd0e7c0b11)
 ![image](https://github.com/user-attachments/assets/364d8e26-0b4a-457e-b219-7ddbe7ab6fd3)
@@ -1003,7 +1003,7 @@ These moons are removed from the pack. The information here may be outdated or i
 * Difficulty: D
 * Item Count: 18-21
 * Atmosphere: Breathable
-* Outside Hazards: 0 AC Units, 0-4 Beartrap Clusters
+* Outside Hazards: None
 * Outside Scrap: 0-3 Metal & Wooden Crates
 * Interior Size: x1.8
 * Outside Description: A big factory next to a lake, which can be accessed either quickly on foot via a dodgy bridge, or the long route all around the edge of the lake, ideally with the Cruiser in mind. The "footbridge" route can be found directly in front of the ship, leading to a cliffside with a ladder leading up to Main. The cruiser road route is found behind the ship, leading all the way around the cliff to Main, and is also where the Crates and Beehives are most likely to spawn. 1 Fire exit can be found further up the building, accessed via a staircase and ladder.
@@ -1021,7 +1021,7 @@ These moons are removed from the pack. The information here may be outdated or i
 * Difficulty: A*
 * Item Count: 30-36
 * Atmosphere: Breathable
-* Outside Hazards: 0-10 AC Units, 0-10 Beartrap Clusters
+* Outside Hazards: None
 * Outside Scrap: 0-4 Metal Crates, 0-3 Wooden Crates
 * Interior Size: x1.6
 * Outside Description: A very large cruiser moon, a forested set of roads leading to several industrial warehouse areas, surrounded by hills and with a large river cutting through. With the ship positioned at the start of the road, the road leads to the 1st intersection, with the left leading to a dead-end with an empty Warehouse, and right going over a bridge leading to where all the outside points of interest are at. Once past the bridge, there is a 4-way intersection. Left leads immediately to 2 Warehouses that have interactable doors and loot inside, straight ahead leads to Main, a crashed ship with an item spawn outside and the 1st Fire exit, and the right road leads to the 2nd Fire Exit. At the Main building upon arriving from the road, the Main door can be seen to the right, the crashed ship can be seen to the left, and the Fire exit can be found at the top of the staircase behind crashed ship. The 2nd Fire exit down the other road can also be found up a staircase.
@@ -1039,7 +1039,7 @@ These moons are removed from the pack. The information here may be outdated or i
 * Difficulty: A
 * Item Count: 28-36
 * Atmosphere: Breathable
-* Outside Hazards: 0 AC Units, 0-8 Beartrap Clusters
+* Outside Hazards: None
 * Outside Scrap: 0-1 Metal & Wooden Crates
 * Interior Size: x2
 * Outside Description: A partially foggy forested moon. Main can be found at a large building in front of the ship past a valley with a bridge and fallen tree crossing it. It requires going up a staircase and into a room, where an orange apparatus that spawns there must be placed into an elevator which then leads down to main. Not activating the elevator will make main inaccessible to the surface. There is 1 Fire Exit found in the opposite direction behind the ship. Beehives may spawn outside alongside crates. There is a cabin around the edge of the pit near the ship that can be used for refuge against enemies.
@@ -1056,7 +1056,7 @@ These moons are removed from the pack. The information here may be outdated or i
 * Difficulty: S-
 * Item Count: 25-28
 * Atmosphere: Breathable
-* Outside Hazards: 0 AC Units, 0-8 Beartrap Clusters
+* Outside Hazards: None
 * Outside Scrap: Common Beehives, 0-3 Metal Crates, 0-2 Wooden Crates
 * Interior Size: x1.69
 * Outside Description: An oriental garden type area, that changes appearance slightly due to different weather/interior conditions, but is generally a cherry blossom garden. Main can be found by going straight ahead to the Hachiman statue and then going right over the bridge to the large building. 1 Fire Exit can instead be found by going left, another at the back left side of the ship past another bridge to a small island, and the last can be found at the back right side of the ship, past the forest and into a valley that leads into a hidden area. Mailboxes can be found outside sometimes that temporarily trap players and play an easter egg cutscene sequence. The Hachiman statue at main is currently passive, but the sword in front of it will quickly kill any players that touch it and it has a chance to activate when a player comes near, spinning around and killing everyone in its radius. The water behind Hachiman can also have an Ogopogo guarding it. There is an easter egg area near the right corner fire exit with some dancing figures.
@@ -1074,7 +1074,7 @@ These moons are removed from the pack. The information here may be outdated or i
 * Difficulty: X
 * Item Count: 3-4
 * Atmosphere: Breathable
-* Outside Hazards: 1-20 AC Units, 50% chance of 5-10 SAMs, 0 Beartrap Clusters, 1-8 Cranes
+* Outside Hazards: 50% chance of 5-10 SAMs, 1-8 Cranes
 * Outside Scrap: None
 * Day Cycle Speed: 1x
 * Interior Size: x2
