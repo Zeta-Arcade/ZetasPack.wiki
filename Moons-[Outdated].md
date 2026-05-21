@@ -56,7 +56,7 @@ These Moons exist for players to sell Scraps at to meet the Quota. Visiting thes
 * Name: Gordion (Company)
 * Price: Free
 * Difficulty: F
-* Scrap Value Multiplier: ???
+* Scrap Value Multiplier: N/A
 * Atmosphere: Breathable
 * Outside Hazards: None
 * Outside Scrap: None
@@ -75,7 +75,7 @@ These Moons exist for players to sell Scraps at to meet the Quota. Visiting thes
 * Name: Oxyde
 * Price: 100, and Locked
 * Difficulty: B
-* Scrap Value Multiplier: ???
+* Scrap Value Multiplier: 1x
 * Atmosphere: Breathable
 * Outside Hazards: Multiple SAMs, Quicksand, 1 Crane, Shredder, Mimic Crates
 * Outside Scrap: Random lore documents spread out, Jimothy Core, Bird Eggs.
@@ -102,7 +102,7 @@ These Moons exist for players to sell Scraps at to meet the Quota. Visiting thes
 * Name: Galetry
 * Price: Free
 * Difficulty: F
-* Scrap Value Multiplier: ???
+* Scrap Value Multiplier: N/A
 * Atmosphere: Breathable
 * Outside Hazards: None
 * Outside Scrap: None
@@ -185,9 +185,9 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 
 <details>
 <summary>Espira (Modded)</summary>
-<img src="" width="480">
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=262075985&format=image" width="480">
 
-* Name: Espira
+* Name: Espira (Modded)
 * Price: Free
 * Difficulty: D+
 * Item Count: 8-12
@@ -204,9 +204,9 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 
 <details>
 <summary>Collateral (Modded)</summary>
-<img src="" width="480">
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1907599225&format=image" width="480">
 
-* Name: Collateral
+* Name: Collateral (Modded)
 * Price: Free
 * Difficulty: D+
 * Item Count: 10-18
@@ -358,6 +358,7 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 
 <details>
 <summary>Halation (Modded)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1579879831&format=image" width="480">
 
 * Name: Halation (Modded)
 * Price: Free
@@ -451,20 +452,20 @@ Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most
 
 <details>
 <summary>Hydro (Modded)</summary>
-<img src="" width="480">
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1596551878&format=image" width="480">
 
-* Name: ???
-* Price: ???
-* Difficulty: ???
-* Item Count: ???
-* Scrap Value Multiplier: ???
+* Name: Hydro (Modded)
+* Price: 300
+* Difficulty: B-
+* Item Count: 20-24
+* Scrap Value Multiplier: 1.1x
 * Atmosphere: Breathable
-* Outside Hazards: ???
-* Outside Scrap: ???
-* Day Cycle Speed: ???
-* Interior Size: ???
-* Outside Description: ???
-* General Summary: ???
+* Outside Hazards: 10% Chance for 1 Crane
+* Outside Scrap: Decent chances for Bees and Sapsucker Eggs, 2 Wooden Crates and Metal Safes
+* Day Cycle Speed: 1x
+* Interior Size: 1.5x
+* Outside Description: A wide set of grassy valleys, with Main Entrance being a Dam Facility further into the valley, found left of the ship much further in. 1 Fire Exit is found directly above main, with the other 2 being on parts of the facility on the outskirts of the valley, which are connected to the ship via an overhead Pipe that goes by. Going up the ladder behind the ship gives access to the pipe to reach both of these Fire Exits which players can follow in either direction.
+* General Summary: Whilst the moon is setup to be a cruiser-optional moon where a cruiser can be taken to Main Entrance, generally Fire Exits are much better since not only are they more convenient to access without dependence on the Cruiser, but they also allow players to completely bypass most outside threats, like the Giants, Dogs etc. The enemies inside and outside can be quite deadly but usually aren't too oppressive. In larger lobbies, some time could be delegated to finding any outside loot like Beehives and Safes early in the day, though this is still ill-advised due to the size of the moon and lack of value compared to what's inside. Compared to other moons in this tier, Hydro is a relatively safe but lower profit option, with Mazon being higher value but almost 100% requiring the Cruiser, and Atlas Abyss being much better value but much deadlier.
 
 </details> 
 
@@ -475,15 +476,15 @@ Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most
 * Name: Atlas Abyss (Modded)
 * Price: 300
 * Difficulty: A
-* Item Count: 20-24
-* Scrap Value Multiplier: ???
+* Item Count: 18-22
+* Scrap Value Multiplier: 1.1x
 * Atmosphere: Thin Air
 * Outside Hazards: None
 * Outside Scrap: 1 Metal Crate
 * Day Cycle Speed: 1x
 * Interior Size: x2
 * Outside Description: A gloomy rocky cliffside leading to a temple inside the mountain. Main is to the right of the ship, whilst Fire exit is to the left past the bridge. There is a parkour section to the left of the ship, that can be returned to from the Fire Exit, or can be traversed to get to the Fire Exit via Extension Ladder to cross the initial gap, which would normally only be done to be slightly faster and to avoid hazards on the bridge.
-* General Summary: A very profitable moon with a small exterior, Atlas Abyss is a popular moon for earning enough credits to reach later game moons. What it lacks in crates and beehives, it makes up for in decent item value and mount of items. The tradeoff of this is that the exterior can be very restrictive as Dogs (and rarely other scarier creatures) start spawning and making it hard to sneak past quickly due to how narrow it is. This is exemplified by valuable heavy items like Gold Bars and Cash Registers. The inside is also primarily the Art Gallery interior, which is one of the most hostile but profitable interiors. Enemies mostly consists of Masked and a mix of horror creatures (typically those that are invincible like CountryRoadsCreatures and Ghost Girl), making a shovel useful for clearing out the swarms of masked but being useless against most other things. However, no turrets or similar traps spawn either.
+* General Summary: A very profitable moon with a small exterior, Atlas Abyss is a popular moon for earning enough credits to reach later game moons. What it lacks in crates and beehives, it makes up for in above average item value (due to using Mansion-moon loot pools) and amount of items. The tradeoff of this is that the exterior can be very restrictive as Dogs (and rarely other scarier creatures) start spawning and making it hard to sneak past quickly due to how narrow it is. This is exemplified by valuable heavy items like Gold Bars and Cash Registers. Enemies mostly consists of Masked and a mix of horror creatures (typically those that are invincible like CountryRoadsCreatures and Ghost Girl), making a shovel useful for clearing out the swarms of masked but being useless against most other things. However, no turrets or similar traps spawn much either.
 ![image](https://github.com/user-attachments/assets/8e92ecaa-c6b7-4c66-b70c-58019301109b)
 ![image](https://github.com/user-attachments/assets/f6421cf3-6eae-4aea-992d-80b5eb2c9043)
 
@@ -491,9 +492,9 @@ Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most
 
 <details>
 <summary>Mazon (Modded)</summary>
-<img src="" width="480">
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1054527270&format=image" width="480">
 
-* Name: ???
+* Name: Mazon (Modded)
 * Price: ???
 * Difficulty: ???
 * Item Count: ???
@@ -699,6 +700,7 @@ Same as the above, these ones just aren't a snowy climate but serve the same pur
 
 <details>
 <summary>Secret Labs (Modded)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=956709302&format=image" width="480">
 
 * Name: Secret Labs (Modded)
 * Price: 800
@@ -788,9 +790,9 @@ The ideal final stage of moons to visit, essential for hitting much higher quota
 
 <details>
 <summary>Kast (Modded)</summary>
-<img src="" width="480">
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=238250479&format=image" width="480">
 
-* Name: ???
+* Name: Kast (Modded)
 * Price: ???
 * Difficulty: ???
 * Item Count: ???
@@ -810,6 +812,7 @@ Whilst technically being more profitable than the Endgame moons, these moons are
 
 <details>
 <summary>Maritopia (Modded)</summary>
+<img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQR808gwqDk5gbau1ZmOx6maBVYLugoL9RvScRvy49C_ffhwKGAfKNz-e0SgBAGFbtlsqIbrcTg1jfY/pubchart?oid=1232964531&format=image" width="480">
 
 * Name: Maritopia (Modded)
 * Price: 6000
