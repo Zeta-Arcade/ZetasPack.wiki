@@ -1,4 +1,4 @@
-either# Weather Basics
+# Weather Basics
 
 Here is the format for each weather table, and what each value means
 | Weather Info  | Value | 

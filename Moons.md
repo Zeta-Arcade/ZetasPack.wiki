@@ -63,8 +63,8 @@ These Moons exist for players to sell Scraps at to meet the Quota. Visiting thes
 * Outside Description: A dark metallic platform suspended above a stormy see, with passive rain in effect and a giant Concrete wall. The selling desk is in front of the ship to the left slightly, with the Casino spawning on the right, and the item dropship landing back on the far-left. A hidden area can be found via ladder near the item dropship area, that leads down to a currently unused area.
 * General Summary: The standard moon to sell at. The only dangers here are from falling off the map, making too much noise near the Company creature, or from enemies spawned via Gifts players bring. Enemies spawned here are known to sometimes desync positions, making them especially deadly. The Casino can be used to extract value from scraps into chips, which can then be sold separately or gambled, allowing the original scrap to be kept, useful for weapons or other useful scrap.
 
-![image](https://github.com/user-attachments/assets/76f30450-e2e2-4461-af93-9dfa83dfe69c)
-![image](https://github.com/user-attachments/assets/b35066e2-d791-4623-9407-5df3e44e1afa)
+<img src="https://github.com/user-attachments/assets/76f30450-e2e2-4461-af93-9dfa83dfe69c" width="1080">
+<img src="MoonScreenshots/GordionPOV.png" width="1080">
 
 </details>
 
@@ -89,25 +89,9 @@ These Moons exist for players to sell Scraps at to meet the Quota. Visiting thes
 
 > Always spawns inside a Crashed Ship, which can randomly spawn outside on a moon during the day, at a roughly 33% chance. The Crashed Ship has a 100% chance to spawn on Embrion if it hasn't been found yet.
 
-![image](https://github.com/user-attachments/assets/6b5c91d4-4ca9-4917-b69c-ed3d07ba1df8)
-![image](https://github.com/user-attachments/assets/51ca64b0-ad7c-4553-9b00-2aa30463c391)
+<img src="https://github.com/user-attachments/assets/6b5c91d4-4ca9-4917-b69c-ed3d07ba1df8" width="1080">
+<img src="MoonScreenshots/OxydePOV.png" width="1080">
 
-
-</details>
-
-<details>
-
-<summary>Galetry (Wesley Journey's Only)</summary>
-
-* Name: Galetry
-* Price: Free
-* Difficulty: F
-* Scrap Value Multiplier: N/A
-* Atmosphere: Breathable
-* Outside Hazards: None
-* Outside Scrap: None
-* Outside Description: A large gallery in the side of a small mountain/forested area. Inside is a selling area to the right similar to the one at Gordion. Upstairs is a Theatre area, where tapes can be played to unlock new moons. Several tapes can be found around the Theatre itself, and a hidden passageway can be found by turning a Lootbug statue, leading to a hidden area with a Butler on guard, where unique Wesley Moon Apparatuses can be placed to unlock the final moon in that pack. A small store can be found to the right of the ship, where some exclusive scraps can be bought.
-* General Summary: Outside of the unique gimmicks specific to the Wesley Journeys progression, the moon functions largely the same as the default Company, minus the Casino.
 
 </details>
 
@@ -134,8 +118,8 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Outside Description: Flat-ish small desert area with a long concrete wall that can be climbed with some ladders. Main is directly in front, with the 1 Fire Exit up a staircase to the left. The shutters on the door at main can randomly descend each time someone goes past it, and cannot be raised more. There is a building to the right of the ship, that is often where the Crates/Beehives will spawn.
 * General Summary: Early game tutorial moon, not alot of enemies or traps, just spiders and snare fleas etc. In our modpack, Gifts and Easter Eggs spawn often here, along with there being a lot of Wooden Crates outside, making it a good moon to gamble on getting some bonus gear for early game. Outside has Worms, Bruce, and occasionally Dogs but not a lot of enemies usually.
 
-![image](https://github.com/user-attachments/assets/506e50a7-8489-4ac4-a715-6dc71bfd2805)
-![image](https://github.com/user-attachments/assets/6424197f-515a-4803-b6f9-fea0f453bca6)
+<img src="https://github.com/user-attachments/assets/506e50a7-8489-4ac4-a715-6dc71bfd2805" width="1080">
+<img src="MoonScreenshots/ExperimentationPOV.png" width="1080">
 
 </details>
 
@@ -155,9 +139,9 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Interior Size: 1x
 * Outside Description: Very hilly desert area. The ship faces away from main. At the back of the ship, main is to the left up a ladder past the valley, whilst Fire Exit is on the right on a ledge, requiring the tall ladder and parkour to get to.
 * General Summary: Early game moon, which is fairly consistent for getting scrap on, the "standard" moon. Only standout feature is the high chance and number of turrets indoors. Standard early game enemy spawns. Outside is mostly Worms, Dogs and Bruce.
-![image](https://github.com/user-attachments/assets/7926cc82-f9f4-4fc0-975b-85a0cecb1ac2)
-![image](https://github.com/user-attachments/assets/a7967cde-51ca-42a6-856c-f73e80fa1d26)
 
+<img src="https://github.com/user-attachments/assets/7926cc82-f9f4-4fc0-975b-85a0cecb1ac2" width="1080">
+<img src="MoonScreenshots/AssurancePOV.png" width="1080">
 
 </details> 
 
@@ -177,9 +161,9 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Interior Size: 1.15x
 * Outside Description: Early game small forest moon, a sort of counterpart to Assurance. The ship faces the top edge of the map, with main being directly to the right (east) of the ship. A river surrounds the map, with main being a dried up riverbed with a Dam in the way. The Dam is a stable bridge to main, whilst the bridge in the middle can break. Fire exit is found at the bottom of the Dam.
 * General Summary: Early game moon, as a forest counterpart to Assurance. Very high chance for a Bracken (and therefore Aloe) as well as Maneaters. The outside is more deadly than Assurance due to Giants later in the day, but is made up for by the Beehive chance and chance for Redwoods, which will hunt Giants for you.
-![image](https://github.com/user-attachments/assets/c9e8d67b-1a23-455f-9725-9cc2d2f8ba23)
-![image](https://github.com/user-attachments/assets/e6f492f4-3753-4aa7-bf11-d4695dcaddc7)
 
+<img src="MoonMaps/VowMap.png" width="1080">
+<img src="MoonScreenshots/VowPOV.png" width="1080">
 
 </details>
 
@@ -200,6 +184,9 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Outside Description: A dark, gloomy forest/valley with a linear layout/path to follow. The ship faces the valley that bends around to the left to reach Main Entrance found at a Mansion. Fire Exit is much closer, being a graveyard found on the right of the valley much earlier on.
 * General Summary: A early-game mansion moon, Espira is unique in how it operates. Whilst balanced similarly to Assurance, Espira features higher value items on average compared to other free moons, making the low-ish item count deceptive. It also has low enemy spawn rates inside. However, the threat mostly comes from __what__ enemies spawn. The most common enemies here are more powerful latergame mansion enemies, such as Jesters, Barbers, Ghost Girl etc. Whilst not many will spawn, just 1 or 2 of these kinds of enemies early game can be devastating. On top of that, a unique variant of Dogs spawn outside very early in the day (Ghost Dogs). Inside, there is also a Ghost variant of Lootbugs, and in both locations a Ghost Bracken can be found (which is a harder to see Bracken). The Ghost enemies behave the same as their normal counterparts, though they are immune to setting off/receiving damage from Traps (Including Ghost Dogs, which can't be killed via the ship doors.), and the scrap they drop on death is normally lower value than their normal counterparts. In general, it is advised to ignore Main Entrance and head to Fire Exit, since it is much closer. When outside, be careful to not alert the Dogs, and keep checking behind you in case a Bracken has spawned outside.
 
+<img src="MoonMaps/EspiraMap.png" width="1080">
+<img src="MoonScreenshots/EspiraPOV.jpg" width="1080">
+
 </details> 
 
 <details>
@@ -218,6 +205,9 @@ These moons are recommended for new players, players wanting to avoid a wipe, or
 * Interior Size: 1.2x
 * Outside Description: A set of warehouses and a scrapyard inside of an enclosed forested area, with a fence separating it from the outside. The scrap pit in the middle of the yard functions as a Quicksand pit. The lands at an angle facing the forest, with the facility being on the left. Main Entrance can be found by entering the courtyard and going around the center pit, to the large building with a Garage open nearby, with a Van playing music from it. 1 Fire exit is directly behind main, which can be reached by finding a hole in the fence nearby. The other Fire exit is directly across from Main Entrance, being behind the building opposite the Main Entrance, near some Stairs at the back. The stairs lead to an Easter Egg area that can be broken by repeated use.
 * General Summary: Collateral is balanced similarly to Assurance, boasting bonus outside scrap as well as an extra Wooden Crate, at the cost of Lootbugs outside and a relatively tight space to avoid outside enemies in. The inside enemies are also harder on average compared to most free moons, though usually not many spawn. Uniquely, lockers have a chance to spawn outside here, which both act as a Hazard as well as a method of killing threats (Though they don't drop loot, only making it profitable against the Sapsucker for stealing their Eggs.)
+
+<img src="MoonMaps/CollateralMap.png" width="1080">
+<img src="MoonScreenshots/CollateralPOV.jpg" width="1080">
 
 </details> 
 
@@ -240,8 +230,9 @@ A bit more tricky, not recommended for players who have barely played the game b
 * Interior Size: x1.4
 * Outside Description: Larger early game medium-difficulty forested moon with pits and lots of Fire Exits. Main is straight ahead of the ship, requiring going around a giant pit. 1 Fire exit is behind the ship around the back of a hill, another is to the left of the ship down in a pit, and the last is to the left of Main Entrance from the front of the ship's pov. There is some permanent patches of quicksand as well around the map.
 * General Summary: Due to a large interior size, with only some more items than other similar tier maps, yet the abundance of Fire Exits and beehive chance, its more of a gamble than other moons. It can suck if no bees spawn and all the Fire Exits are near main, but can be great if the inverse is true. The enemies outside is a mix of Giants, Dogs, Tulip snakes and Baboon Hawks.
-![image](https://github.com/user-attachments/assets/357fecdd-5f28-4fbe-b88a-2c6abd91d7b3)
-![image](https://github.com/user-attachments/assets/57ec7576-75cf-4496-affa-11fbad7e3b76)
+
+<img src="MoonMaps/MarchMap.png" width="1080">
+<img src="MoonScreenshots/MarchPOV.png" width="1080">
 
 
 </details>
@@ -262,8 +253,9 @@ A bit more tricky, not recommended for players who have barely played the game b
 * Interior Size: x1.4
 * Outside Description: An open cheese themed desert. Main can be found in front of the ship at the front of the large building. 1 Fire exit is on the roof of the building, requiring a ladder to get up there. Another is found to the far right at a shack past the lake. The 3rd Fire Exit is inside a warehouse to the back left of the ship. The warehouse door requires opening from the outside, or else players cant leave from the Fire Exit. The cheese river and lake is lethal to players and easy to slip into. The cheese cacti outside can also be eaten, which seems to have a high chance to instakill the player after a short delay. A stationary Radio can be found playing music in the corner of the map near the far Fire Exit.
 * General Summary: An early game slight challenge moon. Each Fire Exit has a drawback (Far from main, needs to be opened outside, 1-way from the roof), and worms and dogs can be plentiful outside, as well as slimes which will camp the ship or entrances. The Worms and Dogs spawn incredibly early in the day. All enemies are purely vanilla enemies with cheese themed skins (Besides SCP-999), and most scrap is cheese themed. The interiors however are profitable, and the selection of enemies is rather tame. Skillful players can also bait dogs to the ship to kill. Players should be careful to not setoff worms on top of the entrances/bridge, as the Quicksand spawned in after could make traversal difficult or impossible.
-![image](https://github.com/user-attachments/assets/91411bc2-83eb-4902-96bb-b1b6298e7537)
-![image](https://github.com/user-attachments/assets/506de802-9f88-4de6-8734-ab6236b96091)
+
+<img src="https://github.com/user-attachments/assets/91411bc2-83eb-4902-96bb-b1b6298e7537" width="1080">
+<img src="MoonScreenshots/GorgonzolaPOV.png" width="1080">
 
 </details>
 
@@ -283,8 +275,9 @@ A bit more tricky, not recommended for players who have barely played the game b
 * Interior Size: x1
 * Outside Description: Small beach island moon with a shipwreck. Main entrance is a hatch in the floor in some grass ahead of the ship, whilst the 1 Fire Exit is a hatch on the far end of the island past main, and the other is past a bridge onto a smaller island. The bridge is fairly sturdy but can still break. A Shovel and Boombox can be found past the bridge at the tip of the Fire Exit island by some beach chairs.
 * General Summary: An intermediate free moon, with its trade-off being it boasting a very simple small exterior as well as a small interior, but with the heavy presence of Baboon hawks, Urchins and Bruce. The Baboon hawks and Urchins in particular congregate around entrances often, camping players trying to leave and displacing loot, and any chip damage they deal marking players as targets for Bruce. Equally they may also setoff traps and kill inside enemies, and can be killed for more loot, making a potential tradeoff for their presence. Still, its strongly recommended to have someone delegated to killing them to prevent issues. Its a good moon to bring a shovel to for this reason, and success here is entirely dependant on if the Urchin/Baboon Hawk population can be kept under control without taking much damage. This makes Aquatis more reasonable with a larger party playing, and more dangerous solo or in small inexperienced groups (or without a Shovel). The safes outside are also very easy to find, but you will need to bring keys / find some indoors as no Wooden Crates spawn here. The free boombox and shovel is a nice small bonus.
-![image](https://github.com/user-attachments/assets/bc30f7f4-1bed-46ff-a899-f6b92e242991)
-![image](https://github.com/user-attachments/assets/3df1ba39-b26e-4e45-8563-40cf64478697)
+
+<img src="MoonMaps/AquatisMap.png" width="1080">
+<img src="MoonScreenshots/AquatisPOV.png" width="1080">
 
 </details>
 
@@ -307,8 +300,9 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 * Interior Size: x1.25
 * Outside Description: Hilly desert moon. Ship faces away from entrance. From the back of the ship, main is around the right side of the large structure seen directly in front. It can be reached either by going through the valley straight ahead and holding left, or by going to the right slightly there and doing some parkour on a catwalk. Fire exit is completely disconnected, on a ledge to the far right of the ship at the end of the pipeline, requiring an extension ladder etc. to get to.
 * General Summary: Early game risky moon, notorious for its 1-way Fire Exit without a ladder and deadly enemy spawn rates inside. An extension ladder is highly recommended for the Fire Exit, or else you are restricted to just Main Entrance. In general, experience dealing with enemies is recommended, or else it's recommended to make trips indoors only brief.
-![image](https://github.com/user-attachments/assets/dc7ee671-d06e-41d3-ad14-735d4fe12052)
-![image](https://github.com/user-attachments/assets/ed80230b-dee4-449a-bcca-0ea3078b4781)
+
+<img src="https://github.com/user-attachments/assets/dc7ee671-d06e-41d3-ad14-735d4fe12052" width="1080">
+<img src="MoonScreenshots/OffensePOV.png" width="1080">
 
 
 </details> 
@@ -329,9 +323,9 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 * Interior Size: x1.18
 * Outside Description: Small hilly forest/swamp. Map is made of a big pit in the middle with a shack, and a unstable bridge overhead thats to the right of the ship, with main straight across from the ship past the bridge. A second half-destroyed bridge is found to the left, with the 1 Fire Exit being hidden just to the side of it. There is a lake just behind the ship.
 * General Summary: Early game risky moon, a forest counterpart to Offense. Has a noticeably less dangerous inside compared to Offense, yet the outside becomes hellish fast due to combos between Quicksand, Beehives, Bear Traps, and then outside enemies like Driftwood Giants and Dogs all in a confined space (and this is just with clear weather!). The bridge bypasses a lot of this, but it breaks after just a couple uses and enemies can break it. The cliffs to the side of the bridge can be used somewhat to skip enemies later in the day.
-![image](https://github.com/user-attachments/assets/4ee328bc-c90b-4464-971d-7bdee9dee946)
-![image](https://github.com/user-attachments/assets/ddc63492-6732-4350-a67a-f7c9bc30b9c1)
 
+<img src="https://github.com/user-attachments/assets/4ee328bc-c90b-4464-971d-7bdee9dee946" width="1080">
+<img src="MoonScreenshots/AdamancePOV.png" width="1080">
 
 </details>
 
@@ -351,8 +345,9 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 * Interior Size: x1.3
 * Outside Description: A dark traditional moon/asteroid surface. To the right of the Ship around a hill is a power switch which lights up the entire outside. There is a Fire Exit directly in front the ship, and main can be found to the left around another hill with lights in front. The 2nd Fire Exit can be found past main in the corner of the map, to the right of main.
 * General Summary: The darkness that covers the outside also exists inside creating a special kind of fog, making the moon very impractical to visit unless you have flashlights. The abundance of Coilheads inside and outside naturally makes the moon more fit for larger groups (where manpower can be dedicated to watching them), and makes the moon especially brutal in smaller or inexperienced lobbies. The coilhead spawn limit is also increased compared to normal, but other creatures can rarely spawn inside too. It does boast higher item counts than most other free moons, doesn't need a cruiser, but Flashlights are essential for navigation, and shovels for handling the mimics. Also, lockpickers can be extremely useful for trapping coilheads with relative ease, so long as you scout the confined area first to make sure it has been looted. The blackout weather is also effectively free scrap value, since the moon is already under its own unique blackout effect. Since Coilheds can be killed via Knives from a Butler, this moon can be extremely profitable if players are lucky enough to get a Knife early game.
-![image](https://github.com/user-attachments/assets/f1567494-59ef-4b23-a0a8-7dea64ee522c)
-![image](https://github.com/user-attachments/assets/a95981e1-5342-4a26-a925-6f57662c8a3a)
+
+<img src="https://github.com/user-attachments/assets/f1567494-59ef-4b23-a0a8-7dea64ee522c" width="1080">
+<img src="MoonScreenshots/Asteroid13POV.png" width="1080">
 
 </details>
 
@@ -371,8 +366,9 @@ More dangerous than other free moons, but with generally higher loot payouts. Re
 * Interior Size: x1
 * Outside Description: A small night-time brightly lit city street surrounded by buildings with a sewer system cutting through. Main is to the right of the ship, and both Fire Exits are to the left (One is a Manhole cover on the floor to the left of the tunnel, the other is in the tunnel). Deadly water is found behind the ship.
 * General Summary: The highest difficulty of all the free moons, Halation is the most chaotic choice early game. It has a high item amount range, meaning how profitable it is can be very random. This is paired with a high chance for deadly enemies indoors (Even including things like indoors Dogs), and a high spawn rate of mimics. Visiting Halation without a Shovel, much like Aquatis, is very risky and ill-advised. However, with an experienced and large enough crew, it can be extremely profitable even if the item spawns inside aren't the best, as the mimics can be killed for extra items. There is also a fair chance for a Nutcracker or Butler to spawn outdoors, which can yield a Shotgun very early in the game to provide good tempo for a run, but further adds to the danger. Similarly, Peacekeepers can be found indoors, which provide the Ceasefire (a powerful minigun) much to the same effect and benefit.
-![image](https://github.com/user-attachments/assets/6e312d47-3a4f-4714-9a8c-cc75eb78a28f)
-![image](https://github.com/user-attachments/assets/97f8a458-8ee8-4a0f-bc15-e95f59c67ebc)
+
+<img src="MoonMaps/HalationMap.png" width="1080">
+<img src="MoonScreenshots/HalationPOV.png" width="1080">
 
 </details>
 
@@ -399,8 +395,8 @@ Are worse than the intermediate moons, either because they are less profitable o
 * Outside Description: A series of small coastal islands with temples above, connected with both temple bridges and landmass bridges between the islands. Main is at the large temple to the slight left of the ship, and the 2 Fire Exits are found at the far large dome structures to the right of the ship. Immediately next to the ship is a raised bridge, that can be lowered by going around past some parkour or through some islands, that then makes trips to the Fire Exit easier. Periodically throughout the day, it floods inside, rising from the floor up to the ceiling, and then drains again. The timing for this is different depending on the day cycle speed of the modpack, but in general it occurs in 30 minute (in-game clock time) intervals. For example, at 10am a noise is heard and the water begins rising, 10:30 the water rises to floor height, at 11 a boom sound is heard and then it rises fully (meaning players must either leave the interior or find high ground), and then at 11:30 another boom is heard and the water begins draining fully. There is then a break, and then at 1pm a gush is heard and the water begins rising, at 1:30 the floor is flooded again etc. and it repeats throughout the day, timings may vary slightly. In addition to this, during the day main sinks outside and eventually becomes submerged at 3pm, becoming inaccessible until 8.30pm where it rises again enough for people to be able to escape main, and at 9.30pm it has risen enough so players can enter main again. The islands outside in general have very steep slopes so its easy to slip in and drown.
 * General Summary: The strategy around this moon entirely revolves around the indoor flood mechanic and main becoming submerged. Whilst main technically is accessible later in the day once it has risen again, this is extremely impractical due to the inside flooding happening at the same time, making leaving items at main and bringing them back last minute a very risky strategy. Instead, the Fire Exits should primarily be used on the moon, since they can often spawn at higher positions in the interior and therefore may not flood, and they are always accessible. However, the loot bugs, baboon hawks and occasional Driftwood giant make the outside still quite dangerous or annoying at times, as these creatures will need to be played around or dealt with depending on what bridge they are occupying. Inside with the flood mechanic, players should listen out to the audio cue for the water to rise/fall, and make sure to never deviate too far from the nearest exit when a flood is due. However, this will also depend on what interior it is. For example, on the Office or Tower, the flood can be escaped via going up the floors of the Elevator shaft. In general, the entire flooding mechanic can also be played around via using OxyBoost, or careful conservation of Oxygen whilst remaining close to Exits.
 
-![image](https://github.com/user-attachments/assets/7a8b5ad7-01a3-4825-ae73-eb41406de81e)
-![image](https://github.com/user-attachments/assets/c41c6922-cf4b-4370-8025-623a17ee4ae6)
+<img src="https://github.com/user-attachments/assets/7a8b5ad7-01a3-4825-ae73-eb41406de81e" width="1080">
+<img src="MoonScreenshots/AtlanticaPOV.png" width="1080">
 
 </details>
 
@@ -421,8 +417,8 @@ Are worse than the intermediate moons, either because they are less profitable o
 * Outside Description: A wide open barren wasteland with lots of Old Birds. Main is seen directly in front of the ship, whilst Fire Exit is off to the right of main slightly past some hills.
 * General Summary: A hidden moon in vanilla, Embrion is a very brutal but fairly cheap and above average value moon to visit. It is characterized by its sheer number of Old Birds outside, every interior being an Apparatus one (which when taken wakes up all the Old Birds), and the inside has very high trap spawn rates. However, scrap here is boosted to a 1.5x value multiplier, which is usually only seen on endgame moons, as well as having an increased spawn rate of dangerous (but high value) scraps like Slenderman Pages, Nukes etc. This creates a very deadly moon, where theoretically the value is high due to boosted item values and higher chance for deadly high-value items, guaranteed apparatus, and a high amount of crates, but the random placements of traps, the only Fire Exit being even further away from the ship than main, and chaotic movements of awake Old Birds means it can be very easy to leave with nothing in smaller parties. However, the Crashed Ship to unlock Oxyde is guaranteed to spawn here if it hasn't already, making the moon more of a "necessary detour" in some runs to just unlock Oxyde.
 
-![image](https://github.com/user-attachments/assets/5b24b033-d468-4a97-adfb-c9d3f6fbb60f)
-![image](https://github.com/user-attachments/assets/a7ec4e39-9dad-49e5-a7cb-78f1076b2e20)
+<img src="https://github.com/user-attachments/assets/5b24b033-d468-4a97-adfb-c9d3f6fbb60f" width="1080">
+<img src="MoonScreenshots/EmbrionPOV.png" width="1080">
 
 </details>
 
@@ -442,8 +438,9 @@ Are worse than the intermediate moons, either because they are less profitable o
 * Interior Size: x1.35
 * Outside Description: A wide desert with 2 Biodomes that feels bigger than it is due to the constant heatwave effect, which slows players down outside when exposed to it too long, combined with occasional pockets of quicksand. The biodome nearest to the ship contains a small jungle area with a bridge leading to main. One Fire Exit can be found far out to the right past some solar panels, and the other can be found at the far end of the second Biodome.
 * General Summary: If using a Cruiser, the Fire Exits make for great places to visit, otherwise they can be troublesome due to the heatwave effect, and later other enemies picking off slow players easily like Worms, Old Birds and Bruce. Without a Cruiser, it is recommended to visit main instead, but this can be an issue since the bridge is weak, so learning to navigate the jungle route to the right is handy. Inside is full of spiders and other insects, and spiders can even spawn outside, surprisingly camouflaging well both in the desert and in the jungle area. This moon should be avoided if you lack shovels to kill the various insects, but can be very profitable if you slay lots of them and bring all their bodies back with the Cruiser. The Hoarding Bugs have the potential to cause lots of chaos if they begin stealing Sapsucker Eggs, so make sure to keep them under control.
-![image](https://github.com/user-attachments/assets/cb098d20-1b93-4e58-a3e0-f906a8742e98)
-![image](https://github.com/user-attachments/assets/9cd079be-a598-4614-96c0-535e18ee9f52)
+
+<img src="https://github.com/user-attachments/assets/cb098d20-1b93-4e58-a3e0-f906a8742e98" width="1080">
+<img src="MoonScreenshots/ArcadiaPOV.png" width="1080">
 
 </details>
 
@@ -467,6 +464,9 @@ Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most
 * Outside Description: A wide set of grassy valleys, with Main Entrance being a Dam Facility further into the valley, found left of the ship much further in. 1 Fire Exit is found directly above main, with the other 2 being on parts of the facility on the outskirts of the valley, which are connected to the ship via an overhead Pipe that goes by. Going up the ladder behind the ship gives access to the pipe to reach both of these Fire Exits which players can follow in either direction.
 * General Summary: Whilst the moon is setup to be a cruiser-optional moon where a cruiser can be taken to Main Entrance, generally Fire Exits are much better since not only are they more convenient to access without dependence on the Cruiser, but they also allow players to completely bypass most outside threats, like the Giants, Dogs etc. The enemies inside and outside can be quite deadly but usually aren't too oppressive. In larger lobbies, some time could be delegated to finding any outside loot like Beehives and Safes early in the day, though this is still ill-advised due to the size of the moon and lack of value compared to what's inside. Compared to other moons in this tier, Hydro is a relatively safe but lower profit option, with Mazon being higher value but almost 100% requiring the Cruiser, and Atlas Abyss being much better value but much deadlier.
 
+<img src="MoonMaps/HydroMap.png" width="1080">
+<img src="MoonScreenshots/HydroPOV.jpg" width="1080">
+
 </details> 
 
 <details>
@@ -485,8 +485,9 @@ Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most
 * Interior Size: x2
 * Outside Description: A gloomy rocky cliffside leading to a temple inside the mountain. Main is to the right of the ship, whilst Fire exit is to the left past the bridge. There is a parkour section to the left of the ship, that can be returned to from the Fire Exit, or can be traversed to get to the Fire Exit via Extension Ladder to cross the initial gap, which would normally only be done to be slightly faster and to avoid hazards on the bridge.
 * General Summary: A very profitable moon with a small exterior, Atlas Abyss is a popular moon for earning enough credits to reach later game moons. What it lacks in crates and beehives, it makes up for in above average item value (due to using Mansion-moon loot pools) and amount of items. The tradeoff of this is that the exterior can be very restrictive as Dogs (and rarely other scarier creatures) start spawning and making it hard to sneak past quickly due to how narrow it is. This is exemplified by valuable heavy items like Gold Bars and Cash Registers. Enemies mostly consists of Masked and a mix of horror creatures (typically those that are invincible like CountryRoadsCreatures and Ghost Girl), making a shovel useful for clearing out the swarms of masked but being useless against most other things. However, no turrets or similar traps spawn much either.
-![image](https://github.com/user-attachments/assets/8e92ecaa-c6b7-4c66-b70c-58019301109b)
-![image](https://github.com/user-attachments/assets/f6421cf3-6eae-4aea-992d-80b5eb2c9043)
+
+<img src="https://github.com/user-attachments/assets/8e92ecaa-c6b7-4c66-b70c-58019301109b" width="1080">
+<img src="MoonScreenshots/AtlasAbyssPOV.png" width="1080">
 
 </details>
 
@@ -506,6 +507,9 @@ Solid moons in terms of loot, an ideal goal to be on by 2nd or 3rd quota in most
 * Interior Size: 1.45x
 * Outside Description: A linear lightly-forested valley, that bends around in a U shape, starting with the ship and leading around to Main Entrance. Alongside main is a river and a Bridge that leads to a locked Fire Exit (The button can be opened from the other side, by locating the Fire Exit indoors). The 2nd Fire Exit is found very far up the hill to the right of the Ship, requiring extra equipment to reach.
 * General Summary: With such a long linear layout, and both Fire Exits being very troublesome to try to enter through, this moon makes the Cruiser almost mandatory to visit this moon. Later in the day a fair amount of oppressive outside threats spawn too such as Giants and Worms, further making the Cruiser the preferred method of travel. Despite this, a main goal when exploring the interior on this moon should be to locate the Fire Exit that leads to the locked gate at the bridge and open it, as this may be necessary as an escape/entrance route if enemies occupy the Main Entrance. An additional strategy here could be to park the Cruiser over at the Fire Exit instead of Main Entrance as it is slightly closer. Snowfall and Blizzard weather here can be extremely advantageous, as it will freeze over the water, therefore giving much more space to work with. An alternate way this moon could be looted effectively is with a Jetpack, or by using multiple extension ladders to reach the Fire Exit near the ship. Both methods are similar, as they bypass the need for a Cruiser as well as lets you avoid most outside enemies. The enemy spawns inside are not that remarkable and are pretty standard for a mid-tier moon.
+
+<img src="MoonMaps/MazonMap.png" width="1080">
+<img src="MoonScreenshots/MazonPOV.jpg" width="1080">
 
 </details> 
 
@@ -529,8 +533,8 @@ Not much to say, they are in-between intermediate and premium. They generally of
 * Outside Description: A dark, foggy, blood red forest with bushes blocking vision and red valley death pits splitting through it. Main can be found directly in front of the ship past some foliage and after pushing 2 trees over. 1 Fire exit is to the left of the ship, whilst the other 2 are to the right, with one being straight to the right and the other further right, around a corner. Several dead trees are next to the valleys, which can be pushed to create bridges across, and are necessary to reach the Fire Exits and Main (Enemies are unaffected and will teleport across the valleys). Meanwhile, several giant red eye creatures that act like Searchlights scan the same areas slowly, rapidly damaging players inside their spotlight. The light itself seems to attract dogs, but only harms players. The light doesn't seem to react to or track players, it just coincidentally damages players that happen to be in its way.
 * General Summary: A much scarier alternative to Mazon, Desolation boasts a slightly higher item count, chances for bees, and a decently high nutcracker chance inside and outside allowing for consistent earlier acquiring of a shotgun, along with the flesh interior being common which boasts an Apparatus as well as 6 extra scraps, in exchange for an incredibly dangerous outside environment when combining the search lights, bees, bear traps, fairly-early spawning Dogs + Nutcrackers outside, and dangerous enemies indoors as well. Fire Exits are easy to get lost in for those unfamiliar with the moon due to how "samey" everything looks. Spray paint is strongly recommended to fully take advantage of the Flesh interior + item spawns, as well as to help maximise getting loot as soon as possible to avoid issues with the Nutcrackers spawning later. Not much can be done to avoid aggro'ing outside Nutcrackers due to their far eyesight and fog covering the area, making the only option if someone notices they are being fired at to just run and pray they don't run into something else. The lack of cover outside also makes fighting Nutcrackers very impractical away from the ship, so its recommended to only engage with them if you already have a Shotgun. The abundance of Crates/Safes outside can also be very profitable, as long as you know how to identify Mimics from normal ones. Stormy weather or having a fire weapon is extremely profitable here, as these can be used to kill the mimics for even more scraps.
 
-![image](https://github.com/user-attachments/assets/411f0418-ea52-465d-a2b3-b28b5e61c457)
-![image](https://github.com/user-attachments/assets/0629a52b-30e8-430d-be3e-c9a56d0432e9)
+<img src="https://github.com/user-attachments/assets/411f0418-ea52-465d-a2b3-b28b5e61c457" width="1080">
+<img src="MoonScreenshots/DesolationPOV.png" width="1080">
 
 </details>
 
@@ -550,8 +554,9 @@ Not much to say, they are in-between intermediate and premium. They generally of
 * Interior Size: x1.5
 * Outside Description: A heavily forested area with a mansion at the centre. The ship lands facing the opposite way to the mansion. The path from the ship leads to the mansion, where the Main Entrance is. 1 Fire exit is immediately above main requiring an extension ladder, the other is found in a cabin in the woods out to the far right of the ship/mansion. The skybox turns red once you enter the mansion grounds.
 * General Summary: This moon acts as a cheaper counterpart to Rend/Dine, boasting both Nutcracker and Butler spawns alongside many other enemies such as Harp Ghosts, and a guaranteed SDM interior. As such, it can be extremely profitable if you take advantage of the SDM extra loot gimmicks and fighting the Nutcrackers / Butlers / Harp Ghosts, but is much less profitable than other moons of a similar tier if you fail to take advantage of the mechanics. The outside enemies is mostly Dogs and Giants who also spawn much earlier in the day than usual, which combined with the lack of cover makes Giants especially oppressive for those unprepared. Baboon Hawks can also spawn, which can be very annoying if they steal one of the few high-value items you have looted.
-![image](https://github.com/user-attachments/assets/c29e9feb-5ced-4783-b11a-db421e3db2d5)
-![image](https://github.com/user-attachments/assets/053a69cc-ae7d-4fb1-8c95-063dcf00a870)
+
+<img src="https://github.com/user-attachments/assets/c29e9feb-5ced-4783-b11a-db421e3db2d5" width="1080">
+<img src="MoonScreenshots/SanguinePOV.png" width="1080">
 
 </details>
 
@@ -572,8 +577,8 @@ Not much to say, they are in-between intermediate and premium. They generally of
 * Outside Description: A set of small bunkers housing the Main entrance and many Fire Exits, all on tops of small mountains, seperated and connected together via rope bridges. Main Entrance is found across the bridge immediately behind the ship, and then around + up the mound there. 1 Fire Exit can be found to the left of main, with another past a different bridge linking to the ship's mountain, on the far side of the map from Main. An additional Fire Exit can be found on top of the mountain next to the ship, and 2 other Fire Exits are inaccessible from the main area, only accessible via _each other_, once encountered in the Facility, effectively just acting as links between parts of the interior rather than a link to the outside moon. Late in the game, the Facility will explode, which appears to mostly be a cosmetic effect. There is a swing at Main Entrance, that when pushed, falls down onto the Ship's mountain, allowing for a quick 1-way 1-time trip back to the ship, ideal at the end of the day or when carrying lots of 2-handed items.
 * General Summary: Gratar's main strengths as a almost-premium paid moon is a fair amount of items, a relatively safe outside area, and the closest ship to entrance distance in the entire modpack (The Fire Exit above the ship just requires climbing the ship ladder, getting on the ledge with an Extension Ladder, and then using another extension ladder to get up the hill). It also boasts having the Office and Tower interior as it's main interiors, which both involve pooling all the items into Main easily via an Elevator shaft. The swing outside Main Entrance then allows for taking all these items back easily. The main challenges on Gratar are the abundance of traps, and what happens if something deadly ends up camping the Main area in these interiors (where you have pooled all the items together). The outside area can also be dangerous with weather and enemies, due to how claustrophobic it is, though it is still trivial compared to the outside areas of most later-game moons. Rarely, a Thumper can spawn outside, pacing up and down the narrow bridges.
 
-![image](https://github.com/user-attachments/assets/f8ba8119-1d22-48f3-95e2-6bf03d400889)
-![image](https://github.com/user-attachments/assets/a290de4b-364b-4813-a380-cdc4d7408179)
+<img src="https://github.com/user-attachments/assets/f8ba8119-1d22-48f3-95e2-6bf03d400889" width="1080">
+<img src="MoonScreenshots/GratarPOV.png" width="1080">
 
 </details>
 
@@ -600,8 +605,8 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 * Outside Description: A dark heavily fogged snowy valley. Main can be found by following the trail of lights from the ship, with a small shortcut possible by going around the left side of the hill on the way there through the dark. 1 Fire exit can found in the bottom of the valley, located to the right of main, which can be found consistently by running along the wall of main and continuing in a straight line until you reach the valley. The valley can also be reached faster by experienced players via going up the hill next to the ship and then carefully dropping down the valley. There is a small cabin on the way to main that can be used as cover from Giants.
 * General Summary: Iconic for its loot quality and high nutcracker spawns, Rend was vanilla's meta moon for quite some time before Artifice came along, and even then is still considered one of the best, and the same holds true in our modpack. The items average a decent value, so do not be fooled by the seemingly low item count. The mansions that spawn here are particularly ideal for fighting the nutcrackers, whereas the mineshafts are generally trickier to fight them in but boast extra scrap spawns, and the SDM gets the best of both. Turrets and other similar traps are also very rare on Rend. The outside fog makes it hard to tell where enemies are making Dogs especially deadly, and the lack of cover can make dealing with Giants tricky. Redwood giant are known to spawn frequently, which can both distract dogs and eat giants, but also block the narrow path leading to the ship and cause issues. Other than Nutcrackers, there is a mix of more deadly later game creatures, as well as Harp Ghosts for extra profit.
 
-![image](https://github.com/user-attachments/assets/4cf1cdda-ea69-460d-b5a7-33ffab8fff2b)
-![image](https://github.com/user-attachments/assets/2585849b-b730-4718-8553-cc666e9eb4bb)
+<img src="https://github.com/user-attachments/assets/4cf1cdda-ea69-460d-b5a7-33ffab8fff2b" width="1080">
+<img src="MoonScreenshots/RendPOV.png" width="1080">
 
 </details>
 
@@ -622,8 +627,8 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 * Outside Description: A dark and very foggy snowy valley, much more claustrophobic than Rend. Main can be found by following the valley straight ahead of the ship past a chain-link fence in the side of a hill, and the 1 Fire Exit can be found further ahead at the large structure. There is multiple other slower paths that can be taken through the valley to reach Main / Fire Exit, that might be preferred if there is enemies or obstacles in the way. The tight valleys make avoiding enemies especially difficult.
 * General Summary: The ugly big brother to Rend, Dine is more expensive, replaces the high spawn rate of Nutcrackers with Butlers, is slightly larger, and has one of the highest trap spawn rates of all moons in the game. This generally makes it a worse counterpart. However, in our modpack the item count is significantly higher, as well as butler knives being buffed to be a bit more useful, making Dine a more ideal option for larger groups or when properly prepared. The interior odds of a higher SDM chance than Rend also lends itself to potentially being even more profitable than Rend. 
 
-![image](https://github.com/user-attachments/assets/4967714d-c739-4937-bf45-6314103ecff7)
-![image](https://github.com/user-attachments/assets/67823944-f884-4650-bc5e-4b9f1a1c2fdd)
+<img src="https://github.com/user-attachments/assets/4967714d-c739-4937-bf45-6314103ecff7" width="1080">
+<img src="MoonScreenshots/DinePOV.png" width="1080">
 
 </details>
 
@@ -643,8 +648,9 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 * Interior Size: x2.6
 * Outside Description: A very large snowy moon situated on a mountain and cliffside. Main can be found by following a long cruiser trail in front of the ship, going all the way around the mountain clockwise. 1 Fire Exit can be found above main via a ladder and walking around to an upper area. The other Fire Exit can be found by instead going anti-clockwise around the mountain from the ship, leading to a Security Door with the Fire Exit behind it. This door can spawn in closed, requiring the terminal or a hacking tool to open. There is also a parked ship next to main, that comes with a charging station.
 * General Summary: The cruiser counterpart to Dine/Rend, Pinnacle boasts a higher item count as well as the Museum interior being common enough (which adds lots of extra scraps), at the cost of the cruiser basically being mandatory. Even the long walkable route to the Fire exit is not consistent due to the security door in front then requiring opening sometimes. The spawns inside are a mix of later game enemies, and outside Giants and Dogs can be expected which are fairly easy to avoid or kill using the cruiser. The charging station inside the parked ship outside main further incentives staying at main rather than doing multiple trips back to the ship. It is possible to slip down the cliff by the Ship charger to reach spawn safely, as a one-way trip, and the Jetpack could also be useful for going straight up to the Entrance from the Ship.
-![image](https://github.com/user-attachments/assets/36f80212-54b6-4067-810c-35a3770ae4b7)
-![image](https://github.com/user-attachments/assets/bbf92a35-f2a0-46e8-aef8-a9a74f06c3e0)
+
+<img src="https://github.com/user-attachments/assets/36f80212-54b6-4067-810c-35a3770ae4b7" width="1080">
+<img src="MoonScreenshots/PinnaclePOV.png" width="1080">
 
 </details>
 
@@ -665,12 +671,15 @@ The iconic standard set of premium moons. In Vanilla until Artifice was added, t
 * Outside Description: A very small fogged snowy moon, main can be found immediately in front of the ship by ascending a staircase and ladder, with the Fire Exit to the left of main once up at that level. Items can be dropped from main down to a lower level. Enemies spawn outside in the snowy fog, and can then move in and utilize the staircase like players.
 * General Summary: An iconic later game moon, Titan boasts potentially higher item count and very quick item transport between main and the ship as well as a very easy to access Fire Exit, at the cost of it being claustrophobic and therefore hard to deal with enemies on the stairs, and the interior being one of the largest in the modpack, spreading out the items. The enemies are a mix of later game enemies, and there is more traps present here than most other Snowy moons (besides Dine). Titan also uniquely has an even chance for every single interior in the modpack, making it a roulette of sorts. On average, most interiors have an apparatus or other bonuses, so this makes it a good set of interiors on average.
 
-![image](https://github.com/user-attachments/assets/202adcdc-6b58-42ea-b86a-e96b54930d2a)
-![image](https://github.com/user-attachments/assets/dc42a09a-70d0-4ff7-ab36-953742046e6a)
-(Ship View)
+<img src="https://github.com/user-attachments/assets/202adcdc-6b58-42ea-b86a-e96b54930d2a" width="1080">
 
-![image](https://github.com/user-attachments/assets/3b0ecac9-f50c-46ff-9939-927f0c086e90)
+<br>
+
+(Ship View)
+<img src="MoonScreenshots/TitanPOV.png" width="1080">
+
 (Entrance View, where the marker is on the map)
+<img src="MoonScreenshots/TitanPOV2.png" width="1080">
 
 </details>
 
@@ -693,8 +702,9 @@ Same as the above, these ones just aren't a snowy climate but serve the same pur
 * Interior Size: x1.75
 * Outside Description: A large dark mushroom forest on some hills. Main can be found on top of the hill in front the ship, either from going straight ahead and up the fallen giant tree trunk, or by going to the right slightly and going up the hill. The 1 Fire exit can be found directly behind the ship down a pit at the base of the Dam next to the river. The dark is illuminated by the giant mushrooms. An easter egg radio can be found alongside the river behind the Dam. The moon uniquely changes more depending on the weather than other moons. Whenever a wet weather is present such as Rainy, Stormy etc. the low-down area by the Fire Exit will become semi-flooded, and large patches of quicksand will spawn outside, most noticeable at the ends of the tree trunk making it inaccessible.
 * General Summary: A cruiser-optional moon, Sorrow is possible to loot well without the cruiser, but is very restrictive due to the distance you must travel outside, which is bad when combined with the high spawn rates of enemies outside early in the day, and the presence of Anti-air traps denying Jetpack usage. The positioning of the Fire exit is also brutal due to requiring the player to either walk through a valley chokepoint which can be very tricky if Giants camp the area, or requiring the use of the ladder and staircase, which is slightly slower and makes bringing back 2 handed items more tricky. The moon also boasts a high spawn rate of Brackens, with them also able to spawn outdoors, making the moon especially deadly, but more manageable with the cruiser since the outside Brackens can be ran over. The weather effects also hurt the moon more by making the faster routes to the entrance more tricky, again further incentivising using the Cruiser. The interiors for this moon are uniquely more of the facility-like interiors rather than mansion-like interiors seen on other moons at this tier. There is also a fairly high chance for Nutcrackers to spawn, potentially leading to Rend-like profit from visiting here, as well as extra value since Shotguns are very effective for dealing with Brackens.
-![image](https://github.com/user-attachments/assets/e9e0a543-4dcb-4bc4-9b03-2d15972d37cf)
-![image](https://github.com/user-attachments/assets/a7ba9213-4d53-453c-aa80-d07e6b8b7585)
+
+<img src="https://github.com/user-attachments/assets/e9e0a543-4dcb-4bc4-9b03-2d15972d37cf" width="1080">
+<img src="MoonScreenshots/SorrowPOV.png" width="1080">
 
 </details>
 
@@ -713,8 +723,9 @@ Same as the above, these ones just aren't a snowy climate but serve the same pur
 * Interior Size: x2
 * Outside Description: An enclosed facility with a road cutting through. Main can be found by going along the path next to the ship into the tunnel on the right, with 1 Fire exit found behind the ship after following a path off to the side, and another Fire exit found by going past the tunnel in front of the ship, heading up some stairs and then continuing to the right over to a door.
 * General Summary: Secret Labs is most known for its very high chance for the SCP Foundation / ACF Facility interiors to spawn, which are very rare outside this moon, but it also has a 13% chance to give you any other interior in the game, sort of like Titan. The loot here is quite good in amount and quality, but the interior can also be fairly large, and the enemy spawns are likely slightly deadlier than other moons in this tier, with an noticeably higher spawn chance of Shy Guy and 999. The main benefit this moon has over others is the outside is chill throughout most of the day, with just a few dogs and occasional old birds later in the day. However, there is also a chance for the Shy Guy to spawn outdoors, so be careful when angling your camera outside to avoid aggro'ing him. This makes bringing items back and forth fairly hassle free. If the SCP interior spawns, lockpickers/keys won't be necessary as none of the doors spawn locked here.
-![image](https://github.com/user-attachments/assets/3cb56a3c-217f-41b0-8e56-cb170ec4f9c2)
-![image](https://github.com/user-attachments/assets/9da5a5f5-141d-4f8c-95f8-fe5b55886e35)
+
+<img src="https://github.com/user-attachments/assets/3cb56a3c-217f-41b0-8e56-cb170ec4f9c2" width="1080">
+<img src="MoonScreenshots/SecretLabsPOV.png" width="1080">
 
 </details>
 
@@ -735,8 +746,8 @@ Same as the above, these ones just aren't a snowy climate but serve the same pur
 * Outside Description: A relatively small desert/mesa moon, with several valleys and crevices to hide in to avoid the line-of-sight of Giants and Nutcrackers alike. 1 Fire Exit is found right next to Main, with Main being past the valley to the left of the ship. The other Fire Exit is found in pit on the far left of Main Entrance in the corner of the map.
 * General Summary: Etern's standout feature is its abundance of Nutcrackers, even more than Rend. They are common both inside and outside. This makes the moon dangerous but very profitable once you acquire of shotgun of your own. Paired with the Nutcrackers outside are frequent Giants. Unless you come prepared to kill them, its best to use the various bits of rocky terrain as cover to help sneak past them. Later in the day, a Nuke goes off, which appears to mostly be cosmetic and just adds fog and a recolor to the outside area. 
 
-![image](https://github.com/user-attachments/assets/bf43dc39-3a7e-4e5f-b21f-12085813cba9)
-![image](https://github.com/user-attachments/assets/850fe4b2-fa52-4dac-99c7-2035c63cf7d6)
+<img src="https://github.com/user-attachments/assets/bf43dc39-3a7e-4e5f-b21f-12085813cba9" width="1080">
+<img src="MoonScreenshots/EternPOV.png" width="1080">
 
 </details>
 
@@ -762,8 +773,9 @@ The ideal final stage of moons to visit, essential for hitting much higher quota
 * Interior Size: x1.16
 * Outside Description: A very dark gloomy forest, with giant trees and a large amount of foliage obscuring vision. With the ship on top of a hill, main can be found by going downhill and following the lit up path through the forest until you reach a large open cave, with the entrance further inside the cave. 1 Fire exit is at a cave to the right of the ship past a lake, another is found by holding left when leaving the ship, another to the left side of main, and the last Fire Exit in the main area being at a shack near the detonator to the left of the ship. When the detonator is activated, the cave to main will collapse and will be blocked, and all the closed Fire Exits will open. A further Fire Exit can be found behind the detonator in an enclosed forest area, that's designed to be confusing on purpose and mislead people to thinking they are inside the MAIN forest area.
 * General Summary: This moon is extremely deadly due to the abundance of "inside" enemies that can spawn outside, sometimes immediately upon landing, which can range from anything from Dogs to Coilheads, Jesters, Rolling Giants, Spiders etc. which synergise well with the heavy foliage obscuring vision. The Fire exits are also often useless until the detonator is used to open them, which then also blocks off Main Entrance. The moon also has 2 unique phenomenons. One is that there is a dense fog that temporarily appears indoors at set intervals, making navigation and dealing with enemies indoors very hard. The second is that the amount of Fire exits indoors is much higher than the amount outdoors, leading to multiple indoor exits linking to the same outdoor Fire Exit, creating strange one-way exit situations. The heavy foliage and giant trees make the cruiser very impractical. However, this moon is a repurposed early-game moon now made into an endgame one. With this, the item quality and amount is raised much higher to compensate for the difficulty, but the interior size remains very small, meaning that all the loot (as well as enemies) spawn much closer together than other moons, making Gloom potentially the most profitable non-cruiser moon in the pack. This moon also does not have SAMs, making the Jetpack extremely useful if you can dodge the giant trees as you are much less likely to get lost and you can completely bypass all the enemies on the ground.
-![image](https://github.com/user-attachments/assets/d21b73d6-118e-4a13-b9ac-a076fd0c3c57)
-![image](https://github.com/user-attachments/assets/5f90bd2d-441e-4691-a080-d1235b236f50)
+<img src="MoonMaps/GloomMap.png" width="1080">
+<img src="MoonScreenshots/GloomPOV.png" width="1080">
+
 </details>
 
 <details>
@@ -783,8 +795,8 @@ The ideal final stage of moons to visit, essential for hitting much higher quota
 * Outside Description: A small barren desert-like area with a set of Warehouses surrounded by a fence, with some pits outside. Main can be found straight ahead past the Warehouses. Fire Exit is immediately to the right of main around the corner. A shack can be found on the far right of the fence that can be used to sneak into the Warehouse area without going through the middle. The Warehouse doors can be opened/closed to trap enemies inside. Each Warehouse has a small door at the back that can be used to escape once the big door is sealed, or to open the big door if it is already shut. Each Warehouse door can spawn in open/closed randomly at the start of the day, which may already have Old Birds trapped inside.
 * General Summary: The endgame moon of vanilla, Artifice boasts high amounts of scrap and the ability to loot it effectively without the cruiser, but being easier with the cruiser since enemies can be run over with it and a cruiser jump can be performed with some practise, launching the cruiser all the way from Main back to the ship. The Fire exit is also very easy to access. The Warehouses can be used to trap Old Birds and other troublesome outside enemies, so its worth assessing each Warehouse at the start of the day and opening ones without anything trapped in them so that they can be used later. Inside there is high enemy spawns and decent trap spawns, but comparatively isn't as dangerous as its contemporaries despite the high amounts of loot.
 
-![image](https://github.com/user-attachments/assets/ec2f7c2e-1bd7-4432-bd4b-a14bcc37c106)
-![image](https://github.com/user-attachments/assets/0deaa613-79de-4d9e-b0e4-413de0c94fad)
+<img src="https://github.com/user-attachments/assets/ec2f7c2e-1bd7-4432-bd4b-a14bcc37c106" width="1080">
+<img src="MoonScreenshots/ArtificePOV.png" width="1080">
 
 </details>
 
@@ -804,6 +816,8 @@ The ideal final stage of moons to visit, essential for hitting much higher quota
 * Interior Size: 2.2x
 * Outside Description: A slightly narrow metallic facility-area above a cliff-face. The ship faces away from Main, where the bridge to the right of the ship leads onto the main platform, which then extends behind the ship down to where Main Entrance is past another small bridge. 1 Fire exit is found above the main outside area overlooking everything, and another is found off a ledge on the far end of the platform away from Main and near the ship, down a catwalk of stairs. An Easter Egg kirby plush can be found glowing red near the ship, that when interacted with kills the player. 
 * General Summary: An even harder counterpart to Artifice, Kast's tradeoff is more, a shorter distance to travel outside, and multiple Fire Exits, at the expense of a SAM always spawning (making Jetpack less useful), more oppressive outside entities (including Coilheads, Giants etc.), and very harsh indoors enemy spawn rates along with a large interior. The outside is also impractical for the cruiser and is rather narrow, definitively making it the hardest moon besides Maritopia. Flareguns to control the movement of enemies is highly recommended, as well as coming well-prepared with weapons and upgrades to get the most out of the moon.
+<img src="MoonMaps/KastMap.png" width="1080">
+<img src="MoonScreenshots/KastPOV.jpg" width="1080">
 
 </details> 
 
@@ -1134,4 +1148,20 @@ These moons are removed from the pack. The information here may be outdated or i
 * General Summary: The most chaotic and unfair moon in the pack, IKEA is notable for only having 3-4 high value items (several thousands in value), which is paired with a large interior size, making looting it very chaotic and random. The items can also frequently be problematic items such as Easter Eggs or Pages. This is paired with very high trap spawn rates, and very high enemy spawn rates inside and outside. The spawn rates are so high that its common to see multiple Giants spawn in outside before the ship has even fully landed. The spawns are also displaced so that outside enemies like Giants and Dogs can spawn inside, and inside enemies can spawn outside like Jesters and Coilheads. The spawn caps for each creature are also raised very high. In a larger group, the outside enemies can be manipulated by baiting them away from the entrance with the Cruiser along with running over the Giants, but otherwise its easy to get overwhelmed with all the enemies. The very low item count also makes looting very volatile, as you could be unfortunate with the items spawning out of bounds or being eaten by Maneaters, or otherwise just randomly spawning very deep in the facility.
 ![image](https://github.com/user-attachments/assets/c97aa2d9-336b-485d-ae3e-6bd0ad1781c6)
 ![image](https://github.com/user-attachments/assets/f4399731-64ff-4569-b391-d2726434c1ee)
+</details>
+
+<details>
+
+<summary><del>Galetry (Wesley Journey's Only)</delv> (Removed once the Wesley pack was deprecated)</summary>
+
+* Name: Galetry
+* Price: Free
+* Difficulty: F
+* Scrap Value Multiplier: N/A
+* Atmosphere: Breathable
+* Outside Hazards: None
+* Outside Scrap: None
+* Outside Description: A large gallery in the side of a small mountain/forested area. Inside is a selling area to the right similar to the one at Gordion. Upstairs is a Theatre area, where tapes can be played to unlock new moons. Several tapes can be found around the Theatre itself, and a hidden passageway can be found by turning a Lootbug statue, leading to a hidden area with a Butler on guard, where unique Wesley Moon Apparatuses can be placed to unlock the final moon in that pack. A small store can be found to the right of the ship, where some exclusive scraps can be bought.
+* General Summary: Outside of the unique gimmicks specific to the Wesley Journeys progression, the moon functions largely the same as the default Company, minus the Casino.
+
 </details>
