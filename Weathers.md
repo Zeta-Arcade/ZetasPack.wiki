@@ -1090,7 +1090,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Moon Filter:  | N/A |
 | World Effects:  | New spooky enemies are forced into the spawns for the moon. A minor red fog, rain effect and unique music is present outside, along with puddles of blood (purely visual). |
 | Enemy Spawn Effects:  | Dogs are injected indoors, and CountryRoadsCreatures are injected outdoors at night. The following enemies receive a 1.1x spawn multiplier: Ghost Girl, Mistress, Manor Lord, Cabinet, Rabbit Magician, Butler, Barber, CountryRoadsCreature, Shy Guy and Locker. New enemy reskins are injected inside: Floating Head (Bracken) and Emma (Ghost Girl)|
-| Scrap Spawn Effects:  | Shy Guy Paintings and Slenderman Pages have a 1.5x spawn multiplier  |
+| Scrap Spawn Effects:  | Shy Guy Paintings have a 1.5x spawn multiplier, and Slenderman Pages have a 6x spawn multiplier  |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | There is very little extra strategy to the weather. More deadly entities have been added to the spawn pools, and in general the spooky/deadly enemies have higher spawn rates, though this is paired with the higher scrap value. However, unlike Eclipse, the extra spawns do not scale higher on latergame moons, making Forsaken deadlier compared to Eclipsed on early game moons, but less deadly on latergame moons. |
 | Images:  | Forsaken Weather. The sky is dark and red, and there is a blood rain effect present. <br> <img src="WeatherScreenshots/ForsakenWeather.jpg" width="720"> <br> A patch of purely-visual blood outside. <br> <img src="WeatherScreenshots/ForsakenWeather1.jpg" width="720"> <br> A Floating Head enemy spotted at the end of a dark corridor, exclusive to this weather (Bracken Reskin). <br> <img src="WeatherScreenshots/ForsakenWeather2.jpg" width="720"> <br> The Floating Head attacking after being stared at for too long. <br> <img src="WeatherScreenshots/ForsakenWeather3.jpg" width="720"> <br> |
@@ -1360,7 +1360,7 @@ The initial starting weathers for most moons. On average they are very mild in e
 | Moon Filter:  | Cannot appear on Desolation |
 | World Effects:  | Almost all lights are off outside the ship including inside, and the environment is naturally much darker than normal, to the point of being impossible to navigate without a flashlight (assuming you aren't using cheaty brightness settings). New spooky enemies are forced into the spawns for the moon. A minor red fog, rain effect and unique music is present outside, along with puddles of blood (purely visual). |
 | Enemy Spawn Effects:  | Dogs are injected indoors, and CountryRoadsCreatures are injected outdoors at night. The following enemies receive a 1.1x spawn multiplier: Ghost Girl, Mistress, Manor Lord, Cabinet, Rabbit Magician, Butler, Barber, CountryRoadsCreature, Shy Guy and Locker. New enemy reskins are injected inside: Floating Head (Bracken) and Emma (Ghost Girl). The following enemies have a 1.5x spawn multiplier: CountryRoadsCreature, Shy guy, Locker, Barber, Coilhead, Rolling Giant, Aloe, Bracken |
-| Scrap Spawn Effects:  | Shy Guy Paintings and Slenderman Pages have a 1.5x spawn multiplier |
+| Scrap Spawn Effects:  | Shy Guy Paintings have a 1.5x spawn multiplier, and Slenderman Pages have a 6x spawn multiplier |
 | Interior Spawn Effects:  | N/A |
 | Strategy:  | The weathers have a slight synergy, where the reduced visibility makes all the enemies that can spawn indoors and outdoors a bit more difficult to deal with, but otherwise each downside from the weathers is rather self-contained. |
 
