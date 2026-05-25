@@ -187,63 +187,6 @@ Enemies that generally don't pose a big threat and can often be ignored. Do not 
 
 <details>
 
-<summary>Boomba</summary>
-
-* Name(s): Boomba, Roomba, Moving Landmine
-* Mod: LethalThings
-* Appearance: A small round Roomba (disk-shaped floor cleaning robot) with a flashing red light and small searchlight in front, making periodic beeping noises
-
-<img width="516" alt="image" src="https://github.com/user-attachments/assets/ffe9f62c-1cb8-48ff-9cf7-9481d9bd7842" />
-
-* Power Level: 1
-* Spawn Cap: 4
-* Spawn No.: 1
-* Time Spawn Curve: Consistent across the day
-* Group Spawn Curve: N/A
-* Health: Invincible, but blows up upon being stepped on
-* Body Value: N/A
-* Damage: Same as a Landmine
-* Behaviour: They roam around randomly with a small sight range, but once they see a player they slowly chase them. Upon being stepped on, they explode, with the same lethality of a Landmine. A few heavier enemies such as Thumpers and Coilheads can set them off as well.
-* Most Common Moon(s): Assurance (10% inside), Experimentation (8% inside)
-* Modpack Changes:
-> * Can be setoff by some enemies running over it
-* Strategy/Summary: Boombas are best either killed immediately, or kept around to be used against another enemy. Generally if you pay attention and manage stamina, they will be unable to sneak up on you and kill you. They can be safely detonated by sprinting over them and then jumping after to ensure you are out of range (Be careful there is no obstructions above you that can catch you and cause you to remain in the blast radius). This same tactic can timed when a killable enemy is nearby to kill it. This is especially effective against enemies that have lots of HP, as close range explosions always instakill.
-
-</details>
-
-<details>
-
-<summary>Aloe</summary>
-
-* Name(s): Aloe
-* Mod: Biodiversity
-* Appearance: A chunky green humanoid with white eyes and dark green spikes, that can be seen huddling around with a crouch, or going prone on the floor whilst stalking. When it is in it's kidnapping phase, it has glowing yellow marks on it.
-
-<img width="516" alt="image" src="https://github.com/user-attachments/assets/d978b6db-ca0e-42df-aa30-92ecd24859b5" />
-
-* Power Level: 1
-* Spawn Cap: 1
-* Spawn No.: 1
-* Time Spawn Curve: Low at the start of the day, peaks at 1x 1/3 through the day, gradually falls off to 0 at the end of the day
-* Group Spawn Curve: Normal between 0-1 alive, then gradually drops off at 2, and becomes very rare once 3 are alive. No effect since they are capped at 1.
-* Health: 6
-* Body Value: 70-80 (Rare enemy remains)
-* Damage: 25 (Instakill if enraged during kidnap phase)
-* Behaviour: They behave similarly to a bracken; roaming around out of sight of players, attempting to sneak up on them, albiet at a much higher speed. If all players inside are on full health, it will do it purely to observe them, will run away when looked at, and contact with them will do nothing. They will however slap back if attacked. However, once a player has taken any amount of damage, the Aloe will instead attempt to kidnap said player, sneaking up on them to try to drag them away to its "spot". Upon doing so, it will then heal the player up to full. During the dragging phase, the player is immune to damage and targetting from other enemies. Whilst captured, a player can escape by mashing space. Upon doing so, the Aloe will stop for a bit, before slowly chasing the player again. It's apperance changes, growing yellow glowing horns. It is much slower than during the initial kidnap phase, but it will relentlessy pursue the player and try to bring them back. Damaging the Aloe during this phase will cause it to be enraged, whereby it will instakill players it comes into contact with. If the player escapes, the Aloe will return to its original passive state, and will only true to kidnap if the player goes below full health again.
- 
-* Most Common Moon(s): Vow (10% inside), Sorrow/March (6% inside)
-* Modpack Changes:
-> * Can mimic player voices
-> * Moves much faster than usual whilst roaming and stalking, but moves slower during the kidnap phase
-> * Drops a body on death
-* Strategy/Summary: 
-Anytime an Aloe is seen, it is advised for players to avoid taking any damage, and if they do, then to always keep checking behind them, much more frequently than they would for a Bracken as the Aloe is more persistent. If grabbed, the player will need to keep trying to run away from the Aloe to find the nearest exit to escape. Since it can instakill when enraged, combat against it is not advised once it begins it's kidnapping phase. The benefit of the Aloe however is that it can heal a player to full, and players are immune to damage whilst being kidnapped, so anytime a player feels threatened whilst trying to escape, they can always let the Aloe grab them to bring them to safety and restore HP, at the cost of being back at the den again. Healing to full will not prevent the Aloe from chasing however, as it won't lose the target until they manage to escape on full health.
-
-
-</details>
-
-<details>
-
 <summary>Prototax</summary>
 
 * Name(s): Prototax, Penis thing, weird mushroom thing
@@ -608,7 +551,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Behaviour: Roams around the facility using standard "Patrol" AI. It has a limited cone of vision in front of it, but can see quite far away in that narrow cone. It will stomp around at a moderate pace, occasionally stopping and turning around as it continues it's search. Unlike most enemies, it will not aggro upon receiving damage, meaning it can be snuck up on and smacked from behind. Upon seeing a player, it will roar, stop all movement briefly, then begin charging, where it's speed will rapidly increase until it hits something or reaches it's target, where it will then lose momentum and repeat charging again. It can turn relatively fast when still, but struggles to turn when charging. When clos enough to a player, it will rapidly try to bite them. After not seeing a player for a while, the Thumper will roar again and return back to normal patrolling speed and behaviour.
 * Most Common Moon(s):
 * Modpack Changes:
-> * Can setoff Big Berthas and Boombas
+> * Can setoff Big Berthas
 > * Drops a body on death
 * Strategy/Summary: Whilst Thumpers can be avoided, the speed at which they sweep areas makes it more and more likely they will eventually end up finding the player. Thumpers can also spot players far away down corridors and roar outside of audible range, causing them to seemingly charge in out of nowhere, which will often kill players. Getting attacked by a Thumper by surprise usually results in death, as the first 2 hits are enough to put players on critical, basically guaranteeing the 3rd hit will kill them as they are unable to escape easily. Thumpers can also open doors quickly, preventing this from being an effective strategy. Thumpers are tricky to run away from, as on paper they are faster than players, but their poor turning speed combined with losing speed when they hit a surface means they can be lost by making many turns and forcing them to bump into obstacles. Thumpers, like spiders, can also be jumped over, which can work out nicely if they continue to then sprint further past the player, putting more distance between the two. Hiding in the corners of doorways is a double edged-sword, as sometimes this could mean the Thumper goes straight past, whilst other times it might immediately spot the player beside it in the corner and bite them. Overall, killing thumpers is the preferred way of dealing with them. If possible, the best method is to get behind them and keep smacking their body from behind, which prevents the Thumper from ever seeing or aggro'ing onto the player. Careful players can go behind the thumper as it rotates whilst patrolling, avoiding entering it's line of sight. Should the Thumper spot a player, running in and immediately smacking it to prevent it building up speed is a good idea, so long as you then keep backing up and smacking it, never giving the thumper too much distance to get a chance to build-up speed. Once as a high speed, Thumpers become impossible to hit head-on without also getting hit, so waiting until they bump into something is a good idea. Sending a Turret into Berserk right as a thumper is coming through is also a good way of damaging it.
 
@@ -645,7 +588,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Most Common Moon(s):
 * Modpack Changes:
 > * Can mimic player voices
-> * Can set off Landmines, Boombas and Big Berthas
+> * Can set off Landmines and Big Berthas
 > * Is replaced 75% of the time by a Knight on SDM interiors when a Coil-head tries to spawn
 > * Can be killed via a Butler Knife, causing it to explode and drop a scrap
 > * It's head can be grabbed as an additional scrap once it begins it's death animation before exploding
@@ -676,7 +619,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Most Common Moon(s):
 * Modpack Changes:
 > * Can mimic player voices
-> * Can set off Landmines, Boombas and Big Berthas
+> * Can set off Landmines and Big Berthas
 > * Spawns in by replacing Coil-heads 75% of the time on SDM interiors
 > * Can escape outside to chase players (Unintended bug from StarlancerEnemyEscape)
 * Strategy/Summary: The strategy is identical to that of a Coilhead, besides the fact they can't be killed with a Knife or Spike Traps. Players in the SDM interior should always be weary of the statues nearby in case any of them randomly come alive as a Knight. The fact they can chase players outside means players should always turn to face the entrance once they have left to prevent any that do from chasing them further.
@@ -707,7 +650,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Most Common Moon(s):
 * Modpack Changes:
 > * Can mimic player voices
-> * Can set off Landmines, Boombas and Big Berthas
+> * Can set off Landmines and Big Berthas
 > * Only uses the Coilhead, ReverseCoilhead and RandomlyMoveWhenLooking AI types
 * Strategy/Summary: The first step with a Rolling Giant is to identify it's AI type. They are relatively fast when roaming around and have excellent vision in all directions, so it is best to be prepared to sprint away. If the Rolling Giant chases whilst being looked at, it is either a Reverse-Coilhead or Fake-Coilhead. If it stops, it is either a Coilhead or Fake-Coilhead. From that point, the player should assume it is a Coilhead / Reverse-Coilhead respectively, but always be on guard in case it turns out to be a Fake-Coilhead, which can be figured out by the Rolling Giant randomly breaking from its expected behaviour. Coilhead Rolling Giants are relatively easy to trap much in the same way as Coilheads, whilst Reverse-ones are much harder as looking at them even a tiny bit in a tight space can result in instant death, though it is still possible. Fake-Coilhead ones are almost impossible to trap properly, as their unpredictable movement makes them tricky to bait into an area and contain. Normal Coilhead Rolling Giants are generally the safest ones, as they are easy to prevent from attacking and are slow at moving as they don't get a chance to buildup speed. Reverse-Coilhead Rolling Giants are much deadlier as they will follow closely behind players as they always want to be in line-of-sight of players they follow, making it very easy to look at them and cause them to charge. They can also be made to charge by _other_ players looking at them, making them even deadlier in uncoordinated teams. Fake-Coilhead Rolling Giants are mostly deadly in terms of their trickery. In terms of avoiding them, it is completely random if they decide to behave and stay still when looked at or charge, making it hard to determine how dangerous they are compared to the other two.
 
@@ -831,7 +774,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 > * Can spawn on all moons
 > * Can showup on the monitor as holding an item, and no longer spin on the monitor
 > * Paths better, particularly when hiding in the ship, or when using exits
-> * Can set off Landmines / Boombas / Big Berthas
+> * Can set off Landmines / Big Berthas
 > * Is targeted and killed by Turrets
 * Strategy/Summary: Mimics should always be killed as soon as possible, as they can spot players from far away and track them over incredibly long distances. Even if they never spot a player, they have a habit of finding their way to exits and back to the Ship. Mimics can be killed fairly easily with a shovel by smacking them and sprinting back to prevent the mimic from running up and grabbing them. Mimics can be broken out of the kill animation on another player by being struck with a shovel or even fists, making the enemy very trivial to deal with so long as 2 people are present and 1 has a lethal melee weapon, as the mimic will be unable to secure the kill. If nobody has a melee weapon, mimics can still be stunned with fists to prevent them grabbing a player, though they will still give chase. Turrets and Landmines will also kill mimics. However, if the mimics begin amassing in numbers and killing players, stunning them to prevent them grabbing players becomes much more difficult, and instead the best option would be to just run away.
 
@@ -863,7 +806,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Most Common Moon(s):
 * Modpack Changes:
 > * Can mimic player voices
-> * Can set off Landmines, Boombas and Big Berthas
+> * Can set off Landmines and Big Berthas
 > * Chases players that spot it almost immediately after being seen
 > * It's spawn curve patched so it can spawn more easily
 > * It's power level reduced so it can spawn more easily and because it is not a very oppressive enemy
@@ -1039,7 +982,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Behaviour: Patrols around randomly, only moving each time it makes "honk" noise, jumping forward. The pace of these honks increases during the day, making the entity faster as the day goes on. Upon seeing a player, it will begin trying to jump towards them and follow them through areas, able to open doors. It instakill players that make contact with the giant pair of scissors it is holding. It is only visible to players when they are close to it, but the entity itself has good vision.
 * Most Common Moon(s):
 * Modpack Changes:
-> * Can set off Landmines, Boombas and Big Berthas
+> * Can set off Landmines and Big Berthas
 > * Multiple Barbers now function properly
 > * Can now open doors properly, and their drumroll is no longer desynced from their movement
 * Strategy/Summary: Barbers can be heard quite easily due to their loud honk as they move. The key to surviving Barbers, particularly in tight spaces, is to get close enough to them to see their body and orientation, and then jumping out of the way before they lunge with the next honk, being careful to avoid the scissors at all times. Whilst avoiding the Barber entirely is preferred, this sometimes isn't possible, so being close enough to see where the scissors are positioned is important to avoid it snipping you. Barbers can turn around quite abruptly as they jump, so be careful. Barbers are worth trying to trap, but this can be difficult as they can easily open doors when chasing players, making a Lockpicker less effective for this unless they are led into a deep enough room to buy time for the Lockpicker to work. Security doors are more effective with some coordination with another player.
@@ -1102,7 +1045,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Most Common Moon(s):
 * Modpack Changes:
 > * Drops a body on death
-> * Can set off Boombas / Big Berthas
+> * Can set off Seaminess (From Shotgun) and Big Berthas
 * Strategy/Summary: The Nutcracker is an enemy that should almost always be attempted to be killed whenever the player has a means to, as the Shotgun it drops is very useful, along with a decent value body. Killing one initially normally requires a Shovel. Doing so requires the attacking player to strike the Nutcracker with hit/run tactics, by coming out of cover to bait it to shoot, entering cover whilst the shot goes off, then coming out to smack it, and repeating. The best window to strike it is after it does 2 shots and is reloading. However, since you can only get 2 hits in safely before it finishes reloading, and it has 5 total HP, and it enrages on 1 HP, the best strategy is to smack it once, hide, then smack it twice after baiting out it's 2 shots, then hide and repeat a 2nd time to finish it off. This way, the Nutcracker is killed whilst still reloading on it's lowest HP, bypassing having to deal with it on rage mode. If the player is fortunate to have a Rocket Launcher, already obtained a Shotgun, or can use sometime like a Landmine or Turret nearby, the Nutcracker can be killed quickly without the use of a Shovel. After being stunned with a flashbang, it can also be killed quickly with Shovels or Knives before it can awaken again. Care must be taken to never walk directly into a Nutracker, even when patrolling, as it will instakill the player with a kick. Communication when it is scanning to avoid players triggering it is important, as once it is enraged it becomes dangerous to everyone. If there is no means to kill the Nutcracker, it can generally be safely avoided when not dealing with other threats, but it becomes extremely deadly when paired with anything else, as almost all other enemies force the player to move or react in some way which will trigger the Nutcracker. Nutcrackers can sometimes be killed by friendly fire from other Nutcrackers getting in the way. Nutcrackers can be detected before even going indoors via scanning on the terminal and seeing that a "Shotgun" is listed as a scrap indoors (though this also possible from an Enforcer Ghost too).
 
 </details>
@@ -1130,7 +1073,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Modpack Changes:
 > * Can mimic player voices
 > * The animation for the hand cranking speeds up as it gets closer to popping (No effect on winding speed)
-> * Can set off Landmines / Boombas / Big Berthas
+> * Can set off Landmines / Big Berthas
 * Strategy/Summary: The Jester is a very simple but deadly enemy, since it is unkillable by normal means, extremely fast once popped, and able to know where all players are inside the interior. The best counterplay is to avoid the Jester as much as possible if you happen to see it before it sees you, as this prevents it following anyone and subsequently transforming. Skillful players can bait the Jester over to an area to trap it via a Security Door / Lockpicker so they no longer have to deal with it, but this requires gradually moving it closer to the spot, as once it begins winding it isn't possible to move it. Once it pops, notices everyone is outside, and then goes back to passive, players trying to trap it must IMMEDIATELY head back to where it was before it has a chance to wander deeper into the interior, or else any progress made bringing it to the capture area is lost. Tools such as a Flaregun can be quite effective at baiting the Jester away to buy yourself time when trying to escape. The Jester is at it's most deadly when it arrives unexpectedly, due to poor communication, or when a player is lost deep in the interior and encounters one. Under such circumstances, very little can be done to survive besides hoping to find an exit quickly or teleporting out. Care must be taken when a Jester is following prior to winding, as it can block doorways and trap players if it starts winding on top of one.
 
 </details>
@@ -1195,7 +1138,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Most Common Moon(s):
 * Modpack Changes:
 > * Can mimic player voices
-> * Can set off Landmines / Boombas / Big Berthas
+> * Can set off Landmines / Big Berthas
 > * Max speed multiplier increased from x2.4 --> 3x
 * Strategy/Summary: CountryRoadsCreatures are stealth-based enemies. Much like a Jester, communication between teammates and avoiding them is important. If a single person dies to one, everyone else will suffer as it will remain at max speed for the rest of the moon trip. For this reason, it is advised to try to die to anything else when cornered by one. Prior to being chased, players should do their best to avoid being seen, so that it can never begin increasing it's speed. Trapping one is very advantageous but difficult to do, with the only reliable way being to use a Security Door or sacrificing a player to bait it deep into an enclosed area to be sealed with a Lockpicker. Whilst grabbed players can be saved via stuns or another player striking it with a shovel, this doesn't help much as soon after it will pursue at max speed.
 
@@ -1350,44 +1293,6 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 
 <details>
 
-<summary>Void Head</summary>
-
-* Name(s): Void Head, Dark Springman
-* Mod: WesleysInteriors
-* Appearance: A large, floating severed head of what appears to be a Coilhead, though pitch black with glowing white eyes
-
-<img width="516" alt="image" src="https://github.com/user-attachments/assets/782454f7-fdc6-46b0-800b-59b35bacaacc" />
-
-<br>
-
-(Abduction Eyes)
-
-<br>
-
-<img width="516" alt="image" src="https://github.com/user-attachments/assets/560c603e-993f-4c33-ac95-e1b9baacaa4d" />
-
-<br>
-
-(Void Head)
-
-* Power Level: 0
-* Spawn Cap: 2
-* Spawn No.: 1
-* Time Spawn Curve: N/A
-* Group Spawn Curve: N/A
-* Health: Invincible
-* Body Value: N/A
-* Damage: Instakill
-* Behaviour: Only spawns inside the Rubber Rooms interior inside a dark pocket dimension area. Outside of the pocket dimension, small white eyes can occasionally be seen, that when touched teleport the player into the pocket dimension with the void head, abducting them. The Void Head inside the pocket dimension behaves similarly, to a coilhead, only moving when looked at and insta-killing them on contact. However, it does not roam on it's own. Instead, it be encountered by a player entering line of sight of it first. Also like a coilhead, it seems to deal no contact damage when touched if it is being watched.
-* Most Common Moon(s):
-* Modpack Changes:
-> * N/A
-* Strategy/Summary: There isn't much unique strategy to it besides the standard coilhead practise of looking at it prevent it attacking you, and keeping some distance. The pocket dimension area itself has some scraps, so it may be worth touching the abducting eyes to get sent there for loot. Otherwise, players should look out for the abducting eyes and avoid contact to avoid being sent there.
-
-</details>
-
-<details>
-
 <summary>Red Pill</summary>
 
 * Name(s): Red Pill, Obunga, Nextbot
@@ -1438,7 +1343,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Most Common Moon(s): 
 * Modpack Changes:
 > * Drops a body on death
-> * Can setoff Landmines / Boombas / Big Berthas should it ever find itself in the presence of one
+> * Can setoff Landmines / Big Berthas should it ever find itself in the presence of one
 > * Is targeted and killed by Turrets
 * Strategy/Summary: As these entities are passive, there isn't much strategy to them as they can largely be ignored. They are targetted by Old Birds which can make for a distraction, but this isn't very useful as they leave by midday, whereas Old Birds tend to wakeup near the end of the day. Manticoils can be killed by hostile entities walking into them, meteors, and even players if they are able to sneak up on them and strike them as they try to fly away. They drop a low value scrap though, so it's usually not worth the effort to try to hunt them.
 
@@ -1491,7 +1396,7 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Most Common Moon(s):
 * Modpack Changes:
 > * Drops a body on death
-> * Can setoff Landmines / Boombas / Big Berthas should it ever finds itself in the presence of one
+> * Can setoff Landmines / Big Berthas should it ever finds itself in the presence of one
 > * Is targeted and killed by Turrets
 > * Has a 1% chance to die to LethalHands punches
 * Strategy/Summary: Tulip Snakes are a nuisance enemy. Unexpecting players can be killed by them by being dropped from high in the air, led off cliffs, or crashing into a wall or tree too fast (much like with a jetpack). They also produce noise which attracts Eyeless dogs later in the day, as well as slowing down the player and obscurring their vision, and making them a target for Anti-Air traps. For this reason it is generally beneficial to kill them as soon as possible to prevent issues later on. However, players with some experience can actually use Tulip Snakes to evade danger by flying over enemies and skipping sections of the terrain. Whether to keep them around or kill them should be determined early, so players then plan how to play around their presence/absence later in the day. Caution should be advised when taking Tulip Snakes indoors, as they can setoff traps (including Big Berthas), so it is generally ill-advised to let them wander off indoors.
@@ -1546,36 +1451,9 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Modpack Changes:
 > * Drops a body on death
 > * Since it can be spectated and spoken through, it can act as a way for dead players to reliably communicate with alive ones
-> * Can setoff Landmines / Boombas / Big Berthas should it ever find itself in the presence of one
+> * Can setoff Landmines / Big Berthas should it ever find itself in the presence of one
 > * Is targeted and killed by Turrets
 * Strategy/Summary: Peepers are a nuisance enemy. Once attached to a player, they are largely detrimental as they slow them down and their noise will attract Eyeless Dogs. However, their noise can also help alert players when threats are nearby, most notably silent entities that can be hard to spot such as Snare Fleas, Brackens and Earth Leviathans. They can even detect invisible entities like Ghost Girl if they happen to be nearby, which can giveaway that said entities have spawned long before players would find out naturally. Still, in these cases just 1 Peeper being attached suffices; any extra ones just add extra weight for no benefit. Peepers can be killed to prevent later issues by first damaging the attached player, and then striking the stunned peepers on the floor before they get up. Peepers can also sometimes be snuck up and killed outside if players are quick to strike them before being noticed. Peepers also die to things such as the Ship Door, Stuns (Like Stun Grenades, Radar Booster flashes etc.) and Laser Pointers being shined in their eye (With all 3 methods meaning the attached player doesn't need to be hurt at all). Peepers can also be killed with a well-timed shovel swing in the middle of them lunging at a player, though this is hard to time, especially since they will all jump one after another. Similar to Tulip Snakes, letting them wander off indoors is ill-advised as they can setoff traps like Big Berthas, which can cause more chaos.
-
-</details>
-
-<details>
-
-<summary>Boom Bird</summary>
-
-* Name(s): Boom Bird, Mic Birds
-* Mod: Biodiversity
-* Appearance: A small beige bird, with the head of a large square siren/speaker
-
-<img width="516" alt="image" src="https://github.com/user-attachments/assets/a0f0b8c3-895b-4ecb-a34e-19aefb0fc69f" />
-
-* Power Level: 1
-* Spawn Cap: N/A
-* Spawn No.: 1
-* Time Spawn Curve: (Daytime) 1x in the first 1/4 of the day, gradually decreasing to 0x by the end of the day
-* Group Spawn Curve: N/A, but overtime they duplicate and spawn more, with a very high cap
-* Health: 3
-* Body Value: N/A
-* Damage: N/A
-* Behaviour: Spawns in, and will path it's way as close to the side of the ship as it can get to. Upon reaching it, it will nest there. After nesting for a little while, it will "honk", which can either spawn another Boom Bird outside somewhere or mess with the electronics of the ship (Toggle lights, open/close with ship doors, switch the radar). If left uninterrupted, they will amass into a very large group. When attacked, they stop nesting and will run away for a bit, before returning to trying to nest near the ship. After 3 hits, they die. If they see a Radar Booster that is turned on, they will follow it instead of nesting at the ship and will prioritise interacting with it (Triggering the "Hello" and making it flash) over doing anything else, keeping them "occupied".
-* Most Common Moon(s):
-* Modpack Changes:
-> * Can setoff Landmines / Boombas / Big Berthas should it ever find itself in the presence of one
-> * Is targeted and killed by Turrets
-* Strategy/Summary: Boom Birds can be a very impactful nuisance enemy. Whilst 1 doesn't do much, 1 is enough to create an army eventually, that will make simple tasks like getting into the ship or using the radar much more difficult. Their impact is further multiplied by many modded changes in the modpack, such as the Ship Doors being able to crush players as well as attracting dogs, which makes them a far more deadly entity. Boom Birds should be killed on sight most of the time, and players should listen out for their footsteps to locate and kill them before they can reach the ship and spawn more. Alternatively, players can occupy them with a Radar Booster, which will prevent them from tampering with electronics and keep them occupied. For this reason, it can be a good idea to always leave a Radar Booster turned on near the ship in case some happen to spawn during the day. During Stormy weather, this setup will normally kill the Boom Birds too, as the lighting will target the Radar Booster. Another counter to them is to remember to leave a shovel at the front porch of the ship, in case players come back only to be locked out by Boom Birds, so they can dispose of the birds before trying to get back into the ship. However, in some niche scenarios Boom Birds can actually be useful. For starters, they can be left to multiply to farm them for Coins. Second, their Radar Booster spam can attract dogs towards them, and if enough spam it, they can even stunlock Giants caught in them. This can be hugely beneficial, as usually there is no way for solo players to use a Radar Booster to kill a Forest Giant effectively. This strategy requires letting the Boom Birds duplicate enough to be able to spam the Radar Booster frequently enough to actually be useful though, so players need to decide if this is worth doing.
 
 </details>
 
@@ -1632,9 +1510,9 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Most Common Moon(s):
 * Modpack Changes:
 > * Will path to and can Enter/Leave the Facility at random intervals
-> * Can setoff Landmines / Boombas / Big Berthas
+> * Can setoff Landmines / Big Berthas
 > * Is targeted and killed by Turrets
-* Strategy/Summary: Urchins are a nuisance enemy. If left to duplicate, they can make navigating outside much harder, as well as camp entrances. They can also enter the facility and begin duplicating indoors, which makes getting out of the exits harder and makes them much more deadly due to the tight spaces as well as being able to trigger traps like Big Berthas. Whilst the damage is low, it is enough to finish off low-HP players, or to make them targets for the Aloe / Bruce. Unlike Tulip Snakes, Boom Birds and Peepers, Urchins serve no benefit to the player besides the fact they could be used to setoff traps indoors to clear them out, though their slow speed and unpredictable movement makes it hard to take advantage of. Generally, it is best to just kill Urchins as soon as possible, preventing them from duplicating further. This can be done fairly easily with a shovel, just by being careful to not get too close and get stabbed. Lighting during stormy on conductive items is another way they can be killed. Urchins can also die to contact with enemies such as Eyeless Dogs.
+* Strategy/Summary: Urchins are a nuisance enemy. If left to duplicate, they can make navigating outside much harder, as well as camp entrances. They can also enter the facility and begin duplicating indoors, which makes getting out of the exits harder and makes them much more deadly due to the tight spaces as well as being able to trigger traps like Big Berthas. Whilst the damage is low, it is enough to finish off low-HP players, or to make them targets for the Nancy / Bruce. Unlike Tulip Snakes and Peepers, Urchins serve no benefit to the player besides the fact they could be used to setoff traps indoors to clear them out, though their slow speed and unpredictable movement makes it hard to take advantage of. Generally, it is best to just kill Urchins as soon as possible, preventing them from duplicating further. This can be done fairly easily with a shovel, just by being careful to not get too close and get stabbed. Lighting during stormy on conductive items is another way they can be killed. Urchins can also die to contact with enemies such as Eyeless Dogs.
 
 </details>
 
@@ -1660,11 +1538,11 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 * Most Common Moon(s):
 * Modpack Changes:
 > * Drops a body on death
-> * Can setoff Landmines / Boombas / Big Berthas should it ever find itself in the presence of one
+> * Can setoff Landmines / Big Berthas should it ever find itself in the presence of one
 > * Is targeted and killed by Turrets
 > * Spawn cap increased from 1 to 2
 > * Will not spawn during Tornado or Meteor Shower
-* Strategy/Summary: Redwood Titans (Or Redwood Giants) are more of a nuisance than a direct threat. Whilst they can be beneficial since they hunt Forest Giants who are a much more oppressive and deadly entity, their sight can be unreliable, often requiring players to actually lead the Forest Giants near the Redwood, which isn't always guaranteed to work. Redwoods are more a threat when combined with other entities, as they deny the area around them to players, which can synergise nastily with any other entities that control the space well such as Ogopogos or Forest Giants. Another unique threat they possess is if they happen to be in the path of the ship as it is leaving, they can slip into the ship briefly, which is enough to push players outside of the ship and kill them. They can even be a threat to players inside the ship when it is landed, as sometimes their feet clip inside and can still damage players, so it's advised to stay alert and get out of the way.
+* Strategy/Summary: Redwood Titans (Or Redwood Giants) are more of a nuisance than a direct threat. Whilst they can be beneficial since they hunt Forest Giants who are a much more oppressive and deadly entity, their sight can be unreliable, often requiring players to actually lead the Forest Giants near the Redwood, which isn't always guaranteed to work. Redwoods are more a threat when combined with other entities, as they deny the area around them to players, which can synergise nastily with any other entities that control the space well such as Forest Giants or Eyeless Dogs. Another unique threat they possess is if they happen to be in the path of the ship as it is leaving, they can slip into the ship briefly, which is enough to push players outside of the ship and kill them. They can even be a threat to players inside the ship when it is landed, as sometimes their feet clip inside and can still damage players, so it's advised to stay alert and get out of the way.
 
 </details>
 
@@ -1802,7 +1680,7 @@ It should also be noted Beehives generally have a higher value the further they 
 * Modpack Changes:
 > * Drops a body on death
 > * Can Enter/Leave the Facility at random intervals, resulting in them looting parts of the facility and bringing items back to their nest
-> * Can setoff Landmines / Boombas / Big Berthas
+> * Can setoff Landmines / Big Berthas
 > * Is targeted and killed by Turrets
 > * Their nests are patched to spawn in better without being blocked
 * Strategy/Summary: Baboon Hawks are an unpredictable and therefore slightly complicated entity to deal with. If possible, it is almost always beneficial to just kill them, though there may be some slight benefits to keeping them alive, such as letting them slowly attack nearby entities, letting them loot items from indoors and bring them back to the nest, or letting them setoff traps indoors. However, their roaming behaviour, combined with them being very territorial and them purposefully attacking vulnerable players makes them a very dangerous entity to keep alive. When on low health or when carrying valuable items, it is recommended to be as far away from them as possible to avoid getting jumped by them. Whilst experienced players can take Baboon Hawks easily in a 1-on-1 with a melee weapon, it is best to attack them in a group, to reduce the window of time the Baboon Hawk has to lunge at a player and try to damage them. When fighting them, straffing back and forth to avoid their attack range but remaining close enough to strike them yourself is important, with it also being good to listen out for their roars as they prepare to charge at a player. Baboon Hawks can be especially deadly when they camp entrances, as they can completely prevent a player from leaving safely by rapidly damaging them as soon as they enter/leave the facility. It's therefore good to lookout for them camping, and then either use a different entrance, attack them as a group, or carefully use hit/run to gradually kill them off to avoid getting killed.
@@ -1836,61 +1714,6 @@ It should also be noted Beehives generally have a higher value the further they 
 
 <details>
 
-<summary>Ogopogo</summary>
-
-* Name(s): Ogopogo, Nessie, Sea Worm, Lake Monster, Loch Ness
-* Mod: Biodiversity
-* Appearance: A very large dark-blue "Nessie" like creature (Plesiosaur, large aquatic reptile with a smooth head, long neck, and a big mouth with rows of teeth), usually hidden underwater but emerges with it's long neck and big mouth to attack players.
-
-![OgopogoSnatch](https://github.com/user-attachments/assets/b3e12ebb-5ca1-4a92-8724-4a7ecb9b3731)
-
-* Power Level: 2
-* Spawn Cap: 1, though varies between moons
-* Spawn No.: 1
-* Time Spawn Curve: (Outside) 1x at the start of the day, gradually falling off to 0x by the end of the day
-* Group Spawn Curve: N/A
-* Health: Invincible, but seems to die to some rare instakill situations
-* Body Value: N/A
-* Damage: Technically none, but normally kills players via fall damage (instakill usually) or drowning
-* Behaviour: Only spawns at specific spots on certain moons within a pool of water. Will roam slightly in that area in random directions, but never straying too far or leaving the water. It's body is submerged under the ground beneath the water, usually not visible. Upon a playing coming within range, it will lock onto them and begin slowly moving towards them and making a loud growling noise that can be heard across the entire moon, even indoors. During this period, the Ogopogo is "charging" up. If a player is still close to it whilst it is fully charged, it will emerge from the water and attack the player. This charge can persist for a bit even after the target has left the area, causing the Ogopogo to instantly attack a player that comes back into range again. If players remain out of range for a bit, the charge will be removed, and so entering the area again will instead cause it to repeat the originally growling behaviour and start charging again. When it attacks, it will target 1 player, grab them, lift them up high into the air, and then sink back down into the water, releasing the player some distance in the air, usually killing them via fall damage. The full attack animation will play out, even if the player manages to just barely escape being grabbed. After attacking, the Ogopogo spawns Vermin in the water to finish off any players that survive the fall damage. After attacking, the charge is fully reset, meaning it has to do the growling phase again at any other targets before attacking them. The Ogopogo can also grab the same player repeatedly if they remain in range when a charge is completed, preventing escape. Technically the Ogopogo can be killed, such as with a Nuclear Bomb scrap going off, but it is unknown if other sources of damage can kill it.
-* Most Common Moon(s):
-* Modpack Changes:
-> * It's lose range is extended slightly, meaning players need to get a bit further away for it to forget them
-> * Makes ambient noise inside the Mineshaft much more often
-> * Can spawn more than once on the same moon
-> * Removed from Gorgonzola due to being too oppressive at the Main Entrance
-* Strategy/Summary: The Ogopogo is an extremely oppressive outside enemy, though only in a limited area. The area around an Ogopogo acts as a no-go zone, as only brief dips into it are safe, as the Ogopogo will quickly aggro onto players nearby and charge it's attack. This attack can then catch players off-guard who back away and then return, expecting it to have "forgotten" them by now. Usually though, the growl gives players enough warning to back away before being attacked. Teleporting players who are grabbed by Ogopogo sounds like a good idea, but is ineffective in practise since the Ogopogo "drops" the grabbed player, resulting in them dying of fall damage in the ship, meaning they have to be teleported prior to the apex of the arc they are lifted into the air, which is a very small window. In most cases, players grabbed by Ogopogo are considered "dead", as if the fall damage doesn't kill them, then the Vermin that are spawned in the water or being re-grabbed by the Ogopogo will usually finish them off.
-
-</details>
-
-<details>
-
-<summary>Vermin</summary>
-
-* Name(s): Vermin, Sea Leeches, Leeches, Worms
-* Mod: Biodiversity
-* Appearance: Very small, wriggly black / dark blue worm like creatures seen swimming in the water
-
-<img width="516" alt="image" src="https://github.com/user-attachments/assets/641366f3-0a2d-4e57-a07c-ddcee8f197c3" />
-
-* Power Level: 0
-* Spawn Cap: 8
-* Spawn No.: 1, though several are spawned by Ogopogo following an attack
-* Time Spawn Curve: N/A
-* Group Spawn Curve: N/A
-* Health: Invincible
-* Body Value: N/A
-* Damage: 5, though semi-rapidly
-* Behaviour: Only spawns after an Ogopogo grabs someone, and is confined to the water. Upon seeing a player nearby, it will begin following them, sometimes even underground as they go onto land. Once the player is in water at the same height as the Vermin, it will try to rapidly attack and damage them.
-* Most Common Moon(s):
-* Modpack Changes:
-> * Don't spawn naturally anymore (such as in Flooded weather), now only from when an Ogopogo attacks
-* Strategy/Summary: A simple entity, it just simply attacks and tries to kill players nearby in the water. There isn't much counterplay besides avoiding going in the water when some are present. Since they only spawns when an Ogopogo attacks, they aren't an entity players normally have to worry about.
-
-</details>
-
-<details>
-
 <summary>Bruce</summary>
 
 * Name(s): Bruce, Shark
@@ -1910,9 +1733,9 @@ It should also be noted Beehives generally have a higher value the further they 
 * Behaviour: Alternates between hovering in place, and slowly moving around in random directions. Upon detecting a player who is below 100% health, he will turn towards them and slowly move directly at them. When close, he will attempt to bite them, resulting in an instakill if it lands. The range he detects hurt players increases depending on how damaged they are (30 units (99 HP --> 51 HP), 60 units (50 HP --> 21 HP), 100 units (20 HP --> 1 HP)). If not aggro'd onto a player, he will passively follow any player holding a Pickle on a Stick.
 * Most Common Moon(s):
 * Modpack Changes:
-> * Can setoff Landmines / Boombas / Big Berthas should it ever find itself in the presence of one
+> * Can setoff Landmines / Big Berthas should it ever find itself in the presence of one
 > * Range for chasing players at 80 HP or below is massively reduced, with the 50 HP and 20 HP range being reduced slightly as well
-* Strategy/Summary: Bruce, whilst invincible and deadly, has some counterplay. Firstly, Bruce only chases players who are damaged, and is able to see players further away if they are more hurt. Therefore, Bruce is completely harmless if players manage to stay at full health. Players can play around entities capable of healing them, such as Nemo, SCP-999, Nancy and the Aloe, to make sure they are full before leaving the interior, whilst avoiding entities that can easily deal damage in encounters, such as Baboon Hawks, Hoarding Bugs and Thumpers, due to their rather chaotic movement. Secondly, since Bruce's range depends on how damaged players are, they can still do their best to sneak around him if they aren't hurt bad. Careful management of stamina prior to Bruce approaching can leave players with plenty to sprint past him once he gets in close. Use of the environment such as Horseshoot crabs can allow players to create even more distance. The Flaregun is also very effective against Bruce, completely distracting him for a while to give players time to get past. Technically, it's possible to jump on Bruce's back and "ride" him, and he is slow at turning, so both could be played around to avoid getting eaten, albiet with it being very risky to attempt. Bruce also ignores players he is unable to path to, such as players in the ship, on top of objects such as rocks, or on top of areas accessed via ladder. Hiding in these spots will cause Bruce to roam again, which can create an opening to run by him again.
+* Strategy/Summary: Bruce, whilst invincible and deadly, has some counterplay. Firstly, Bruce only chases players who are damaged, and is able to see players further away if they are more hurt. Therefore, Bruce is completely harmless if players manage to stay at full health. Players can play around entities capable of healing them, such as Nemo, SCP-999 and Nancy, to make sure they are full before leaving the interior, whilst avoiding entities that can easily deal damage in encounters, such as Baboon Hawks, Hoarding Bugs and Thumpers, due to their rather chaotic movement. Secondly, since Bruce's range depends on how damaged players are, they can still do their best to sneak around him if they aren't hurt bad. Careful management of stamina prior to Bruce approaching can leave players with plenty to sprint past him once he gets in close. Use of the environment such as Horseshoot crabs can allow players to create even more distance. The Flaregun is also very effective against Bruce, completely distracting him for a while to give players time to get past. Technically, it's possible to jump on Bruce's back and "ride" him, and he is slow at turning, so both could be played around to avoid getting eaten, albiet with it being very risky to attempt. Bruce also ignores players he is unable to path to, such as players in the ship, on top of objects such as rocks, or on top of areas accessed via ladder. Hiding in these spots will cause Bruce to roam again, which can create an opening to run by him again.
 
 </details>
 
@@ -1934,7 +1757,7 @@ It should also be noted Beehives generally have a higher value the further they 
 * Behaviour: Roams around looking for players or entities that it can target, able to see quite long distances away and aggro much faster than a Forest Giant. Upon seeing one, it will beat it's chest like a Gorilla, acting as an AoE attack to any players nearby. It will then run to it's target and attack them. If the target is any entity other than a player, it will just repeatedly slam the ground until it kills them. When the entity dies, the Driftwood will enter an "eating" animation where it sits and appears to feed on the corpse for some time before resuming it's roaming behaviour. If the entity it attacks is a player, it will instead grab them, slam them into the floor repeatedly, and then throw them overhead, where it will then lose aggro. Anytime it loses aggro, it will beat it's chest and perform the AoE attack, just as it does when it first sees an entity.
 * Most Common Moon(s):
 * Modpack Changes:
-> * Can setoff Landmines / Boombas / Big Berthas should it ever find itself in the presence of one
+> * Can setoff Landmines / Big Berthas should it ever find itself in the presence of one
 > * Is targeted and killed by Turrets
 > * Temporarily disabled due to targeting bugs
 * Strategy/Summary: The Driftwood giant is a very oppressive entity due to it's great sight, speed and damage. It's throwing attack can also throw players straight into more danger or into lethal spots such as out of bounds areas. The only reason it isn't classed as a high-threat enemy is due to it's benefits. The Driftwood attacking other entities can make it a great utility to removing other threats, giving merit to keeping it alive. It also consistently throws players directly overhead behind it, meaning that if players manipulate the direction they are grabbed from, they can manipulate where they are thrown, much like utilising a Horseshoot crab for reaching hard-to-reach spots or to avoid danger, or just to get back to the Ship quickly. Whilst held by a Driftwood, players seem to be immune to being targetted by other entities, meaning it can save them. The Driftwood can be killed, but is difficult due to it spamming it's AoE attack when stunned, so it should only be attempted with a ranged weapon or when in a larger group. The Driftwood is immune to being killed by the Ship Door.
@@ -2006,7 +1829,7 @@ It should also be noted Beehives generally have a higher value the further they 
 > * Kidnapper Foxes do not spawn until at least 25 Vain Shrouds have managed to accumulate on the moon
 > * Can mimic player voices
 > * Drops a body on death
-> * Can setoff Landmines / Boombas / Big Berthas should it ever find itself in the presence of one
+> * Can setoff Landmines / Big Berthas should it ever find itself in the presence of one
 > * Is targeted and killed by Turrets
 * Strategy/Summary: Most counterplay around the Kidnapper Fox relies on preventing it from spawning in the first place. Revisiting the same moon is largely what causes Vain Shrouds to appear (15% chance to spawn on a moon each time you visit it. If one spawns, it then has a 90% chance to grow if you revisit the same moon, or a 50% chance to grow each time you land on another moon without getting rid of it.), so Vain Shrouds can be avoided by just avoiding landing on the same moons repeatedly. When they do spawn, they can be removed quite quickly and easily with Weed Killer, which is cheap, easy to use and effective. Neglecting the Vain Shrouds then causes Kidnapper Foxes to spawn. Even when they have spawned, they could be farmed as a form of extra profit as they are a killable enemy, or players can play around them by avoiding the nest, always having a shovel on hand to pickup if grabbed to free themselves, or to seek it out and kill it immediately, such as with the Cruiser.
 
@@ -2045,7 +1868,7 @@ It should also be noted Beehives generally have a higher value the further they 
 * Modpack Changes:
 > * Can mimic player voices
 > * Drops a body on death
-> * Can setoff Landmines / Boombas / Big Berthas should it ever find itself in the presence of one
+> * Can setoff Landmines / Big Berthas should it ever find itself in the presence of one
 > * Is targeted and killed by Turrets
 > * Can now hear players using text chat thanks to the text-to-speech mod (MelaniesVoice)
 > * Can now hear players jumping, preventing sprint-jumping cheese
@@ -2086,7 +1909,7 @@ It should also be noted Beehives generally have a higher value the further they 
 * Most Common Moon(s):
 * Modpack Changes:
 > * Drops a body on death
-> * Can setoff Landmines / Boombas / Big Berthas should it ever find itself in the presence of one
+> * Can setoff Landmines / Big Berthas should it ever find itself in the presence of one
 > * Is targeted and killed by Turrets
 > * It's AI is patched, so it correctly loses aggro on a player after they remain out of sight rather than aggro'ing instantly
 > * Will use a different texture on Snowy moons
@@ -2116,7 +1939,7 @@ It should also be noted Beehives generally have a higher value the further they 
 * Behaviour: Alternates between stomping around on the ground searching for targets, and flying around in the area for searches. It's passive stomp when searching is able to kill players that stand under it. Whilst searching on the ground, it will slowly stomp around, only able to see things ahead of it (deceptively further than the headlight's cone of light though). If it doesn't see a target for a while, it will fly up in the air, where it's cone of vision massively increases to basically anything in front of it's flight path down on the ground. Upon spotting something whilst in the air, it will slowly fly towards the target, and then stomp down on them and begin attacking. When it has spotted a target on the ground or has landed to attack, it will try to face the target and shoot homing missiles at them. If the target breaks line of sight, it will walk over to where it was last seen and try to locate either the same target or a new one. It may also close the distance by flying across the floor quickly, or may fly back up into the sky if the target is much further away. At point blank range with a player, it will try to pick them up, where it then torches them in it's hand, performing a kill animation similar in practise to Forest Giants eating a player. Unlike most other entities, Old Birds target almost all killable creatures they find, not just players.
 * Most Common Moon(s):
 * Modpack Changes:
-> * Can setoff Landmines / Boombas / Big Berthas should it ever find itself in the presence of one
+> * Can setoff Landmines / Big Berthas should it ever find itself in the presence of one
 > * Solar Flare weather will cause Old Birds to randomly malfunction, waking up earlier or being turned off periodically
 > * Their rockets are seemingly more deadly than usual, able to instakill enemies or players on directs hits
 * Strategy/Summary: Old Birds, especially when in groups and when there are no other entities to distract them, are likely the most oppressive outside entity other than roaming bees. They have great sight, are invincible, deadly, and can traverse the entire map with ease. Missiles fired by them can even fly into the ship and damage players inside, or launch players into map hazards. They naturally fly over and stomp onto the front porch of the ship, as thats often the last spot they have seen a player, resulting in unaware players being crushed and instakilled if they linger around the front of the ship. Going near them is risky due to the grab attack, and they are deadly at range still because of the Missiles. The best way to play around them is via stealth, but this can be hard as they aggro instantly upon spotting a player. However, Old Birds can also be beneficial. They can quite easily be led towards enemies that players want dead, and left there to fight them, which can create extra oppurtunities for profit and removing threats. Explosions from Old Bird missiles also create a lot of knockback, so players running in the direction they wanna go can time jumps to get "rocket jumped" towards their goal, since the missile will usually land where the player WAS briefly ago, naturally launching them ahead instead of backwards.
@@ -2223,7 +2046,7 @@ It should also be noted Beehives generally have a higher value the further they 
 > * Can spawn outside of Seichi in rare situations, such as from SDM paintings and Gifts
 > * Can showup on the monitor as holding an item, and no longer spin on the monitor
 > * Paths better, particularly when hiding in the ship, or when using exits
-> * Can set off Landmines / Boombas / Big Berthas
+> * Can set off Landmines / Big Berthas
 > * Is targeted and killed by Turrets
 * Strategy/Summary: Identical to a Mimic in strategy. Only difference is that it fails at stealth due to always showing it's red Oni mask, making it not very convincing, and has more HP which can make it a bit trickier to kill solo.
 
@@ -2248,7 +2071,184 @@ It should also be noted Beehives generally have a higher value the further they 
 * Most Common Moon(s):
 * Modpack Changes:
 > * Only drops 1 1-Up Mushroom instead of 1-3
-> * Can set off Landmines / Boombas / Big Berthas
+> * Can set off Landmines / Big Berthas
 * Strategy/Summary: Due to it's speed and large punch attack area, it is best killed by using pieces of the environment such as beserk turrets, or by ganging up on it with Shovels. Hit/run attacks are possible but risky to the strength of it's melee attack. Otherwise, it's best to just avoid the entity altogether.
+
+</details>
+
+<details>
+
+<summary>Void Head</summary>
+
+* Name(s): Void Head, Dark Springman
+* Mod: WesleysInteriors
+* Appearance: A large, floating severed head of what appears to be a Coilhead, though pitch black with glowing white eyes
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/782454f7-fdc6-46b0-800b-59b35bacaacc" />
+
+<br>
+
+(Abduction Eyes)
+
+<br>
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/560c603e-993f-4c33-ac95-e1b9baacaa4d" />
+
+<br>
+
+(Void Head)
+
+* Power Level: 0
+* Spawn Cap: 2
+* Spawn No.: 1
+* Time Spawn Curve: N/A
+* Group Spawn Curve: N/A
+* Health: Invincible
+* Body Value: N/A
+* Damage: Instakill
+* Behaviour: Only spawns inside the Rubber Rooms interior inside a dark pocket dimension area. Outside of the pocket dimension, small white eyes can occasionally be seen, that when touched teleport the player into the pocket dimension with the void head, abducting them. The Void Head inside the pocket dimension behaves similarly, to a coilhead, only moving when looked at and insta-killing them on contact. However, it does not roam on it's own. Instead, it be encountered by a player entering line of sight of it first. Also like a coilhead, it seems to deal no contact damage when touched if it is being watched.
+* Most Common Moon(s):
+* Modpack Changes:
+> * N/A
+* Strategy/Summary: There isn't much unique strategy to it besides the standard coilhead practise of looking at it prevent it attacking you, and keeping some distance. The pocket dimension area itself has some scraps, so it may be worth touching the abducting eyes to get sent there for loot. Otherwise, players should look out for the abducting eyes and avoid contact to avoid being sent there.
+
+</details>
+
+<details>
+
+<summary>Ogopogo</summary>
+
+* Name(s): Ogopogo, Nessie, Sea Worm, Lake Monster, Loch Ness
+* Mod: Biodiversity
+* Appearance: A very large dark-blue "Nessie" like creature (Plesiosaur, large aquatic reptile with a smooth head, long neck, and a big mouth with rows of teeth), usually hidden underwater but emerges with it's long neck and big mouth to attack players.
+
+![OgopogoSnatch](https://github.com/user-attachments/assets/b3e12ebb-5ca1-4a92-8724-4a7ecb9b3731)
+
+* Power Level: 2
+* Spawn Cap: 1, though varies between moons
+* Spawn No.: 1
+* Time Spawn Curve: (Outside) 1x at the start of the day, gradually falling off to 0x by the end of the day
+* Group Spawn Curve: N/A
+* Health: Invincible, but seems to die to some rare instakill situations
+* Body Value: N/A
+* Damage: Technically none, but normally kills players via fall damage (instakill usually) or drowning
+* Behaviour: Only spawns at specific spots on certain moons within a pool of water. Will roam slightly in that area in random directions, but never straying too far or leaving the water. It's body is submerged under the ground beneath the water, usually not visible. Upon a playing coming within range, it will lock onto them and begin slowly moving towards them and making a loud growling noise that can be heard across the entire moon, even indoors. During this period, the Ogopogo is "charging" up. If a player is still close to it whilst it is fully charged, it will emerge from the water and attack the player. This charge can persist for a bit even after the target has left the area, causing the Ogopogo to instantly attack a player that comes back into range again. If players remain out of range for a bit, the charge will be removed, and so entering the area again will instead cause it to repeat the originally growling behaviour and start charging again. When it attacks, it will target 1 player, grab them, lift them up high into the air, and then sink back down into the water, releasing the player some distance in the air, usually killing them via fall damage. The full attack animation will play out, even if the player manages to just barely escape being grabbed. After attacking, the Ogopogo spawns Vermin in the water to finish off any players that survive the fall damage. After attacking, the charge is fully reset, meaning it has to do the growling phase again at any other targets before attacking them. The Ogopogo can also grab the same player repeatedly if they remain in range when a charge is completed, preventing escape. Technically the Ogopogo can be killed, such as with a Nuclear Bomb scrap going off, but it is unknown if other sources of damage can kill it.
+* Most Common Moon(s):
+* Modpack Changes:
+> * It's lose range is extended slightly, meaning players need to get a bit further away for it to forget them
+> * Makes ambient noise inside the Mineshaft much more often
+> * Can spawn more than once on the same moon
+> * Removed from Gorgonzola due to being too oppressive at the Main Entrance
+* Strategy/Summary: The Ogopogo is an extremely oppressive outside enemy, though only in a limited area. The area around an Ogopogo acts as a no-go zone, as only brief dips into it are safe, as the Ogopogo will quickly aggro onto players nearby and charge it's attack. This attack can then catch players off-guard who back away and then return, expecting it to have "forgotten" them by now. Usually though, the growl gives players enough warning to back away before being attacked. Teleporting players who are grabbed by Ogopogo sounds like a good idea, but is ineffective in practise since the Ogopogo "drops" the grabbed player, resulting in them dying of fall damage in the ship, meaning they have to be teleported prior to the apex of the arc they are lifted into the air, which is a very small window. In most cases, players grabbed by Ogopogo are considered "dead", as if the fall damage doesn't kill them, then the Vermin that are spawned in the water or being re-grabbed by the Ogopogo will usually finish them off.
+
+</details>
+
+<details>
+
+<summary>Vermin</summary>
+
+* Name(s): Vermin, Sea Leeches, Leeches, Worms
+* Mod: Biodiversity
+* Appearance: Very small, wriggly black / dark blue worm like creatures seen swimming in the water
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/641366f3-0a2d-4e57-a07c-ddcee8f197c3" />
+
+* Power Level: 0
+* Spawn Cap: 8
+* Spawn No.: 1, though several are spawned by Ogopogo following an attack
+* Time Spawn Curve: N/A
+* Group Spawn Curve: N/A
+* Health: Invincible
+* Body Value: N/A
+* Damage: 5, though semi-rapidly
+* Behaviour: Only spawns after an Ogopogo grabs someone, and is confined to the water. Upon seeing a player nearby, it will begin following them, sometimes even underground as they go onto land. Once the player is in water at the same height as the Vermin, it will try to rapidly attack and damage them.
+* Most Common Moon(s):
+* Modpack Changes:
+> * Don't spawn naturally anymore (such as in Flooded weather), now only from when an Ogopogo attacks
+* Strategy/Summary: A simple entity, it just simply attacks and tries to kill players nearby in the water. There isn't much counterplay besides avoiding going in the water when some are present. Since they only spawns when an Ogopogo attacks, they aren't an entity players normally have to worry about.
+
+</details>
+
+<details>
+
+<summary>Aloe</summary>
+
+* Name(s): Aloe
+* Mod: Biodiversity
+* Appearance: A chunky green humanoid with white eyes and dark green spikes, that can be seen huddling around with a crouch, or going prone on the floor whilst stalking. When it is in it's kidnapping phase, it has glowing yellow marks on it.
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/d978b6db-ca0e-42df-aa30-92ecd24859b5" />
+
+* Power Level: 1
+* Spawn Cap: 1
+* Spawn No.: 1
+* Time Spawn Curve: Low at the start of the day, peaks at 1x 1/3 through the day, gradually falls off to 0 at the end of the day
+* Group Spawn Curve: Normal between 0-1 alive, then gradually drops off at 2, and becomes very rare once 3 are alive. No effect since they are capped at 1.
+* Health: 6
+* Body Value: 70-80 (Rare enemy remains)
+* Damage: 25 (Instakill if enraged during kidnap phase)
+* Behaviour: They behave similarly to a bracken; roaming around out of sight of players, attempting to sneak up on them, albiet at a much higher speed. If all players inside are on full health, it will do it purely to observe them, will run away when looked at, and contact with them will do nothing. They will however slap back if attacked. However, once a player has taken any amount of damage, the Aloe will instead attempt to kidnap said player, sneaking up on them to try to drag them away to its "spot". Upon doing so, it will then heal the player up to full. During the dragging phase, the player is immune to damage and targetting from other enemies. Whilst captured, a player can escape by mashing space. Upon doing so, the Aloe will stop for a bit, before slowly chasing the player again. It's apperance changes, growing yellow glowing horns. It is much slower than during the initial kidnap phase, but it will relentlessy pursue the player and try to bring them back. Damaging the Aloe during this phase will cause it to be enraged, whereby it will instakill players it comes into contact with. If the player escapes, the Aloe will return to its original passive state, and will only true to kidnap if the player goes below full health again.
+ 
+* Most Common Moon(s): Vow (10% inside), Sorrow/March (6% inside)
+* Modpack Changes:
+> * Can mimic player voices
+> * Moves much faster than usual whilst roaming and stalking, but moves slower during the kidnap phase
+> * Drops a body on death
+* Strategy/Summary: 
+Anytime an Aloe is seen, it is advised for players to avoid taking any damage, and if they do, then to always keep checking behind them, much more frequently than they would for a Bracken as the Aloe is more persistent. If grabbed, the player will need to keep trying to run away from the Aloe to find the nearest exit to escape. Since it can instakill when enraged, combat against it is not advised once it begins it's kidnapping phase. The benefit of the Aloe however is that it can heal a player to full, and players are immune to damage whilst being kidnapped, so anytime a player feels threatened whilst trying to escape, they can always let the Aloe grab them to bring them to safety and restore HP, at the cost of being back at the den again. Healing to full will not prevent the Aloe from chasing however, as it won't lose the target until they manage to escape on full health.
+
+
+</details>
+
+<details>
+
+<summary>Boomba</summary>
+
+* Name(s): Boomba, Roomba, Moving Landmine
+* Mod: LethalThings
+* Appearance: A small round Roomba (disk-shaped floor cleaning robot) with a flashing red light and small searchlight in front, making periodic beeping noises
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/ffe9f62c-1cb8-48ff-9cf7-9481d9bd7842" />
+
+* Power Level: 1
+* Spawn Cap: 4
+* Spawn No.: 1
+* Time Spawn Curve: Consistent across the day
+* Group Spawn Curve: N/A
+* Health: Invincible, but blows up upon being stepped on
+* Body Value: N/A
+* Damage: Same as a Landmine
+* Behaviour: They roam around randomly with a small sight range, but once they see a player they slowly chase them. Upon being stepped on, they explode, with the same lethality of a Landmine. A few heavier enemies such as Thumpers and Coilheads can set them off as well.
+* Most Common Moon(s): Assurance (10% inside), Experimentation (8% inside)
+* Modpack Changes:
+> * Can be setoff by some enemies running over it
+* Strategy/Summary: Boombas are best either killed immediately, or kept around to be used against another enemy. Generally if you pay attention and manage stamina, they will be unable to sneak up on you and kill you. They can be safely detonated by sprinting over them and then jumping after to ensure you are out of range (Be careful there is no obstructions above you that can catch you and cause you to remain in the blast radius). This same tactic can timed when a killable enemy is nearby to kill it. This is especially effective against enemies that have lots of HP, as close range explosions always instakill.
+
+</details>
+
+<details>
+
+<summary>Boom Bird</summary>
+
+* Name(s): Boom Bird, Mic Birds
+* Mod: Biodiversity
+* Appearance: A small beige bird, with the head of a large square siren/speaker
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/a0f0b8c3-895b-4ecb-a34e-19aefb0fc69f" />
+
+* Power Level: 1
+* Spawn Cap: N/A
+* Spawn No.: 1
+* Time Spawn Curve: (Daytime) 1x in the first 1/4 of the day, gradually decreasing to 0x by the end of the day
+* Group Spawn Curve: N/A, but overtime they duplicate and spawn more, with a very high cap
+* Health: 3
+* Body Value: N/A
+* Damage: N/A
+* Behaviour: Spawns in, and will path it's way as close to the side of the ship as it can get to. Upon reaching it, it will nest there. After nesting for a little while, it will "honk", which can either spawn another Boom Bird outside somewhere or mess with the electronics of the ship (Toggle lights, open/close with ship doors, switch the radar). If left uninterrupted, they will amass into a very large group. When attacked, they stop nesting and will run away for a bit, before returning to trying to nest near the ship. After 3 hits, they die. If they see a Radar Booster that is turned on, they will follow it instead of nesting at the ship and will prioritise interacting with it (Triggering the "Hello" and making it flash) over doing anything else, keeping them "occupied".
+* Most Common Moon(s):
+* Modpack Changes:
+> * Can setoff Landmines / Big Berthas should it ever find itself in the presence of one
+> * Is targeted and killed by Turrets
+* Strategy/Summary: Boom Birds can be a very impactful nuisance enemy. Whilst 1 doesn't do much, 1 is enough to create an army eventually, that will make simple tasks like getting into the ship or using the radar much more difficult. Their impact is further multiplied by many modded changes in the modpack, such as the Ship Doors being able to crush players as well as attracting dogs, which makes them a far more deadly entity. Boom Birds should be killed on sight most of the time, and players should listen out for their footsteps to locate and kill them before they can reach the ship and spawn more. Alternatively, players can occupy them with a Radar Booster, which will prevent them from tampering with electronics and keep them occupied. For this reason, it can be a good idea to always leave a Radar Booster turned on near the ship in case some happen to spawn during the day. During Stormy weather, this setup will normally kill the Boom Birds too, as the lighting will target the Radar Booster. Another counter to them is to remember to leave a shovel at the front porch of the ship, in case players come back only to be locked out by Boom Birds, so they can dispose of the birds before trying to get back into the ship. However, in some niche scenarios Boom Birds can actually be useful. For starters, they can be left to multiply to farm them for Coins. Second, their Radar Booster spam can attract dogs towards them, and if enough spam it, they can even stunlock Giants caught in them. This can be hugely beneficial, as usually there is no way for solo players to use a Radar Booster to kill a Forest Giant effectively. This strategy requires letting the Boom Birds duplicate enough to be able to spam the Radar Booster frequently enough to actually be useful though, so players need to decide if this is worth doing.
 
 </details>
