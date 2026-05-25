@@ -187,31 +187,6 @@ Enemies that generally don't pose a big threat and can often be ignored. Do not 
 
 <details>
 
-<summary>Prototax</summary>
-
-* Name(s): Prototax, Penis thing, weird mushroom thing
-* Mod: Biodiversity
-* Appearance: An almost phallic shaped simple alien creature with 4 legs, white body and a purple tip
-
-<img width="516" alt="image" src="https://github.com/user-attachments/assets/9656ce13-a091-4fec-8641-b632a0ed12b6" />
-
-* Power Level: 0.5
-* Spawn Cap: 2
-* Spawn No.: 1
-* Time Spawn Curve: Consistent across the day
-* Group Spawn Curve: 1x when none are alive, gradually decreases to 0x leading up to 10 being alive
-* Health: Invincible
-* Body Value: N/A
-* Damage: 20 (Spore Cloud)
-* Behaviour: They roam around randomly, and only react to being hit. When hit, they release a pink cloud of damaging spores.
-* Most Common Moon(s): Solace (27% outside)
-* Modpack Changes: N/A
-* Strategy/Summary: It can largely be ignored, only mattering if you attack it or an enemy runs into it. The Spore Clouds released actually damage players and enemies alike, which is different to the Spore Lizard cloud, which only impairs vision. The Prototax therefore could be used in tight spaces to create an area of denial for enemies.
-
-</details>
-
-<details>
-
 <summary>Jimothy</summary>
 
 * Name(s): Jimothy, Forklift, Transporter
@@ -2250,5 +2225,30 @@ Anytime an Aloe is seen, it is advised for players to avoid taking any damage, a
 > * Can setoff Landmines / Big Berthas should it ever find itself in the presence of one
 > * Is targeted and killed by Turrets
 * Strategy/Summary: Boom Birds can be a very impactful nuisance enemy. Whilst 1 doesn't do much, 1 is enough to create an army eventually, that will make simple tasks like getting into the ship or using the radar much more difficult. Their impact is further multiplied by many modded changes in the modpack, such as the Ship Doors being able to crush players as well as attracting dogs, which makes them a far more deadly entity. Boom Birds should be killed on sight most of the time, and players should listen out for their footsteps to locate and kill them before they can reach the ship and spawn more. Alternatively, players can occupy them with a Radar Booster, which will prevent them from tampering with electronics and keep them occupied. For this reason, it can be a good idea to always leave a Radar Booster turned on near the ship in case some happen to spawn during the day. During Stormy weather, this setup will normally kill the Boom Birds too, as the lighting will target the Radar Booster. Another counter to them is to remember to leave a shovel at the front porch of the ship, in case players come back only to be locked out by Boom Birds, so they can dispose of the birds before trying to get back into the ship. However, in some niche scenarios Boom Birds can actually be useful. For starters, they can be left to multiply to farm them for Coins. Second, their Radar Booster spam can attract dogs towards them, and if enough spam it, they can even stunlock Giants caught in them. This can be hugely beneficial, as usually there is no way for solo players to use a Radar Booster to kill a Forest Giant effectively. This strategy requires letting the Boom Birds duplicate enough to be able to spam the Radar Booster frequently enough to actually be useful though, so players need to decide if this is worth doing.
+
+</details>
+
+<details>
+
+<summary>Prototax</summary>
+
+* Name(s): Prototax, Penis thing, weird mushroom thing
+* Mod: Biodiversity
+* Appearance: An almost phallic shaped simple alien creature with 4 legs, white body and a purple tip
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/9656ce13-a091-4fec-8641-b632a0ed12b6" />
+
+* Power Level: 0.5
+* Spawn Cap: 2
+* Spawn No.: 1
+* Time Spawn Curve: Consistent across the day
+* Group Spawn Curve: 1x when none are alive, gradually decreases to 0x leading up to 10 being alive
+* Health: Invincible
+* Body Value: N/A
+* Damage: 20 (Spore Cloud)
+* Behaviour: They roam around randomly, and only react to being hit. When hit, they release a pink cloud of damaging spores.
+* Most Common Moon(s): Solace (27% outside)
+* Modpack Changes: N/A
+* Strategy/Summary: It can largely be ignored, only mattering if you attack it or an enemy runs into it. The Spore Clouds released actually damage players and enemies alike, which is different to the Spore Lizard cloud, which only impairs vision. The Prototax therefore could be used in tight spaces to create an area of denial for enemies.
 
 </details>
