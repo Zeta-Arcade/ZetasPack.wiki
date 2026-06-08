@@ -13,7 +13,7 @@
 **Ironman - Roguelike - Speedrun - Labyrinths - VersionNine**
 > [![Testudination - Ironman](https://gcdn.thunderstore.io/live/repository/icons/ZetaArcade-TestudinationIronman-1.0.0.png.128x128_q95.png)](https://thunderstore.io/c/lethal-company/p/ZetaArcade/TestudinationIronman/)
 > [![Testudination - Roguelike](https://thunderstore.io/thumbnail-serve/repository/icons/ZetaArcade-TestudinationRoguelike-1.0.0.png/?width=128&height=128)](https://thunderstore.io/c/lethal-company/p/ZetaArcade/TestudinationRoguelike/)
-> [![Testudination - Speedrun](https://gcdn.thunderstore.io/live/repository/icons/ZetaArcade-TestudinationSpeedrun-1.0.0.png/?width=128&height=128)](https://thunderstore.io/c/lethal-company/p/ZetaArcade/TestudinationSpeedrun/)
+> [![Testudination - Speedrun](https://thunderstore.io/thumbnail-serve/repository/icons/ZetaArcade-TestudinationSpeedrun-1.0.0.png/?width=128&height=128)](https://thunderstore.io/c/lethal-company/p/ZetaArcade/TestudinationSpeedrun/)
 > [![Testudination - Labyrinths](https://thunderstore.io/thumbnail-serve/repository/icons/ZetaArcade-TestudinationLabyrinths-1.0.0.png/?width=128&height=128)](https://thunderstore.io/c/lethal-company/p/ZetaArcade/TestudinationLabyrinths/)
 > [![Testudination - VersionNine](https://gcdn.thunderstore.io/live/repository/icons/ZetaArcade-Testudinationv9-1.0.0.png.128x128_q95.png)](https://thunderstore.io/c/lethal-company/p/ZetaArcade/Testudinationv9/)
 ***
