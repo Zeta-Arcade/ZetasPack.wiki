@@ -52,6 +52,13 @@ This pack adds LGU (LategameUpgrades) and limits the moon selection to just a fe
 
 ***
 
+### Speedrun
+[![Testudination - Speedrun](https://thunderstore.io/thumbnail-serve/repository/icons/ZetaArcade-TestudinationSpeedrun-1.0.0.png/?width=128&height=128)](https://thunderstore.io/c/lethal-company/p/ZetaArcade/TestudinationSpeedrun/)
+
+In this pack, most mechanics are sped up. Days are much shorter, quotas are shorter, and player movement speed and related cooldowns are buffed. Besides this, Majora Moon is notably buffed (as its a weather where the gimmick is focused around speedrunning it), where it occurs more often and the item values are buffed.
+
+***
+
 ### Labyrinths
 [![Testudination - Labyrinths](https://thunderstore.io/thumbnail-serve/repository/icons/ZetaArcade-TestudinationLabyrinths-1.0.0.png/?width=128&height=128)](https://thunderstore.io/c/lethal-company/p/ZetaArcade/TestudinationLabyrinths/)
 
@@ -66,15 +73,8 @@ Using VersionNine (A mod that replicates how Lethal Company used to be in the v9
 
 ***
 
-## Curated/Special Packs
+## Curated Packs
 These are special versions of the modpack created for other user's, often streamers with their own specific customisations and changes.
-
-### DemeOrin Edition
-[![Testudination - DemeEd](https://gcdn.thunderstore.io/live/repository/icons/ZetaArcade-TestudinationDemeEd-1.0.0.png.128x128_q95.png)](https://thunderstore.io/c/lethal-company/p/ZetaArcade/TestudinationDemeEd/)
-
-A special version made for the [Streamer DemeOrin!](https://www.twitch.tv/demeorin). Using the casual pack as a basis, the difficulty is lowered even further and unnecessary cosmetics are removed.
-
-***
 
 [![Testudination - SilhyEd](https://gcdn.thunderstore.io/live/repository/icons/ZetaArcade-TestudinationSilhyEd-1.0.0.png.128x128_q95.png)](https://thunderstore.io/c/lethal-company/p/ZetaArcade/TestudinationSilhyEd/)
 
@@ -106,5 +106,12 @@ A lazy attempt at a Vanilla+ pack, by taking the main pack and just removing som
 [![Testudination - Journeys](https://gcdn.thunderstore.io/live/repository/icons/ZetaArcade-TestudinationJourneys-1.0.0.png.128x128_q95.png)](https://thunderstore.io/c/lethal-company/p/ZetaArcade/TestudinationJourneys/)
 
 An attempt at making WesleysJourney work with the modpack, by removing all other moons, removing some other enemies, and trying to balance spawn weights for his moons.
+
+***
+
+### DemeOrin Edition
+[![Testudination - DemeEd](https://gcdn.thunderstore.io/live/repository/icons/ZetaArcade-TestudinationDemeEd-1.0.0.png.128x128_q95.png)](https://thunderstore.io/c/lethal-company/p/ZetaArcade/TestudinationDemeEd/)
+
+A special version made for the [Streamer DemeOrin!](https://www.twitch.tv/demeorin). Using the casual pack as a basis, the difficulty is lowered even further and unnecessary cosmetics are removed.
 
 ***

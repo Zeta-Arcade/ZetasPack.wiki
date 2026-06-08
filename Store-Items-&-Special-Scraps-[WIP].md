@@ -62,6 +62,7 @@ Items you find inside interiors as scraps, that produce a noise when used, but o
 
 </details>
 
+
 # Special Scraps
 Items you generally find inside interiors as scraps, that have special functionality beyond that of usual scraps or Noisemaker scraps.
 
