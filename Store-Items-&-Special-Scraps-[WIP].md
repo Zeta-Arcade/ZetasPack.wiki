@@ -2,6 +2,7 @@
 Items you buy from the store on the Terminal. They can often be found inside Wooden Crates as well, or being held by Mimics.
 
 ### Visibility
+These items help you navigate visually by either illuminating the environment or helping some other way visually.
 
 <details>
 
@@ -111,6 +112,7 @@ Items you buy from the store on the Terminal. They can often be found inside Woo
 </details>
 
 ### Movement / Mobility
+These items allow you to physically traverse around the environment more easily.
 
 <details>
 
@@ -220,6 +222,7 @@ Items you buy from the store on the Terminal. They can often be found inside Woo
 </details>
 
 ### Utility
+These items provide some other kind of Utility that isn't explicitly for combat, movement or visibility, although they might help indirectly with combat by helping you avoid scenarios where you need to engage with enemies.
 
 <details>
 
@@ -457,6 +460,7 @@ Items you buy from the store on the Terminal. They can often be found inside Woo
 </details>
 
 ### Defensive Weapons
+These items are used against enemies to assist in combat or to help evade them.
 
 <details>
 
@@ -543,6 +547,7 @@ Items you buy from the store on the Terminal. They can often be found inside Woo
 </details>
 
 ### Offensive Weapons
+These items are used to kill enemies.
 
 <details>
 
@@ -764,6 +769,7 @@ These have no value, besides cosmetic or possibly being able to be sold at the c
 </details>
 
 ### Utility
+Items that do something useful that isn't neccesarily combat related.
 
 <details>
 
@@ -996,6 +1002,7 @@ These have no value, besides cosmetic or possibly being able to be sold at the c
 </details>
 
 ### Weapons
+Items that can be used to kill enemies, and generally have a high cost because of this. Some other weapons fall into this category, but as they can be found as normal scrap inside a moon's interior or from Crates, they aren't featured here.
 
 <details>
 
@@ -2159,7 +2166,7 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 # Noisemaker Scraps
 Items you find inside interiors as scraps that produce a noise when used (or other similar cosmetic effects), but otherwise have no function.
 
-### Standard
+### Standard Noisemakers
 These make a noise when you use them.
 
 <details>
@@ -2403,7 +2410,7 @@ These make a noise when you use them.
 
 </details>
 
-### Special
+### Special Noisemakers
 These make a special noise/visual effect from other actions instead of just by the player using them.
 
 <details>
