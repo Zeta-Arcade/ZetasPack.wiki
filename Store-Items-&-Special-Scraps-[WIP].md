@@ -654,21 +654,21 @@ Items you buy from the store on the Terminal. They can often be found inside Woo
 
 </details>
 
-# Oxyde Store Items
-Items you buy from the store on Oxyde, using Coins you collect in Wayfarer Wallets.
+# Oxyde Exclusive Store Items
+Items you can _generally_ only buy from the Merchant store on Oxyde, using Coins/Dollars/Wallets you collect to increase your balance.
 
 <details>
 
-<summary>Lifeform Analyzer</summary>
+<summary>Old Booze</summary>
 
-* Name(s): Lifeform Analyzer
+* Name(s): Old Booze
 * Mod: CodeRebirth
 * Cost: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
 * Chargeable: ???
-* Reserved Slot: Utility Slot (???)
+* Reserved Slot: Utility Slot
 * Modpack Changes: None
 * Uses:
 > -???
@@ -678,8 +678,1294 @@ Items you buy from the store on Oxyde, using Coins you collect in Wayfarer Walle
 
 </details>
 
+<details>
+
+<summary>Frag Grenade</summary>
+
+* Name(s): Frag Grenade
+* Mod: CodeRebirth
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Reserved Slot: None
+* Modpack Changes: None
+* Uses:
+> -???
+* Summary: ???
+
+<img src="ItemScreenshots/LifeformAnalyzer.png" width="400">
+
+</details>
+
+<details>
+
+<summary>Fog Horn</summary>
+
+* Name(s): Fog Horn
+* Mod: CodeRebirth
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Reserved Slot: None
+* Modpack Changes: None
+* Uses:
+> -???
+* Summary: ???
+
+<img src="ItemScreenshots/LifeformAnalyzer.png" width="400">
+
+</details>
+
+<details>
+
+<summary>Rocky</summary>
+
+* Name(s): Rocky
+* Mod: CodeRebirth
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Reserved Slot: None
+* Modpack Changes: None
+* Uses:
+> -???
+* Summary: ???
+
+<img src="ItemScreenshots/LifeformAnalyzer.png" width="400">
+
+</details>
+
+<details>
+
+<summary>Credit Pad</summary>
+
+* Name(s): Credit Pad
+* Mod: CodeRebirth
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Reserved Slot: None
+* Modpack Changes: None
+* Uses:
+> -???
+* Summary: ???
+
+<img src="ItemScreenshots/LifeformAnalyzer.png" width="400">
+
+</details>
+
+<details>
+
+<summary>Scrap-a-pult</summary>
+
+* Name(s): Scrap-a-pult
+* Mod: CodeRebirth
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Reserved Slot: None
+* Modpack Changes: None
+* Uses:
+> -???
+* Summary: ???
+
+<img src="ItemScreenshots/LifeformAnalyzer.png" width="400">
+
+</details>
+
+<details>
+
+<summary>Lifeform Analyser</summary>
+
+* Name(s): Lifeform Analyser
+* Mod: CodeRebirth
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Reserved Slot: Utility Slot
+* Modpack Changes: None
+* Uses:
+> -???
+* Summary: ???
+
+<img src="ItemScreenshots/LifeformAnalyzer.png" width="400">
+
+</details>
+
+<details>
+
+<summary>Guardsman Phone</summary>
+
+* Name(s): Guardsman Phone
+* Mod: CodeRebirth
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Reserved Slot: Utility Slot
+* Modpack Changes: None
+* Uses:
+> -???
+* Summary: ???
+
+<img src="ItemScreenshots/GuardsmanPhone.png" width="400">
+
+</details>
+
+<details>
+
+<summary>Stopwatch</summary>
+
+* Name(s): Stopwatch
+* Mod: CodeRebirth
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Reserved Slot: Utility Slot
+* Modpack Changes: None
+* Uses:
+> -???
+* Summary: ???
+
+<img src="ItemScreenshots/Stopwatch.png" width="400">
+
+<img src="ItemScreenshots/StopwatchClosed.png" width="400">
+
+</details>
+
+<details>
+
+<summary>Walkie Yellie</summary>
+
+* Name(s): Walkie Yellie
+* Mod: CodeRebirth
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Reserved Slot: Utility Slot
+* Modpack Changes: None
+* Uses:
+> -???
+* Summary: ???
+
+<img src="ItemScreenshots/WalkieYellie.png" width="400">
+
+</details>
+
+<details>
+
+<summary>Oxidizer</summary>
+
+* Name(s): Oxidizer
+* Mod: CodeRebirth
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Reserved Slot: Weapon Slot
+* Modpack Changes: None
+* Uses:
+> -???
+* Summary: ???
+
+<img src="ItemScreenshots/Oxidizer.png" width="400">
+
+</details>
+
+<details>
+
+<summary>InfiniKey</summary>
+
+* Name(s): InfiniKey
+* Mod: CodeRebirth
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Reserved Slot: Utility Slot
+* Modpack Changes: None
+* Uses:
+> -???
+* Summary: ???
+
+<img src="ItemScreenshots/InfiniKey.png" width="400">
+
+</details>
+
+<details>
+
+<summary>Turbulence</summary>
+
+* Name(s): Turbulence
+* Mod: CodeRebirth
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Reserved Slot: Weapon Slot (???)
+* Modpack Changes: None
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Ceasefire</summary>
+
+* Name(s): Ceasefire
+* Mod: CodeRebirth
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Reserved Slot: Weapon Slot
+* Modpack Changes: None
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+# Money
+A small group of scraps that when triggered will increase the team's "Coin" counter, allowing them to buy items at the Oxyde store, at vending machines, or just to keep their balance afloat to avoid the Debt Collector. Whilst they can be picked up and brought back to the ship, they can only be properly consumed if you own a "Denomination Analyser" (a ship ugprade).
+
+<details>
+
+<summary>Coin</summary>
+
+* Name(s): Coin
+* Mod: CodeRebirth
+* Worth: 1 CR Currency
+* Weight: 0 lb
+* 2-Handed: No
+* Conductive: No
+* Modpack Changes: 
+> -Drops much more frequently from various enemies
+> -Uses the same spawn chances on all moons, using the mod's default Experimentation spawn weights
+> -Does not spawn in interiors in the Challenge Pack
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Dollar</summary>
+
+* Name(s): Dollar
+* Mod: CodeRebirth
+* Worth: 5 CR Currency
+* Weight: 0 lb
+* 2-Handed: No
+* Conductive: No
+* Modpack Changes: 
+> -Uses the same spawn chances on all moons, using the mod's default Experimentation spawn weights
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Wallet</summary>
+
+* Name(s): Wallet
+* Mod: CodeRebirth
+* Worth: 5-10 CR Currency
+* Weight: 0 lb
+* 2-Handed: No
+* Conductive: No
+* Modpack Changes: 
+> -Uses the same spawn chances on all moons, using the mod's default Experimentation spawn weights
+* Summary: ???
+
+</details>
+
+# Emergency Dice Scraps
+A special group of scraps that can be "rolled", producing a set of random events. The effects that can trigger, danger and risk-reward ratio of the dice varies a lot between them.
+
+<details>
+
+<summary>Gambler</summary>
+
+* Name(s): Gambler
+* Mod: Emergency Dice Updated
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Rusty</summary>
+
+* Name(s): Rusty
+* Mod: Emergency Dice Updated
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>The Sacrificer</summary>
+
+* Name(s): The Sacrificer
+* Mod: Emergency Dice Updated
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>The Saint</summary>
+
+* Name(s): The Saint
+* Mod: Emergency Dice Updated
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Chronos</summary>
+
+* Name(s): Chronos
+* Mod: Emergency Dice Updated
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Surfaced Dice</summary>
+
+* Name(s): Surfaced Dice
+* Mod: Emergency Dice Updated + Surfaced
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>CodeRebirth Dice</summary>
+
+* Name(s): CodeRebirth Dice
+* Mod: Emergency Dice Updated + CodeRebirth
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Steve Le Dice</summary>
+
+* Name(s): Steve Le Dice, Steve
+* Mod: Emergency Dice Updated
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+# Utility Scraps
+Scraps that can provide some kind of useful utility to the player.
+
+<details>
+
+<summary>Key</summary>
+
+* Name(s): Key
+* Mod: Vanilla
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Scarlet Key</summary>
+
+* Name(s): Scarlet Key, Red Key, SDM Key, Key
+* Mod: ScarletDevilMansion
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Remote</summary>
+
+* Name(s): Remote
+* Mod: Vanilla
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Glizzy</summary>
+
+* Name(s): Glizzy
+* Mod: LethalThings
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Homemade Flashbang</summary>
+
+* Name(s): Homemade Flashbang
+* Mod: Vanilla
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Fancy Lamp</summary>
+
+* Name(s): Fancy Lamp, Lamp
+* Mod: Vanilla
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Dying Cosmic Flashlight</summary>
+
+* Name(s): Oxyde Tablet
+* Mod: CodeRebirth
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Oxyde Tablet</summary>
+
+* Name(s): Oxyde Tablet
+* Mod: CodeRebirth
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Spotlight</summary>
+
+* Name(s): Spotlight
+* Mod: WesleysMoons
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Decorative Crystal</summary>
+
+* Name(s): Decorative Crystal, Deco. Crystal, Crystal, Gem, Flandre Crystal
+* Mod: ScarletDevilMansion
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+# Weapon Scraps
+Scraps that can be used to directly attack enemies without any risk to the user.
+
+<details>
+
+<summary>Easter Egg</summary>
+
+* Name(s): Easter Egg, Egg
+* Mod: Vanilla
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Dynamite</summary>
+
+* Name(s): Dynamite
+* Mod: WesleysMoons
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Silent Dynamite</summary>
+
+* Name(s): Silent Dynamite
+* Mod: WesleysMoons
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Big Dynamite</summary>
+
+* Name(s): Big Dynamite
+* Mod: WesleysMoons
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Yield sign</summary>
+
+* Name(s): Yield sign
+* Mod: Vanilla
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Stop sign</summary>
+
+* Name(s): Stop sign
+* Mod: Vanilla
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Chainsaw</summary>
+
+* Name(s): Chainsaw
+* Mod: Gloom
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Stun baton</summary>
+
+* Name(s): Chainsaw
+* Mod: Gloom
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Toy Hammer</summary>
+
+* Name(s): Toy Hammer
+* Mod: LethalThings
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>EZ Bake Oven</summary>
+
+* Name(s): EZ Bake Oven
+* Mod: CodeRebirth
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Toma Hop</summary>
+
+* Name(s): Toma Hop
+* Mod: CodeRebirth
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Brrreaker</summary>
+
+* Name(s): Brrreaker
+* Mod: CodeRebirth
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Marrow Splitter</summary>
+
+* Name(s): Marrow Splitter, Bonesaw
+* Mod: CodeRebirth
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Mole Digger</summary>
+
+* Name(s): Mole Digger
+* Mod: CodeRebirth
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Cirnonium Spear</summary>
+
+* Name(s): Cirnonium Spear
+* Mod: FumoCompany
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Gohei</summary>
+
+* Name(s): Gohei
+* Mod: ScarletDevilMansion
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Chammer</summary>
+
+* Name(s): Chammer
+* Mod: Gorgonzola
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+# Dangerous Scraps
+Scraps that can be extremely dangerous to the player, but equally tend to be dangerous towards enemies when used correctly (sort of acting like Weapons), or come with some other kind of tradeoff such as being very high value.
+
+<details>
+
+<summary>Gift box</summary>
+
+* Name(s): Gift box, Gift, Present
+* Mod: Vanilla
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Tragedy Mask</summary>
+
+* Name(s): Tragedy Mask, Mask, Mimic Mask
+* Mod: Vanilla
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Comedy Mask</summary>
+
+* Name(s): Comedy Mask, Mask, Mimic Mask
+* Mod: Vanilla
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Sapsucker Egg</summary>
+
+* Name(s): Sapsucker Egg, Egg
+* Mod: Vanilla
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Cat</summary>
+
+* Name(s): Cat
+* Mod: NeedyCats
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Punishing Bird</summary>
+
+* Name(s): Punishing Bird
+* Mod: PunishingBirdScrap
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Shy Guy Painting</summary>
+
+* Name(s): Shy Guy Painting, SCP-096 Painting, 096 Painting
+* Mod: Scopophobia
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Slenderman Page</summary>
+
+* Name(s): Slenderman Page, Slender Page, Page, Dirty Page, Missing Poster, Mysterious Poster, Strange Page
+* Mod: FacelessStalker
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Majora's Mask</summary>
+
+* Name(s): Majora's Mask, Majora Mask
+* Mod: LegendWeathers
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Xui</summary>
+
+* Name(s): Xui
+* Mod: CodeRebirth
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Rodriguez</summary>
+
+* Name(s): Rodriguez
+* Mod: Surfaced
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Gremlin Can</summary>
+
+* Name(s): Gremlin Can
+* Mod: LethalThings
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Nuclear Bomb</summary>
+
+* Name(s): Nuclear Bomb, Nuke
+* Mod: Lethal Nuke
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Nitroglycerin Crate</summary>
+
+* Name(s): Nitroglycerin Crate
+* Mod: CodeRebirth
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Remote Detonator</summary>
+
+* Name(s): Remote Detonator
+* Mod: CodeRebirth
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
 # Noisemaker Scraps
-Items you find inside interiors as scraps, that produce a noise when used, but otherwise have no function.
+Items you find inside interiors as scraps that produce a noise when used (or other similar cosmetic effects), but otherwise have no function.
 
 <details>
 
@@ -694,13 +1980,349 @@ Items you find inside interiors as scraps, that produce a noise when used, but o
 
 </details>
 
+<details>
 
-# Special Scraps
+<summary>Clown Horn</summary>
+
+* Name(s): Clown Horn, Horn
+* Mod: Vanilla
+* Value: ???
+* Weight: ???
+* Conductive: ???
+* Extra Notes: N/A
+
+</details>
+
+<details>
+
+<summary>Whoopie Cushion</summary>
+
+* Name(s): Whoopie Cushion, Fart Balloon
+* Mod: Vanilla
+* Value: ???
+* Weight: ???
+* 2-Handed: No
+* Conductive: No
+* Reserved Slot: None
+
+</details>
+
+<details>
+
+<summary>Brass Bell</summary>
+
+* Name(s): Brass Bell, Bell
+* Mod: Vanilla
+* Value: ???
+* Weight: ???
+* 2-Handed: No
+* Conductive: No
+* Reserved Slot: None
+
+</details>
+
+<details>
+
+<summary>Teeth</summary>
+
+* Name(s): Teeth, Chattering Teeth, Toy Teeth, Fake Teeth
+* Mod: Vanilla
+* Value: ???
+* Weight: ???
+* 2-Handed: No
+* Conductive: No
+* Reserved Slot: None
+
+</details>
+
+<details>
+
+<summary>Old Phone</summary>
+
+* Name(s): Teeth, Chattering Teeth, Toy Teeth, Fake Teeth
+* Mod: Vanilla
+* Value: ???
+* Weight: ???
+* 2-Handed: No
+* Conductive: No
+* Reserved Slot: None
+
+</details>
+
+<details>
+
+<summary>Cash Register</summary>
+
+* Name(s): Cash Register
+* Mod: Vanilla
+* Value: ???
+* Weight: ???
+* 2-Handed: No
+* Conductive: No
+* Reserved Slot: None
+
+</details>
+
+<details>
+
+<summary>Guitar</summary>
+
+* Name(s): Guitar, Zort Instrument, Instrument
+* Mod: CodeRebirth
+* Value: ???
+* Weight: ???
+* Conductive: ???
+* Extra Notes: The music played by any of these instruments will be in sync with the other instruments.
+
+</details>
+
+<details>
+
+<summary>Accordion</summary>
+
+* Name(s): Accordion, Zort Instrument, Instrument
+* Mod: CodeRebirth
+* Value: ???
+* Weight: ???
+* Conductive: ???
+* Extra Notes: The music played by any of these instruments will be in sync with the other instruments.
+
+</details>
+
+<details>
+
+<summary>Violin</summary>
+
+* Name(s): Violin, Zort Instrument, Instrument
+* Mod: CodeRebirth
+* Value: ???
+* Weight: ???
+* Conductive: ???
+* Extra Notes: The music played by any of these instruments will be in sync with the other instruments.
+
+</details>
+
+<details>
+
+<summary>Recorder</summary>
+
+* Name(s): Recorder, Zort Instrument, Instrument
+* Mod: CodeRebirth
+* Value: ???
+* Weight: ???
+* Conductive: ???
+* Extra Notes: The music played by any of these instruments will be in sync with the other instruments.
+
+</details>
+
+<details>
+
+<summary>King Rigo</summary>
+
+* Name(s): KingRigo, Golden Rodrigo, Rodrigro
+* Mod: CodeRebirth
+* Value: ???
+* Weight: ???
+* Conductive: ???
+* Extra Notes: ???
+
+</details>
+
+<details>
+
+<summary>Maxwell</summary>
+
+* Name(s): Maxwell, Cat
+* Mod: LethalThings
+* Value: ???
+* Weight: ???
+* Conductive: ???
+* Extra Notes: ???
+
+</details>
+
+<details>
+
+<summary>Magic 8 Ball</summary>
+
+* Name(s): Magic 8 Ball
+* Mod: CodeRebirth
+* Value: ???
+* Weight: ???
+* Conductive: ???
+* Extra Notes: ???
+
+</details>
+
+<details>
+
+<summary>Groan Tube</summary>
+
+* Name(s): Groan Tube
+* Mod: Groan Tube Scrap
+* Value: ???
+* Weight: ???
+* Conductive: ???
+* Extra Notes: ???
+
+</details>
+
+<details>
+
+<summary>CodeRebirth Plushes</summary>
+
+* Name(s): CodeRebirth Plushes, Enemy Plushes, Plushes, Plushies
+* Mod: CodeRebirth
+* Value: ???
+* Weight: ???
+* Conductive: ???
+* Extra Notes: ???
+
+</details>
+
+<details>
+
+<summary>Gnarpy</summary>
+
+* Name(s): Gnarpy
+* Mod: LethalThings
+* Value: ???
+* Weight: ???
+* Conductive: ???
+* Extra Notes: ???
+
+</details>
+
+<details>
+
+<summary>Toy Gun</summary>
+
+* Name(s): Toy Gun, Gun
+* Mod: LethalThings
+* Value: ???
+* Weight: ???
+* Conductive: ???
+* Extra Notes: ???
+
+</details>
+
+<details>
+
+<summary>Melicous Mel</summary>
+
+* Name(s): Melicous Mel, Mel Plush, Mel
+* Mod: CodeRebirth
+* Value: ???
+* Weight: ???
+* Conductive: ???
+* Extra Notes: ???
+
+</details>
+
+<details>
+
+<summary>Music Box</summary>
+
+* Name(s): Music Box
+* Mod: CodeRebirth
+* Value: ???
+* Weight: ???
+* Conductive: ???
+* Extra Notes: ???
+
+</details>
+
+<details>
+
+<summary>Snow Globe</summary>
+
+* Name(s): Snow Globe
+* Mod: CodeRebirth
+* Value: ???
+* Weight: ???
+* Conductive: ???
+* Extra Notes: ???
+
+</details>
+
+<details>
+
+<summary>Doll Snow Globe</summary>
+
+* Name(s): Doll Snow Globe
+* Mod: ScarletDevilMansion
+* Value: ???
+* Weight: ???
+* Conductive: ???
+* Extra Notes: ???
+
+</details>
+
+<details>
+
+<summary>Clock</summary>
+
+* Name(s): Clock
+* Mod: Vanilla
+* Value: ???
+* Weight: ???
+* Conductive: ???
+* Extra Notes: ???
+
+</details>
+
+<details>
+
+<summary>CreatureHead</summary>
+
+* Name(s): CreatureHead
+* Mod: CountryRoadCreature
+* Value: ???
+* Weight: ???
+* Conductive: ???
+* Extra Notes: ???
+
+</details>
+
+
+# Other Special Scraps
 Items you generally find inside interiors as scraps, that have special functionality beyond that of usual scraps or Noisemaker scraps.
 
 <details>
 
-<summary>Soccer Ball, Pool Ball, Jimothy Core</summary>
+<summary>Apparatus</summary>
+
+* Name(s): Apparatus
+* Mod: Vanilla
+* Value: ???
+* Weight: ???
+* 2-Handed: No
+* Conductive: No
+* Reserved Slot: None
+* Modpack Changes: None
+* Uses: ???
+
+</details>
+
+<details>
+
+<summary>Demomic Painting</summary>
+
+* Name(s): Demonic Painting
+* Mod: ScarletDevilMansion
+* Value: ???
+* Weight: ???
+* 2-Handed: No
+* Conductive: No
+* Reserved Slot: None
+* Modpack Changes: None
+* Uses: ???
+
+</details>
+
+<details>
+
+<summary>Soccer Ball, Pool Ball, Jimothy Core, Cheese puff</summary>
 
 * Name(s): Soccer Ball, Pool Ball, Jimothy Core, Ball
 * Mod: Vanilla (Soccer Ball), PoolRooms (Pool Ball), CodeRebirth (Jimothy Core)
@@ -718,4 +2340,7 @@ Items you generally find inside interiors as scraps, that have special functiona
 > -Jimothy Cores can be used to repair empty Forklifts on Oxyde, to then help with transporting items around when selling
 
 </details>
+
+
+
 
