@@ -1,9 +1,7 @@
 # Store Items
 Items you buy from the store on the Terminal. They can often be found inside Wooden Crates as well, or being held by Mimics.
 
-<details>
-
-<summary>Visibility</summary>
+### Visibility
 
 <details>
 
@@ -112,11 +110,7 @@ Items you buy from the store on the Terminal. They can often be found inside Woo
 
 </details>
 
-</details>
-
-<details>
-
-<summary>Movement / Mobility</summary>
+### Movement / Mobility
 
 <details>
 
@@ -225,11 +219,7 @@ Items you buy from the store on the Terminal. They can often be found inside Woo
 
 </details>
 
-</details>
-
-<details>
-
-<summary>Utility</summary>
+### Utility
 
 <details>
 
@@ -466,11 +456,7 @@ Items you buy from the store on the Terminal. They can often be found inside Woo
 
 </details>
 
-</details>
-
-<details>
-
-<summary>Defensive Weapons</summary>
+### Defensive Weapons
 
 <details>
 
@@ -556,11 +542,7 @@ Items you buy from the store on the Terminal. They can often be found inside Woo
 
 </details>
 
-</details>
-
-<details>
-
-<summary>Offensive Weapons</summary>
+### Offensive Weapons
 
 <details>
 
@@ -655,68 +637,109 @@ Items you buy from the store on the Terminal. They can often be found inside Woo
 </details>
 
 # Oxyde Exclusive Store Items
-Items you can _generally_ only buy from the Merchant store on Oxyde, using Coins/Dollars/Wallets you collect to increase your balance.
+Items you can _generally_ only buy from the Merchant store on Oxyde, using Coins/Dollars/Wallets you collect to increase your CR Currency balance.
+Note that the costs are random for each item within the specified range, and items have a rarity value which affects that chance they appear (though i do not know how it works specifically, it seems that higher "rarity" values cause them to have a higher weight to appear in the store).
+
+### Junk
+These have no value, besides cosmetic or possibly being able to be sold at the company for a few extra credits
 
 <details>
 
-<summary>Old Booze</summary>
+<summary>Ducky Tube</summary>
 
-* Name(s): Old Booze
+* Name(s): Ducky Tube, Company Flotation Device
 * Mod: CodeRebirth
-* Cost: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
-* Reserved Slot: Utility Slot
-* Modpack Changes: None
-* Uses:
-> -???
-* Summary: ???
-
-<img src="ItemScreenshots/LifeformAnalyzer.png" width="400">
-
-</details>
-
-<details>
-
-<summary>Frag Grenade</summary>
-
-* Name(s): Frag Grenade
-* Mod: CodeRebirth
-* Cost: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Cost: 5-10 CR Currency
+* Rarity: 10
+* Weight: 0 lb
+* 2-Handed: No
+* Conductive: No
+* Chargeable: No
 * Reserved Slot: None
 * Modpack Changes: None
 * Uses:
 > -???
 * Summary: ???
 
-<img src="ItemScreenshots/LifeformAnalyzer.png" width="400">
-
 </details>
 
 <details>
 
-<summary>Fog Horn</summary>
+<summary>Disposable Camera</summary>
 
-* Name(s): Fog Horn
+* Name(s): Disposable Camera
 * Mod: CodeRebirth
-* Cost: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Cost: 5-10 CR Currency
+* Rarity: 10
+* Weight: 7.35 lb
+* 2-Handed: No
+* Conductive: Yes
+* Chargeable: No
 * Reserved Slot: None
 * Modpack Changes: None
 * Uses:
 > -???
 * Summary: ???
 
-<img src="ItemScreenshots/LifeformAnalyzer.png" width="400">
+</details>
+
+<details>
+
+<summary>Mouse Trap</summary>
+
+* Name(s): Mouse Trap
+* Mod: CodeRebirth
+* Cost: 5-10 CR Currency
+* Rarity: 10
+* Weight: 5 lb
+* 2-Handed: No
+* Conductive: Yes
+* Chargeable: No
+* Reserved Slot: None
+* Modpack Changes: None
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Rubber band</summary>
+
+* Name(s): Rubber band
+* Mod: CodeRebirth
+* Cost: 5-10 CR Currency
+* Rarity: 10
+* Weight: 0 lb
+* 2-Handed: No
+* Conductive: No
+* Chargeable: No
+* Reserved Slot: None
+* Modpack Changes: None
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Magic 8 Ball</summary>
+
+* Name(s): Magic 8 Ball, Fortune 8 Ball
+* Mod: CodeRebirth
+* Cost: 5-10 CR Currency
+* Rarity: 10
+* Weight: 5 lb
+* 2-Handed: No
+* Conductive: No
+* Chargeable: No
+* Reserved Slot: None
+* Modpack Changes: None
+* Uses:
+> -???
+* Summary: ???
 
 </details>
 
@@ -727,6 +750,7 @@ Items you can _generally_ only buy from the Merchant store on Oxyde, using Coins
 * Name(s): Rocky
 * Mod: CodeRebirth
 * Cost: ???
+* Rarity: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -737,7 +761,67 @@ Items you can _generally_ only buy from the Merchant store on Oxyde, using Coins
 > -???
 * Summary: ???
 
-<img src="ItemScreenshots/LifeformAnalyzer.png" width="400">
+</details>
+
+### Utility
+
+<details>
+
+<summary>Jimothy Core</summary>
+
+* Name(s): Jimothy Core
+* Mod: CodeRebirth
+* Cost: 5-10 CR Currency
+* Rarity: 10
+* Weight: 15.75 lb
+* 2-Handed: Yes
+* Conductive: No
+* Chargeable: No
+* Reserved Slot: None
+* Modpack Changes: None
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Old Booze</summary>
+
+* Name(s): Old Booze
+* Mod: CodeRebirth
+* Cost: 5-10 CR Currency
+* Rarity: 10
+* Weight: 5 lb
+* 2-Handed: No
+* Conductive: No
+* Chargeable: No
+* Reserved Slot: None
+* Modpack Changes: None
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Fog Horn</summary>
+
+* Name(s): Fog Horn
+* Mod: CodeRebirth
+* Cost: ???
+* Rarity: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Reserved Slot: None
+* Modpack Changes: None
+* Uses:
+> -???
+* Summary: ???
 
 </details>
 
@@ -748,6 +832,7 @@ Items you can _generally_ only buy from the Merchant store on Oxyde, using Coins
 * Name(s): Credit Pad
 * Mod: CodeRebirth
 * Cost: ???
+* Rarity: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -757,8 +842,6 @@ Items you can _generally_ only buy from the Merchant store on Oxyde, using Coins
 * Uses:
 > -???
 * Summary: ???
-
-<img src="ItemScreenshots/LifeformAnalyzer.png" width="400">
 
 </details>
 
@@ -769,6 +852,7 @@ Items you can _generally_ only buy from the Merchant store on Oxyde, using Coins
 * Name(s): Scrap-a-pult
 * Mod: CodeRebirth
 * Cost: ???
+* Rarity: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -779,8 +863,6 @@ Items you can _generally_ only buy from the Merchant store on Oxyde, using Coins
 > -???
 * Summary: ???
 
-<img src="ItemScreenshots/LifeformAnalyzer.png" width="400">
-
 </details>
 
 <details>
@@ -790,6 +872,7 @@ Items you can _generally_ only buy from the Merchant store on Oxyde, using Coins
 * Name(s): Lifeform Analyser
 * Mod: CodeRebirth
 * Cost: ???
+* Rarity: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -801,27 +884,6 @@ Items you can _generally_ only buy from the Merchant store on Oxyde, using Coins
 * Summary: ???
 
 <img src="ItemScreenshots/LifeformAnalyzer.png" width="400">
-
-</details>
-
-<details>
-
-<summary>Guardsman Phone</summary>
-
-* Name(s): Guardsman Phone
-* Mod: CodeRebirth
-* Cost: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
-* Reserved Slot: Utility Slot
-* Modpack Changes: None
-* Uses:
-> -???
-* Summary: ???
-
-<img src="ItemScreenshots/GuardsmanPhone.png" width="400">
 
 </details>
 
@@ -832,6 +894,7 @@ Items you can _generally_ only buy from the Merchant store on Oxyde, using Coins
 * Name(s): Stopwatch
 * Mod: CodeRebirth
 * Cost: ???
+* Rarity: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -855,6 +918,7 @@ Items you can _generally_ only buy from the Merchant store on Oxyde, using Coins
 * Name(s): Walkie Yellie
 * Mod: CodeRebirth
 * Cost: ???
+* Rarity: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -871,11 +935,78 @@ Items you can _generally_ only buy from the Merchant store on Oxyde, using Coins
 
 <details>
 
+<summary>InfiniKey</summary>
+
+* Name(s): InfiniKey
+* Mod: CodeRebirth
+* Cost: ???
+* Rarity: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Reserved Slot: Utility Slot
+* Modpack Changes: None
+* Uses:
+> -???
+* Summary: ???
+
+<img src="ItemScreenshots/InfiniKey.png" width="400">
+
+</details>
+
+### Weapons
+
+<details>
+
+<summary>Guardsman Phone</summary>
+
+* Name(s): Guardsman Phone
+* Mod: CodeRebirth
+* Cost: ???
+* Rarity: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Reserved Slot: Utility Slot
+* Modpack Changes: None
+* Uses:
+> -???
+* Summary: ???
+
+<img src="ItemScreenshots/GuardsmanPhone.png" width="400">
+
+</details>
+
+<details>
+
+<summary>Turbulence</summary>
+
+* Name(s): Turbulence
+* Mod: CodeRebirth
+* Cost: ???
+* Rarity: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Reserved Slot: Weapon Slot (???)
+* Modpack Changes: None
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
 <summary>Oxidizer</summary>
 
 * Name(s): Oxidizer
 * Mod: CodeRebirth
 * Cost: ???
+* Rarity: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -892,41 +1023,23 @@ Items you can _generally_ only buy from the Merchant store on Oxyde, using Coins
 
 <details>
 
-<summary>InfiniKey</summary>
+<summary>Railslugger</summary>
 
-* Name(s): InfiniKey
+* Name(s): Railslugger
 * Mod: CodeRebirth
 * Cost: ???
+* Rarity: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
 * Chargeable: ???
-* Reserved Slot: Utility Slot
+* Reserved Slot: Weapon Slot
 * Modpack Changes: None
 * Uses:
 > -???
 * Summary: ???
 
-<img src="ItemScreenshots/InfiniKey.png" width="400">
-
-</details>
-
-<details>
-
-<summary>Turbulence</summary>
-
-* Name(s): Turbulence
-* Mod: CodeRebirth
-* Cost: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
-* Reserved Slot: Weapon Slot (???)
-* Modpack Changes: None
-* Uses:
-> -???
-* Summary: ???
+<img src="ItemScreenshots/Oxidizer.png" width="400">
 
 </details>
 
@@ -937,6 +1050,7 @@ Items you can _generally_ only buy from the Merchant store on Oxyde, using Coins
 * Name(s): Ceasefire
 * Mod: CodeRebirth
 * Cost: ???
+* Rarity: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1011,7 +1125,7 @@ A special group of scraps that can be "rolled", producing a set of random events
 
 * Name(s): Gambler
 * Mod: Emergency Dice Updated
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1030,7 +1144,7 @@ A special group of scraps that can be "rolled", producing a set of random events
 
 * Name(s): Rusty
 * Mod: Emergency Dice Updated
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1049,7 +1163,7 @@ A special group of scraps that can be "rolled", producing a set of random events
 
 * Name(s): The Sacrificer
 * Mod: Emergency Dice Updated
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1068,7 +1182,7 @@ A special group of scraps that can be "rolled", producing a set of random events
 
 * Name(s): The Saint
 * Mod: Emergency Dice Updated
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1087,7 +1201,7 @@ A special group of scraps that can be "rolled", producing a set of random events
 
 * Name(s): Chronos
 * Mod: Emergency Dice Updated
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1106,7 +1220,7 @@ A special group of scraps that can be "rolled", producing a set of random events
 
 * Name(s): Surfaced Dice
 * Mod: Emergency Dice Updated + Surfaced
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1125,7 +1239,7 @@ A special group of scraps that can be "rolled", producing a set of random events
 
 * Name(s): CodeRebirth Dice
 * Mod: Emergency Dice Updated + CodeRebirth
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1144,7 +1258,7 @@ A special group of scraps that can be "rolled", producing a set of random events
 
 * Name(s): Steve Le Dice, Steve
 * Mod: Emergency Dice Updated
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1166,7 +1280,7 @@ Scraps that can provide some kind of useful utility to the player.
 
 * Name(s): Key
 * Mod: Vanilla
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1185,7 +1299,7 @@ Scraps that can provide some kind of useful utility to the player.
 
 * Name(s): Scarlet Key, Red Key, SDM Key, Key
 * Mod: ScarletDevilMansion
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1204,7 +1318,7 @@ Scraps that can provide some kind of useful utility to the player.
 
 * Name(s): Remote
 * Mod: Vanilla
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1223,7 +1337,7 @@ Scraps that can provide some kind of useful utility to the player.
 
 * Name(s): Glizzy
 * Mod: LethalThings
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1242,7 +1356,7 @@ Scraps that can provide some kind of useful utility to the player.
 
 * Name(s): Homemade Flashbang
 * Mod: Vanilla
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1261,7 +1375,7 @@ Scraps that can provide some kind of useful utility to the player.
 
 * Name(s): Fancy Lamp, Lamp
 * Mod: Vanilla
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1280,7 +1394,7 @@ Scraps that can provide some kind of useful utility to the player.
 
 * Name(s): Oxyde Tablet
 * Mod: CodeRebirth
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1299,7 +1413,26 @@ Scraps that can provide some kind of useful utility to the player.
 
 * Name(s): Oxyde Tablet
 * Mod: CodeRebirth
-* Cost: ???
+* Value: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Shockwave Gal/Cruiser Gal/Seamine Gal/Terminal Gal Assembly Parts (+Jar of 999)</summary>
+
+* Name(s): Shockwave Gal/Cruiser Gal/Seamine Gal/Terminal Gal Assembly Parts, Jar of 999, CodeRebirth Upgrades, Oxyde Upgrades, Ugprade Parts, Robot Parts
+* Mod: CodeRebirth
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1318,7 +1451,7 @@ Scraps that can provide some kind of useful utility to the player.
 
 * Name(s): Spotlight
 * Mod: WesleysMoons
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1337,7 +1470,7 @@ Scraps that can provide some kind of useful utility to the player.
 
 * Name(s): Decorative Crystal, Deco. Crystal, Crystal, Gem, Flandre Crystal
 * Mod: ScarletDevilMansion
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1359,7 +1492,7 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): Easter Egg, Egg
 * Mod: Vanilla
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1378,7 +1511,7 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): Dynamite
 * Mod: WesleysMoons
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1397,7 +1530,7 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): Silent Dynamite
 * Mod: WesleysMoons
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1416,7 +1549,7 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): Big Dynamite
 * Mod: WesleysMoons
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1435,7 +1568,7 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): Yield sign
 * Mod: Vanilla
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1454,7 +1587,7 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): Stop sign
 * Mod: Vanilla
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1473,7 +1606,7 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): Chainsaw
 * Mod: Gloom
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1492,7 +1625,7 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): Chainsaw
 * Mod: Gloom
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1511,7 +1644,7 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): Toy Hammer
 * Mod: LethalThings
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1530,7 +1663,7 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): EZ Bake Oven
 * Mod: CodeRebirth
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1549,7 +1682,7 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): Toma Hop
 * Mod: CodeRebirth
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1568,7 +1701,7 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): Brrreaker
 * Mod: CodeRebirth
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1587,7 +1720,7 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): Marrow Splitter, Bonesaw
 * Mod: CodeRebirth
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1606,7 +1739,7 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): Mole Digger
 * Mod: CodeRebirth
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1625,7 +1758,7 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): Cirnonium Spear
 * Mod: FumoCompany
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1644,7 +1777,7 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): Gohei
 * Mod: ScarletDevilMansion
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1663,7 +1796,7 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): Chammer
 * Mod: Gorgonzola
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1685,7 +1818,7 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 
 * Name(s): Gift box, Gift, Present
 * Mod: Vanilla
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1704,7 +1837,7 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 
 * Name(s): Tragedy Mask, Mask, Mimic Mask
 * Mod: Vanilla
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1723,7 +1856,7 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 
 * Name(s): Comedy Mask, Mask, Mimic Mask
 * Mod: Vanilla
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1742,7 +1875,7 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 
 * Name(s): Sapsucker Egg, Egg
 * Mod: Vanilla
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1761,7 +1894,7 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 
 * Name(s): Cat
 * Mod: NeedyCats
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1780,7 +1913,7 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 
 * Name(s): Punishing Bird
 * Mod: PunishingBirdScrap
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1799,7 +1932,7 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 
 * Name(s): Shy Guy Painting, SCP-096 Painting, 096 Painting
 * Mod: Scopophobia
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1818,7 +1951,7 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 
 * Name(s): Slenderman Page, Slender Page, Page, Dirty Page, Missing Poster, Mysterious Poster, Strange Page
 * Mod: FacelessStalker
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1837,7 +1970,7 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 
 * Name(s): Majora's Mask, Majora Mask
 * Mod: LegendWeathers
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1856,7 +1989,7 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 
 * Name(s): Xui
 * Mod: CodeRebirth
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1875,7 +2008,7 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 
 * Name(s): Rodriguez
 * Mod: Surfaced
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1894,7 +2027,7 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 
 * Name(s): Gremlin Can
 * Mod: LethalThings
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1913,7 +2046,26 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 
 * Name(s): Nuclear Bomb, Nuke
 * Mod: Lethal Nuke
-* Cost: ???
+* Value: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Big red button / Big Red Button</summary>
+
+* Name(s): Big Red Button / Big red button / Red Button / Explosive Button
+* Mod: WesleysMoons
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1932,7 +2084,7 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 
 * Name(s): Nitroglycerin Crate
 * Mod: CodeRebirth
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1951,7 +2103,7 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 
 * Name(s): Remote Detonator
 * Mod: CodeRebirth
-* Cost: ???
+* Value: ???
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1966,6 +2118,9 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 
 # Noisemaker Scraps
 Items you find inside interiors as scraps that produce a noise when used (or other similar cosmetic effects), but otherwise have no function.
+
+### Standard
+These make a noise when you use them.
 
 <details>
 
@@ -1995,158 +2150,10 @@ Items you find inside interiors as scraps that produce a noise when used (or oth
 
 <details>
 
-<summary>Whoopie Cushion</summary>
-
-* Name(s): Whoopie Cushion, Fart Balloon
-* Mod: Vanilla
-* Value: ???
-* Weight: ???
-* 2-Handed: No
-* Conductive: No
-* Reserved Slot: None
-
-</details>
-
-<details>
-
-<summary>Brass Bell</summary>
-
-* Name(s): Brass Bell, Bell
-* Mod: Vanilla
-* Value: ???
-* Weight: ???
-* 2-Handed: No
-* Conductive: No
-* Reserved Slot: None
-
-</details>
-
-<details>
-
-<summary>Teeth</summary>
-
-* Name(s): Teeth, Chattering Teeth, Toy Teeth, Fake Teeth
-* Mod: Vanilla
-* Value: ???
-* Weight: ???
-* 2-Handed: No
-* Conductive: No
-* Reserved Slot: None
-
-</details>
-
-<details>
-
-<summary>Old Phone</summary>
-
-* Name(s): Teeth, Chattering Teeth, Toy Teeth, Fake Teeth
-* Mod: Vanilla
-* Value: ???
-* Weight: ???
-* 2-Handed: No
-* Conductive: No
-* Reserved Slot: None
-
-</details>
-
-<details>
-
-<summary>Cash Register</summary>
-
-* Name(s): Cash Register
-* Mod: Vanilla
-* Value: ???
-* Weight: ???
-* 2-Handed: No
-* Conductive: No
-* Reserved Slot: None
-
-</details>
-
-<details>
-
-<summary>Guitar</summary>
-
-* Name(s): Guitar, Zort Instrument, Instrument
-* Mod: CodeRebirth
-* Value: ???
-* Weight: ???
-* Conductive: ???
-* Extra Notes: The music played by any of these instruments will be in sync with the other instruments.
-
-</details>
-
-<details>
-
-<summary>Accordion</summary>
-
-* Name(s): Accordion, Zort Instrument, Instrument
-* Mod: CodeRebirth
-* Value: ???
-* Weight: ???
-* Conductive: ???
-* Extra Notes: The music played by any of these instruments will be in sync with the other instruments.
-
-</details>
-
-<details>
-
-<summary>Violin</summary>
-
-* Name(s): Violin, Zort Instrument, Instrument
-* Mod: CodeRebirth
-* Value: ???
-* Weight: ???
-* Conductive: ???
-* Extra Notes: The music played by any of these instruments will be in sync with the other instruments.
-
-</details>
-
-<details>
-
-<summary>Recorder</summary>
-
-* Name(s): Recorder, Zort Instrument, Instrument
-* Mod: CodeRebirth
-* Value: ???
-* Weight: ???
-* Conductive: ???
-* Extra Notes: The music played by any of these instruments will be in sync with the other instruments.
-
-</details>
-
-<details>
-
-<summary>King Rigo</summary>
-
-* Name(s): KingRigo, Golden Rodrigo, Rodrigro
-* Mod: CodeRebirth
-* Value: ???
-* Weight: ???
-* Conductive: ???
-* Extra Notes: ???
-
-</details>
-
-<details>
-
 <summary>Maxwell</summary>
 
 * Name(s): Maxwell, Cat
 * Mod: LethalThings
-* Value: ???
-* Weight: ???
-* Conductive: ???
-* Extra Notes: ???
-
-</details>
-
-<details>
-
-<summary>Magic 8 Ball</summary>
-
-* Name(s): Magic 8 Ball
-* Mod: CodeRebirth
 * Value: ???
 * Weight: ???
 * Conductive: ???
@@ -2190,6 +2197,25 @@ Items you find inside interiors as scraps that produce a noise when used (or oth
 * Weight: ???
 * Conductive: ???
 * Extra Notes: ???
+
+</details>
+
+<details>
+
+<summary>Arson Plush / Dirty Arson Plush</summary>
+
+* Name(s): Arson Plush
+* Mod: LethalThings
+* Cost: ???
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Modpack Changes: None
+* Behaviour:
+* Uses:
+> -???
+* Summary: ???
 
 </details>
 
@@ -2260,6 +2286,116 @@ Items you find inside interiors as scraps that produce a noise when used (or oth
 
 <details>
 
+<summary>CreatureHead</summary>
+
+* Name(s): CreatureHead
+* Mod: CountryRoadCreature
+* Value: ???
+* Weight: ???
+* Conductive: ???
+* Extra Notes: ???
+
+</details>
+
+<details>
+
+<summary>Cash Register</summary>
+
+* Name(s): Cash Register
+* Mod: Vanilla
+* Value: ???
+* Weight: ???
+* 2-Handed: No
+* Conductive: No
+* Reserved Slot: None
+
+</details>
+
+<details>
+
+<summary>Guitar</summary>
+
+* Name(s): Guitar, Zort Instrument, Instrument
+* Mod: CodeRebirth
+* Value: ???
+* Weight: ???
+* Conductive: ???
+* Extra Notes: The music played by any of these instruments will be in sync with the other instruments.
+
+</details>
+
+<details>
+
+<summary>Accordion</summary>
+
+* Name(s): Accordion, Zort Instrument, Instrument
+* Mod: CodeRebirth
+* Value: ???
+* Weight: ???
+* Conductive: ???
+* Extra Notes: The music played by any of these instruments will be in sync with the other instruments.
+
+</details>
+
+<details>
+
+<summary>Violin</summary>
+
+* Name(s): Violin, Zort Instrument, Instrument
+* Mod: CodeRebirth
+* Value: ???
+* Weight: ???
+* Conductive: ???
+* Extra Notes: The music played by any of these instruments will be in sync with the other instruments.
+
+</details>
+
+<details>
+
+<summary>Recorder</summary>
+
+* Name(s): Recorder, Zort Instrument, Instrument
+* Mod: CodeRebirth
+* Value: ???
+* Weight: ???
+* Conductive: ???
+* Extra Notes: The music played by any of these instruments will be in sync with the other instruments.
+
+</details>
+
+### Special
+These make a special noise/visual effect from other actions instead of just by the player using them.
+
+<details>
+
+<summary>Whoopie Cushion</summary>
+
+* Name(s): Whoopie Cushion, Fart Balloon
+* Mod: Vanilla
+* Value: ???
+* Weight: ???
+* 2-Handed: No
+* Conductive: No
+* Reserved Slot: None
+
+</details>
+
+<details>
+
+<summary>Brass Bell</summary>
+
+* Name(s): Brass Bell, Bell
+* Mod: Vanilla
+* Value: ???
+* Weight: ???
+* 2-Handed: No
+* Conductive: No
+* Reserved Slot: None
+
+</details>
+
+<details>
+
 <summary>Clock</summary>
 
 * Name(s): Clock
@@ -2273,10 +2409,52 @@ Items you find inside interiors as scraps that produce a noise when used (or oth
 
 <details>
 
-<summary>CreatureHead</summary>
+<summary>Toy Robot</summary>
 
-* Name(s): CreatureHead
-* Mod: CountryRoadCreature
+* Name(s): Teeth, Chattering Teeth, Toy Teeth, Fake Teeth
+* Mod: Vanilla
+* Value: ???
+* Weight: ???
+* 2-Handed: No
+* Conductive: No
+* Reserved Slot: None
+
+</details>
+
+<details>
+
+<summary>Teeth</summary>
+
+* Name(s): Teeth, Chattering Teeth, Toy Teeth, Fake Teeth
+* Mod: Vanilla
+* Value: ???
+* Weight: ???
+* 2-Handed: No
+* Conductive: No
+* Reserved Slot: None
+
+</details>
+
+<details>
+
+<summary>Old Phone</summary>
+
+* Name(s): Teeth, Chattering Teeth, Toy Teeth, Fake Teeth
+* Mod: Vanilla
+* Value: ???
+* Weight: ???
+* 2-Handed: No
+* Conductive: No
+* Reserved Slot: None
+
+</details>
+
+<details>
+
+<summary>King Rigo</summary>
+
+* Name(s): KingRigo, Golden Rodrigo, Rodrigro
+* Mod: CodeRebirth
 * Value: ???
 * Weight: ???
 * Conductive: ???
