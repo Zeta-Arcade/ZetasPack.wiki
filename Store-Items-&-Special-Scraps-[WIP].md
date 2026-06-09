@@ -749,8 +749,8 @@ These have no value, besides cosmetic or possibly being able to be sold at the c
 
 * Name(s): Rocky
 * Mod: CodeRebirth
-* Cost: ???
-* Rarity: ???
+* Cost: 999 CR Currency
+* Rarity: 10
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -811,8 +811,8 @@ These have no value, besides cosmetic or possibly being able to be sold at the c
 
 * Name(s): Fog Horn
 * Mod: CodeRebirth
-* Cost: ???
-* Rarity: ???
+* Cost: 10-20 CR Currency
+* Rarity: 20
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -827,12 +827,52 @@ These have no value, besides cosmetic or possibly being able to be sold at the c
 
 <details>
 
-<summary>Credit Pad</summary>
+<summary>Credit Pad 500cc</summary>
 
 * Name(s): Credit Pad
 * Mod: CodeRebirth
-* Cost: ???
-* Rarity: ???
+* Cost: 15-25 CR Currency
+* Rarity: 20
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Reserved Slot: None
+* Modpack Changes: None
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Credit Pad 1000cc</summary>
+
+* Name(s): Credit Pad 1000c
+* Mod: CodeRebirth
+* Cost: 55-65 CR Currency
+* Rarity: 15
+* Weight: ???
+* 2-Handed: ???
+* Conductive: ???
+* Chargeable: ???
+* Reserved Slot: None
+* Modpack Changes: None
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Ship Upgrade Unlocker</summary>
+
+* Name(s): Ship Ugprade Unlocker
+* Mod: CodeRebirth
+* Cost: 10-20 CR Currency
+* Rarity: 20
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -851,8 +891,8 @@ These have no value, besides cosmetic or possibly being able to be sold at the c
 
 * Name(s): Scrap-a-pult
 * Mod: CodeRebirth
-* Cost: ???
-* Rarity: ???
+* Cost: 10-20 CR Currency
+* Rarity: 20
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -871,8 +911,8 @@ These have no value, besides cosmetic or possibly being able to be sold at the c
 
 * Name(s): Lifeform Analyser
 * Mod: CodeRebirth
-* Cost: ???
-* Rarity: ???
+* Cost: 10-20 CR Currency
+* Rarity: 20
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -889,12 +929,12 @@ These have no value, besides cosmetic or possibly being able to be sold at the c
 
 <details>
 
-<summary>Stopwatch</summary>
+<summary>Stoptime Watch</summary>
 
-* Name(s): Stopwatch
+* Name(s): Stoptime Watch, Stopwatch
 * Mod: CodeRebirth
-* Cost: ???
-* Rarity: ???
+* Cost: 40-50 CR Currency
+* Rarity: 15
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -917,8 +957,8 @@ These have no value, besides cosmetic or possibly being able to be sold at the c
 
 * Name(s): Walkie Yellie
 * Mod: CodeRebirth
-* Cost: ???
-* Rarity: ???
+* Cost: 5-10
+* Rarity: 10
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -939,8 +979,8 @@ These have no value, besides cosmetic or possibly being able to be sold at the c
 
 * Name(s): InfiniKey
 * Mod: CodeRebirth
-* Cost: ???
-* Rarity: ???
+* Cost: 10-20 CR Currency
+* Rarity: 20
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -963,8 +1003,8 @@ These have no value, besides cosmetic or possibly being able to be sold at the c
 
 * Name(s): Guardsman Phone
 * Mod: CodeRebirth
-* Cost: ???
-* Rarity: ???
+* Cost: 50-60 CR Currency
+* Rarity: 15
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -985,8 +1025,8 @@ These have no value, besides cosmetic or possibly being able to be sold at the c
 
 * Name(s): Turbulence
 * Mod: CodeRebirth
-* Cost: ???
-* Rarity: ???
+* Cost: 60-70 CR Currency
+* Rarity: 15
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1003,10 +1043,10 @@ These have no value, besides cosmetic or possibly being able to be sold at the c
 
 <summary>Oxidizer</summary>
 
-* Name(s): Oxidizer
+* Name(s): Oxidizer, Flamethrower
 * Mod: CodeRebirth
-* Cost: ???
-* Rarity: ???
+* Cost: 60-70 CR Currency
+* Rarity: 15
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1023,12 +1063,12 @@ These have no value, besides cosmetic or possibly being able to be sold at the c
 
 <details>
 
-<summary>Railslugger</summary>
+<summary>Rail Slugger</summary>
 
-* Name(s): Railslugger
+* Name(s): Rail Slugger, Railgun, Charge Rifle, Rifle
 * Mod: CodeRebirth
-* Cost: ???
-* Rarity: ???
+* Cost: 50-60 CR Currency
+* Rarity: 15
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1049,8 +1089,8 @@ These have no value, besides cosmetic or possibly being able to be sold at the c
 
 * Name(s): Ceasefire
 * Mod: CodeRebirth
-* Cost: ???
-* Rarity: ???
+* Cost: 60-70 CR Currency
+* Rarity: 15
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1432,7 +1472,7 @@ Scraps that can provide some kind of useful utility to the player.
 
 * Name(s): Shockwave Gal/Cruiser Gal/Seamine Gal/Terminal Gal Assembly Parts, Jar of 999, CodeRebirth Upgrades, Oxyde Upgrades, Ugprade Parts, Robot Parts
 * Mod: CodeRebirth
-* Value: ???
+* Value: ??? (15-25 CR Currency in the Oxyde Store, with a rarity of 25 each)
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1663,7 +1703,7 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): EZ Bake Oven
 * Mod: CodeRebirth
-* Value: ???
+* Value: ??? (10-20 CR Currency in the Oxyde Store, with a rarity of 20)
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1682,7 +1722,7 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): Toma Hop
 * Mod: CodeRebirth
-* Value: ???
+* Value: ??? (20-30 CR Currency in the Oxyde Store, with a rarity of 20)
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1701,7 +1741,7 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): Brrreaker
 * Mod: CodeRebirth
-* Value: ???
+* Value: ??? (20-30 CR Currency in the Oxyde Store, with a rarity of 20)
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1720,7 +1760,7 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): Marrow Splitter, Bonesaw
 * Mod: CodeRebirth
-* Value: ???
+* Value: ??? (10-20 CR Currency in the Oxyde Store, with a rarity of 20)
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1739,7 +1779,7 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): Mole Digger
 * Mod: CodeRebirth
-* Value: ???
+* Value: ??? (20-30 CR Currency in the Oxyde Store, with a rarity of 20)
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -1989,7 +2029,7 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 
 * Name(s): Xui
 * Mod: CodeRebirth
-* Value: ???
+* Value: ??? (30-40 CR Currency in the Oxyde Store, with a rarity of 15)
 * Weight: ???
 * 2-Handed: ???
 * Conductive: ???
@@ -2453,9 +2493,9 @@ These make a special noise/visual effect from other actions instead of just by t
 
 <summary>King Rigo</summary>
 
-* Name(s): KingRigo, Golden Rodrigo, Rodrigro
+* Name(s): King Rigo, Golden Rodrigo, Rodrigro
 * Mod: CodeRebirth
-* Value: ???
+* Value: ??? (40-50 CR Currency in the Oxyde Store, with a rarity of 10)
 * Weight: ???
 * Conductive: ???
 * Extra Notes: ???
