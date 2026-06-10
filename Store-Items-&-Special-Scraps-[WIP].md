@@ -11,7 +11,7 @@ These items help you navigate visually by either illuminating the environment or
 * Name(s): Flashlight
 * Mod: Vanilla
 * Cost: 5
-* Weight: 0lb
+* Weight: 0 lb
 * 2-Handed: No
 * Conductive: No
 * Chargeable: Yes
@@ -33,7 +33,7 @@ These items help you navigate visually by either illuminating the environment or
 * Name(s): Pro-Flashlight
 * Mod: Vanilla
 * Cost: 25
-* Weight: 5.25lb
+* Weight: 5.25 lb
 * 2-Handed: No
 * Conductive: No
 * Chargeable: Yes
@@ -54,7 +54,7 @@ These items help you navigate visually by either illuminating the environment or
 * Name(s): Elite-Flashlight
 * Mod: EliteFlashlight
 * Cost: 60
-* Weight: 6.3lb
+* Weight: 6.3 lb
 * 2-Handed: No
 * Conductive: No
 * Chargeable: Yes
@@ -73,15 +73,25 @@ These items help you navigate visually by either illuminating the environment or
 
 <summary>Spray paint</summary>
 
-* Name(s): ???
+* Name(s): Spray paint, Spray Can, Spray
 * Mod: Vanilla
-* Cost: ???
-* Weight: ???
+* Cost: 50
+* Weight: 0 lb
 * 2-Handed: No
-* Conductive: ???
-* Chargeable: ???
-* Reserved Slot: ???
-* Modpack Changes: ???
+* Conductive: No
+* Chargeable: No
+* Reserved Slot: Spray
+* Modpack Changes: 
+> -Has infinite capacity (But still must be shaken to refill)
+> -Shaking the can is more effective
+> -Paint can now be erased by holding E
+> -Colour can be changed with T
+> -Size can be changed with + and -
+> -The Cruiser is now paintable
+> -Paint now properly despawns between rounds
+> -Paint placement comes with a preview
+> -Spraying volume is reduced
+> -Max amount of spray decals are increased
 * Uses:
 > -???
 * Summary: ???
@@ -94,15 +104,16 @@ These items help you navigate visually by either illuminating the environment or
 
 <summary>Pinger</summary>
 
-* Name(s): ???
-* Mod: Vanilla
-* Cost: ???
-* Weight: ???
+* Name(s): Pinger
+* Mod: LethalThings + ImprovedLethalThings
+* Cost: 10
+* Weight: 2.94 lb
 * 2-Handed: No
-* Conductive: ???
-* Chargeable: ???
-* Reserved Slot: ???
-* Modpack Changes: ???
+* Conductive: No
+* Chargeable: Yes
+* Reserved Slot: Utility
+* Modpack Changes: 
+> -Reduced cost from 100 --> 10
 * Uses:
 > -???
 * Summary: ???
@@ -118,14 +129,14 @@ These items allow you to physically traverse around the environment more easily.
 
 <summary>TZP-Inhalant</summary>
 
-* Name(s): ???
+* Name(s): TZP-Inhalant, TZP
 * Mod: Vanilla
-* Cost: ???
-* Weight: ???
+* Cost: 80
+* Weight: 0 lb
 * 2-Handed: No
-* Conductive: ???
-* Chargeable: ???
-* Reserved Slot: ???
+* Conductive: Yes
+* Chargeable: No
+* Reserved Slot: Utility
 * Modpack Changes: ???
 * Uses:
 > -???
@@ -139,14 +150,14 @@ These items allow you to physically traverse around the environment more easily.
 
 <summary>Emergency Dice</summary>
 
-* Name(s): ???
-* Mod: Vanilla
-* Cost: ???
+* Name(s): Emergency Dice, Emergency Die, Dice, Die, Yellow Dice, Yellow Die
+* Mod: Emergency Dice Updated
+* Cost: 20
 * Weight: ???
 * 2-Handed: No
-* Conductive: ???
-* Chargeable: ???
-* Reserved Slot: ???
+* Conductive: No
+* Chargeable: No
+* Reserved Slot: Utility
 * Modpack Changes: ???
 * Uses:
 > -???
@@ -160,14 +171,14 @@ These items allow you to physically traverse around the environment more easily.
 
 <summary>Extension ladder</summary>
 
-* Name(s): ???
+* Name(s): Extension Ladder, Ladder
 * Mod: Vanilla
-* Cost: ???
-* Weight: ???
+* Cost: 60
+* Weight: 0 lb
 * 2-Handed: No
-* Conductive: ???
-* Chargeable: ???
-* Reserved Slot: ???
+* Conductive: Yes
+* Chargeable: No
+* Reserved Slot: Utility
 * Modpack Changes: ???
 * Uses:
 > -???
@@ -181,13 +192,13 @@ These items allow you to physically traverse around the environment more easily.
 
 <summary>Jetpack</summary>
 
-* Name(s): ???
+* Name(s): Jetpack
 * Mod: Vanilla
-* Cost: ???
-* Weight: ???
+* Cost: 900
+* Weight: 52.5 lb
 * 2-Handed: No
-* Conductive: ???
-* Chargeable: ???
+* Conductive: Yes
+* Chargeable: Yes
 * Reserved Slot: ???
 * Modpack Changes: ???
 * Uses:
@@ -202,14 +213,14 @@ These items allow you to physically traverse around the environment more easily.
 
 <summary>OxyBoost</summary>
 
-* Name(s): ???
-* Mod: Vanilla
-* Cost: ???
-* Weight: ???
+* Name(s): OxyBoost, Oxygen Canister, Oxygen Can
+* Mod: Oxygen
+* Cost: 30
+* Weight: 0 lb
 * 2-Handed: No
-* Conductive: ???
-* Chargeable: ???
-* Reserved Slot: ???
+* Conductive: No
+* Chargeable: No
+* Reserved Slot: Utility
 * Modpack Changes: ???
 * Uses:
 > -???
@@ -228,15 +239,16 @@ These items provide some other kind of Utility that isn't explicitly for combat,
 
 <summary>Belt Bag</summary>
 
-* Name(s): Belt Bag
+* Name(s): Belt Bag, Bag
 * Mod: Vanilla
-* Cost: ???
-* Weight: ???
+* Cost: 45
+* Weight: 15.75 lb
 * 2-Handed: No
-* Conductive: ???
-* Chargeable: ???
-* Reserved Slot: ???
-* Modpack Changes: ???
+* Conductive: No
+* Chargeable: No
+* Reserved Slot: Utility
+* Modpack Changes: 
+> -Can be used to store Casino Chips (If LethalCasino is installed)
 * Uses:
 > -???
 * Summary: ???
@@ -249,15 +261,17 @@ These items provide some other kind of Utility that isn't explicitly for combat,
 
 <summary>Boombox</summary>
 
-* Name(s): ???
+* Name(s): Boombox
 * Mod: Vanilla
-* Cost: ???
-* Weight: ???
+* Cost: 30
+* Weight: 15.75 lb
 * 2-Handed: No
-* Conductive: ???
-* Chargeable: ???
-* Reserved Slot: ???
-* Modpack Changes: ???
+* Conductive: No
+* Chargeable: Yes
+* Reserved Slot: Utility
+* Modpack Changes: 
+> -Added a few more tracks
+> -Lowered cost from 60 --> 30
 * Uses:
 > -???
 * Summary: ???
@@ -270,15 +284,16 @@ These items provide some other kind of Utility that isn't explicitly for combat,
 
 <summary>Cat Food</summary>
 
-* Name(s): ???
-* Mod: Vanilla
-* Cost: ???
-* Weight: ???
+* Name(s): Cat Food
+* Mod: NeedyCats
+* Cost: 5
+* Weight: 0 lb
 * 2-Handed: No
-* Conductive: ???
-* Chargeable: ???
-* Reserved Slot: ???
-* Modpack Changes: ???
+* Conductive: Yes
+* Chargeable: No
+* Reserved Slot: Utility
+* Modpack Changes: 
+> -Will always keep Cats muted whilst active instead of reducing the frequency of meows
 * Uses:
 > -???
 * Summary: ???
@@ -291,18 +306,24 @@ These items provide some other kind of Utility that isn't explicitly for combat,
 
 <summary>Geiger counter</summary>
 
-* Name(s): ???
-* Mod: Vanilla
-* Cost: ???
-* Weight: ???
+* Name(s): Geiger Counter
+* Mod: FacilityMeltdown
+* Cost: 5
+* Weight: 9.45 lb
 * 2-Handed: No
-* Conductive: ???
-* Chargeable: ???
-* Reserved Slot: ???
-* Modpack Changes: ???
+* Conductive: No
+* Chargeable: No
+* Reserved Slot: Utility
+* Modpack Changes: 
+> -Reduced cost from 90 --> 5 (Still bad)
 * Uses:
-> -???
-* Summary: ???
+> -Produces a noise and a dial moves based on how close you are to the Apparatus
+> -Can help very new players identify what an Apparatus is
+* Summary: Whilst technically a utility, it is effectively useless. This is because *proximity* to an Apparatus never matters. The Apparatus is easily detectable in close proximity due to the noise it produces on it's own, as well as Apparatus Tiles in most interiors being fairly large and distinct, as well as the Apparatus light glowing bright enough to even pass through walls.
+
+This also doesnt help with locating the Apparatus, since in most interiors the layout is very maze-like, meaning getting "close" to the Apparatus might be very far from being able to *reach* it, as that may require looping aroiund or taking a different route.
+
+The best use case is for it to help new players who don't know what an Apparatus is, since the Geiger Counter will make it clear once they come across it. Even then, they tend to have very distinct appearances, and a quick scan on the item will give you that information too.
 
 <img src="ItemScreenshots/GeigerCounter.png" width="400">
 
@@ -312,14 +333,14 @@ These items provide some other kind of Utility that isn't explicitly for combat,
 
 <summary>Lockpicker</summary>
 
-* Name(s): ???
+* Name(s): Lockpicker
 * Mod: Vanilla
-* Cost: ???
-* Weight: ???
+* Cost: 20
+* Weight: 10.5 lb
 * 2-Handed: No
-* Conductive: ???
-* Chargeable: ???
-* Reserved Slot: ???
+* Conductive: No
+* Chargeable: No
+* Reserved Slot: Utility
 * Modpack Changes: ???
 * Uses:
 > -???
@@ -333,15 +354,16 @@ These items provide some other kind of Utility that isn't explicitly for combat,
 
 <summary>Hacking Tool</summary>
 
-* Name(s): ???
-* Mod: Vanilla
-* Cost: ???
-* Weight: ???
+* Name(s): Hacking Tool, Hacking Device
+* Mod: LethalThings + ImprovedLethalThings
+* Cost: 10
+* Weight: 5 lb
 * 2-Handed: No
-* Conductive: ???
-* Chargeable: ???
-* Reserved Slot: ???
-* Modpack Changes: ???
+* Conductive: No
+* Chargeable: Yes
+* Reserved Slot: Utility
+* Modpack Changes: 
+> -Reduced cost from 120 --> 10
 * Uses:
 > -???
 * Summary: ???
@@ -354,14 +376,14 @@ These items provide some other kind of Utility that isn't explicitly for combat,
 
 <summary>Jar</summary>
 
-* Name(s): ???
-* Mod: Vanilla
-* Cost: ???
-* Weight: ???
+* Name(s): Jar, 999 Jar
+* Mod: CodeRebirth
+* Cost: 60
+* Weight: 0 lb
 * 2-Handed: No
-* Conductive: ???
-* Chargeable: ???
-* Reserved Slot: ???
+* Conductive: No
+* Chargeable: No
+* Reserved Slot: Utility
 * Modpack Changes: ???
 * Uses:
 > -???
@@ -369,20 +391,22 @@ These items provide some other kind of Utility that isn't explicitly for combat,
 
 <img src="ItemScreenshots/Jar.png" width="400">
 
+<img src="ItemScreenshots/JarFilled.png" width="400">
+
 </details>
 
 <details>
 
 <summary>Walkie-talkie</summary>
 
-* Name(s): ???
+* Name(s): Walkie-Talkie, Walkie
 * Mod: Vanilla
-* Cost: ???
-* Weight: ???
+* Cost: 12
+* Weight: 0 lb
 * 2-Handed: No
-* Conductive: ???
-* Chargeable: ???
-* Reserved Slot: ???
+* Conductive: No
+* Chargeable: Yes
+* Reserved Slot: Walkie
 * Modpack Changes: ???
 * Uses:
 > -???
@@ -396,14 +420,14 @@ These items provide some other kind of Utility that isn't explicitly for combat,
 
 <summary>Weed killer</summary>
 
-* Name(s): ???
+* Name(s): Weed Killer, Spray
 * Mod: Vanilla
-* Cost: ???
-* Weight: ???
+* Cost: 25
+* Weight: 0 lb
 * 2-Handed: No
-* Conductive: ???
-* Chargeable: ???
-* Reserved Slot: ???
+* Conductive: No
+* Chargeable: No
+* Reserved Slot: Utility
 * Modpack Changes: ???
 * Uses:
 > -???
@@ -417,14 +441,14 @@ These items provide some other kind of Utility that isn't explicitly for combat,
 
 <summary>Radar-booster</summary>
 
-* Name(s): ???
+* Name(s): Radar-Booster
 * Mod: Vanilla
-* Cost: ???
-* Weight: ???
+* Cost: 60
+* Weight: 5 lb
 * 2-Handed: No
-* Conductive: ???
-* Chargeable: ???
-* Reserved Slot: ???
+* Conductive: Yes
+* Chargeable: No
+* Reserved Slot: Utility
 * Modpack Changes: ???
 * Uses:
 > -???
@@ -440,15 +464,16 @@ These items provide some other kind of Utility that isn't explicitly for combat,
 
 <summary>Remote Radar</summary>
 
-* Name(s): ???
-* Mod: Vanilla
-* Cost: ???
-* Weight: ???
+* Name(s): Remote Radar, Remote Minimap, Minimap, Radar
+* Mod: LethalThings + ImprovedLethalThings
+* Cost: 80
+* Weight: 5 lb
 * 2-Handed: No
-* Conductive: ???
-* Chargeable: ???
-* Reserved Slot: ???
-* Modpack Changes: ???
+* Conductive: No
+* Chargeable: Yes
+* Reserved Slot: Utility
+* Modpack Changes: 
+> -Reduced cost from 150 --> 80
 * Uses:
 > -???
 * Summary: ???
@@ -466,14 +491,14 @@ These items are used against enemies to assist in combat or to help evade them.
 
 <summary>Stun grenade</summary>
 
-* Name(s): ???
+* Name(s): Stun Grenade
 * Mod: Vanilla
-* Cost: ???
-* Weight: ???
+* Cost: 30
+* Weight: 5.25 lb
 * 2-Handed: No
-* Conductive: ???
-* Chargeable: ???
-* Reserved Slot: ???
+* Conductive: No
+* Chargeable: No
+* Reserved Slot: Utility
 * Modpack Changes: ???
 * Uses:
 > -???
@@ -487,15 +512,16 @@ These items are used against enemies to assist in combat or to help evade them.
 
 <summary>Flaregun</summary>
 
-* Name(s): ???
-* Mod: Vanilla
-* Cost: ???
-* Weight: ???
+* Name(s): Flaregun, Flare
+* Mod: LethalThings + ImprovedLethalThings
+* Cost: 60
+* Weight: 3 lb
 * 2-Handed: No
-* Conductive: ???
-* Chargeable: ???
-* Reserved Slot: ???
-* Modpack Changes: ???
+* Conductive: No
+* Chargeable: No
+* Reserved Slot: Utility
+* Modpack Changes: 
+> -Increased cost from 100 --> 120
 * Uses:
 > -???
 * Summary: ???
@@ -508,15 +534,16 @@ These items are used against enemies to assist in combat or to help evade them.
 
 <summary>Emergency Flare (ammo)</summary>
 
-* Name(s): ???
-* Mod: Vanilla
-* Cost: ???
-* Weight: ???
+* Name(s): Emergency Flare Ammo, Flaregun Ammo, Flare Ammo, Flare
+* Mod: LethalThings + ImprovedLethalThings
+* Cost: 30
+* Weight: 1 lb
 * 2-Handed: No
-* Conductive: ???
-* Chargeable: ???
-* Reserved Slot: ???
-* Modpack Changes: ???
+* Conductive: Yes
+* Chargeable: No
+* Reserved Slot: Ammo
+* Modpack Changes: 
+> -Increased cost from 20 --> 60
 * Uses:
 > -???
 * Summary: ???
@@ -529,14 +556,14 @@ These items are used against enemies to assist in combat or to help evade them.
 
 <summary>Zap gun</summary>
 
-* Name(s): ???
+* Name(s): Zap Gun, Zap-Gun, Tazer
 * Mod: Vanilla
-* Cost: ???
-* Weight: ???
+* Cost: 400
+* Weight: 10.5 lb
 * 2-Handed: No
-* Conductive: ???
-* Chargeable: ???
-* Reserved Slot: ???
+* Conductive: Yes
+* Chargeable: Yes
+* Reserved Slot: Utility
 * Modpack Changes: ???
 * Uses:
 > -???
@@ -578,15 +605,16 @@ These items are used to kill enemies.
 
 <summary>Rocket Launcher</summary>
 
-* Name(s): ???
-* Mod: Vanilla
-* Cost: ???
-* Weight: ???
+* Name(s): Rocket Launcher, RPG
+* Mod: LethalThings + ImprovedLethalThings
+* Cost: 400
+* Weight: 40 lb
 * 2-Handed: No
-* Conductive: ???
-* Chargeable: ???
-* Reserved Slot: ???
-* Modpack Changes: ???
+* Conductive: No
+* Chargeable: No
+* Reserved Slot: Weapon
+* Modpack Changes: 
+> -Increased cost from 300 --> 400
 * Uses:
 > -???
 * Summary: ???
@@ -601,14 +629,14 @@ These items are used to kill enemies.
 
 <summary>Missile</summary>
 
-* Name(s): ???
-* Mod: Vanilla
-* Cost: ???
-* Weight: ???
+* Name(s): Missile, Rocket, Rocket Launcher Ammo
+* Mod: ImprovedLethalThings
+* Cost: 100
+* Weight: 0 lb
 * 2-Handed: No
-* Conductive: ???
-* Chargeable: ???
-* Reserved Slot: ???
+* Conductive: Yes
+* Chargeable: No
+* Reserved Slot: Ammo
 * Modpack Changes: ???
 * Uses:
 > -???
@@ -622,14 +650,14 @@ These items are used to kill enemies.
 
 <summary>Shells</summary>
 
-* Name(s): ???
-* Mod: Vanilla
-* Cost: ???
-* Weight: ???
+* Name(s): Shell, Shotgun Shell, Shotgun Bullet, Shotgun Ammo, Bullet, Ammo
+* Mod: Vanilla + BuyableShotgunShells
+* Cost: 20
+* Weight: 0 lb
 * 2-Handed: No
-* Conductive: ???
-* Chargeable: ???
-* Reserved Slot: ???
+* Conductive: No
+* Chargeable: No
+* Reserved Slot: Ammo
 * Modpack Changes: ???
 * Uses:
 > -???
@@ -819,10 +847,30 @@ Items that do something useful that isn't neccesarily combat related.
 * Mod: CodeRebirth
 * Cost: 10-20 CR Currency
 * Rarity: 20
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Weight: 42 lb
+* 2-Handed: Yes
+* Conductive: Yes
+* Chargeable: No
+* Reserved Slot: None
+* Modpack Changes: None
+* Uses:
+> -???
+* Summary: ???
+
+</details>
+
+<details>
+
+<summary>Credit Pad 100cc (Unused)</summary>
+
+* Name(s): Credit Pad
+* Mod: CodeRebirth
+* Cost: ??? CR Currency
+* Rarity: ???
+* Weight: 5 lb
+* 2-Handed: No
+* Conductive: Yes
+* Chargeable: No
 * Reserved Slot: None
 * Modpack Changes: None
 * Uses:
@@ -839,10 +887,10 @@ Items that do something useful that isn't neccesarily combat related.
 * Mod: CodeRebirth
 * Cost: 15-25 CR Currency
 * Rarity: 20
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Weight: 5 lb
+* 2-Handed: No
+* Conductive: Yes
+* Chargeable: No
 * Reserved Slot: None
 * Modpack Changes: None
 * Uses:
@@ -859,10 +907,10 @@ Items that do something useful that isn't neccesarily combat related.
 * Mod: CodeRebirth
 * Cost: 55-65 CR Currency
 * Rarity: 15
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Weight: 5 lb
+* 2-Handed: No
+* Conductive: Yes
+* Chargeable: No
 * Reserved Slot: None
 * Modpack Changes: None
 * Uses:
@@ -879,10 +927,10 @@ Items that do something useful that isn't neccesarily combat related.
 * Mod: CodeRebirth
 * Cost: 10-20 CR Currency
 * Rarity: 20
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Weight: 5 lb
+* 2-Handed: No
+* Conductive: Yes
+* Chargeable: No
 * Reserved Slot: None
 * Modpack Changes: None
 * Uses:
@@ -899,10 +947,10 @@ Items that do something useful that isn't neccesarily combat related.
 * Mod: CodeRebirth
 * Cost: 10-20 CR Currency
 * Rarity: 20
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Weight: 5 lb
+* 2-Handed: Yes
+* Conductive: Yes
+* Chargeable: No
 * Reserved Slot: None
 * Modpack Changes: None
 * Uses:
@@ -919,10 +967,10 @@ Items that do something useful that isn't neccesarily combat related.
 * Mod: CodeRebirth
 * Cost: 10-20 CR Currency
 * Rarity: 20
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Weight: 18 lb
+* 2-Handed: No
+* Conductive: Yes
+* Chargeable: No
 * Reserved Slot: Utility Slot
 * Modpack Changes: None
 * Uses:
@@ -941,10 +989,10 @@ Items that do something useful that isn't neccesarily combat related.
 * Mod: CodeRebirth
 * Cost: 40-50 CR Currency
 * Rarity: 15
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Weight: 16 lb
+* 2-Handed: No
+* Conductive: Yes
+* Chargeable: No
 * Reserved Slot: Utility Slot
 * Modpack Changes: None
 * Uses:
@@ -961,14 +1009,14 @@ Items that do something useful that isn't neccesarily combat related.
 
 <summary>Walkie Yellie</summary>
 
-* Name(s): Walkie Yellie
+* Name(s): Walkie Yellie, Megaphone
 * Mod: CodeRebirth
 * Cost: 5-10
 * Rarity: 10
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Weight: 0 lb
+* 2-Handed: No
+* Conductive: No
+* Chargeable: No
 * Reserved Slot: Utility Slot
 * Modpack Changes: None
 * Uses:
@@ -983,14 +1031,14 @@ Items that do something useful that isn't neccesarily combat related.
 
 <summary>InfiniKey</summary>
 
-* Name(s): InfiniKey
+* Name(s): InfiniKey, Padlock
 * Mod: CodeRebirth
 * Cost: 10-20 CR Currency
 * Rarity: 20
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Weight: 5 lb
+* 2-Handed: No
+* Conductive: Yes
+* Chargeable: No
 * Reserved Slot: Utility Slot
 * Modpack Changes: None
 * Uses:
@@ -1008,14 +1056,14 @@ Items that can be used to kill enemies, and generally have a high cost because o
 
 <summary>Guardsman Phone</summary>
 
-* Name(s): Guardsman Phone
+* Name(s): Guardsman Phone, Call-A-Guard, Guard Phone
 * Mod: CodeRebirth
 * Cost: 50-60 CR Currency
 * Rarity: 15
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Weight: 5 lb
+* 2-Handed: No
+* Conductive: No
+* Chargeable: No
 * Reserved Slot: Utility Slot
 * Modpack Changes: None
 * Uses:
@@ -1034,11 +1082,11 @@ Items that can be used to kill enemies, and generally have a high cost because o
 * Mod: CodeRebirth
 * Cost: 60-70 CR Currency
 * Rarity: 15
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
-* Reserved Slot: Weapon Slot (???)
+* Weight: 84 lb
+* 2-Handed: Yes
+* Conductive: Yes
+* Chargeable: No
+* Reserved Slot: Weapon Slot
 * Modpack Changes: None
 * Uses:
 > -???
@@ -1054,10 +1102,10 @@ Items that can be used to kill enemies, and generally have a high cost because o
 * Mod: CodeRebirth
 * Cost: 60-70 CR Currency
 * Rarity: 15
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Weight: 20 lb
+* 2-Handed: No
+* Conductive: No
+* Chargeable: No
 * Reserved Slot: Weapon Slot
 * Modpack Changes: None
 * Uses:
@@ -1076,10 +1124,10 @@ Items that can be used to kill enemies, and generally have a high cost because o
 * Mod: CodeRebirth
 * Cost: 50-60 CR Currency
 * Rarity: 15
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Weight: 20 lb
+* 2-Handed: No
+* Conductive: No
+* Chargeable: Yes
 * Reserved Slot: Weapon Slot
 * Modpack Changes: None
 * Uses:
@@ -1098,10 +1146,10 @@ Items that can be used to kill enemies, and generally have a high cost because o
 * Mod: CodeRebirth
 * Cost: 60-70 CR Currency
 * Rarity: 15
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Weight: 100 lb
+* 2-Handed: Yes
+* Conductive: Yes
+* Chargeable: No
 * Reserved Slot: Weapon Slot
 * Modpack Changes: None
 * Uses:
@@ -1172,11 +1220,11 @@ A special group of scraps that can be "rolled", producing a set of random events
 
 * Name(s): Gambler
 * Mod: Emergency Dice Updated
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 50-60
+* Weight: 2.1 lb
+* 2-Handed: No
+* Conductive: Yes
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1191,11 +1239,11 @@ A special group of scraps that can be "rolled", producing a set of random events
 
 * Name(s): Rusty
 * Mod: Emergency Dice Updated
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 30-120
+* Weight: 2.1 lb
+* 2-Handed: No
+* Conductive: Yes
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1206,15 +1254,15 @@ A special group of scraps that can be "rolled", producing a set of random events
 
 <details>
 
-<summary>The Sacrificer</summary>
+<summary>Sacrificer</summary>
 
-* Name(s): The Sacrificer
+* Name(s): Sacrificer
 * Mod: Emergency Dice Updated
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 34-46
+* Weight: 2.1 lb
+* 2-Handed: No
+* Conductive: Yes
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1227,13 +1275,13 @@ A special group of scraps that can be "rolled", producing a set of random events
 
 <summary>The Saint</summary>
 
-* Name(s): The Saint
+* Name(s): The Saint, Saint
 * Mod: Emergency Dice Updated
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 90-100
+* Weight: 2.1 lb
+* 2-Handed: No
+* Conductive: Yes
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1248,11 +1296,11 @@ A special group of scraps that can be "rolled", producing a set of random events
 
 * Name(s): Chronos
 * Mod: Emergency Dice Updated
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 50-60
+* Weight: 2.1 lb
+* 2-Handed: No
+* Conductive: Yes
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1267,11 +1315,11 @@ A special group of scraps that can be "rolled", producing a set of random events
 
 * Name(s): Surfaced Dice
 * Mod: Emergency Dice Updated + Surfaced
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 40-50
+* Weight: 2.1 lb
+* 2-Handed: No
+* Conductive: Yes
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1286,11 +1334,11 @@ A special group of scraps that can be "rolled", producing a set of random events
 
 * Name(s): CodeRebirth Dice
 * Mod: Emergency Dice Updated + CodeRebirth
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 40-50
+* Weight: 2.1 lb
+* 2-Handed: Yes
+* Conductive: Yes
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1305,11 +1353,11 @@ A special group of scraps that can be "rolled", producing a set of random events
 
 * Name(s): Steve Le Dice, Steve
 * Mod: Emergency Dice Updated
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 1-100
+* Weight: 2.1 lb
+* 2-Handed: No
+* Conductive: Yes
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1327,11 +1375,11 @@ Scraps that can provide some kind of useful utility to the player.
 
 * Name(s): Key
 * Mod: Vanilla
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 0
+* Weight: 0 lb
+* 2-Handed: No
+* Conductive: Yes
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1346,11 +1394,11 @@ Scraps that can provide some kind of useful utility to the player.
 
 * Name(s): Scarlet Key, Red Key, SDM Key, Key
 * Mod: ScarletDevilMansion
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 0
+* Weight: 0 lb
+* 2-Handed: No
+* Conductive: Yes
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1365,11 +1413,11 @@ Scraps that can provide some kind of useful utility to the player.
 
 * Name(s): Remote
 * Mod: Vanilla
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 20-48
+* Weight: 0 lb
+* 2-Handed: No
+* Conductive: No
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1384,11 +1432,11 @@ Scraps that can provide some kind of useful utility to the player.
 
 * Name(s): Glizzy
 * Mod: LethalThings
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 10-24
+* Weight: 5 lb
+* 2-Handed: No
+* Conductive: No
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1401,15 +1449,16 @@ Scraps that can provide some kind of useful utility to the player.
 
 <summary>Homemade Flashbang</summary>
 
-* Name(s): Homemade Flashbang
+* Name(s): Homemade Flashbang, DIY Flashbang, Flashbang, Molotov
 * Mod: Vanilla
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 10-28
+* Weight: 5.25 lb
+* 2-Handed: No
+* Conductive: No
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
+> -Can go in the Utility Slot
 * Uses:
 > -???
 * Summary: ???
@@ -1422,11 +1471,11 @@ Scraps that can provide some kind of useful utility to the player.
 
 * Name(s): Fancy Lamp, Lamp
 * Mod: Vanilla
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 60-128
+* Weight: 21 lb
+* 2-Handed: Yes
+* Conductive: Yes
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1441,11 +1490,11 @@ Scraps that can provide some kind of useful utility to the player.
 
 * Name(s): Oxyde Tablet
 * Mod: CodeRebirth
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 16-24
+* Weight: 4.2 lb
+* 2-Handed: No
+* Conductive: No
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1460,11 +1509,11 @@ Scraps that can provide some kind of useful utility to the player.
 
 * Name(s): Oxyde Tablet
 * Mod: CodeRebirth
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 20-30
+* Weight: 5 lb
+* 2-Handed: No
+* Conductive: Yes
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1479,11 +1528,11 @@ Scraps that can provide some kind of useful utility to the player.
 
 * Name(s): Shockwave Gal/Cruiser Gal/Seamine Gal/Terminal Gal Assembly Parts, Jar of 999, CodeRebirth Upgrades, Oxyde Upgrades, Ugprade Parts, Robot Parts
 * Mod: CodeRebirth
-* Value: ??? (15-25 CR Currency in the Oxyde Store, with a rarity of 25 each)
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 40-60 (15-25 CR Currency in the Oxyde Store, with a rarity of 25 each)
+* Weight: 63 lb
+* 2-Handed: Yes
+* Conductive: Yes
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1498,11 +1547,11 @@ Scraps that can provide some kind of useful utility to the player.
 
 * Name(s): Spotlight
 * Mod: WesleysMoons
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 32-48
+* Weight: 1.05 lb
+* 2-Handed: No
+* Conductive: Yes
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1517,11 +1566,11 @@ Scraps that can provide some kind of useful utility to the player.
 
 * Name(s): Decorative Crystal, Deco. Crystal, Crystal, Gem, Flandre Crystal
 * Mod: ScarletDevilMansion
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 44-60
+* Weight: 10.5 lb
+* 2-Handed: No
+* Conductive: No
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1539,11 +1588,11 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): Easter Egg, Egg
 * Mod: Vanilla
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 22-52
+* Weight: 3.15 lb
+* 2-Handed: No
+* Conductive: No
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1558,11 +1607,11 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): Dynamite
 * Mod: WesleysMoons
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 16-40
+* Weight: 3.15 lb
+* 2-Handed: No
+* Conductive: No
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1577,11 +1626,11 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): Silent Dynamite
 * Mod: WesleysMoons
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 16-40
+* Weight: 3.15 lb
+* 2-Handed: No
+* Conductive: No
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1596,11 +1645,11 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): Big Dynamite
 * Mod: WesleysMoons
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 16-40
+* Weight: 3.15 lb
+* 2-Handed: No
+* Conductive: No
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1615,11 +1664,11 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): Yield sign
 * Mod: Vanilla
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 18-36
+* Weight: 42 lb
+* 2-Handed: No
+* Conductive: Yes
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1634,11 +1683,11 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): Stop sign
 * Mod: Vanilla
-* Value: ???
-* Weight: ???
+* Value: 20-52
+* Weight: 24.15 lb
 * 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Conductive: Yes
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1653,11 +1702,11 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): Chainsaw
 * Mod: Gloom
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 40-50
+* Weight: 19 lb
+* 2-Handed: No
+* Conductive: Yes
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1670,13 +1719,13 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 <summary>Stun baton</summary>
 
-* Name(s): Chainsaw
+* Name(s): Stun Baton
 * Mod: Gloom
-* Value: ???
-* Weight: ???
+* Value: 24-32
+* Weight: 9.5 lb
 * 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Conductive: Yes
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1691,11 +1740,11 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): Toy Hammer
 * Mod: LethalThings
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 16-80
+* Weight: 10 lb
+* 2-Handed: No
+* Conductive: No
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1710,11 +1759,11 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): EZ Bake Oven
 * Mod: CodeRebirth
-* Value: ??? (10-20 CR Currency in the Oxyde Store, with a rarity of 20)
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 24-52 (10-20 CR Currency in the Oxyde Store, with a rarity of 20)
+* Weight: 42 lb
+* 2-Handed: Yes
+* Conductive: Yes
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1729,11 +1778,11 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): Toma Hop
 * Mod: CodeRebirth
-* Value: ??? (20-30 CR Currency in the Oxyde Store, with a rarity of 20)
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 20-40 (20-30 CR Currency in the Oxyde Store, with a rarity of 20)
+* Weight: 42 lb
+* 2-Handed: No
+* Conductive: Yes
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1748,11 +1797,11 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): Brrreaker
 * Mod: CodeRebirth
-* Value: ??? (20-30 CR Currency in the Oxyde Store, with a rarity of 20)
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 20-40 (20-30 CR Currency in the Oxyde Store, with a rarity of 20)
+* Weight: 10 lb
+* 2-Handed: No
+* Conductive: Yes
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1767,11 +1816,11 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): Marrow Splitter, Bonesaw
 * Mod: CodeRebirth
-* Value: ??? (10-20 CR Currency in the Oxyde Store, with a rarity of 20)
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 60-100 (10-20 CR Currency in the Oxyde Store, with a rarity of 20)
+* Weight: 5.25 lb
+* 2-Handed: No
+* Conductive: Yes
+* Chargeable: Yes
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1786,11 +1835,11 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): Mole Digger
 * Mod: CodeRebirth
-* Value: ??? (20-30 CR Currency in the Oxyde Store, with a rarity of 20)
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 20-40 (20-30 CR Currency in the Oxyde Store, with a rarity of 20)
+* Weight: 20 lb
+* 2-Handed: No
+* Conductive: Yes
+* Chargeable: Yes
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1801,15 +1850,15 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 <details>
 
-<summary>Cirnonium Spear</summary>
+<summary>The Cirnonium Spear</summary>
 
-* Name(s): Cirnonium Spear
+* Name(s): The Cirnonium Spear, Cirnonium Spear, Cirno Spear, Spear
 * Mod: FumoCompany
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 60-100
+* Weight: 10.5 lb
+* 2-Handed: No
+* Conductive: Yes
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1824,11 +1873,11 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): Gohei
 * Mod: ScarletDevilMansion
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 28-60
+* Weight: 15.75 lb
+* 2-Handed: No
+* Conductive: No
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1843,11 +1892,11 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 * Name(s): Chammer
 * Mod: Gorgonzola
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 40-60
+* Weight: 15.75 lb
+* 2-Handed: No
+* Conductive: No
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1865,12 +1914,14 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 
 * Name(s): Gift box, Gift, Present
 * Mod: Vanilla
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
-* Modpack Changes: None
+* Value: 12-28
+* Weight: 20 lb
+* 2-Handed: No
+* Conductive: Yes
+* Chargeable: No
+* Modpack Changes: 
+> -Made it Conductive
+> -Increased weight from 19 lb --> 20 lb
 * Behaviour:
 * Uses:
 > -???
@@ -1884,11 +1935,11 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 
 * Name(s): Tragedy Mask, Mask, Mimic Mask
 * Mod: Vanilla
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 28-52
+* Weight: 10.5 lb
+* 2-Handed: No
+* Conductive: No
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1903,11 +1954,11 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 
 * Name(s): Comedy Mask, Mask, Mimic Mask
 * Mod: Vanilla
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 28-52
+* Weight: 10.5 lb
+* 2-Handed: No
+* Conductive: No
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1920,13 +1971,13 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 
 <summary>Sapsucker Egg</summary>
 
-* Name(s): Sapsucker Egg, Egg
+* Name(s): Sapsucker Egg, Baby Kiwi Egg, Kiwi Egg, Bird Egg, Egg
 * Mod: Vanilla
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 60-84
+* Weight: 19 lb
+* 2-Handed: Yes
+* Conductive: No
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1941,11 +1992,11 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 
 * Name(s): Cat
 * Mod: NeedyCats
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 60-92
+* Weight: 10.5 lb
+* 2-Handed: Yes
+* Conductive: No
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1960,11 +2011,11 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 
 * Name(s): Punishing Bird
 * Mod: PunishingBirdScrap
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 40-90
+* Weight: 0 lb
+* 2-Handed: Yes
+* Conductive: No
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1979,11 +2030,11 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 
 * Name(s): Shy Guy Painting, SCP-096 Painting, 096 Painting
 * Mod: Scopophobia
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 60-120
+* Weight: 31.5 lb
+* 2-Handed: Yes
+* Conductive: No
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -1998,11 +2049,11 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 
 * Name(s): Slenderman Page, Slender Page, Page, Dirty Page, Missing Poster, Mysterious Poster, Strange Page
 * Mod: FacelessStalker
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 70-120
+* Weight: 1.05 lb
+* 2-Handed: No
+* Conductive: No
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -2017,11 +2068,11 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 
 * Name(s): Majora's Mask, Majora Mask
 * Mod: LegendWeathers
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 117-147 (Though 200-250 in actuality thanks to the 1.7x Majora Moon scrap value multiplier)
+* Weight: 10.5 lb
+* 2-Handed: No
+* Conductive: No
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -2036,11 +2087,11 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 
 * Name(s): Xui
 * Mod: CodeRebirth
-* Value: ??? (30-40 CR Currency in the Oxyde Store, with a rarity of 15)
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 20-50 (30-40 CR Currency in the Oxyde Store, with a rarity of 15)
+* Weight: 15.75 lb
+* 2-Handed: Yes
+* Conductive: No
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -2055,11 +2106,11 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 
 * Name(s): Rodriguez
 * Mod: Surfaced
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 40-88
+* Weight: 13.65 lb
+* 2-Handed: No
+* Conductive: Yes
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -2074,11 +2125,11 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 
 * Name(s): Gremlin Can
 * Mod: LethalThings
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 18-90
+* Weight: 7.35 lb
+* 2-Handed: No
+* Conductive: Yes
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -2093,11 +2144,11 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 
 * Name(s): Nuclear Bomb, Nuke
 * Mod: Lethal Nuke
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 90-150
+* Weight: 80 lb
+* 2-Handed: Yes
+* Conductive: Yes
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -2112,11 +2163,11 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 
 * Name(s): Big Red Button / Big red button / Red Button / Explosive Button
 * Mod: WesleysMoons
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 24-32
+* Weight: 7.35 lb
+* 2-Handed: No
+* Conductive: Yes
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -2131,11 +2182,11 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 
 * Name(s): Nitroglycerin Crate
 * Mod: CodeRebirth
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 21-63
+* Weight: 15.75 lb
+* 2-Handed: Yes
+* Conductive: No
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -2150,11 +2201,11 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 
 * Name(s): Remote Detonator
 * Mod: CodeRebirth
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Value: 8-22
+* Weight: 5 lb
+* 2-Handed: No
+* Conductive: No
+* Chargeable: No
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -2175,9 +2226,10 @@ These make a noise when you use them.
 
 * Name(s): Airhorn, Horn
 * Mod: Vanilla
-* Value: ???
-* Weight: ???
-* Conductive: ???
+* Value: 52-72
+* Weight: 0 lb
+* Conductive: No
+* 2-Handed: No
 * Extra Notes: N/A
 
 </details>
@@ -2188,9 +2240,10 @@ These make a noise when you use them.
 
 * Name(s): Clown Horn, Horn
 * Mod: Vanilla
-* Value: ???
-* Weight: ???
-* Conductive: ???
+* Value: 52-72
+* Weight: No
+* Conductive: Yes
+* 2-Handed: No
 * Extra Notes: N/A
 
 </details>
@@ -2201,9 +2254,10 @@ These make a noise when you use them.
 
 * Name(s): Maxwell, Cat
 * Mod: LethalThings
-* Value: ???
-* Weight: ???
-* Conductive: ???
+* Value: 72-140
+* Weight: 12 lb
+* Conductive: Yes
+* 2-Handed: Yes
 * Extra Notes: ???
 
 </details>
@@ -2214,9 +2268,10 @@ These make a noise when you use them.
 
 * Name(s): Groan Tube
 * Mod: Groan Tube Scrap
-* Value: ???
-* Weight: ???
-* Conductive: ???
+* Value: 24-44
+* Weight: 0 lb
+* Conductive: No
+* 2-Handed: No
 * Extra Notes: ???
 
 </details>
@@ -2227,9 +2282,10 @@ These make a noise when you use them.
 
 * Name(s): CodeRebirth Plushes, Enemy Plushes, Plushes, Plushies
 * Mod: CodeRebirth
-* Value: ???
-* Weight: ???
-* Conductive: ???
+* Value: 20-30
+* Weight: 0 lb
+* Conductive: No
+* 2-Handed: No
 * Extra Notes: ???
 
 </details>
@@ -2240,9 +2296,10 @@ These make a noise when you use them.
 
 * Name(s): Gnarpy
 * Mod: LethalThings
-* Value: ???
-* Weight: ???
-* Conductive: ???
+* Value: 40-100
+* Weight: 10 lb
+* Conductive: No
+* 2-Handed: No
 * Extra Notes: ???
 
 </details>
@@ -2253,11 +2310,11 @@ These make a noise when you use them.
 
 * Name(s): Arson Plush
 * Mod: LethalThings
-* Cost: ???
-* Weight: ???
+* Cost: 40-100
+* Weight: 10 lb
 * 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
+* Conductive: No
+* Chargeable: Yes
 * Modpack Changes: None
 * Behaviour:
 * Uses:
@@ -2268,13 +2325,14 @@ These make a noise when you use them.
 
 <details>
 
-<summary>Toy Gun</summary>
+<summary>Revolver</summary>
 
-* Name(s): Toy Gun, Gun
+* Name(s): Revolver, Toy Gun, Fake Gun, Gun
 * Mod: LethalThings
-* Value: ???
-* Weight: ???
-* Conductive: ???
+* Value: 8-60
+* Weight: 3 lb
+* Conductive: No
+* 2-Handed: No
 * Extra Notes: ???
 
 </details>
@@ -2285,9 +2343,10 @@ These make a noise when you use them.
 
 * Name(s): Melicous Mel, Mel Plush, Mel
 * Mod: CodeRebirth
-* Value: ???
-* Weight: ???
-* Conductive: ???
+* Value: 11
+* Weight: 0 lb
+* Conductive: No
+* 2-Handed: No
 * Extra Notes: ???
 
 </details>
@@ -2298,9 +2357,10 @@ These make a noise when you use them.
 
 * Name(s): Music Box
 * Mod: CodeRebirth
-* Value: ???
-* Weight: ???
-* Conductive: ???
+* Value: 11-20
+* Weight: 7.35 lb
+* Conductive: No
+* 2-Handed: Yes
 * Extra Notes: ???
 
 </details>
@@ -2311,9 +2371,10 @@ These make a noise when you use them.
 
 * Name(s): Snow Globe
 * Mod: CodeRebirth
-* Value: ???
-* Weight: ???
-* Conductive: ???
+* Value: 40-71
+* Weight: 15.75
+* Conductive: No
+* 2-Handed: No
 * Extra Notes: ???
 
 </details>
@@ -2324,10 +2385,11 @@ These make a noise when you use them.
 
 * Name(s): Doll Snow Globe
 * Mod: ScarletDevilMansion
-* Value: ???
-* Weight: ???
-* Conductive: ???
-* Extra Notes: ???
+* Value: 60-128
+* Weight: 21 lb
+* Conductive: No
+* 2-Handed: Yes
+* Extra Notes: Only spawns in the SDM Foyer / Basement Interiors
 
 </details>
 
@@ -2335,12 +2397,13 @@ These make a noise when you use them.
 
 <summary>CreatureHead</summary>
 
-* Name(s): CreatureHead
+* Name(s): CreatureHead, Creature Head, Country Road Creature Head
 * Mod: CountryRoadCreature
-* Value: ???
-* Weight: ???
-* Conductive: ???
-* Extra Notes: ???
+* Value: 40-72
+* Weight: 21 lb
+* Conductive: No
+* 2-Handed: No
+* Extra Notes: When used, it causes the lights to flicker on and off for a bit, and plays the same noise the CountryRoadsCreature does when it aggros. Despite matching the appearance of the CountryRoadCreature, it has no direction relation to it.
 
 </details>
 
@@ -2350,63 +2413,27 @@ These make a noise when you use them.
 
 * Name(s): Cash Register
 * Mod: Vanilla
-* Value: ???
-* Weight: ???
-* 2-Handed: No
-* Conductive: No
+* Value: 80-160
+* Weight: 84 lb
+* 2-Handed: Yes
+* Conductive: Yes
 * Reserved Slot: None
 
 </details>
 
 <details>
 
-<summary>Guitar</summary>
+<summary>Guitar/Violin/Recorder/Accordion</summary>
 
-* Name(s): Guitar, Zort Instrument, Instrument
+* Name(s): Guitar, Violin, Recorder, Accordion, Zort Instrument, Instrument
 * Mod: CodeRebirth
-* Value: ???
-* Weight: ???
-* Conductive: ???
+* Value: 31-63
+* Weight: 15.75 lb
+* Conductive: No
+* 2-Handed: No
 * Extra Notes: The music played by any of these instruments will be in sync with the other instruments.
 
 </details>
-
-<details>
-
-<summary>Accordion</summary>
-
-* Name(s): Accordion, Zort Instrument, Instrument
-* Mod: CodeRebirth
-* Value: ???
-* Weight: ???
-* Conductive: ???
-* Extra Notes: The music played by any of these instruments will be in sync with the other instruments.
-
-</details>
-
-<details>
-
-<summary>Violin</summary>
-
-* Name(s): Violin, Zort Instrument, Instrument
-* Mod: CodeRebirth
-* Value: ???
-* Weight: ???
-* Conductive: ???
-* Extra Notes: The music played by any of these instruments will be in sync with the other instruments.
-
-</details>
-
-<details>
-
-<summary>Recorder</summary>
-
-* Name(s): Recorder, Zort Instrument, Instrument
-* Mod: CodeRebirth
-* Value: ???
-* Weight: ???
-* Conductive: ???
-* Extra Notes: The music played by any of these instruments will be in sync with the other instruments.
 
 </details>
 
@@ -2419,11 +2446,11 @@ These make a special noise/visual effect from other actions instead of just by t
 
 * Name(s): Whoopie Cushion, Fart Balloon
 * Mod: Vanilla
-* Value: ???
-* Weight: ???
+* Value: 6-36
+* Weight: 0 lb
 * 2-Handed: No
 * Conductive: No
-* Reserved Slot: None
+* Extra Notes:
 
 </details>
 
@@ -2433,11 +2460,11 @@ These make a special noise/visual effect from other actions instead of just by t
 
 * Name(s): Brass Bell, Bell
 * Mod: Vanilla
-* Value: ???
-* Weight: ???
+* Value: 48-80
+* Weight: 24 lb
 * 2-Handed: No
-* Conductive: No
-* Reserved Slot: None
+* Conductive: Yes
+* Extra Notes:
 
 </details>
 
@@ -2447,10 +2474,11 @@ These make a special noise/visual effect from other actions instead of just by t
 
 * Name(s): Clock
 * Mod: Vanilla
-* Value: ???
-* Weight: ???
-* Conductive: ???
-* Extra Notes: ???
+* Value: 44-56
+* Weight: 26 lb
+* Conductive: No
+* 2-Handed: No
+* Extra Notes:
 
 </details>
 
@@ -2460,11 +2488,11 @@ These make a special noise/visual effect from other actions instead of just by t
 
 * Name(s): Teeth, Chattering Teeth, Toy Teeth, Fake Teeth
 * Mod: Vanilla
-* Value: ???
-* Weight: ???
+* Value: 56-88
+* Weight: 21 lb
 * 2-Handed: No
 * Conductive: No
-* Reserved Slot: None
+* Extra Notes:
 
 </details>
 
@@ -2474,11 +2502,11 @@ These make a special noise/visual effect from other actions instead of just by t
 
 * Name(s): Teeth, Chattering Teeth, Toy Teeth, Fake Teeth
 * Mod: Vanilla
-* Value: ???
-* Weight: ???
+* Value: 60-84
+* Weight: 0 lb
 * 2-Handed: No
 * Conductive: No
-* Reserved Slot: None
+* Extra Notes:
 
 </details>
 
@@ -2488,11 +2516,11 @@ These make a special noise/visual effect from other actions instead of just by t
 
 * Name(s): Teeth, Chattering Teeth, Toy Teeth, Fake Teeth
 * Mod: Vanilla
-* Value: ???
-* Weight: ???
+* Value: 48-64
+* Weight: 5.25 lb
 * 2-Handed: No
 * Conductive: No
-* Reserved Slot: None
+* Extra Notes:
 
 </details>
 
@@ -2502,10 +2530,11 @@ These make a special noise/visual effect from other actions instead of just by t
 
 * Name(s): King Rigo, Golden Rodrigo, Rodrigro
 * Mod: CodeRebirth
-* Value: ??? (40-50 CR Currency in the Oxyde Store, with a rarity of 10)
-* Weight: ???
-* Conductive: ???
-* Extra Notes: ???
+* Value: 40-120 (40-50 CR Currency in the Oxyde Store, with a rarity of 10)
+* Weight: 31.5 lb
+* Conductive: Yes
+* 2-Handed: No
+* Extra Notes:
 
 </details>
 
@@ -2519,13 +2548,12 @@ Items you generally find inside interiors as scraps, that have special functiona
 
 * Name(s): Apparatus
 * Mod: Vanilla
-* Value: ???
-* Weight: ???
-* 2-Handed: No
-* Conductive: No
-* Reserved Slot: None
+* Value: 250
+* Weight: 31.5 lb
+* 2-Handed: Yes
+* Conductive: Yes
 * Modpack Changes: None
-* Uses: ???
+* Extra Notes:
 
 </details>
 
@@ -2535,13 +2563,12 @@ Items you generally find inside interiors as scraps, that have special functiona
 
 * Name(s): Demonic Painting
 * Mod: ScarletDevilMansion
-* Value: ???
-* Weight: ???
-* 2-Handed: No
+* Value: 125
+* Weight: 31.5 lb
+* 2-Handed: Yes
 * Conductive: No
-* Reserved Slot: None
 * Modpack Changes: None
-* Uses: ???
+* Extra Notes:
 
 </details>
 
@@ -2549,13 +2576,12 @@ Items you generally find inside interiors as scraps, that have special functiona
 
 <summary>Soccer Ball, Pool Ball, Jimothy Core, Cheese puff</summary>
 
-* Name(s): Soccer Ball, Pool Ball, Jimothy Core, Ball
+* Name(s): Soccer Ball, Pool Ball, Jimothy Core, Cheese Puff, Ball
 * Mod: Vanilla (Soccer Ball), PoolRooms (Pool Ball), CodeRebirth (Jimothy Core)
-* Value: ???
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Reserved Slot: None
+* Value: Soccer Ball 44-72, Pool Ball 20-32, Jimothy Core 0, Cheese Puff 44-72
+* Weight: Soccer Ball 19 lb, Pool Ball 0.5 lb, Jimothy Core 15.75 lb, Cheese Puff 1.05 lb
+* 2-Handed: Soccer Ball + Jimothy Core + Cheese Puff Yes, Pool Ball No
+* Conductive: Cheese Puff Yes, others No
 * Modpack Changes: None
 * Special Conditions: 
 > -Pool Ball only spawns on Bozoros and the Pool Rooms interior
