@@ -189,10 +189,13 @@ These items allow you to physically traverse around the environment more easily.
 * Conductive: Yes
 * Chargeable: No
 * Reserved Slot: Utility
-* Modpack Changes: ???
+* Modpack Changes: N/A
 * Uses:
-> -???
-* Summary: ???
+> -Reaching specific fire exits/routes on some moons that are otherwise unnaccesible
+> -Helping with parkour on some moons/interiors
+> -Blocking turret fire
+> -Killing players and some other weaker enemies
+* Summary: The main use of the ladder is to reach fire exits or cross parkour. Outside of this, it is very situational. An active extension ladder can block turret fire, so it can be used in situations where it isn't possible to disable the turret to block it's fire, such as to get loot that's being guarded by it.
 
 <img src="ItemScreenshots/ExtensionLadder.png" width="400">
 
@@ -209,11 +212,20 @@ These items allow you to physically traverse around the environment more easily.
 * 2-Handed: No
 * Conductive: Yes
 * Chargeable: Yes
-* Reserved Slot: ???
-* Modpack Changes: ???
+* Reserved Slot: None
+* Modpack Changes: 
+> -There is a HUD on screen to show how close the Jetpack is to exploding, as well as flight-control UI
+> -The battery no longer drains while it's turned off or on the floor
+> -Tulip Snakes no longer cancel out the Jetpack
+> -The ship no longer drags you if you fly off in the middle of the landing sequence
+> -The doppler audio distortion effect no longer applies to your own Jetpack when flying around
+> -Momentum is now maintained whenever you drop the Jetpack instead of halting you immediately
 * Uses:
-> -???
-* Summary: ???
+> -Reaching the entrances fast and carrying back 1-handed items
+> -Bypassing parkour and reaching areas safe from enemies that are out of bounds
+> -Taking the aggro of enemies and evading them constantly to lure them away from allies
+> -The explosion can be used to suicide-bomb enemies
+* Summary: The Jetpack is a very powerful vanilla equipment, that allows users to fly over the terrain quickly to bring items back and forth and evade hazards. More niche uses include baiting enemies with it to lure them away from allies, or even using the explosion to suicide-bomb enemies. However, be careful as the new SAMs (Anti-air gun hazards) can shoot down Jetpack users. These tend to spawn on lategame/cruiser moons, and many spawn on Oxyde to prevent cheesing the sell process.
 
 <img src="ItemScreenshots/Jetpack.png" width="400">
 
@@ -231,10 +243,13 @@ These items allow you to physically traverse around the environment more easily.
 * Conductive: No
 * Chargeable: No
 * Reserved Slot: Utility
-* Modpack Changes: ???
+* Modpack Changes: 
+> -Reduced price from 70 --> 30
+> -Tweaked the Oxygen regen rate to balance around the modpack's unique oxygen-related settings
 * Uses:
-> -???
-* Summary: ???
+> -Refills Oxygen, even whilst underwater, ideal for Flooded moons and any moons/interiors that feature water
+> -Oxygen refilling is also useful on moons where Oxygen is lost when outside due to the Atmosphere
+* Summary: A new item to pair with the Oxygen rework, OxyBoost allows the user to refill their Oxygen anytime. Like TZP, it does have a limited capacity, though it seems much higher than TZP in the amount it can be used. With the new Oxygen system, Oxygen is a bar that is lost whilst underwater or when on specific moons. If the Oxygen reaches 0 and you are underwater, you die. If the Oxygen reaches 0 and you are in an environment where Oxygen decreases, you'll instead get a distorted screen and begin taking damage overtime. OxyBoost helps in both of these cases, as it staves off the bad effects. This can allow players to go underwater or remain outside on poor-atmosphere moons for much longer. It also completely trivialises most of the danger of Flooded weather.
 
 <img src="ItemScreenshots/OxyBoost.png" width="400">
 
@@ -260,8 +275,10 @@ These items provide some other kind of Utility that isn't explicitly for combat,
 * Modpack Changes: 
 > -Can be used to store Casino Chips (If LethalCasino is installed)
 * Uses:
-> -???
-* Summary: ???
+> -Carrying a bulk of equipment to the interior and back again without needing to do multiple trips
+> -Collecting bulks of items from Crates / the Dropship without needing to do multiple trips
+> -Selling masses of Casino Chips at the company easily (If LethalCasino is installed)
+* Summary: A simple but useful equipment, the Belt Bag allows users to carry lots of equipment in bulk and drop them somewhere. The most common use of this is to bring an Arsenal of equipment to Main entrance from the ship (and back again later in day), to save time having to bring it in when needed. The downside to this strategy though is that if the Belt bag is lost or stolen (Such as by Lootbugs or Baboon Hawks), then all the associated equipment is lost too. The more valuable equipment is being stored in it, the more emphasis should be put on keeping an eye on it and protecting it.
 
 <img src="ItemScreenshots/BeltBag.png" width="400">
 
@@ -282,9 +299,13 @@ These items provide some other kind of Utility that isn't explicitly for combat,
 * Modpack Changes: 
 > -Added a few more tracks
 > -Lowered cost from 60 --> 30
+> -The volume can be adjusted (clientside, no effect on Dog behaviour)
+> -Now correctly pacifies Hygroderes
 * Uses:
-> -???
-* Summary: ???
+> -Attracting enemies sensitive to sound, such as Eyeless Dogs
+> -Pacifying Hygroderes
+> -Entertainment
+* Summary: The Boombox is another niche equipment. It can be used to Pacify Hygroderes, disabling their hitbox and causing them to jiggle and move faster. With this, the Boombox can be placed down strategically at places such as the Main Entrance to prevent players that enter from being killed by a slime that is present. They can also be used to produce constant noise to aggro dogs to a specific location, possibly as a lure to keep them away from the ship.
 
 <img src="ItemScreenshots/Boombox.png" width="400">
 
@@ -305,8 +326,8 @@ These items provide some other kind of Utility that isn't explicitly for combat,
 * Modpack Changes: 
 > -Will always keep Cats muted whilst active instead of reducing the frequency of meows
 * Uses:
-> -???
-* Summary: ???
+> -Keeps any Cats nearby quiet, preventing them from attracting dogs
+* Summary: Cat food only serves 1 purpose, which is to keep any Cats (From the NeedyCats mod) quiet. Cats are valuable but noisy scraps, that naturally attract dogs, and can also roam around, known to run away if a Dog comes near, causing chaos. When Cat food is used and placed nearby, it keeps the Cats quiet for the duration it is active, preventing these issues. As its a very cheap item and can prevent dangerous situations with Dogs, its always worth having a can or two spare in case a Cat is brought back.
 
 <img src="ItemScreenshots/CatFood.png" width="400">
 
@@ -351,10 +372,16 @@ The best use case is for it to help new players who don't know what an Apparatus
 * Conductive: No
 * Chargeable: No
 * Reserved Slot: Utility
-* Modpack Changes: ???
+* Modpack Changes: 
+> -Reduced cost from 60 --> 20
+> -Reduced time to unlock doors from 30s --> 15s
+> -Lockpickers can now be used to *Lock* doors
 * Uses:
-> -???
-* Summary: ???
+> -Unlocking Locked doors to access parts of the interior
+> -Unlocking Locked doors to conserve keys, which can then be used to open Safes for extra loot
+> -Trapping existing enemies in a confined area
+> -Locking already-looted areas, so that any enemies that spawn in there will spawn already trapped
+* Summary: Lockpickers have been massively buffed in the modpack, now becoming a mainstay equipment that's worth getting as soon as possible. They help with bypassing locked doors, which can be very important as sometimes the keys associated with the locked doors can spawn *behind* them, which will softlock you from getting any loot if you don't have a lockpicker. The time for them to open doors is also much faster, making them more practical. Keys are more valuable in the modpack thanks to Safes, which in turn makes Lockpickers even more useful to help you conserve keys. The last but most unique buff is the ability to lock doors with them. This allows for enemies to be trapped without relying on bugs/cheese, or without needing to coordinate with a ship guy to use Security Doors (which only spawn on certain maps anyways.) Areas that have already been looted that contain vents (that enemies can spawn) from can also locked, causing any enemies unfortunate enough to spawn there to already be trapped. This can backfire however, as this also creates more areas for players that inverse in can get trapped in, and some enemies are profitable and worth engaging with (Such as Nutcrackers and Harp Ghosts).
 
 <img src="ItemScreenshots/Lockpicker.png" width="400">
 
@@ -374,9 +401,14 @@ The best use case is for it to help new players who don't know what an Apparatus
 * Reserved Slot: Utility
 * Modpack Changes: 
 > -Reduced cost from 120 --> 10
+> -Landimes triggered by it will explode
+> -Reduced the cooldown for toggling Security Doors from 5s --> 1s
+> -Reduced connection time from 8s --> 5s
 * Uses:
-> -???
-* Summary: ???
+> -Disabling Turrets/Spiketraps
+> -Opening/Closing Security Doors
+> -Detonating Landmines
+* Summary: The Hacking Tool allows for a single user to toggle traps on the fly without needing the coordinate with a Ship guy. The tradeoff is that the Hacking Tool takes time to use and requires the user to solve some math questions to succesful activate, with failing questions causing it to reset. Still, this can allow users to bypass turrets or get past security doors where they would otherwise have to send someone back to the ship to do it. Due to it's low cost and carry weight, it can be worth always bringing one to main entrance in case it is needed, where it can then be abandoned when leaving without much value being lost.
 
 <img src="ItemScreenshots/HackingTool.png" width="400">
 
@@ -394,10 +426,13 @@ The best use case is for it to help new players who don't know what an Apparatus
 * Conductive: No
 * Chargeable: No
 * Reserved Slot: Utility
-* Modpack Changes: ???
+* Modpack Changes: 
+> -Increased price from 30 --> 60
+> -Increased value of 999-Jar from 1 --> 100
+> -Scp-999 released from a Jar will not be tamed, but instead roam like usual
 * Uses:
-> -???
-* Summary: ???
+> -Capturing an SCP-999 Enemy, which can then either be sold or brought between moons (SCP-999 can heal players)
+* Summary: The Jar has one use, which is to capture an Scp-999 instance to then either be sold, or to transport between moons. Since Scp-999 can heal players, this means it acts as a mobile infinite-use medkit. For this reason, it may be useful to have at least 1 Jar spare at the ship in case you encounter one, but otherwise it has no other use and can likely just be bought on a when-needed basis.
 
 <img src="ItemScreenshots/Jar.png" width="400">
 
@@ -409,7 +444,7 @@ The best use case is for it to help new players who don't know what an Apparatus
 
 <summary>Walkie-talkie</summary>
 
-* Name(s): Walkie-Talkie, Walkie
+* Name(s): Walkie-Talkie, Walkies, Walkie, Radio
 * Mod: Vanilla
 * Cost: 12
 * Weight: 0 lb
@@ -417,10 +452,12 @@ The best use case is for it to help new players who don't know what an Apparatus
 * Conductive: No
 * Chargeable: Yes
 * Reserved Slot: Walkie
-* Modpack Changes: ???
+* Modpack Changes: 
+> -Audio from Walkies can be heard by anyone near one that is turned on, rather than only by players holding one
 * Uses:
-> -???
-* Summary: ???
+> -Voice Communication over any distance with other players (unless a Solar Flare is in effect)
+> -Text Communcation over any distance with other players
+* Summary: Walkies are very simple but useful, since communication is generally very important for teams. Other methods of communication (Voice or text when in close proximity, Signal Translator, Loud Horn, LethalPhones) each come with their own drawbacks such as being one-way or situational. Walkies work well most of the time, and their battery life is long enough you can usually have one turned on as soon as you reach the interior and it will last most of the day. Audio from walkies also does not alert dogs (Though turning one on/off WILL alert them). Walkies are however basically useless when playing solo, and some highly coordinated teams may find success ignoring them and using other ways to communicate (combined with strong game-sense and game-knowledge to figure out what has happened to crewmates etc.)
 
 <img src="ItemScreenshots/Walkie.png" width="400">
 
@@ -438,10 +475,16 @@ The best use case is for it to help new players who don't know what an Apparatus
 * Conductive: No
 * Chargeable: No
 * Reserved Slot: Utility
-* Modpack Changes: ???
+* Modpack Changes: 
+> -Each spray now consistently fills the Cruiser, rather than many of them misfiring
+> -Vain Shrouds are fixed to always respond to Weed Killer, and their collision detection is better so they can be sprayed even when inside of the Terrain, Walls etc.
+> -Lag spikes when using it are removed
 * Uses:
-> -???
-* Summary: ???
+> -Removing Vain Shrouds to prevent Kidnapper Foxes from spawning in
+> -Healing the Cruiser
+> -Filling up the Turbo Meter in the Cruiser
+> -Staving off the Cadaver Bloom infections (v80+ only)
+* Summary: The Weed Killer is another situational equipment, used for removing Vain Shrouds and Healing the Cruiser (As well as fill up the Turbo inside it). Weed Killer is therefore a must-have anytime the Cruiser is being used, and is generally beneficial to have regardless in case Vain Shrouds show up. Vain Shrouds are configured in the modpack to only spawn on moons that players have visited, but have a much higher chance to spawn the more frequently you visit it, upon which they can then grow even if you route elsewhere afterwards. Because of this, Weed Killer is ideal anytime you may be visiting the same moon repeatedly, such as in the Ironman pack.
 
 <img src="ItemScreenshots/WeedKiller.png" width="400">
 
@@ -459,10 +502,26 @@ The best use case is for it to help new players who don't know what an Apparatus
 * Conductive: Yes
 * Chargeable: No
 * Reserved Slot: Utility
-* Modpack Changes: ???
+* Modpack Changes: 
+> -The Terminal Monitor / Remote Radar is zoomed out more when spectating a Radar Booster
+> -The "Remote" scrap can trigger a Radar Booster flash
+> -The Radar Booster can be teleported back to the ship like a player, if active
+> -When the Inverse Teleporter is used, the player is teleported *to* the Radar Booster rather than a random location, if active
+> -The Radar Booster itself can be inversed in like a player, either to a random location or to another Radar Booster
+> -When spectated through a BodyCam, the camera will spin around, allowing the viewer to see around the Radar Booster
+> -Nullifies the effects of a Solar Flare when active
 * Uses:
-> -???
-* Summary: ???
+> -Can be flashed to stun nearby enemies, particularly useful when fighting Forest Giants to make them drop their target
+> -Provides an endless source of close-range light
+> -Can be inversed in and teleported back out, as a way to scout out the interior without sending anyone in directly
+> -Can be teleported to via Inverse, ideal at key points of interest such as Entrances and the Apparatus Room
+> -Can be placed like a security camera for the Ship Guy to monitor different areas indoors/outdoors
+> -Can nullify the effects of a Solar Flare, making the weather much more bearable
+> -Can be used to locate a Hoarding Bug / Baboon Hawk nest, by letting it take it home and waiting until it is activated
+* Summary: The Radar Booster goes from being an incredibly niche utility in Vanilla (Only really useful for stunlocking Forest Giants, which is still very effective as counterplay & method of killing them for extra profit) to being a very versatile scouting tool, as well as acting like a waypoint players can inverse teleport to. This last ability has major implications, since this allows users to teleport almost instantly from the ship to wherever the Radar Booster is placed, which can save a lot of time reaching the interior to bring items back (With the catch being that both the Radar Booster still has to be placed somewhere on foot originally, and players who inverse only keep their held item upon doing so, meaning they will be lacking in weapons/visibility/comms depending on what they choose to bring). The best use of this is placing it near the Apparatus or entrances, so a player can easily do a low-stakes "suicide run", teleporting to the Booster and then grabbing what they can. This can synergise further if the teleporting player holds an Emergency Dice when they teleport, since they can both teleport in and out with loot very quickly. It is also very easy to collect, since it can be teleported as long as it is turned on. <br> <br> Outside of teleport based utility, the Radar Booster can act as a security camera with the BodyCam ship upgrade, allowing the ship guy to moniter key areas. These could be setup around the ship or outside in general to monitor outside threats, or they can be placed indoors to see if enemies are near the entrance(s). <br> <br> The stun utility of the Radar Booster still works on enemies, though the effectiveness varies between enemies, but notably they instakill Peepers and they completely prevent a Forest Giant from being able to hurt anyone directly, as each flash will cancel out their grab/eating animation (though they can still be a danger when they fall over on death). <br> <br> Radar Boosters can also be used with a Remote Radar by the same user, since viewing one zooms out the camera, meaning the Remote Radar user can see in a wider area around them to help in locating loot/threats. <br> <br> The more niche uses include that it cancels out the effects of Solar Flare, allowing the monitor to be viewed more easily and for equipment to be more effective during that weather, and the Radar Booster can be given to a Lootbug / Baboon Hawk to help locate where their nest is, which might be useful if they are suspected to have stolen lots of items.
+
+
+
 
 <img src="ItemScreenshots/RadarBooster.png" width="400">
 
