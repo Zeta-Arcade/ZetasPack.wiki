@@ -1,5 +1,5 @@
 # Store Items
-Items you buy from the store on the Terminal. They can often be found inside Wooden Crates as well, or being held by Mimics.
+Items you buy from the store on the Terminal. They can often be found inside Wooden Crates as well, or being held by Mimics. Whilst these *technically* are changes to the item (in regards to where they can be found), this is not specified under the "modpack changes" section for each item.
 
 ### Visibility
 These items help you navigate visually by either illuminating the environment or helping some other way visually.
@@ -8,7 +8,7 @@ These items help you navigate visually by either illuminating the environment or
 
 <summary>Flashlight</summary>
 
-* Name(s): Flashlight
+* Name(s): Flashlight, Green Flashlight
 * Mod: Vanilla
 * Cost: 5
 * Weight: 0 lb
@@ -18,9 +18,10 @@ These items help you navigate visually by either illuminating the environment or
 * Reserved Slot: Flashlight
 * Modpack Changes: 
 > -Reduced cost from 15 --> 5
-* Uses:
+> -You start with 4 in most modpack variations
+* Uses: 
 > -Visibility in dark places
-* Summary: ???
+* Summary: The cheapest flashlight with no carry weight, but with the worst brightness and battery life. These can be handy in a pinch, such as when visiting Asteroid-13 or Blackout early on in a run, but otherwise it's recommended to just use one of the other 2 flashlights. Uniquely though, since this one has 0 carry weight, they can be carried with absolutely no downside assuming you have the Flashlight slot unlocked.
 
 <img src="ItemScreenshots/Flashlight.png" width="400">
 
@@ -41,7 +42,7 @@ These items help you navigate visually by either illuminating the environment or
 * Modpack Changes: N/A
 * Uses:
 > -Visibility in dark places
-* Summary: ???
+* Summary: The standard flashlight, widely used over it's weaker green counterpart. Once you have a flashlight slot, its worth always bringing one with you.
 
 <img src="ItemScreenshots/ProFlashlight.png" width="400">
 
@@ -63,7 +64,7 @@ These items help you navigate visually by either illuminating the environment or
 > -Increased price from 50 --> 60
 * Uses:
 > -Visibility in dark places
-* Summary: ???
+* Summary: Slightly heavier and more than twice as expensive as it's yellow counterpart, the Elite flashlight makes up for it in brightness and battery life. It lasts much longer and illuminates a much wider area, with the light being more of a white colour rather than using the slightly warm tint of the normal flashlight, making it the best source of light. The Elite flashlight is especially worth buying when playing in small crews, since you're likely to be able to afford for each member to have one.
 
 <img src="ItemScreenshots/EliteFlashlight.png" width="400">
 
@@ -93,8 +94,13 @@ These items help you navigate visually by either illuminating the environment or
 > -Spraying volume is reduced
 > -Max amount of spray decals are increased
 * Uses:
-> -???
-* Summary: ???
+> -Highlighting Hazards for allies
+> -Leaving a trail inside/outside to help find the way back
+> -Marking off objectives or leaving notes for allies
+> -Identifying mimics by spraying every crew member, making mimics stand out without any spray on them
+* Summary: A very powerful navigation tool, Spray Paint struggles to find it's use in vanilla due to the lack of dedicated inventory slots, but really shines here where it has it's own slot you can buy. With it, crews can mark off areas they have already explored and corner off hazardous areas, making exploration and looting much faster and more efficient, which has massive implications. Even a solo player who is a bit forgetful can find use with it!
+
+Thanks to the buffs as well, the ability to change the size of the spray means users can draw more detailed images or write text, or they can set their spray paint colour to create a colour-code system within their group (Such as each member using a different colour, or using different colours for different things!).
 
 <img src="ItemScreenshots/SprayPaint.png" width="400">
 
@@ -114,9 +120,10 @@ These items help you navigate visually by either illuminating the environment or
 * Reserved Slot: Utility
 * Modpack Changes: 
 > -Reduced cost from 100 --> 10
+> -Pings can now be seen through walls
 * Uses:
-> -???
-* Summary: ???
+> -Mark out points of interest in 3D space for allies over a long distance silently, such as the location of enemies, loot, beehives, crates, hazards etc.
+* Summary: Effectively, the Pinger allows you to create a scan node for all other players to see wherever you place your ping. The best use case of this is for the Ship guy to stand on top of the ship and ping certain things for players outside, where communication via walkies may not be possible yet (Such as early into a run or during Solar Flare weather). These pings don't communicate any specific info on their own, but players can investigate them to see what they are being alerted to. This could be done to ping enemies, crates/ beehives, or other points of interest, all while not alerting any dogs.
 
 <img src="ItemScreenshots/Pinger.png" width="400">
 
@@ -137,10 +144,11 @@ These items allow you to physically traverse around the environment more easily.
 * Conductive: Yes
 * Chargeable: No
 * Reserved Slot: Utility
-* Modpack Changes: ???
+* Modpack Changes: N/A
 * Uses:
-> -???
-* Summary: ???
+> -Grants a boost to Stamina and running speed
+> -No longer changes the pitch of your voice (MoreCompany bug)
+* Summary: A useful tool, especially when you have the Utility slot for it. The increase to movement speed helps with exploring faster, outrunning enemies and bringing items back faster. Some of it's best uses include bringing loot back from main entrance / a fire exit faster when playing with a crew, or to help you get some loot before more enemies spawn when playing solo. It does however have a limited capacity and becomes useless once it runs out. 
 
 <img src="ItemScreenshots/TZP.png" width="400">
 
@@ -153,15 +161,17 @@ These items allow you to physically traverse around the environment more easily.
 * Name(s): Emergency Dice, Emergency Die, Dice, Die, Yellow Dice, Yellow Die
 * Mod: Emergency Dice Updated
 * Cost: 20
-* Weight: ???
+* Weight: 2 lb
 * 2-Handed: No
 * Conductive: No
 * Chargeable: No
 * Reserved Slot: Utility
-* Modpack Changes: ???
+* Modpack Changes: 
+> -Reduced cost from 200 --> 20
 * Uses:
-> -???
-* Summary: ???
+> -An unreliable get-out-of-jail card you can roll when cornered or near death
+> -The teleport back to the ship can be used when collecting very dangerous scraps such as the Apparatus, Majora Mask, Shy Guy Paintings, Demonic Paintings etc.
+* Summary: When used, it has a 50-50 chance to teleport the user back to the ship, or fail and trigger a bad dice effect, after whhich it is consumed in both cases. If a teleport is succesful, the user will keep all their items on them during the teleport, allowing for items to be brought back to the ship instantly. Meanwhile, if a bad effect triggers, these effects can be catastrophic, such as placing random explosives over the map, changing the weather or spawning lots of enemies everywhere, to give a few examples.
 
 <img src="ItemScreenshots/EmergencyDice.png" width="400">
 
