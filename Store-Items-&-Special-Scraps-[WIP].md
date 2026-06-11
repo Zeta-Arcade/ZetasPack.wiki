@@ -43,7 +43,7 @@ These items help you navigate visually by either illuminating the environment or
 * Reserved Slot: Flashlight
 * Modpack Changes: N/A
 * Uses:
-> -Visibility in dark places
+> -Visibility in dark places 
 * Summary: The standard flashlight, widely used over it's weaker green counterpart. Once you have a flashlight slot, its worth always bringing one with you.
 
 <img src="ItemScreenshots/ProFlashlight.png" width="400">
@@ -85,10 +85,10 @@ These items help you navigate visually by either illuminating the environment or
 * Chargeable: No
 * Reserved Slot: Spray
 * Modpack Changes: 
-> -Has infinite capacity (But still must be shaken to refill)
-> -Shaking the can is more effective
-> -Paint can now be erased by holding E
-> -Colour can be changed with T
+> -Has infinite capacity (But still must be shaken to refill) <br>
+> -Shaking the can is more effective <br>
+> -Paint can now be erased by holding E <br>
+> -Colour can be changed with T <br>
 > -Size can be changed with + and -
 > -The Cruiser is now paintable
 > -Paint now properly despawns between rounds
