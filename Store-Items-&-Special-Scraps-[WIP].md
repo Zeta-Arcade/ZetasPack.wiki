@@ -18,7 +18,9 @@ These items help you navigate visually by either illuminating the environment or
 * Reserved Slot: Flashlight
 * Modpack Changes: 
 > -Reduced cost from 15 --> 5
+
 > -You start with 4 in most modpack variations
+
 * Uses: 
 > -Visibility in dark places
 * Summary: The cheapest flashlight with no carry weight, but with the worst brightness and battery life. These can be handy in a pinch, such as when visiting Asteroid-13 or Blackout early on in a run, but otherwise it's recommended to just use one of the other 2 flashlights. Uniquely though, since this one has 0 carry weight, they can be carried with absolutely no downside assuming you have the Flashlight slot unlocked.
