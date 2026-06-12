@@ -21,7 +21,7 @@ These items help you navigate visually by either illuminating the environment or
 > -You start with 4 in most modpack variations <br>
 * Uses: 
 > -Visibility in dark places
-* Summary: The cheapest flashlight with no carry weight, but with the worst brightness and battery life. These can be handy in a pinch, such as when visiting Asteroid-13 or Blackout early on in a run, but otherwise it's recommended to just use one of the other 2 flashlights. Uniquely though, since this one has 0 carry weight, they can be carried with absolutely no downside assuming you have the Flashlight slot unlocked.
+* Summary: The cheapest flashlight with no carry weight, but with the worst brightness and battery life. Flashlights are used to see in dark places. These can be handy in a pinch, such as when visiting Asteroid-13 or Blackout early on in a run, but otherwise it's recommended to just use one of the other 2 flashlights. Uniquely though, since this one has 0 carry weight, they can be carried with absolutely no downside assuming you have the Flashlight slot unlocked.
 
 <img src="ItemScreenshots/Flashlight.png" width="400">
 
@@ -520,9 +520,6 @@ The best use case is for it to help new players who don't know what an Apparatus
 > -Can be used to locate a Hoarding Bug / Baboon Hawk nest, by letting it take it home and waiting until it is activated <br>
 * Summary: The Radar Booster goes from being an incredibly niche utility in Vanilla (Only really useful for stunlocking Forest Giants, which is still very effective as counterplay & method of killing them for extra profit) to being a very versatile scouting tool, as well as acting like a waypoint players can inverse teleport to. This last ability has major implications, since this allows users to teleport almost instantly from the ship to wherever the Radar Booster is placed, which can save a lot of time reaching the interior to bring items back (With the catch being that both the Radar Booster still has to be placed somewhere on foot originally, and players who inverse only keep their held item upon doing so, meaning they will be lacking in weapons/visibility/comms depending on what they choose to bring). The best use of this is placing it near the Apparatus or entrances, so a player can easily do a low-stakes "suicide run", teleporting to the Booster and then grabbing what they can. This can synergise further if the teleporting player holds an Emergency Dice when they teleport, since they can both teleport in and out with loot very quickly. It is also very easy to collect, since it can be teleported as long as it is turned on. <br> <br> Outside of teleport based utility, the Radar Booster can act as a security camera with the BodyCam ship upgrade, allowing the ship guy to moniter key areas. These could be setup around the ship or outside in general to monitor outside threats, or they can be placed indoors to see if enemies are near the entrance(s). <br> <br> The stun utility of the Radar Booster still works on enemies, though the effectiveness varies between enemies, but notably they instakill Peepers and they completely prevent a Forest Giant from being able to hurt anyone directly, as each flash will cancel out their grab/eating animation (though they can still be a danger when they fall over on death). <br> <br> Radar Boosters can also be used with a Remote Radar by the same user, since viewing one zooms out the camera, meaning the Remote Radar user can see in a wider area around them to help in locating loot/threats. <br> <br> The more niche uses include that it cancels out the effects of Solar Flare, allowing the monitor to be viewed more easily and for equipment to be more effective during that weather, and the Radar Booster can be given to a Lootbug / Baboon Hawk to help locate where their nest is, which might be useful if they are suspected to have stolen lots of items.
 
-
-
-
 <img src="ItemScreenshots/RadarBooster.png" width="400">
 
 <img src="ItemScreenshots/RadarBoosterOn.png" width="400">
@@ -533,7 +530,7 @@ The best use case is for it to help new players who don't know what an Apparatus
 
 <summary>Remote Radar</summary>
 
-* Name(s): Remote Radar, Remote Minimap, Minimap, Radar
+* Name(s): Remote Radar, Handheld Radar, Remote Minimap, Minimap, Radar
 * Mod: LethalThings + ImprovedLethalThings
 * Cost: 80
 * Weight: 5 lb
@@ -543,9 +540,11 @@ The best use case is for it to help new players who don't know what an Apparatus
 * Reserved Slot: Utility
 * Modpack Changes: 
 > -Reduced cost from 150 --> 80
+> -Increased battery capacity from 200 --> 300
 * Uses:
-> -???
-* Summary: ???
+> -Lets players view the ship monitor on-the-go, including spectating themselves, letting them scout for enemies/traps/loot nearby or check to see if other players are alive <br>
+> -Allows players to view the ship monitor whilst it is distorted during a Solar Flare <br>
+* Summary: A simple utility, the Remote Radar lets the user view the ship monitor whilst on-the-go, allowing them to spot nearby enemies/traps/loot, and assess if other players are alive/dead. The only downside to the item is that it *mirrors* the ship monitor screen, meaning if someone cycles the ship monitor screen it will apply to all handheld ones too, and vice versa. Because of this, it is very impractical for lots of players to use it as once as they will all conflict with each other. It would be best used on only 1 player that is roaming around at a time, particularly if nobody is currently acting as the ship guy.
 
 <img src="ItemScreenshots/RemoteRadar.png" width="400">
 
@@ -568,10 +567,12 @@ These items are used against enemies to assist in combat or to help evade them.
 * Conductive: No
 * Chargeable: No
 * Reserved Slot: Utility
-* Modpack Changes: ???
+* Modpack Changes: N/A
 * Uses:
-> -???
-* Summary: ???
+> -Stunning enemies <br>
+> -Killing Peepers <br>
+> -Used Stun Grenades can still setoff Landmines / Seamines <br>
+* Summary: Stun Grenades are one-time use equipment, that produce a flash that blinds players and stuns enemies nearby. This stun also instakills Peepers. Good uses include stunning certain enemies like Nutcrackers to make them easier to kill, or triggering one just as a giant is about to grab you to force it to drop you. However, the "used" stun grenade can still be thrown around, allowing it to still have the niche use of being able to be thrown at Landmines/Seamines to set them off, which can very rarely be done in such a way to kill enemies indoors or open up otherwise innaccessible areas.
 
 <img src="ItemScreenshots/StunGrenade.png" width="400">
 
@@ -583,7 +584,7 @@ These items are used against enemies to assist in combat or to help evade them.
 
 * Name(s): Flaregun, Flare
 * Mod: LethalThings + ImprovedLethalThings
-* Cost: 60
+* Cost: 120
 * Weight: 3 lb
 * 2-Handed: No
 * Conductive: No
@@ -592,8 +593,9 @@ These items are used against enemies to assist in combat or to help evade them.
 * Modpack Changes: 
 > -Increased cost from 100 --> 120
 * Uses:
-> -???
-* Summary: ???
+> -Attracting all nearby enemies, taking aggro off players
+> -Highlighting points of interest outdoors
+* Summary: The Flaregun is a simple but powerful utility, that attracts all nearby enemies to it when used. This has some major notable interactions, such as: <br> -Bruce will chase it even when nobody nearby is damaged <br> -Most enemies will chase it instead of players when aggro'd, meaning they are very vulnerable to being killed whilst the Flaregun is active <br> -Some enemies that only move under certain conditions (Like Coilheads that only move when not being looked at) still obey these rules, but will run to the flaregun instead of the nearest player <br> -It allows for counterplay against some enemies which usually don't have any once they reach their aggro state (E.g. Jester, Slenderman) <br> In some cases, multiple enemies piled on top of each other makes them very vulnerable to a multikill with an AoE weapon, or some enemies will even damage each other on contact such as Eyeless Dogs touching other enemies. They can also be baited onto traps, which often can harm enemies <br> Overall, this makes it one of the most powerful pieces of equipment, but also one of the most expensive as it only has 1 shot, where you will then need to buy more ammo to refill it.
 
 <img src="ItemScreenshots/Flaregun.png" width="400">
 
@@ -614,8 +616,8 @@ These items are used against enemies to assist in combat or to help evade them.
 * Modpack Changes: 
 > -Increased cost from 20 --> 60
 * Uses:
-> -???
-* Summary: ???
+> -Reloads the Flaregun
+* Summary: Acts as Ammo for the Flaregun. The Flaregun only comes with 1 shot by default, so more Flares are needed to refill it. This is important, as during high intensity moments, its common that multiple flares might be needed to divert different enemies. Latergame, it is strongly recommended to buy an Ammo slot when running a Flaregun, just so you can have another shot in reserve.
 
 <img src="ItemScreenshots/EmergencyFlare.png" width="400">
 
@@ -633,10 +635,15 @@ These items are used against enemies to assist in combat or to help evade them.
 * Conductive: Yes
 * Chargeable: Yes
 * Reserved Slot: Utility
-* Modpack Changes: ???
+* Modpack Changes: 
+> -The Zapgun "Tutorial" now appears properlly for clients, and is more accurate <br>
+> -Can now Zap Security Doors to toggle them open/closed <br>
+> -Can now Zap Turrets/Spike Traps/Landmines to disable them <br>
 * Uses:
-> -???
-* Summary: ???
+> -Stunning enemies to escape from them, or to make them easier for an ally to kill <br>
+> -Disabling traps temporarily to get past them <br>
+> -Opening/Closing Security Doors to either trap an enemy, or try and squash them in it <br>
+* Summary: The main use of the Zapgun is to stun enemies (Either to make it easier for allies to kill them, or to just buy some time when escaping). However, it is now able to interact with Map hazards, enabling/disabling them which can open up a lot more uses for it when exploring facilities. Since you can be more precise about when you enable/disable a trap compared to a Hacking Tool (without reliance on a Ship guy), the Zapgun could be a more practical way to trap an enemy behind a Security Door solo (or even squash it inside one if you can time it).
 
 <img src="ItemScreenshots/ZapGun.png" width="400">
 
@@ -656,15 +663,16 @@ These items are used to kill enemies.
 * 2-Handed: No
 * Conductive: Yes
 * Chargeable: No
-* Reserved Slot: Weapon Slot
+* Reserved Slot: Weapon 
 * Modpack Changes: None
 * Uses:
-> -Killing enemies, dealing 1 dmg per hit
-> -Killing players, dealing 20 dmg per hit
-> -Digging up Crates / Safes
-> -Destroying SDM Doors
-> -Generating noise to attract dogs in a controlled manner without moving
-* Summary: A vital tool throughout the entire game, necessary to kill enemies without dependence on other random factors, and to dig up crates, both being important for maximising how much profit you can make on a moon. 
+> -Killing enemies, dealing 1 dmg per hit <br>
+> -Killing players, dealing 20 dmg per hit <br>
+> -Digging up Crates / Safes <br>
+> -Destroying SDM Doors <br>
+> -Generating noise to attract dogs in a controlled manner without moving <br>
+> -Setting Turrets into Beserk mode (Without LethalHands), to then either kill nearby enemies or destroy nearby locked doors <br>
+* Summary: A vital tool throughout the entire game, necessary to kill enemies (without dependence on other random factors) and to dig up Crates, both of which being important for maximising how much profit you can make on a moon. A Shovel is generally a must-have on all moons trips, and not having one can strongly influence which moons you decide to visit. <br> Beyond just being able to open Crates, Shovels can also be used to set Turrets into Beserk mode, which can be useful since stray turret bullets can harm enemies, as well as destroy Locked Doors. <br> Besides just "generally" being able to kill enemies, certain key enemies can become a problem very quickly if you don't have a Shovel (Hoarding Bugs, Baboon Hawks, Urchins, Tulip Snakes, Snare Fleas etc.) as their entire counterplay is based around this.
 
 <img src="ItemScreenshots/Shovel.png" width="400">
 
@@ -681,12 +689,13 @@ These items are used to kill enemies.
 * 2-Handed: No
 * Conductive: No
 * Chargeable: No
-* Reserved Slot: Weapon
+* Reserved Slot: Weapon 
 * Modpack Changes: 
 > -Increased cost from 300 --> 400
 * Uses:
-> -???
-* Summary: ???
+> -Instakilling any killable enemies on a direct hit <br>
+> -Killing Mimic Crates/Safes <br>
+* Summary: The Rocket Launcher is a simple, powerful and expensive weapon. It has 4 shots, and the rockets fired by it create explosions, which generally instakill any killable enemies hit directly by it, and deal heavy splash damage. The Rocket Launcher is very dangerous to the user and others around them, as the AoE damage is deceptively large, and it can get caught on small pieces of terrain. This is compounded by the fact the Rocket Launcher isn't very accurate, and has a random spread when firing. For this reason, the best way to aim it is to jump and then fire down at an angle at your target, since this minimises the random spread so it still roughly strikes the right area. <br> Due to the price of the Rocket Launcher and it's associated Missile Ammo, it is best used only in emergencies or against enemies where you return a profit (Such as Forest Giants, Redwood Giants, Maneaters, Brackens etc.)
 
 <img src="ItemScreenshots/RocketLauncher.png" width="400">
 
@@ -706,10 +715,10 @@ These items are used to kill enemies.
 * Conductive: Yes
 * Chargeable: No
 * Reserved Slot: Ammo
-* Modpack Changes: ???
+* Modpack Changes: N/A
 * Uses:
-> -???
-* Summary: ???
+> -Reloads the Rocket Launcher
+* Summary: Acts as Ammo for the Rocket Launcher. Since they cost 100 and the Rocket Launcher Costs 400 (Which comes with 4 Rockets, along with the Launcher itself) buying missiles is only worth it if they are on discount, or if you can't afford enough credits to buy a new Rocket Launcher entirely.
 
 <img src="ItemScreenshots/Missile.png" width="400">
 
@@ -727,10 +736,11 @@ These items are used to kill enemies.
 * Conductive: No
 * Chargeable: No
 * Reserved Slot: Ammo
-* Modpack Changes: ???
+* Modpack Changes: 
+> -Can be bought from the Store
 * Uses:
-> -???
-* Summary: ???
+> -Reloads the Shotgun
+* Summary: Acts as Ammo for the Shotgun. This is important, since the only other way to get more Shotgun Shells is to kill more Nutcrackers. Due to how cheap shells are, this can be very profitable if each Shell is used to kill an enemy, such as against Thumpers/Brackens/Nutcrackers/Maneaters etc.
 
 <img src="ItemScreenshots/Shell.png" width="400">
 
@@ -739,8 +749,7 @@ These items are used to kill enemies.
 </details>
 
 # Oxyde Exclusive Store Items
-Items you can _generally_ only buy from the Merchant store on Oxyde, using Coins/Dollars/Wallets you collect to increase your CR Currency balance.
-Note that the costs are random for each item within the specified range, and items have a rarity value which affects that chance they appear (though i do not know how it works specifically, it seems that higher "rarity" values cause them to have a higher weight to appear in the store).
+Items you can _generally_ only buy from the Merchant store on Oxyde, using Coins/Dollars/Wallets you collect to increase your CR Currency balance. <br> <br> Note that the costs are random for each item within the specified range, and items have a rarity value which affects that chance they appear (though i do not know how it works specifically, it seems that higher "rarity" values cause them to have a higher weight to appear in the store). <br> <br> Additionally, it seems most Oxyde Store items can also be dispensed from vending machines, which have a random chance to spawn indoors with varying "rarities" effecting their drop chances, and they use the same currency as the Oxyde store.
 
 ### Junk
 These have no value, besides cosmetic or possibly being able to be sold at the company for a few extra credits
@@ -757,11 +766,6 @@ These have no value, besides cosmetic or possibly being able to be sold at the c
 * 2-Handed: No
 * Conductive: No
 * Chargeable: No
-* Reserved Slot: None
-* Modpack Changes: None
-* Uses:
-> -???
-* Summary: ???
 
 </details>
 
@@ -777,11 +781,6 @@ These have no value, besides cosmetic or possibly being able to be sold at the c
 * 2-Handed: No
 * Conductive: Yes
 * Chargeable: No
-* Reserved Slot: None
-* Modpack Changes: None
-* Uses:
-> -???
-* Summary: ???
 
 </details>
 
@@ -797,11 +796,6 @@ These have no value, besides cosmetic or possibly being able to be sold at the c
 * 2-Handed: No
 * Conductive: Yes
 * Chargeable: No
-* Reserved Slot: None
-* Modpack Changes: None
-* Uses:
-> -???
-* Summary: ???
 
 </details>
 
@@ -817,11 +811,6 @@ These have no value, besides cosmetic or possibly being able to be sold at the c
 * 2-Handed: No
 * Conductive: No
 * Chargeable: No
-* Reserved Slot: None
-* Modpack Changes: None
-* Uses:
-> -???
-* Summary: ???
 
 </details>
 
@@ -837,11 +826,7 @@ These have no value, besides cosmetic or possibly being able to be sold at the c
 * 2-Handed: No
 * Conductive: No
 * Chargeable: No
-* Reserved Slot: None
-* Modpack Changes: None
-* Uses:
-> -???
-* Summary: ???
+* Extra Notes: Provides a random fortune when used
 
 </details>
 
@@ -853,40 +838,15 @@ These have no value, besides cosmetic or possibly being able to be sold at the c
 * Mod: CodeRebirth
 * Cost: 999 CR Currency
 * Rarity: 10
-* Weight: ???
-* 2-Handed: ???
-* Conductive: ???
-* Chargeable: ???
-* Reserved Slot: None
-* Modpack Changes: None
-* Uses:
-> -???
-* Summary: ???
+* Weight: 0 lb
+* 2-Handed: No
+* Conductive: No
+* Chargeable: No
 
 </details>
 
 ### Utility
 Items that do something useful that isn't neccesarily combat related.
-
-<details>
-
-<summary>Jimothy Core</summary>
-
-* Name(s): Jimothy Core
-* Mod: CodeRebirth
-* Cost: 5-10 CR Currency
-* Rarity: 10
-* Weight: 15.75 lb
-* 2-Handed: Yes
-* Conductive: No
-* Chargeable: No
-* Reserved Slot: None
-* Modpack Changes: None
-* Uses:
-> -???
-* Summary: ???
-
-</details>
 
 <details>
 
@@ -903,8 +863,8 @@ Items that do something useful that isn't neccesarily combat related.
 * Reserved Slot: None
 * Modpack Changes: None
 * Uses:
-> -???
-* Summary: ???
+> -Deals 50 damage to the player, then provides a brief but powerful TZP movement speed boost, whilst also blurring the screen slightly <br>
+* Summary: Similar to how the Homemade Flashbang is a one-time use self-damaging Stun Grenade that can be handy in a pinch, the Old Booze is a one-time use self-damaging TZP that can be handy in a pinch. Even then however, a small burst of TZP is generally less useful than a Stun (Since a Stun can save you from a Forest Giant grab or help you deal with a swarm of Lootbugs etc.), but it may have some niche use cases.
 
 </details>
 
@@ -920,11 +880,11 @@ Items that do something useful that isn't neccesarily combat related.
 * 2-Handed: Yes
 * Conductive: Yes
 * Chargeable: No
-* Reserved Slot: None
+* Reserved Slot: Utility
 * Modpack Changes: None
 * Uses:
-> -???
-* Summary: ???
+> -Clears out all Fog on a moon (2 amount of times)
+* Summary: The Fog Horn has mixed effectiveness, since each time you use it th chance for it to work will decrease. Specifically, the chance to fail starts at 25%, and then increases using this formula: `failChance = 5 + timesUsed x 5`. <br> So after 1 use, the chance increases from 25% --> 30%, then to 35% etc. <br> <br> When it does succesfully activate, it clears out *most* of the Fog seen, though some fog volumes remain depending on the moon. Namely, it is very useful during Foggy weather since it removes that Fog, which allows players to take advantage of the scrap value bonus with no downside. It also appears to work on interior fog. This effect is global, removing the fog from that moon for all players until you go back into orbit again.
 
 </details>
 
@@ -943,8 +903,8 @@ Items that do something useful that isn't neccesarily combat related.
 * Reserved Slot: None
 * Modpack Changes: None
 * Uses:
-> -???
-* Summary: ???
+> -Provides $100 (Company Credits, not CR Currency)
+* Summary: Simply provides a sum of credits instantly, used to effectively convert CR Currency into Company Credits. This one however doesn't seem to be able to appear properly in the Oxyde store, though it's counterparts can.
 
 </details>
 
@@ -963,8 +923,8 @@ Items that do something useful that isn't neccesarily combat related.
 * Reserved Slot: None
 * Modpack Changes: None
 * Uses:
-> -???
-* Summary: ???
+> -Provides $500 (Company Credits, not CR Currency)
+* Summary: Simply provides a sum of credits instantly, used to effectively convert CR Currency into Company Credits.
 
 </details>
 
@@ -983,14 +943,14 @@ Items that do something useful that isn't neccesarily combat related.
 * Reserved Slot: None
 * Modpack Changes: None
 * Uses:
-> -???
-* Summary: ???
+> -Provides $1000 (Company Credits, not CR Currency)
+* Summary: Simply provides a sum of credits instantly, used to effectively convert CR Currency into Company Credits.
 
 </details>
 
 <details>
 
-<summary>Ship Upgrade Unlocker</summary>
+<summary>Ship Upgrade Unlocker (Unused)</summary>
 
 * Name(s): Ship Ugprade Unlocker
 * Mod: CodeRebirth
@@ -1003,8 +963,8 @@ Items that do something useful that isn't neccesarily combat related.
 * Reserved Slot: None
 * Modpack Changes: None
 * Uses:
-> -???
-* Summary: ???
+> -Presumably unlocks a random ship upgrade that hasn't been unlocked yet
+* Summary: When used, a random ship upgrade that hasn't been unlocked yet will become unlocked. However, it doesn't seem to be able to appear in the store.
 
 </details>
 
@@ -1043,8 +1003,8 @@ Items that do something useful that isn't neccesarily combat related.
 * Reserved Slot: Utility Slot
 * Modpack Changes: None
 * Uses:
-> -???
-* Summary: ???
+> -Highlights enemies and hazards in a wide area with a red wireframe outline (similar to the Seamine Gal ability)
+* Summary: When activated, it will periodically scan in the area around it, highlighting all enemies and hazards through walls. Despite the name "Lifeform Analyzer", it highlights non-living things, including hazards like Turrets and Robotic enemies. It does this periodically, and has no limit/charge. However, the range is not infinite, making it more effective on tightly packed interiors, and less effective in open areas. All players can see the scan highlights though!
 
 <img src="ItemScreenshots/LifeformAnalyzer.png" width="400">
 
@@ -1065,8 +1025,8 @@ Items that do something useful that isn't neccesarily combat related.
 * Reserved Slot: Utility Slot
 * Modpack Changes: None
 * Uses:
-> -???
-* Summary: ???
+> -Slows down time for all players briefly, allowing for much greater evasion of hazards/enemies whilst maintaining most of their movement speed
+* Summary: An incredibly powerful utility, the Stoptime watch causes the entire game to enter "slow-motion" for a bit, allowing players to much more easily weave around enemies and hazards whilst maintaining *most* of their movement speed, at the cost of slightly slippery controls. This can only be done once per watch per moon trip, but the ability is reset for all watches upon doing back in orbit. <br> This is an extremely powerful ability, since it allows players to do things like kill enemies flawlessly without the enemy being able to fight back much, or even weave between the bullets of a turret to avoid any damage (by avoiding staying within the continous fire for too long). The effect is also global, meaning one player can use it to benefit another player, such as the Ship Guy using it to save a player that is in the facility.
 
 <img src="ItemScreenshots/Stopwatch.png" width="400">
 
@@ -1089,8 +1049,8 @@ Items that do something useful that isn't neccesarily combat related.
 * Reserved Slot: Utility Slot
 * Modpack Changes: None
 * Uses:
-> -???
-* Summary: ???
+> -Allows users to broadcast whatever they say over the entire map
+* Summary: Very similar in use to the Signal Translater / Loud Horn, except whatever you say is broadcasted loudly across the entire map, and you can do it from any distance or position. This bypasses the limit of the Loud Horn were it only plays 1 sound, and the Signal Translator where you have the text message limit and it has a delay. 
 
 <img src="ItemScreenshots/WalkieYellie.png" width="400">
 
@@ -1111,8 +1071,8 @@ Items that do something useful that isn't neccesarily combat related.
 * Reserved Slot: Utility Slot
 * Modpack Changes: None
 * Uses:
-> -???
-* Summary: ???
+> -Unlocks any Locked Doors or Safe when struck, infinitely
+* Summary: Simple but useful, the InfiniKey means you won't need any keys anymore. Still, since Lockpickers can also be used to trap enemies, it doesn't completely outclass Lockpickers, though for the purpose of just unlocking doors it is faster. It also lets you save on keys when it comes to unlocking Safes, guaranteeing you can open all of them on the map so long as you find them and dig them up.
 
 <img src="ItemScreenshots/InfiniKey.png" width="400">
 
@@ -1136,8 +1096,8 @@ Items that can be used to kill enemies, and generally have a high cost because o
 * Reserved Slot: Utility Slot
 * Modpack Changes: None
 * Uses:
-> -???
-* Summary: ???
+> -Summons a Guardsman outside
+* Summary: Simple but extremely powerful, the Guardsman phone summons a Guardsman. The Guardsman is an invincible, powerful giant robot that hunts and kills all other enemies outside, including invincible ones that normally aren't killable by normal means. This is therefore one of the most powerful utilities in the whole game, as it trivialises most outside enemy engagements. <br> It does come with some small issues though. The Guardsman is slow, and it's cannons it uses to shoot enemies can also accidentally kill players with friendly fire. Whilst it's melee attack can kill anything, it struggles to chase outside enemies due to it's slow speed, sometimes requiring the player to bait enemies towards it. Still, this is one of the most sought-after Oxyde store items.
 
 <img src="ItemScreenshots/GuardsmanPhone.png" width="400">
 
@@ -1158,8 +1118,8 @@ Items that can be used to kill enemies, and generally have a high cost because o
 * Reserved Slot: Weapon Slot
 * Modpack Changes: None
 * Uses:
-> -???
-* Summary: ???
+> -Deals a devastating explosive attack, lethal to both the enemy and user
+* Summary: An extremely powerful melee weapon, where the explosion strength scales based on how long it is charged. Accidentally missing and striking the ground (or charging for too long) will cause it to explode on impact, not destroying the weapon but launching and likely killing the player. <br> If used correctly however, it can make light work of most enemies, and can eliminate any enemy easily if used in a suicidal manner.
 
 </details>
 
@@ -1178,8 +1138,9 @@ Items that can be used to kill enemies, and generally have a high cost because o
 * Reserved Slot: Weapon Slot
 * Modpack Changes: None
 * Uses:
-> -???
-* Summary: ???
+> -Is a Flamethrower, can be used to kill enemies <br>
+> -Can also reveal Mimic Crates/Safes in disguise and kill them, for extra profit <br>
+* Summary: A simple flamethrower, it can either slowly release fire or release a large amount in burst. Once depleted, it slowly recharges on it's own, which is visualised as a compression tube on the side of it. Besides obviously being useful for killing enemies at close to medium range, it can also kill Crate/Safe Mimics, eliminating them as a potential threat and providing extra profit. Whilst this behavior is shared with the Rocket Launcher, the Oxidizer isn't restricted by ammo (Just the cooldown).
 
 <img src="ItemScreenshots/Oxidizer.png" width="400">
 
@@ -1200,10 +1161,8 @@ Items that can be used to kill enemies, and generally have a high cost because o
 * Reserved Slot: Weapon Slot
 * Modpack Changes: None
 * Uses:
-> -???
-* Summary: ???
-
-<img src="ItemScreenshots/Oxidizer.png" width="400">
+> -Killing enemies
+* Summary: The Rail Slugger is a Railgun weapon, acting as a powerful long-range option for killing enemies. The more it is charged, the stronger the shots are that come out from it, though the more risky it becomes to use as too much charge results in it hurting or even instakilling the user. Still, so long as it isn't overcharged, it is the most safe and practical of all the weapons, since players can do it without going near the enemy. This makes it especially useful when outside, and slightly less practical indoors.
 
 </details>
 
@@ -1222,8 +1181,9 @@ Items that can be used to kill enemies, and generally have a high cost because o
 * Reserved Slot: Weapon Slot
 * Modpack Changes: None
 * Uses:
-> -???
-* Summary: ???
+> -Killing enemies <br>
+> -The recoil from it can be used slightly for movement <br>
+* Summary: The Ceasefire is a minigun, that deals incredibly high damage to enemies at a decent range, at the cost of prolonged fire making the weapon overheat, where it will then damage the user. This can be prevented by "fanning" it (activating and releasing it periodically), resulting in less continous damage but less risk to the user. The recoil from the weapon can also be used as movement tech, to allow users to travel across the surface of moons much faster by shooting away from their destination, launching them more towards it.
 
 </details>
 
@@ -1241,10 +1201,10 @@ A small group of scraps that when triggered will increase the team's "Coin" coun
 * 2-Handed: No
 * Conductive: No
 * Modpack Changes: 
-> -Drops much more frequently from various enemies
-> -Uses the same spawn chances on all moons, using the mod's default Experimentation spawn weights
-> -Does not spawn in interiors in the Challenge Pack
-* Summary: ???
+> -Drops much more frequently from various enemies <br>
+> -Uses the same spawn chances on all moons, using the mod's default Experimentation spawn weights <br>
+> -Does not spawn in interiors in the Challenge Pack <br>
+* Summary: The main source of CR Currency. Maintaining a Coin balance has 3 uses: <br> -Allowing you to buy items from the Store on Oxyde, reroll the store items, or tip the Merchant (Lowering future Quotas) <br> -Allowing you to buy items from Vending Machines found in interiors (Which can either provide scrap, or random Oxyde store items) <br> -Holding off the Debt Collector (Who will begin hunting players on every moon whilst their balance is negative) <br> <br> However, coins cannot be used directly to buy items or use vending machines. They must be consumed, which can only be done by buying a Denomination Analyser (Which in turn, allows your coin count to be tracked by the Debt Collector). Therefore, it could be wise to avoid coins altogether if you have no intention of using the Oxyde store and don't want to deal with the Debt Collector, although this also prevents you from taking advantage of vending machines. <br> <br> Still, prior to buying a Denomination Analyser, coins can still be "collected" by just bringing them back to the ship to be stockpilled, where they can then be consumed once you buy the Ship upgrade.
 
 </details>
 
@@ -1260,7 +1220,7 @@ A small group of scraps that when triggered will increase the team's "Coin" coun
 * Conductive: No
 * Modpack Changes: 
 > -Uses the same spawn chances on all moons, using the mod's default Experimentation spawn weights
-* Summary: ???
+* Summary: Works the exact same as Coins, it just provides 5 CR Currency instead of 1.
 
 </details>
 
@@ -1276,7 +1236,7 @@ A small group of scraps that when triggered will increase the team's "Coin" coun
 * Conductive: No
 * Modpack Changes: 
 > -Uses the same spawn chances on all moons, using the mod's default Experimentation spawn weights
-* Summary: ???
+* Summary: Works the exact same as Coins, it just provides 5-10 CR Currency instead of 1.
 
 </details>
 
@@ -1296,9 +1256,10 @@ A special group of scraps that can be "rolled", producing a set of random events
 * Chargeable: No
 * Modpack Changes: None
 * Behaviour:
+> -Has a 50-50 chance to do either a good or bad effect
 * Uses:
-> -???
-* Summary: ???
+> -Might be able to trigger a beneficial effect, such as reviving dead players or providing loot to name a few
+* Summary: One of the most simple dice, the Gambler just has an even chance to either do a good or bad effect. There isnt much depth or strategy around it beyond this, it is the most pure form of gambling with Dice. At best, it could be used near the end of the day, where any bad effects are more likely to be avoidable by just leaving, whereas good effects (such as providing scrap) can still help.
 
 </details>
 
@@ -1315,9 +1276,10 @@ A special group of scraps that can be "rolled", producing a set of random events
 * Chargeable: No
 * Modpack Changes: None
 * Behaviour:
+> -Has a 1/3 chance to trigger bad effects, and a 2/3 chance to spawn scraps of varying amounts
 * Uses:
-> -???
-* Summary: ???
+> -Can be rolled to provide extra scrap. These scraps scale in value based on the moon scrap value multiplier and weather multiplier, making the loot spawned more valuable on certain weathers like Cloudy and on Latergame moons.
+* Summary: The Rusty is generally the most profitable dice, hence it's high base sell value. Since the scraps spawned scale based on the weather/moon tier, it is best used on high value weathers such as Cloudy and Latergame moons to maximise how much value it provides. <br> Still, like with most dice that have a chance for bad effects, it is generally best used near the end of the day, so that any potential bad effects can be mitigated by just leaving. <br> In the case where the Rusty *itself* is worth a lot, it may be worth just selling it outright rather than risking rolling it.
 
 </details>
 
@@ -1334,9 +1296,13 @@ A special group of scraps that can be "rolled", producing a set of random events
 * Chargeable: No
 * Modpack Changes: None
 * Behaviour:
+> -Always teleports the user back to the ship, WITH all their items
+> -Always triggers a bad effect
 * Uses:
-> -???
-* Summary: ???
+> -Bringing back high-value scraps that may be tricky to get out with, such as the Apparatus, Demonic Paintings, Shy Guy Paintings etc.
+> -As a guaranteed get-of-jail card, being especially powerful for solo players who don't have to worry about teammates being harmed by the bad effects it causes
+> -As a way to get back to the ship with loot when the outside is especially dangerous or if the journey would take too long if the ship is about to leave
+* Summary: A very simple but powerful dice, the Sacrificer allows the user to ALWAYS get back to the ship safely when used, but will also always trigger a bad effect, making it best used as either a get-out-of-jail card or as a way to help collect high-value dangerous scraps (Such as Apparatus near the end of the day). Even then, some of the bad effects can kill you instantly, so technically it isn't always guaranteed to work in your favour.
 
 </details>
 
@@ -1353,9 +1319,11 @@ A special group of scraps that can be "rolled", producing a set of random events
 * Chargeable: No
 * Modpack Changes: None
 * Behaviour:
+> -Has a 1/6 chance to do nothing, a 4/6 chance to do a good effect, and a 1/6 chance to let you pick any effect you want
 * Uses:
-> -???
-* Summary: ???
+> -Potentially reviving/saving the entire team during a crisis
+> -Potentially providing extra scraps or literally any other benefit from the dice
+* Summary: The most benefical dice, the Sant is incapable of triggering anything bad on it's own. It always either does nothing, or triggers a beneficial effect. The last effect it can do, letting the player choose any effect they want, is the single most powerful ability you can give to a player. To name a few of the effects they could get from it: <br> -Reviving all dead players <br> -Giving all players in the lobby an extra life, so if they die they revive instantly <br> -Providing a Shotgun or extra scrap <br> -Duplicating every item in the current player's inventory <br> -Spawning a Guardsman, who will hunt and kill all outside enemies (including invincible ones) <br> <br> The only downside to The Saint is that a player that panics when using the menu in a stressful situation could pick an effect that is really bad on accident (since all effects are available), which could very easily result in a wipe (E.g. the effect that teleports all players and enemies on the map to the ship at once). The odds on being able to choose whatever effect you want is also slim, so in reality a dice like the Sacrificer could be more beneficial due to it's consistency in what it does.
 
 </details>
 
@@ -1372,9 +1340,11 @@ A special group of scraps that can be "rolled", producing a set of random events
 * Chargeable: No
 * Modpack Changes: None
 * Behaviour:
+> -Has a higher chance for good effects early in the day, and higher chance for bad effects late in the day
+> -Starts yellow, and turns blue as it gets later in the day
 * Uses:
-> -???
-* Summary: ???
+> -Might be able to trigger a beneficial effect, such as reviving dead players or providing loot to name a few
+* Summary: Very similar to the Gambler, just with the odds changing based on the time of day. Unfortunately, these kinds of dice are often best used near the end of the day, so that any run-ending bad effects may be dodged by just leaving the moon. Whilst a good effect that lasts the whole day can be very powerful if rolled early on (Such as Infinite Stamina), many of the bad effects can be awful to play around for a whole day (Such as adding extra weather, or an enemy that chases you constantly). Therefore, the Chronos is even more situational than the Gambler, and is therefore generally best sold instead of rolled. Since the chances of a bad effect increase later in the day, its almost never worth rolling when you find one indoors, especially later in the day.
 
 </details>
 
@@ -1391,9 +1361,11 @@ A special group of scraps that can be "rolled", producing a set of random events
 * Chargeable: No
 * Modpack Changes: None
 * Behaviour:
+> -Triggers 3 effects, generally being an even mix of Good/Neutral/Bad across the board
+> -Only has a 1/3 chance to trigger no bad effects at all
 * Uses:
-> -???
-* Summary: ???
+> -Might be able to trigger a beneficial effect, such as reviving dead players or providing loot to name a few
+* Summary: Even more situational than the Gambler and Chronos, the Surfaced Die is notorious for having a high likelyhood of triggering a bad effect without much payoff. Whilst it can be benficial, it is generally best sold.
 
 </details>
 
@@ -1410,9 +1382,11 @@ A special group of scraps that can be "rolled", producing a set of random events
 * Chargeable: No
 * Modpack Changes: None
 * Behaviour:
+> -Triggers 3 effects, generally being an even mix of Good/Neutral/Bad across the board
+> -Only has a 1/3 chance to trigger no bad effects at all
 * Uses:
-> -???
-* Summary: ???
+> -Might be able to trigger a beneficial effect, such as reviving dead players or providing loot to name a few
+* Summary: Even more situational than the Gambler and Chronos, the CodeRebirth Die is notorious for having a high likelyhood of triggering a bad effect without much payoff. Whilst it can be benficial, it is generally best sold. It is also uniquely 2-Handed, making it more annoying to bring back to the ship.
 
 </details>
 
@@ -1429,9 +1403,12 @@ A special group of scraps that can be "rolled", producing a set of random events
 * Chargeable: No
 * Modpack Changes: None
 * Behaviour:
+> -1/3 Chance to do 2 bad/neutral effects
+> -1/3 Chance to do 2 good/neutral effects
+> -1/3 Chance to do 3 effects (1 good, 1 neutral, 1 bad)
 * Uses:
-> -???
-* Summary: ???
+> -Might be able to trigger a beneficial effect, such as reviving dead players or providing loot to name a few
+* Summary: Steve is another choatic dice that triggers multiple effects. The effects are not completely random in each category, they're handpicked as some of the dev's favourite one / newest effects. Like all other chaotic dice, whilst it can be benficial, it is generally best sold. Statistically, you are more likely to get a bad effect in the current roll rather than no bad effects at all, and *generally speaking* there seems to be more devastating bad effects than there are good effects. Afterall, plenty of them can kill you instantly, whereas not a single good effect includes "invincibility", so already the weight is shifted where this makes the dice riskier to use instead of just selling it.
 
 </details>
 
@@ -1450,8 +1427,8 @@ Scraps that can provide some kind of useful utility to the player.
 * Conductive: Yes
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -1469,8 +1446,8 @@ Scraps that can provide some kind of useful utility to the player.
 * Conductive: Yes
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -1488,8 +1465,8 @@ Scraps that can provide some kind of useful utility to the player.
 * Conductive: No
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -1507,8 +1484,8 @@ Scraps that can provide some kind of useful utility to the player.
 * Conductive: No
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -1546,8 +1523,8 @@ Scraps that can provide some kind of useful utility to the player.
 * Conductive: Yes
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -1565,8 +1542,8 @@ Scraps that can provide some kind of useful utility to the player.
 * Conductive: No
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -1584,8 +1561,8 @@ Scraps that can provide some kind of useful utility to the player.
 * Conductive: Yes
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -1603,8 +1580,8 @@ Scraps that can provide some kind of useful utility to the player.
 * Conductive: Yes
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -1622,8 +1599,8 @@ Scraps that can provide some kind of useful utility to the player.
 * Conductive: Yes
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -1641,8 +1618,8 @@ Scraps that can provide some kind of useful utility to the player.
 * Conductive: No
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -1663,8 +1640,8 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 * Conductive: No
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -1682,8 +1659,8 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 * Conductive: No
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -1701,8 +1678,8 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 * Conductive: No
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -1720,8 +1697,8 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 * Conductive: No
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -1739,8 +1716,8 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 * Conductive: Yes
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -1758,8 +1735,8 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 * Conductive: Yes
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -1777,8 +1754,8 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 * Conductive: Yes
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -1796,8 +1773,8 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 * Conductive: Yes
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -1815,8 +1792,8 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 * Conductive: No
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -1834,8 +1811,8 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 * Conductive: Yes
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -1853,8 +1830,8 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 * Conductive: Yes
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -1872,8 +1849,8 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 * Conductive: Yes
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -1891,8 +1868,8 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 * Conductive: Yes
 * Chargeable: Yes
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -1910,8 +1887,8 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 * Conductive: Yes
 * Chargeable: Yes
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -1929,8 +1906,8 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 * Conductive: Yes
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -1948,8 +1925,8 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 * Conductive: No
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -1967,8 +1944,8 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 * Conductive: No
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -1991,8 +1968,8 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 * Modpack Changes: 
 > -Made it Conductive
 > -Increased weight from 19 lb --> 20 lb
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -2010,8 +1987,8 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 * Conductive: No
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -2029,8 +2006,8 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 * Conductive: No
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -2048,8 +2025,8 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 * Conductive: No
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -2067,8 +2044,8 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 * Conductive: No
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -2086,8 +2063,8 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 * Conductive: No
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -2105,8 +2082,8 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 * Conductive: No
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -2124,8 +2101,8 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 * Conductive: No
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -2143,8 +2120,8 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 * Conductive: No
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -2162,8 +2139,8 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 * Conductive: No
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -2181,8 +2158,8 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 * Conductive: Yes
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -2200,8 +2177,8 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 * Conductive: Yes
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -2219,8 +2196,8 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 * Conductive: Yes
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -2238,8 +2215,8 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 * Conductive: Yes
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -2257,8 +2234,8 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 * Conductive: No
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -2276,8 +2253,8 @@ Scraps that can be extremely dangerous to the player, but equally tend to be dan
 * Conductive: No
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -2385,8 +2362,8 @@ These make a noise when you use them.
 * Conductive: No
 * Chargeable: Yes
 * Modpack Changes: None
-* Behaviour:
-* Uses:
+* Slot?: ???
+* Behaviour / Uses:
 > -???
 * Summary: ???
 
@@ -2647,7 +2624,7 @@ Items you generally find inside interiors as scraps, that have special functiona
 
 * Name(s): Soccer Ball, Pool Ball, Jimothy Core, Cheese Puff, Ball
 * Mod: Vanilla (Soccer Ball), PoolRooms (Pool Ball), CodeRebirth (Jimothy Core)
-* Value: Soccer Ball 44-72, Pool Ball 20-32, Jimothy Core 0, Cheese Puff 44-72
+* Value: Soccer Ball 44-72, Pool Ball 20-32, Jimothy Core 5-10 CR Currency (Rarity of 10), Cheese Puff 44-72
 * Weight: Soccer Ball 19 lb, Pool Ball 0.5 lb, Jimothy Core 15.75 lb, Cheese Puff 1.05 lb
 * 2-Handed: Soccer Ball + Jimothy Core + Cheese Puff Yes, Pool Ball No
 * Conductive: Cheese Puff Yes, others No
