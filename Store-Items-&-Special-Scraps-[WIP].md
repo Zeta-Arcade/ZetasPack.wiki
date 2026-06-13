@@ -1276,9 +1276,9 @@ A special group of scraps that can be "rolled", producing a set of random events
 * Chargeable: No
 * Modpack Changes: None
 * Behaviour:
-> -Has a 1/3 chance to trigger bad effects, and a 2/3 chance to spawn scraps of varying amounts
+> -Has a 1/3 chance to trigger bad effects, and a 2/3 chance to spawn scraps of varying amounts <br>
 * Uses:
-> -Can be rolled to provide extra scrap. These scraps scale in value based on the moon scrap value multiplier and weather multiplier, making the loot spawned more valuable on certain weathers like Cloudy and on Latergame moons.
+> -Can be rolled to provide extra scrap. These scraps scale in value based on the moon scrap value multiplier and weather multiplier, making the loot spawned more valuable on certain weathers like Cloudy and on Latergame moons. <br>
 * Summary: The Rusty is generally the most profitable dice, hence it's high base sell value. Since the scraps spawned scale based on the weather/moon tier, it is best used on high value weathers such as Cloudy and Latergame moons to maximise how much value it provides. <br> Still, like with most dice that have a chance for bad effects, it is generally best used near the end of the day, so that any potential bad effects can be mitigated by just leaving. <br> In the case where the Rusty *itself* is worth a lot, it may be worth just selling it outright rather than risking rolling it.
 
 </details>
@@ -1296,12 +1296,12 @@ A special group of scraps that can be "rolled", producing a set of random events
 * Chargeable: No
 * Modpack Changes: None
 * Behaviour:
-> -Always teleports the user back to the ship, WITH all their items
-> -Always triggers a bad effect
+> -Always teleports the user back to the ship, WITH all their items <br>
+> -Always triggers a bad effect <br>
 * Uses:
-> -Bringing back high-value scraps that may be tricky to get out with, such as the Apparatus, Demonic Paintings, Shy Guy Paintings etc.
-> -As a guaranteed get-of-jail card, being especially powerful for solo players who don't have to worry about teammates being harmed by the bad effects it causes
-> -As a way to get back to the ship with loot when the outside is especially dangerous or if the journey would take too long if the ship is about to leave
+> -Bringing back high-value scraps that may be tricky to get out with, such as the Apparatus, Demonic Paintings, Shy Guy Paintings etc. <br>
+> -As a guaranteed get-of-jail card, being especially powerful for solo players who don't have to worry about teammates being harmed by the bad effects it causes <br>
+> -As a way to get back to the ship with loot when the outside is especially dangerous or if the journey would take too long if the ship is about to leave <br>
 * Summary: A very simple but powerful dice, the Sacrificer allows the user to ALWAYS get back to the ship safely when used, but will also always trigger a bad effect, making it best used as either a get-out-of-jail card or as a way to help collect high-value dangerous scraps (Such as Apparatus near the end of the day). Even then, some of the bad effects can kill you instantly, so technically it isn't always guaranteed to work in your favour.
 
 </details>
@@ -1321,8 +1321,8 @@ A special group of scraps that can be "rolled", producing a set of random events
 * Behaviour:
 > -Has a 1/6 chance to do nothing, a 4/6 chance to do a good effect, and a 1/6 chance to let you pick any effect you want
 * Uses:
-> -Potentially reviving/saving the entire team during a crisis
-> -Potentially providing extra scraps or literally any other benefit from the dice
+> -Potentially reviving/saving the entire team during a crisis <br>
+> -Potentially providing extra scraps or literally any other benefit from the dice <br>
 * Summary: The most benefical dice, the Sant is incapable of triggering anything bad on it's own. It always either does nothing, or triggers a beneficial effect. The last effect it can do, letting the player choose any effect they want, is the single most powerful ability you can give to a player. To name a few of the effects they could get from it: <br> -Reviving all dead players <br> -Giving all players in the lobby an extra life, so if they die they revive instantly <br> -Providing a Shotgun or extra scrap <br> -Duplicating every item in the current player's inventory <br> -Spawning a Guardsman, who will hunt and kill all outside enemies (including invincible ones) <br> <br> The only downside to The Saint is that a player that panics when using the menu in a stressful situation could pick an effect that is really bad on accident (since all effects are available), which could very easily result in a wipe (E.g. the effect that teleports all players and enemies on the map to the ship at once). The odds on being able to choose whatever effect you want is also slim, so in reality a dice like the Sacrificer could be more beneficial due to it's consistency in what it does.
 
 </details>
@@ -1340,8 +1340,8 @@ A special group of scraps that can be "rolled", producing a set of random events
 * Chargeable: No
 * Modpack Changes: None
 * Behaviour:
-> -Has a higher chance for good effects early in the day, and higher chance for bad effects late in the day
-> -Starts yellow, and turns blue as it gets later in the day
+> -Has a higher chance for good effects early in the day, and higher chance for bad effects late in the day <br>
+> -Starts yellow, and turns blue as it gets later in the day <br>
 * Uses:
 > -Might be able to trigger a beneficial effect, such as reviving dead players or providing loot to name a few
 * Summary: Very similar to the Gambler, just with the odds changing based on the time of day. Unfortunately, these kinds of dice are often best used near the end of the day, so that any run-ending bad effects may be dodged by just leaving the moon. Whilst a good effect that lasts the whole day can be very powerful if rolled early on (Such as Infinite Stamina), many of the bad effects can be awful to play around for a whole day (Such as adding extra weather, or an enemy that chases you constantly). Therefore, the Chronos is even more situational than the Gambler, and is therefore generally best sold instead of rolled. Since the chances of a bad effect increase later in the day, its almost never worth rolling when you find one indoors, especially later in the day.
@@ -1361,8 +1361,8 @@ A special group of scraps that can be "rolled", producing a set of random events
 * Chargeable: No
 * Modpack Changes: None
 * Behaviour:
-> -Triggers 3 effects, generally being an even mix of Good/Neutral/Bad across the board
-> -Only has a 1/3 chance to trigger no bad effects at all
+> -Triggers 3 effects, generally being an even mix of Good/Neutral/Bad across the board <br>
+> -Only has a 1/3 chance to trigger no bad effects at all <br>
 * Uses:
 > -Might be able to trigger a beneficial effect, such as reviving dead players or providing loot to name a few
 * Summary: Even more situational than the Gambler and Chronos, the Surfaced Die is notorious for having a high likelyhood of triggering a bad effect without much payoff. Whilst it can be benficial, it is generally best sold.
@@ -1382,10 +1382,10 @@ A special group of scraps that can be "rolled", producing a set of random events
 * Chargeable: No
 * Modpack Changes: None
 * Behaviour:
-> -Triggers 3 effects, generally being an even mix of Good/Neutral/Bad across the board
-> -Only has a 1/3 chance to trigger no bad effects at all
+> -Triggers 3 effects, generally being an even mix of Good/Neutral/Bad across the board <br>
+> -Only has a 1/3 chance to trigger no bad effects at all <br>
 * Uses:
-> -Might be able to trigger a beneficial effect, such as reviving dead players or providing loot to name a few
+> -Might be able to trigger a beneficial effect, such as reviving dead players or providing loot to name a few <br>
 * Summary: Even more situational than the Gambler and Chronos, the CodeRebirth Die is notorious for having a high likelyhood of triggering a bad effect without much payoff. Whilst it can be benficial, it is generally best sold. It is also uniquely 2-Handed, making it more annoying to bring back to the ship.
 
 </details>
@@ -1403,12 +1403,12 @@ A special group of scraps that can be "rolled", producing a set of random events
 * Chargeable: No
 * Modpack Changes: None
 * Behaviour:
-> -1/3 Chance to do 2 bad/neutral effects
-> -1/3 Chance to do 2 good/neutral effects
-> -1/3 Chance to do 3 effects (1 good, 1 neutral, 1 bad)
+> -1/3 Chance to do 2 bad/neutral effects <br>
+> -1/3 Chance to do 2 good/neutral effects <br>
+> -1/3 Chance to do 3 effects (1 good, 1 neutral, 1 bad) <br>
 * Uses:
 > -Might be able to trigger a beneficial effect, such as reviving dead players or providing loot to name a few
-* Summary: Steve is another choatic dice that triggers multiple effects. The effects are not completely random in each category, they're handpicked as some of the dev's favourite one / newest effects. Like all other chaotic dice, whilst it can be benficial, it is generally best sold. Statistically, you are more likely to get a bad effect in the current roll rather than no bad effects at all, and *generally speaking* there seems to be more devastating bad effects than there are good effects. Afterall, plenty of them can kill you instantly, whereas not a single good effect includes "invincibility", so already the weight is shifted where this makes the dice riskier to use instead of just selling it.
+* Summary: Steve is another chaotic dice that triggers multiple effects. The effects are not completely random in each category, they're handpicked as some of the dev's favourite one / newest effects. Like all other chaotic dice, whilst it can be beneficial, it is generally best sold. Statistically, you are more likely to get a bad effect in the current roll rather than no bad effects at all, and *generally speaking* there seems to be more devastating bad effects than there are good effects. After-all, plenty of them can kill you instantly, whereas not a single good effect includes "invincibility", so already the weight is shifted where this makes the dice riskier to use instead of just selling it.
 
 </details>
 
@@ -1427,10 +1427,12 @@ Scraps that can provide some kind of useful utility to the player.
 * Conductive: Yes
 * Chargeable: No
 * Modpack Changes: None
-* Slot?: ???
+* Slot?: Utility
 * Behaviour / Uses:
-> -???
-* Summary: ???
+> -Spawns inside interiors that have locked doors, attempting to spawn for each locked door, with the chance decreasing the more keys that have already spawned <br>
+> -Can unlock Locked Doors <br>
+> -Can unlock Safes <br>
+* Summary: Keys spawn when locked doors are present on an interior, and therefore don't spawn at all on interiors with no doors. Keys can unlock locked doors or open safes, where they are then consumed. Keys can also be brought between moons. Since Keys are the ONLY way to open Safes, yet there are several ways to open locked doors (Explosions, Shotguns, Lockpickers, Beserk Turrets) keys are best saved for Safes.
 
 </details>
 
@@ -1446,10 +1448,13 @@ Scraps that can provide some kind of useful utility to the player.
 * Conductive: Yes
 * Chargeable: No
 * Modpack Changes: None
-* Slot?: ???
+* Slot?: Utility
 * Behaviour / Uses:
-> -???
-* Summary: ???
+> -Only spawns in the SDM Foyer / Basement interior <br>
+> -Attempts to spawn for each locked door, with the chance decreasing the more keys that have already spawned <br>
+> -Can unlock Locked Doors <br>
+> -Can unlock Safes <br>
+* Summary: Identical in use/functionality/strategy to normal Keys. They are just red to stand out better, and only spawn in the SDM interiors.
 
 </details>
 
@@ -1465,10 +1470,11 @@ Scraps that can provide some kind of useful utility to the player.
 * Conductive: No
 * Chargeable: No
 * Modpack Changes: None
-* Slot?: ???
+* Slot?: Utility
 * Behaviour / Uses:
-> -???
-* Summary: ???
+> -Toggles the ship's lights on and off (from any range) <br>
+> -Flashes a Radar Booster when pointed at it and used <br>
+* Summary: The Remote is more of a cosmetic item, though it can be useful for toggling the ship's lights when they're off without having to find the light switch, which can be useful during Stormy weather where the lights are frequently turned off. <br> However, in our modpack they can also flash Radar Boosters, allowing the stun utility to be used even without another playing manning the terminal. This could be used to stunlock giants to kill them solo, which otherwise wouldn't be possible to do.
 
 </details>
 
@@ -1484,10 +1490,10 @@ Scraps that can provide some kind of useful utility to the player.
 * Conductive: No
 * Chargeable: No
 * Modpack Changes: None
-* Slot?: ???
+* Slot?: None
 * Behaviour / Uses:
-> -???
-* Summary: ???
+> -Can be thrown, which can setoff Landmines / Seamines
+* Summary: A simple low-value scrap. When thrown, it can setoff Landmines/Seamines, which can be done carefully to safely detonate them at a distance. Even better, this can be done when an enemy is nearby to kill it!
 
 </details>
 
@@ -1503,11 +1509,11 @@ Scraps that can provide some kind of useful utility to the player.
 * Conductive: No
 * Chargeable: No
 * Modpack Changes: None
-* Behaviour:
-> -Can go in the Utility Slot
-* Uses:
-> -???
-* Summary: ???
+* Slot?: Utility
+* Behaviour / Uses:
+> -When used, it explodes, blinding all nearby players (including the user) and stunning nearby enemies <br>
+> -Damages the user on use <br>
+* Summary: The Homemade Flashbang can be used as a last-ditch effort to stun nearby enemies when in danger. This is particularly useful against Forest Giants, since this will interrupt their grab attack and free whoever is grabbed. Still, it is quite niche and is dangerous to the user, so it may be better just sold.
 
 </details>
 
@@ -1522,11 +1528,13 @@ Scraps that can provide some kind of useful utility to the player.
 * 2-Handed: Yes
 * Conductive: Yes
 * Chargeable: No
-* Modpack Changes: None
-* Slot?: ???
+* Modpack Changes: 
+> -Can be turned on/off
+* Slot?: None
 * Behaviour / Uses:
-> -???
-* Summary: ???
+> -Provides a constant omni-directional source of light <br>
+> -Can be turned on/off <br>
+* Summary: The Fancy Lamp produces a bright light in a limited radius, helping it stand out in dark areas and making it easy to locate when dropped outside at night, which is useful when the player carrying it dies and drops it. <br> The light can also be toggled on/off, which can be useful when dealing with Fog (since bright lights can make it hard to see). However, due to the weight and it being 2-handed, it is best used spontaneously when it is found, rather than bringing it into moons with you.
 
 </details>
 
@@ -1534,18 +1542,19 @@ Scraps that can provide some kind of useful utility to the player.
 
 <summary>Dying Cosmic Flashlight</summary>
 
-* Name(s): Oxyde Tablet
-* Mod: CodeRebirth
+* Name(s): Dying Cosmic Flashlight, Red Flashlight, Eye Flashlight, Flesh Flashlight
+* Mod: Desolation
 * Value: 16-24
 * Weight: 4.2 lb
 * 2-Handed: No
 * Conductive: No
 * Chargeable: No
 * Modpack Changes: None
-* Slot?: ???
+* Slot?: None
 * Behaviour / Uses:
-> -???
-* Summary: ???
+> -Only spawns on Desolation <br>
+> -Provides a small, weak red light <br>
+* Summary: A very weak flashlight found on Desolation. The light is weak and tinted red, but it does have infinite use.
 
 </details>
 
@@ -1561,10 +1570,13 @@ Scraps that can provide some kind of useful utility to the player.
 * Conductive: Yes
 * Chargeable: No
 * Modpack Changes: None
-* Slot?: ???
+* Slot?: None
 * Behaviour / Uses:
-> -???
-* Summary: ???
+> -If Oxyde hasn't been unlocked yet, it will spawn inside of a Crashed Ship that can spawn at a 5% chance each day (100% on Embrion) <br>
+> -Spawns inside all moons rarely, being slightly more common on Embrion <br>
+> -Unlocks Oxyde upon use <br>
+> -Does not do anything if Oxyde is already unlocked <br>
+* Summary: The Oxyde Tablet can be found rarely on all moons, and is always found inside of Crashed Ships, which have a hcnance to spawn on all moons but will always spawn on Embrion. Upon use, after playing an animation, the item is consumed and Oxyde will be unlocked for the save file. If Oxyde is already unlocked, the Tablet has no use and should instead be sold.
 
 </details>
 
@@ -1580,10 +1592,10 @@ Scraps that can provide some kind of useful utility to the player.
 * Conductive: Yes
 * Chargeable: No
 * Modpack Changes: None
-* Slot?: ???
+* Slot?: None
 * Behaviour / Uses:
-> -???
-* Summary: ???
+> -Can be used in the Workstation on Oxyde (Found in the Director's Cabin there) to unlock new Ship Upgrades <br>
+* Summary: Each Assembly Part has 1 use, which is to unlock the respective ship upgrade when used at the Director's Cabin on Oxyde. If the associated upgrade is already unlocked, the Assembly part has no use and should therefore just be sold. Each of the Robot Companion upgrades unlocked by the Assembly parts are expensive but very powerful, summarised as the following: <br> -Shockwave: Can carry items back to the ship and instakill enemies <br> -Seamine: Can reveal Enemies/Hazards nearby, and instakill invincible enemies <br> -Terminal: Can teleport the user back to the ship, and reveal all nearby scraps <br> -Cruiser: Can carry the user to the nearest entrance and back, as well as store items <br> -SCP-999: Can heal and revive players <br> <br> Each upgrade generally has a limited amount of uses per day / quota, but they are still extremely powerful.
 
 </details>
 
@@ -1599,10 +1611,10 @@ Scraps that can provide some kind of useful utility to the player.
 * Conductive: Yes
 * Chargeable: No
 * Modpack Changes: None
-* Slot?: ???
+* Slot?: None
 * Behaviour / Uses:
-> -???
-* Summary: ???
+> -Provides an infinite bright source of light
+* Summary: The Spotlight provides an infinite and decently bright source of light, at the cost of not being able to work in the Flashlight slot.
 
 </details>
 
@@ -1618,10 +1630,12 @@ Scraps that can provide some kind of useful utility to the player.
 * Conductive: No
 * Chargeable: No
 * Modpack Changes: None
-* Slot?: ???
+* Slot?: None
 * Behaviour / Uses:
-> -???
-* Summary: ???
+> -Only spawns on the SDM interiors <br>
+> -Can be consumed to "upgrade" a Pro-Flashlight, which extends it's battery capacity and changes the colour of the light <br>
+> -Spawns a Shattered Crystal on use, which functions the same as the Decorate Crystal, allowing for another flashlight to be upgraded once <br>
+* Summary: When used, a random Pro-Flashlight from the player's inventory will be merged with the scrap, causing it to drop on the floor and change it's colour. It's battery capacity will also be increased, and it can be sold like a normal scrap if desired. When this is done, a Shattered Crystal will also be spawned, which has the same properties as a Decorative Cystal, except that when it is consumed it will not spawn anything else. This effectively allows each Decorate Crystal to upgrade 2 Pro-Flashlights. <br> Generally, this means the crystal should always be used on a Pro-Flashlight, since the value provided from upgrading a flashlight is normally greater than the value of just selling it. Even if you're short on credits, you can just sell the newly upgraded Pro-Flashlight as well.
 
 </details>
 
@@ -1639,11 +1653,16 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 * 2-Handed: No
 * Conductive: No
 * Chargeable: No
-* Modpack Changes: None
-* Slot?: ???
+* Modpack Changes: 
+> -Only explodes when thrown (25% chance), never explodes just from being dropped/placed <br>
+* Slot?: None
 * Behaviour / Uses:
-> -???
-* Summary: ???
+> -Can be used as an unreliable "hand grenade" against enemies <br>
+> -Can be thrown out to try to kill a stationary Sapsucker, where if it doesn't go off it can be collected and repeated until succesful, to then steal the Sapsucker Eggs safely <br>
+> -Can setoff Landmines/Seamines <br>
+> -Can kill Mimic Crates/Safes <br>
+> -The knockback could be used to launch a player up to hard-to-reach-spots or as movement tech <br>
+* Summary: In Vanilla, the Easter Egg would be classed as a "Dangerous Scrap", due to how unpredictable the explosion is to play around. However, with it being reworked in this pack to only explode when thrown, it becomes much more useful as a potential weapon / tool for clearing Hazards (Though the unreliable chance to explode can backfire for both use cases). <br> <br> Overall, the most consistent and therefore profitable use of the Easter Egg is to throw it at the feet of a stationary Sapsucker, in an attempt to kill it to steal it's valuable Eggs. If the Easter Egg fails to explode, you can simply hide until the Sapsucker goes back to sleep, retrieve the egg, and repeat until you are successful.
 
 </details>
 
@@ -1659,10 +1678,13 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 * Conductive: No
 * Chargeable: No
 * Modpack Changes: None
-* Slot?: ???
+* Slot?: Weapon
 * Behaviour / Uses:
-> -???
-* Summary: ???
+> -Mostly only spawns on Mineshaft interiors <br>
+> -Can be used to kill enemies <br>
+> -Can setoff Landmines/Seamines <br>
+> -Can kill Mimic Crates/Safes <br>
+* Summary: Acting as a more consistent and effective Easter Egg, Dynamites can be primed and then thrown out, where they explode after a delay. Not only are they consistent, but the delay allows for more time to bait other enemies onto it. As such, they can be used much in the same way Easter Eggs are.
 
 </details>
 
@@ -1678,10 +1700,14 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 * Conductive: No
 * Chargeable: No
 * Modpack Changes: None
-* Slot?: ???
+* Slot?: Weapon
 * Behaviour / Uses:
-> -???
-* Summary: ???
+> -Mostly only spawns on Mineshaft interiors <br>
+> -Can be used to kill enemies <br>
+> -Can setoff Landmines/Seamines <br>
+> -Can kill Mimic Crates/Safes <br>
+> -Is silent when used <br>
+* Summary: Behaves the exact same as a Dynamite, except it produces no noise. Generally, this is a disadvantage since it makes it harder for players to avoid it, and also means Dogs wont be attracted to the explosion as easily.
 
 </details>
 
@@ -1697,10 +1723,14 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 * Conductive: No
 * Chargeable: No
 * Modpack Changes: None
-* Slot?: ???
+* Slot?: Weapon
 * Behaviour / Uses:
-> -???
-* Summary: ???
+> -Mostly only spawns on Mineshaft interiors <br>
+> -Can be used to kill enemies <br>
+> -Can setoff Landmines/Seamines <br>
+> -Can kill Mimic Crates/Safes <br>
+> -Is silent when used <br>
+* Summary: Behaves the same as a normal dynamite, except the fuse takes much longer to explode which then results in a much larger explosion. Overall, this makes the Big Dynamite a more powerful and reliable alternative to normal Dynamite, so long as you can keep the target near it.
 
 </details>
 
@@ -1716,10 +1746,10 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 * Conductive: Yes
 * Chargeable: No
 * Modpack Changes: None
-* Slot?: ???
+* Slot?: Weapon
 * Behaviour / Uses:
-> -???
-* Summary: ???
+> -Works the same as a shovel, dealing 1 hit of damage to enemies
+* Summary: Identical to a shovel, except it is heavier, making it objectively worse. Because of this, if the Yield Sign is valued higher than the cost of a Shovel (30), you're better off selling it and buying a shovel (with some credits to spare).
 
 </details>
 
@@ -1731,14 +1761,14 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 * Mod: Vanilla
 * Value: 20-52
 * Weight: 24.15 lb
-* 2-Handed: ???
+* 2-Handed: No
 * Conductive: Yes
 * Chargeable: No
 * Modpack Changes: None
-* Slot?: ???
+* Slot?: Weapon
 * Behaviour / Uses:
-> -???
-* Summary: ???
+> -Works the same as a shovel, dealing 1 hit of damage to enemies
+* Summary: Identical to a shovel, except it is heavier, making it objectively worse. Because of this, if the Stop Sign is valued higher than the cost of a Shovel (30), you're better off selling it and buying a shovel (with some credits to spare).
 
 </details>
 
@@ -1754,10 +1784,11 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 * Conductive: Yes
 * Chargeable: No
 * Modpack Changes: None
-* Slot?: ???
+* Slot?: Weapon
 * Behaviour / Uses:
-> -???
-* Summary: ???
+> -Generally only spawns on Forested Moons <br>
+> -Works the same as a shovel, dealing 1 hit of damage to enemies <br>
+* Summary: Identical to a shovel, except it is heavier, making it objectively worse. Because of this, if the Chainsaw is valued higher than the cost of a Shovel (30), you're better off selling it and buying a shovel (with some credits to spare).
 
 </details>
 
@@ -1766,17 +1797,17 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 <summary>Stun baton</summary>
 
 * Name(s): Stun Baton
-* Mod: Gloom
+* Mod: Asteroid-13
 * Value: 24-32
 * Weight: 9.5 lb
-* 2-Handed: ???
+* 2-Handed: No
 * Conductive: Yes
 * Chargeable: No
 * Modpack Changes: None
-* Slot?: ???
+* Slot?: Weapon
 * Behaviour / Uses:
-> -???
-* Summary: ???
+> -Works the same as a shovel, dealing 1 hit of damage to enemies
+* Summary: Unlike the other Shovel-like items, the Stun Baton actually has a *lower* carry weight than the Shovel, technically making it objectively better than the shovel. This paired with it's generally low sell-value makes it worth keeping in most cases.
 
 </details>
 
@@ -1792,10 +1823,12 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 * Conductive: No
 * Chargeable: No
 * Modpack Changes: None
-* Slot?: ???
+* Slot?: None
 * Behaviour / Uses:
-> -???
-* Summary: ???
+> -Deals "0" damage (still instakills Tulip Snakes and knocks off Snare Fleas) <br>
+> -Has a 1% chance to instakill anything <br>
+> -Stays in the ship, even after the ship ejects <br>
+* Summary: This item acts more like a joke item, with the 1% chance to instakill being very unlikely to trigger when needed. Tulip Snakes can also be easily removed from a player's head by using the Ship Doors, making the Toy Hammer even more niche. The only real use is the fact it stays in the ship even if the crew wipes (or ejects), much like equipment (Due to a bug). The effect of this is Toy Hammers can be kept around as "insurance" in case of a wipe, to ensure you have some credits to help with the quota.
 
 </details>
 
@@ -1803,7 +1836,7 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 
 <summary>EZ Bake Oven</summary>
 
-* Name(s): EZ Bake Oven
+* Name(s): EZ Bake Oven, Microwave
 * Mod: CodeRebirth
 * Value: 24-52 (10-20 CR Currency in the Oxyde Store, with a rarity of 20)
 * Weight: 42 lb
@@ -1811,10 +1844,12 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 * Conductive: Yes
 * Chargeable: No
 * Modpack Changes: None
-* Slot?: ???
+* Slot?: None
 * Behaviour / Uses:
-> -???
-* Summary: ???
+> -Deals constant AoE damage to enemies (and players) in front of it <br>
+> -Can be dropped whilst activated, still damaging enemies until it is turned off <br>
+> -Can set Giants on fire and kill Mimic Crates/Safes <br>
+* Summary: A unique weapon, the EZ Bake Oven is a mid-range weapon does an AoE attack to slows enemies and damage them overtime. It also deals heat-related damage, so it sets certain enemies on fire like Forest Giants, and can be used to kill Crate/Safe Mimics. In particular, it is effective against certain enemies like Spiders and Baboon Hawks, who have large enough bodies and predictable enough movements to keep them in it (whilst also being dangerous to get too close to). It can also be used safely against Forest Giants that get to the ship door from inside the ship, providing a consistent way to kill them without endangering yourself. <br> For a more specific but powerful synergy, the EZ Bake Oven can be used on an enemy that is pre-occupied by a Flaregun round, allowing you to roast the enemy whilst it chases the flare, opening up the weapon to be useful against enemies like the Bracken.
 
 </details>
 
@@ -1830,10 +1865,12 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 * Conductive: Yes
 * Chargeable: No
 * Modpack Changes: None
-* Slot?: ???
+* Slot?: Weapon
 * Behaviour / Uses:
-> -???
-* Summary: ???
+> -Works like a shovel, dealing 1 hit of damage to enemies <br>
+> -Deals more damage when striking foes after falling, relative to how far you fell <br>
+> -Has a "hop" ability, allowing the user to progressively bounce higher and higher <br>
+* Summary: The Toma Hop has all the same functionality as a shovel, but can also propel the user up into the air with it's bounce mechanic, allowing them to access hard-to-reach spots. This also synergises with it's other ability, which is that the damage it deals scales with how far the user falls before striking the enemy. With practise, this allows a player to kill some outside enemies like Baboon Hawks in fewer hits due to the increased damage, which can be incredibly useful.
 
 </details>
 
@@ -1849,10 +1886,11 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 * Conductive: Yes
 * Chargeable: No
 * Modpack Changes: None
-* Slot?: ???
+* Slot?: Weapon
 * Behaviour / Uses:
-> -???
-* Summary: ???
+> -Works like a shovel, dealing 1 hit of damage to enemies <br>
+> -When a wall is struck, it will stick into it, where it will then launch the player upwards when they pick it up <br>
+* Summary: Similar to the Toma-Hop, the Brrreaker has all the functionality of a shovel combined with some vertical mobility. The key difference is the Brrreaker allows for instant vertical movement rather than needing to build up momentum with the Toma-Hop, though it doesn't provide the damage bonus for striking enemies from an elevation. This *generally* makes the Brrreaker better for mobility, whilst the Toma-Hop is better for combat, though this is debatable as the Toma-Hop still allows for greater height in enough bounces are completed.
 
 </details>
 
@@ -1868,10 +1906,12 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 * Conductive: Yes
 * Chargeable: Yes
 * Modpack Changes: None
-* Slot?: ???
+* Slot?: Weapon
 * Behaviour / Uses:
-> -???
-* Summary: ???
+> -Deals rapid damage to enemies, similar to a Knife <br>
+> -Can still dig up Crates/Safes like a Shovel <br>
+> -Stores "blood" after damaging things, which it can then dispense back to players to heal, acting as a lifesteal <br>
+* Summary: The Marrow Splitter doubles as both a rapid-damage style melee weapon (like the Knife), but also as a way to heal allies. It can heal allies by filling it's "blood" meter, which is done by dealing damage to enemies, therefore acting like a lifesteal. It is also capable of healing the user. Therefore, 
 
 </details>
 
@@ -1887,9 +1927,10 @@ Scraps that can be used to directly attack enemies without any risk to the user.
 * Conductive: Yes
 * Chargeable: Yes
 * Modpack Changes: None
-* Slot?: ???
+* Slot?: Weapon
 * Behaviour / Uses:
-> -???
+> -Deals rapid damage to enemies, similar to a Knife <br>
+> -Can still dig up Crates/Safes like a Shovel <br>
 * Summary: ???
 
 </details>
