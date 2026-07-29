@@ -20,24 +20,22 @@ These bugs/issues are somewhat universal across all modpacks in Lethal Company, 
 ## Game Breaking
 These bugs, when they do occur, have the potential to completely ruin sessions, requiring a reload or possibly even just crashing the game itself. If they aren't that volatile, then they may have severe affects on the game balance, such as duplication, causing issues for runs in competitions and such.
 - Reloading a save may cause issues regarding route prices to moons. Pay attention to the prices, and if anything is off, you can always route to the company (or often any other moon) to reset them.
+- Upon reloading a lobby, the value of enemy bodies are reset. Whilst this is fine if the bodies were collected during clear weather (1x value), this creates issues with higher value weather bodies or when scrapped are merged, as the bonus value is lost.
 - Reloading a save where there is "0 days left to the Deadline" (So you need to sell at the company) is reported to break, where after selling, the game doesn't transition to the next quota. It is highly recommended to sell before ending your session if possible, or at least make sure it's not deadline day upon exiting.
-- Clients rejoining a lobby in the Roguelike pack will have their upgrade credits reset to whatever the host has, leading to a simple exploit. For this reason, the Roguelike pack has no leaderboard in our server outside of solo records.
+- When playing with LGU (Such as in the Roguelike pack), Clients rejoining a lobby will have their upgrade credits reset to whatever the host has, leading to an exploit. For this reason, LGU upgrades are now calculated using Company Credits instead.
 - Punching the Denomination Analyzer increases the coin count, allowing the counter to be increased infinitely and leads to an easy exploit with the store. This practise is banned in Record runs.
+- The Nuke seems to re-appear inside the ship after it exploded upon a lobby reload, resulting in an exploit.
 - Picking the "Doremy" suit in the terminal (From the TouhouPlayerModels mod) bugs out everyone in the lobby and teleports them constantly to the ship, it is recommended to not use the suit
 
 ## Major
 These bugs, while often not requiring a full lobby reload, can still have a major effect on the gameplay and can make for an unpleasant surprise.
-- As of right now, the teleporter seems to desync with clients when BioDiversity is present, resulting in the wrong players being teleported and other weird behaviour. This is currently being looked into, and for now BioDiversity is disabled.
 - Pathfinding is currently broken outside on Atlas Abyss. Enemies are unable to pathfind to the ship and across the Bridge, resulting in then camping certain spots.
 - Pathfinding seems slightly broken on Gratar, where enemies stutter as they move.
-- Bozoros is known to cause performance issues, particularly in larger lobbies and with larger interiors when paired with weather effects.
-- The Aloe, upon taking damage from an external source (such as a Microwave), may enter a rage mode if it's already chasing a player (which it will be, so long as the player is not on full health and is inside at the time), opting to instead instakill players it reaches instead of kidnapping them, which is an unfair oversight with the mod failing to consider *what* damaged the entity. Caution is advised anytime an Aloe spawns if external damage sources are present.
 - The Jimothy enemy is known to kill players accidentally by pushing them into walls which puts them out of bounds. Caution is advised anytime one is moving around nearby. A similar behaviour has also been observed with the "Cruiser Gal" upgrade when it carries players.
 - The ship landing on Oxyde can clip into the Crane, resulting in players being pushed out of the ship and killed on landing. Pay attention and be careful. Similarly, the ship leaving on any moon can collide with a Redwood giant behind it, pushing players out the ship. Be sure to let the giant pass first before leaving.
-- Rarely, multiple Beartraps will spawn on top of each other, making them much more deadly since players will be unable to escape each one in time without the assistance of other players. Worse is when they spawn on a cliff, or if the snared player is somehow moved away, as they can then no longer unlock the beartrap but are still "trapped" by them.
-- Moving incredibly fast into multiple beartraps (usually as a client) can result in multiple beartraps grabbing you at once, repeating the above issue.
-- Some interiors (SDM, Decrepit Store) have issues with the inverse teleporter (and subsequently teleporter traps) where teleported players (or even enemies) can end up out of bounds. Avoid using these devices when these interiors are present.
+- Some interiors (SDM) have issues with the inverse teleporter (and subsequently teleporter traps) where teleported players (or even enemies) can end up out of bounds. Avoid using these devices when these interiors are present.
 - Being put on critical health by a ship Supercharger explosion can leave players in a bugged state, that can be fixed by damaging them below critical again (without killing them) and letting them regen like normal. Solo players may therefore have trouble fixing this.
+- Sitting inside of furniture when the ship is moving can bug the player out. Avoid doing this until the ship has landed / is in orbit.
 - Lagging players near the ship door can become desynced if the door is shut on them on the host's end, whilst for the client they got through. The result is the game gets confused whether the client should die or not, leading to inventory bugs. Rejoining fixes it.
 - Reloading a lobby causes all of the 999 Gal Upgrade's revive count to be set to 0, making it useless until the next quota.
 
@@ -55,6 +53,7 @@ These bugs can still effect the gameplay, but are often easy to workaround and a
 - Sometimes grabbing items too quickly from a dropship can result in the items bugging out. This can be avoided by opening the dropship from the corners and waiting a second.
 - Rarely, Beartraps will spawn in the ship. This is more common on smaller moons.
 - Dice effects that spawn Crates/Safes are known to cause them to be parented to the ship, where they can be seen still in orbit and persist onto other moons. They disappear on lobby reload. 
+- The visual effect from a Nuke may stay long after it's explosion, requiring a reload
 
 ## Negligible
 These bugs are purely visual/cosmetic, with very little to no gameplay impact, and can often be ignored.
