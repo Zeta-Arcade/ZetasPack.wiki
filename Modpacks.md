@@ -16,6 +16,472 @@ This modpack is the main one. All documentation on the wiki is in reference to t
   <summary><b>Old Changelog archive</b></summary>
   <br>
 
+## 1.8.8
+- Due to the issues with turrets firing through walls on the Drains, the following changes are being made:
+> -Experimentation: Drains --> SubSystems <br>
+> -Aquatis: Drains --> Nothing <br>
+> -Adamance: Drains --> SubSystems <br>
+> -Halation: Drains --> Storehouse <br>
+> -Arcadia: Drains --> Nothing <br>
+> -Hydro: Drains --> Nothing <br>
+> -Mazon: Drains --> Nothing <br>
+> -Sorrow: Drains --> Nothing <br>
+> -Titan/Secret Labs: Drains --> Nothing <br>
+
+- Added Cruiser Additions (Items in the cruiser are now automatically moved into the ship in orbit, and there is a few more buttons you can use in the Cruiser)
+
+## 1.8.7
+- Added new Poltergeist noises
+- Config inside of PackCustoms to mute Espira ambience and the Momiji plush AWOO sound, enabled by default
+- Nukes are now 3x as common during Military Occupation weather
+- Fixed the scrap value of Momiji Nesobari, Kasane Teto, Kuroneko Chen Fumo, and Lost World Flandre Fumo
+- Removed Wallets from Wooden Crates
+- Increased default chance for a stinger to play from 2.5% --> 10%
+- Increased the threshold for an interior to be considered "rare" to guarantee a stinger from 8% --> 20%
+
+## 1.8.6
+- Disabled "Bad Romance", "Everyone Can Fly" and "Bertha Lever" dice effects
+- Removed the very low Jester weight from Oxyde
+- Reduced Bioscan cost from 50 --> 5, but increased Bio Scan upgrade cost from 400 --> 1000. This makes the bioscan very cheap, but all it does is tell you how many "entities" are alive currently. The 1k upgrade then makes it list every enemy, much like the standard item scan.
+- Enabled VitalsScan and Vitals Upgrade (Costs 50 to run, and 1500 to upgrade to be free)
+- Lowered Collateral's max inside power from 8 --> 6 (Now the same as Assurance) to keep it's difficulty in check
+- Removed Roaming Locusts from Espira (Since they also made noise to attract dogs, just like the Manticoils)
+- Removed Rodriguez from Wooden Crates, probably fixed OxyBoost not appearing in Wooden Crates
+- Muted the default Meltdown music manually, so it shouldn't play over the custom meltdown music
+- Properly muted the ship "squeak" noises in orbit
+- Added more main menu loading images!!
+- Removed MouseSensitivityIncreaser
+- Updated Whiteboard Text
+- Added some new Game Over, Hands Full and Spawn messages
+- Fixed some loading tips
+
+## 1.8.5
+- Updated StreamOverlays (Added my weather icons to the Twitch stream overlay)
+- Updated ZetasPackCustomisations (New Poltergeist sounds, Silent's "Military Occupation" weather, removed some loading images, option to mute the ship squeaking sound for when LethalResonance is disabled)
+- Added Silent's Military Occupation weather, which:
+> -+10% scrap value
+> -Injects Shotguns, Rocket Launchers and Dynamite into the moon
+> -3x spawn rate for all weapon scraps
+> -Peacekeepers are injected indoors
+> -Old Birds are injected outdoors at a high weight, Peacekeepers are injected at a low weight
+> -2x spawn rate for Lockers, Peacekeepers, Nutcrackers, Coilheads, Jimothys and Nancys
+> -Only spawns after Eclipsed at a fairly high weight, and uses the same following weather chances as Eclipsed (Temporary change)
+- Eclipsed and all other weathers that boost weapon spawn rates now boost the spawn rate of the Microwave Weapon
+- Forsaken now multiplies page spawn rates by 6x instead of 1.5x
+- Lowered Zort instrument volume from 1 --> 0.4
+- Increased Maritopia interior size from 1.3 --> 3
+- Re-enabled SuitsTerminal chat commands, allowing players to change their suits in the chat rather than needing the terminal
+- Lowered OxyBoost price from 75 --> 30
+- Disabled the random spin time on Dice
+- Updated some Loading Tips
+
+## 1.8.4
+- Removed AlwaysInBounds, added NoVoidDeath (You should now correctly be teleported back to the ship if you end up out of bounds in interiors like the SDM, due to Teleporter Traps / Inverse)
+- Lowered Elder spawn chance on Vow and March
+- Dice no longer do the visual explosion (Reducing confusion, as well as preventing them from setting off Nukes so easily)
+- Disabled Paparazzi and Blame Glitch dice effects
+- Applied Urchins spawn cap from Lunar into all other packs
+- Properly removed the Utility Belt from the store
+- Fixed the Gray Apartments generation issues
+- Fixed Pool Rooms having too high spawn rate on Halation, and PlayZone having too low a spawn rate
+- Lowered Vehicle Hanger spawn weight on Halation, increased Studio spawn weight
+- Added Studio to Collateral, Espira and Asteroid-13
+- Added Slaughterhouse to Collateral 
+
+## 1.8.3
+- Updated ZetasLoadingMusic
+- Lowered the general loading music volume from 0.5 --> 0.4
+- Adjusted the following weather scrap values:
+> -Stormy + Solar Flare +40% --> +50%
+> -Blackout + Majora +0% --> +90%
+> -Eclipsed + Majora +0% --> +100%
+> -Heatwave + Majora +80% --> +90%
+> -MajoraMoon + Earthquakes +85% --> +95%
+> -Snowfall > Blizzard +35% --> +40%
+- The Cabin interior is now injected during Snowfall and Blizzard weathers (And all variations)
+- Cactus Giants now have a 2x spawn rate during Heatwave
+- Fixed Aurora Borealis having a scrap amount multiplier
+- Fixed Bees spawning when they shouldn't on Eclipsed+Flooded
+- Fixed Tulip Snakes spawning then they shouldn't on Toxic Smog
+- Fixed Forsaken having 2 CountryRoadsCreatures multipliers
+- Lowered Urchin cap from 25 --> 15, and applied changes into Lunar
+- Adjusted Espira's daytime spawn weights, and removed Ravencoils since they aggro the Dogs too often
+- Removed BioDiversity fully from the pack rather than just disabling
+- Removed PomPom model
+- Updated some DiffozTweaks settings
+
+## 1.8.2
+- Updated ZetasMoonDiscounts
+- Re-enabled Scopophobia (Shy guy), and lowered the value of ShyGuyPaintings from 120-180 --> 60-120
+- Added LoadingMusic + ZetasLoadingMusic, removed LalalatteLoadstone
+- Disabled Loadstone's loading music
+- Elders, Creakers, Arachnoheads and Corpse Crawlers can now be spectated
+- Increased Flaregun price from 100 --> 120, and increased ammo price from 30 --> 60
+- Lowered Boombox price from 60 --> 30
+- Lowered Gratar items from 28-32 --> 26-30
+- Increased Mazon items from 26-31 --> 27-32
+- Reduced Mazon max outside power from 10 --> 8
+- Added Eyeless Dogs to Aquatis at a low weight, increased chance of Cactus Giant on Aquatis
+- Removed the low Military Plane (Debt Collector) spawn chance on Embrion
+- Office now has a +2 scrap bonus
+- Increased Sub-Systems scrap bonus from +2 --> +4
+- All combined weather that include Flooded or Stormy have had their scrap value increased
+- Infestations are now disabled (Will be enabled in some pack variations) 
+
+## 1.8.1
+- Added another config alias for the Backrooms interior
+- Fixed Offense's interior spawn weights
+- Fixed Collateral's inside enemy curve
+- Fixed Grey Apartments weight on Asteroid-13
+- Made the Midnight Sanctuary slightly larger
+- Changed the Discord rich presence text slightly
+- Lowered value of rare cartridge drops from enemies
+- Buffed Easter Egg chance to explode back up to 25%, reduced Rocket Launcher price back down from 600 --> 400, and reduced Missile price from 150 --> 100
+- Removed Wallets from Reserved utility slot
+- Phones are now unlocked by default (Should hopefully fix issues related to unlocks not persisting after reloading a save file)
+- Phones now hangup when you put them away
+- Increased Phone listening distance from 5 --> 15
+- Reduced phone background sound volume from 1 --> 0.75
+- Reduced phone voice volume from 0.8 --> 0.75
+- Reduced phone Ringtone volume from 0.6 --> 0.4
+- Increased phone static volume from 0.7 --> 0.85
+- Increased Phone connection heal time from 45s --> 60s
+- Increased Apparatus disruption range for phones from 100 --> 200
+- Increased Radar booster signal boost range from 100 --> 200, and Switchboard boost range from 50 --> 100
+- Elders are now invincible rather than just having 80 HP, making them like Classic Forest Giants
+- Driftwoods no longer target Elders
+- Increased the chance for the following enemies to drop a coin on death to 100%: Cactus Giant, Bell Crab, Enforcer Ghost, Harp Ghost, Thumper, Nutcracker, Butler, Masked, Eyeless Dog, Spider, Monarch
+- Increased the chance for Lootbugs, Baboon Hawks and Snare fleas to drop a coin from 5% --> 25%
+- Increased the chance for Tulip snakes to drop a coin from 5% --> 10%
+- Default keybinds for CustomEmotesAPI, TooManyEmotes, Poltergeist and SpectateEnemies are now included in the modpack. If you have already changed those keybinds, this won't affect you, but for any new users this means the keybinds will play nicer with each other now
+- Updated Cat Names
+- Updated Readme Links
+- Updated Loading Tips
+
+## 1.8.0
+### General
+- Added CatLaser, ReservedJsonSlots, LethalPhones, TurretAlwaysLaser, JesterFearEffects, GoofyRingTones, Arabic Nokia Ringtone
+- Added v70PoweredLights Fix, making some newer tiles from v70 onwards be able to be powered down by the Breaker Box
+- Added AdRevenue, whereby random ads provide 5 credits (+1 for each player in the lobby)
+- Added BrackenLootRoom, causing items to be able to spawn inside the "Bracken" / "Backrooms" tile in the facility
+- Updated MonoDetour, Sanguine and Maritopia
+- Updated ButteryFixes (Mostly QoL changes to the visuals on the body part scraps)
+- Updated UpturnedVariety (Fancy Lamp variants now work)
+- Updated SellBodiesFixed (Enemy body values are now fixed)
+- Updated Surfaced (Mantis Shrimps are enabled again, Big Bertha bugs are *probably* fixed)
+- Updated StorageComplex, now with a new visual overhaul
+- Updated CodeRebirth, most notably featuring:
+
+> -New coin system rework, including Vending Machines you can find on all moons to spend coins at, New "Dollar" and "Wallet" currency you can find, and a "debt" mechanic, whereby a debt collector will spawn and harass you if you steal from the shop, or if your money counter goes negative (such as dying when you have no coins left in the Denominator)
+
+> -Beartraps now all enemies, briefly stunning them
+
+> -Crate Mimics (still only on Desolation) now have visual tells
+
+> -All crates can now be destroyed via fire/explosions/lightning. Killing Crate Mimics yields a reward
+
+> -Cranes now drop when disabled, can be enabled again much faster, play a noise when they stop tracking someone and another when they are about to re-activate
+
+> -Cranes have slightly better spawning, being less likely to spawn close to the ship or in ways where the laddy is innaccessible
+
+> -All traps and crates now have radar icons
+
+> -Cutieflys now dissapear later in the day
+
+> -Buggy behaviour from Mistress, Monarch, Redwood Giant, Driftwood Giant and the Rabbit Magician are fixed
+
+> -QoL changes to Puppet, Mistress and Monarch behaviour
+
+> -New scraps and furniture
+
+- Removed WesleysInteriors + WesleysInteriorsAddon, as a result from our server poll. 
+
+> The main reason for this were high memory and very divisive interiors, with the only interior universally liked being the Toy Store, with every other one coming with major flaws regarding balance, loot distribution etc. Whilst this was outweighed with ScienceBird's interior scrap bonuses placed on bad interiors, it didn't compensate enough for people to enjoy playing them. Many other modded interiors, whilst lacking in visuals compared to wesleys, boasted better balance and design overall.
+
+- Removed Derelict, added Collateral
+
+> The moon just didn't vibe well. LunarConfig's buggyness with outside object spawns cucked my plans to make it a unique "crates indoors and a few traps outdoors" moon, flipping the objects around. Without this gimmick, it didnt have much going for it.
+
+- Removed Bozoros, added Hydro
+
+> Bozoros has always suffered with performance issues, especially as the pack has gotten larger and when trying to host bigger lobbies. Whilst visually it was nice, gameplay wise the layout was very boring, and the mechanics weren't very interesting.
+
+- In terms of our own leaderboard system, "No Oxyde" will now mean no visiting Oxyde at all, not just "No selling on Oxyde", due to the new mechanics with the shop
+
+### Traps and Enemies
+- Disabled Beartraps due to balance issues
+- Removed Toxic Barrels (Since Derelict is removed)
+- ~~Halved beartrap spawns on Adamance and Aquatis~~
+- Gifts no longer spawn traps
+- Turrets now always have their light + "red dot" on, which makes them easier to spot in darker interiors and more open spaces, making them more fair to deal with, whilst also making it harder to discern if they are aggro'd onto you at a glance, especially when out of audible range
+- Increased amount of time for entities to die to Quicksand
+- Sapsuckers and Rolling Giants no longer die to Quicksand
+- Ghost Dogs, Phantom Brackens and Polterbugs no longer die to Quicksand or Traps
+- Ghost Dogs no longer die to the Ship door
+- Added Elders (Invincible larger Forest Giant variants) to all pools with Forest Giants at an uncommon rate
+- Increased Rabbit Magician power level from 1 --> 3
+- Lowered Espira max outside power from 8 --> 3, and lowered the outside spawn curve
+- Added low chance for Phantom Bracken to spawn outside on Espira
+- Lowered Triplet power level from 2 --> 1
+- Jimothy's have their spawn weight reduced by 90% on the Office Interior, since too many will spam the elevator
+- Cabinets, Arachnoheads, Corpse Crawlers, Mannequins, and Ghost enemies from Espira now mimic voices
+- Blue Lobsters no longer hurt you by touching a Manor Lord Puppet
+- The Debt Collector can spawn naturally on Maritopia and Embrion
+- Reduced spawn chance for the crashed ship (For unlocking Oxyde) to 10%, but made it 100% on Embrion
+- Reduced chance for Microwave hell from 10% --> 5%
+- Whenever a Jester winds, all players inside get the fear effect. When it begins chasing, the fear level increases further
+- Lootbugs no longer leave/exit the facility as frequently
+
+### Interiors
+Added these new interiors, with the following scrap bonuses:
+> -ACF: +4
+
+> -Vehicle Hanger: +2
+
+> -Foundry: +0
+
+> -Raven Manor: +4
+
+> -Cabin: +2
+
+> -Sub Systems: +2
+
+> -Studio: +0
+
+> -Spelunkers Cavern: +2 (+4 if Overgrown Variant)
+
+- Applied similar injections to the following interiors (this means Snare Fleas won't spawn on Vehicle Hanger since they didnt on Grand Armoury, and Mineshaft related equipment will spawn on Spelunker's Cavern etc.):
+
+> -Grand Armoury --> Vehicle Hanger
+
+> -Art Gallery / Mansion Alt / Rubber Rooms --> Cabin/Raven Manor
+
+> -Flesh --> Raven Manor
+
+> -Toy Store --> Vehicle Hanger
+
+> -Mineshaft --> Spelunkers Cavern
+
+> -SCP --> ACF
+
+> -Flesh --> Raven Manor
+
+- Spelunkers Cavern has been configured to change its appearance depending on the moon:
+
+> -Normal --> Assurance, Vow, Adamance, Mazon, Offense, Artifice, Asteroid-13
+
+> -Crystal --> Asteroid-13, Artifice
+
+> -Frozen --> Rend, Dine 
+
+> -Magma --> Offense, Arcadia
+
+> -Overgrown --> Vow, Adamance, Mazon
+
+> -Random --> SecretLabs, Titan 
+
+- Reduced size of Midnight Sanctuary interior
+- Increased Dam Scrap bonus from +4 --> +6 (Due to the amount of traps, namely the instakill ones)
+- Made the entrance doors change to Mansion doors for the Museum, Raven Manor, Midnight Sanctuary, Studio and Gothic Monastery 
+
+### Moons
+- Maritopia is now exclusively populated with invincible enemies
+
+### Weather
+- Increased Foggy scrap value bonus from +20% --> +30%
+- Increased Stormy scrap value from 30% --> 40% (Since Stormy now destroys Crates/Safes)
+- Reduced chance of Cloudy weather, and blacklisted from Maritopia
+- Solar Flare now disables the 2nd radar
+- Added new weather injections to following interiors:
+
+> -Hallowed: Now adds Raven Manor and Cabin to the interior pool
+
+> -Majora: Now adds Raven Manor, SCP and ACF to the interior pool
+
+### Moon/Interior Weight Changes
+
+> **Assurance, Vow, Rend:**: Weights between Mineshaft, Deepcore Mines and Spelunkers Cavern have been split evenly, as they're all just Mineshaft variants
+
+> **Gorgonzola**: ~~Grand Armoury~~
+
+> **Espira**: ~~-Flesh, Store, Toy Store,~~ +Cabin, +Raven Manor, + Backrooms. Gothic Monastery chance lowered
+
+> **Collateral (NEW):** 16% Storehouse/Vehicle Hanger/Storage Complex, 8% Facility/Foundry/PlayZone/Tower/Office/ACF, 1% Backrooms
+
+> **Gorgonzola**: ~~Grand Armoury~~
+
+> **Offense:** Gave half the weight of Mineshaft to Spelunkers Cavern
+
+> **Adamance:** +Facility, +Foundry, +Spelunkers Cavern
+
+> **Asteroid-13:** ~~Rubber Rooms~~, +ACF, +Spelunkers Cavern
+
+> **Halation:** ~~Art Gallery, Store, Toy Store~~ +Studio, +Vehicle Hanger, +PlayZone
+
+> **Atlantica:** ~~Atlantean Citadel, Art Gallery~~
+
+> **Embrion:** +CabIn, +Raven Manor (They both have an Apparatus)
+
+> **Arcadia:** +Spelunkers Cavern, +Vehicle Hanger, +Foundry
+
+> **Altas Abyss:** ~~Store, Rubber Rooms,~~ +Raven Manor, +CabIn
+
+> **Hydro (NEW)**: 25% Vehicle Hanger/Dam/Sub-Systems, 8% Drains/SCP/ACF
+
+> **Mazon:** +ACF, +Spelunkers Cavern. Lowered weight of Storage Complex slightly.
+
+> **Desolation:** ~~Grand Armory~~, +ACF. Lowered weight of Flesh slightly.
+
+> **Gratar:** ~~Atlantean Citadel,~~ +ACF
+
+> **Dine:** ~~Toy Store~~, +Raven Manor, +Spelunkers Cavern
+
+> **Pinnacle: **Raven Manor is now the main interior, with the Museum moved to 2nd
+
+> **Sorrow:** +Vehicle Hanger, +ACF
+
+> **Secret Labs:** Gave half the weight of SCP to ATF
+
+> **Etern:** +Studio, +Vehicle Hanger. ACF replaced Toy Store as the main interior, with PlayZone having an increased weight. Fixed Office and Tower weights.
+
+> **Gloom:** ~~Deep Sewers~~
+
+> **Artifice:** +Spelunkers Cavern, +ACF, +Storage Complex. Added extra weight to Office and Tower to keep the proportions the same.
+
+> **Kast:** ~~Rubber Rooms~~, +ACF
+
+> **Maritopia:** Is now just the Facility
+
+> **Experimentation, March, Aquatis, Sanguine, Titan:** Largely unchanged other than simple interior swaps (see below)
+
+-The following interiors were replaced, generally using the same/very similar weights to before:
+
+> -Red Apartments --> Gray Apartments
+
+> -Fractured Complex --> Foundry
+
+> -Grand Armory --> Vehicle Hanger
+
+> -Deep Sewers --> Sub-Systems
+
+> -Art Gallery/Rubber Rooms --> Cabin/Raven Manor
+
+> -Alt Facility --> Facility
+
+> -Alt Mansion --> Mansion
+
+> -Alt Mineshaft --> Mineshaft/Deepcore Mines/Spelunkers Cavern, depending on the moon
+
+-The following interiors were not directly replaced on moons they were removed from:
+
+> -Atlantean Citadel
+
+> -Decrepit Store
+
+### Items and Mechanics
+- Added LethalPhones, adding a new way to communicate. Phones allow players to call eachother 1 at a time, at the cost of being cumbersome to handle and alerting nearby enemies among other downsides. With a switchboard, players can call the ship guy to communicate anytime, or to have their calls redirected to other players. Phones cost 30 to be unlocked, and the Switchboard can be unlocked for an extra 400.
+- The Denomination Analyzer (for collecting coins) can be purchased for 500
+- Increased Walkie slot price from 150 --> 300
+- Added a Weed Killer slot, costing 150, in preparation for v80
+- Reduced Green Flashlight price from 15 --> 5
+- Cat food is now buffed to always keep cats quiet. Increased price from 5 --> 10
+- Cats now follow Laser Pointers
+- Reduced quota base increase from 800 --> 750
+- Removed Jar of 999, Shockwave Gal Parts and Red Buttons from Wooden Crates
+- Removed Red Buttons from free moons
+- Muted Steve Le Dice
+- Updated Cat Names
+
+### Fixes
+- Updated moon descriptions, largely removing references to removed content
+- Updated some loading tips
+- Disabled bugged Melanie Poster
+- Made Redwood Titan Plushie and Nitroglycerin Crate 2-Handed
+- Lowered carry weight of Melicious Mel
+- Fixed weight bugs by enabling sciencebird's weight fix (Empty inventories will force your weight to be 0. Might bug out with some Dice Effects etc.)
+- Fixed GhostDog spawn weights on Espira
+- Fixed Aquatis interior spawn weights
+- Fixed Atlantean Citadel failing to generate, causing infinite loading (Even though its removed now)
+- Fixed some death screen messages
+- Blacklisted most weathers from Oxyde
+- Muted the Disco Ball music (can be re-enabled in config)
+- Fixed Whiteboard, Worktable and Workbench not returning after an ejection
+- Reduced the amount of furniture that shows up in the store each rotation to 3
+- Disabled non-error logging for a bunch of mods
+Bugs in the modpack pending fixes:
+- Phones, once unlocked, persist into all save files even after ejection or making a new save. You must fully restart the game after buying the upgrade on a save to reset it, for the purpose of keeping it legit etc.
+- Shy Guy is bugged after killing a player, so he is disabled for now
+- Boombas dont spawn
+- BellCrabs are bugged and prevented from spawning for the time being
+- CodeRebirth Beartraps currently affect all enemies (Like Bees), so may need to be disabled fully until its fixed
+- BioDiversity is disabled due to the teleporter conflict
+- Nutcrackers setoff Seamines due to their shotgun collision
+
+## 1.7.0
+- Updated a bunch of mods
+- Re-enabled ChuxiaFixes
+- Added DiffozTweaks
+- Added AlwaysInBounds, to TP OOB players back to Main/The ship
+- Added CustomWormTiming, and made worms always emerge after a 1.5s delay rather than it being random
+- Swapped FairAIFork for FairAI
+- Swapped CustomDeathMessage for RandomizedTexts, and added new Death Messages, along with new Game Over + Spawn messages
+- Added FurnitureLock, where some furniture has pre-defined spawn positions to save time and keep things organised
+- Added StoreRotationConfig, with more furniture showing up each store rotation compared to before
+- Disabled BioDiversity + Scopophobia due to bugs
+- Added Midnight Sanctuary interior to Vow, March, Adamance, Espira, Atlas Abyss and Gloom
+- Added back Derelict (+ DerelictFix) with a new rework
+- Bozoros no longer has the christmas skin
+- Fixed interior clamp size issues with Atlantean Citadel and PlayZone, causing players getting stuck on "Random seed"
+- Deepcore Mines now spawns with a crystal room, with a gem inside (200-350), making it more profitable on average than the Apparatus
+- Lowered Deepcore Mines scrap bonus from +4 --> +2
+- Added a bunch of content tags to moons
+- Gave aliases to all interiors to make configs for readable
+- The Signal Translator is now unlocked by default
+- Slimes, Bell Crabs, Circuit Bees, Roaming Locusts, Cutieflys, Peepers, Urchins, Tulip Snakes and Red Pills now are unable to open doors
+- Fixed Bagpipe Ghost coin drop chance
+- Fixed outside gift mimic spawns on Espira
+- Added Corpse Crawlers (Spider reskin) and Creakers (Nutcracker reskin) to Hallowed weathers
+- Nutcrackers and Harp Ghosts that spawn during Bloody Night only have a 50% chance to drop their item on death
+- Blacklisted Cutieflys + Monarchs from respawning during Bloody Night
+- Increased Blackout + Hallowed scrap value bonus from +55% --> +65%
+- Increased Blackout + Forsaken scrap value from from +50% --> +60%
+- Beehives, Sapsucker Eggs and enemy bodies now scale in value with the weather like all other scraps
+- Cloudy's 0.5x scrap spawn rate and DustCloud's 2x scrap spawn rate now apply to Bee + Sapsucker spawns. This will only be effective where other daytime enemies are present in the pool. If Bees/Sapsuckers are the only daytime enemies, then this change does nothing
+- Lowered the value of all enemy bodies min/maxes by approx 20%, to account for the new weather changes. Notable examples include:
+
+> -Snare Fleas/Lootbugs/Baboon Hawks 25-35 --> 20-30
+
+> -Tulip Snakes 15-25 --> 10-20
+
+> -Spiders/Thumpers/Nutcrackers 50-70 --> 40-55
+
+> -Giants/Dogs 100-110 --> 80-90
+
+> -Coilheads 60-75 --> 50-60
+
+> -Maneaters 90-100 --> 75-90
+
+- Lowered spawn cap of Bees from 6 --> 3
+- Blacklisted Cactus Giants during Snowy weathers
+- Blacklisted Brackens from Grand Armory
+- Blacklisted Snare Fleas from interiors with no roof
+- Lowered Aquatis max daytime power from 11 --> 9
+- Increased Espira max outside power from 2 --> 8, removed mimics
+- Chance for Easter Eggs to explode once thrown is decreased from 25% --> 20%, since they are very effective against Sapsuckers
+- Increased Rocket Launcher price from 500 --> 600 and Missile ammo from 100 --> 150
+- Toxic Barrels from Derelict can now spawn on Gorgonzola, Halation, Embrion, Arcadia, Mazon, Etern and Kast
+- Added Golden Skull (100-300) at a low weight to all moons, blacklisted from SDM
+- Added Dynamite, Silent Dynamite and Big Dynamite to Mineshaft interiors and paid moons
+- Kaguya fumos now stay after a wipe (value is set to 0)
+- All vanilla suits are now unlocked by default
+- Furniture can now be placed when under fear effect
+- Added new Boot-up, Main Menu and Loading images
+- Fixed Terminal Wiki+Discord link
+- Removed BetterMenuSong, added PackCustoms config for changing the menu music and a new alt theme
+- Removed CompanyCinematics
+- Disabled LR footstep sounds for performance
+- Ported all the trap curves manually to the latest DawnLib+LunarConfig, though there may be some inconsistencies
+
 ## 1.6.5
 - Updated Scopophobia and LLL
 - Updated LalalatteLoadstone (Swapped Blood Moon music for Black Fog's)
